@@ -199,10 +199,23 @@ def render():
   header {{ padding: 10px 18px; background: #111827; border-bottom: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }}
   header h1 {{ font-size: 16px; color: #38bdf8; letter-spacing: 0.3px; }}
   .stats {{ font-size: 12px; color: #94a3b8; margin-top: 2px; }}
-  .controls {{ display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }}
-  .controls select, .controls button, .controls input {{ background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 5px 10px; font-size: 12px; cursor: pointer; }}
+  .controls {{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }}
+  .controls select, .controls button, .controls input {{ background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 5px 8px; font-size: 12px; cursor: pointer; }}
   .controls button:hover {{ background: #334155; }}
   .controls label {{ font-size: 12px; color: #cbd5e1; display: flex; align-items: center; gap: 4px; cursor: pointer; }}
+  .quick-bar {{ padding: 5px 18px; background: #0c1322; border-bottom: 1px solid #1e293b; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 11px; color: #94a3b8; }}
+  .chip {{ background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 12px; padding: 2px 9px; font-size: 11px; cursor: pointer; transition: all 0.15s; }}
+  .chip:hover {{ background: #0284c7; color: #fff; border-color: #38bdf8; }}
+  .tab-bar {{ display: flex; gap: 6px; margin-bottom: 10px; border-bottom: 1px solid #1e293b; padding-bottom: 8px; }}
+  .tab-btn {{ flex: 1; padding: 5px 8px; font-size: 12px; font-weight: 600; border-radius: 6px; border: 1px solid #334155; background: #0f172a; color: #94a3b8; cursor: pointer; }}
+  .tab-btn.active {{ background: #0284c7; color: #fff; border-color: #38bdf8; }}
+  .res-item {{ background: #0f172a; border: 1px solid #1e293b; border-radius: 7px; padding: 8px 10px; margin-bottom: 7px; cursor: pointer; transition: border-color 0.15s; }}
+  .res-item:hover {{ border-color: #38bdf8; }}
+  .res-title {{ font-size: 12.5px; font-weight: 600; color: #f8fafc; line-height: 1.35; margin-bottom: 4px; }}
+  .res-meta {{ font-size: 11px; color: #94a3b8; display: flex; justify-content: space-between; align-items: center; gap: 6px; flex-wrap: wrap; }}
+  .res-actions {{ margin-top: 5px; display: flex; gap: 6px; }}
+  .mini-btn {{ padding: 2px 8px; font-size: 11px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #38bdf8; cursor: pointer; }}
+  .mini-btn:hover {{ background: #0284c7; color: #fff; }}
   #breadcrumbBar {{ padding: 6px 18px; background: #0f172a; border-bottom: 1px solid #1e293b; font-size: 12px; color: #94a3b8; display: flex; align-items: center; justify-content: space-between; }}
   .crumb-btn {{ background: #0284c7; color: #fff; border: none; border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; }}
   .crumb-btn:hover {{ background: #0369a1; }}
@@ -243,12 +256,44 @@ def render():
     <div class="stats" id="statsBar"></div>
   </div>
   <div class="controls">
-    <select id="domainFilter"><option value="ALL">全部学科领域</option></select>
-    <label><input type="checkbox" id="onlyDrillable" /> 仅看可下钻节点</label>
-    <input id="searchBox" type="text" placeholder="搜索论文/作者/年份..." style="width:165px;cursor:text;" />
+    <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>
+    <select id="searchScope" title="选择搜索视角">
+      <option value="all">全部视角</option>
+      <option value="title">按标题/概念</option>
+      <option value="author">按学者/作者</option>
+      <option value="year">按年份/区间</option>
+      <option value="doi">按 DOI / ID</option>
+    </select>
+    <input id="searchBox" type="text" placeholder="搜概念/作者/2006-2015/DOI..." style="width:195px;cursor:text;" />
+    <select id="tierFilter" title="按证据与影响力视角筛选">
+      <option value="ALL">全部层级</option>
+      <option value="MICRO">★ 含微图谱</option>
+      <option value="E1T">✓ 含 E1-t 核验</option>
+      <option value="HIGH_CITE">高被引 (≥1,000)</option>
+      <option value="SUPER_HUB">核心枢纽 (度≥4)</option>
+      <option value="RECLASSIFIED">含学科纠偏</option>
+    </select>
+    <select id="sortBy" title="结果排序视角">
+      <option value="cited_desc">按被引降序</option>
+      <option value="year_asc">按演进脉络 (早→晚)</option>
+      <option value="year_desc">按最新前沿 (晚→早)</option>
+      <option value="degree_desc">按枢纽度数降序</option>
+    </select>
+    <label><input type="checkbox" id="onlyDrillable" /> 仅可下钻</label>
     <button onclick="resetView()">复位全景</button>
   </div>
 </header>
+<div class="quick-bar">
+  <span>快捷多视角：</span>
+  <button class="chip" onclick="applyPreset('wm')">🌐 World Models（AI专项）</button>
+  <button class="chip" onclick="applyPreset('ai_all')">🤖 Computing &amp; AI（含 World Models）</button>
+  <button class="chip" onclick="applyPreset('phishing')">🎣 钓鱼检测 Phishing</button>
+  <button class="chip" onclick="applyPreset('e1t')">✓ E1-t 全文核验</button>
+  <button class="chip" onclick="applyPreset('micro')">★ 深层微图谱</button>
+  <button class="chip" onclick="applyPreset('recent')">🚀 2024–2026 前沿</button>
+  <button class="chip" onclick="applyPreset('top5k')">🔥 超高引 ≥5,000</button>
+  <button class="chip" onclick="applyPreset('clear')" style="color:#f87171">✕ 清空筛选</button>
+</div>
 <div id="breadcrumbBar">
   <span id="crumbText">当前视图：<b>宏观全景</b>（双击 <b>◎ 双环圆</b> 下钻看前序贡献率；<b>◆ 虚线菱形</b> 为叶子终点）</span>
   <button id="backBtn" class="crumb-btn" style="display:none" onclick="goBack()">← 返回上一层</button>
@@ -316,7 +361,162 @@ document.getElementById("statsBar").textContent =
 
 const allDomains = Array.from(new Set(ATLAS.nodes.map(n => n.domain))).sort();
 const df = document.getElementById("domainFilter");
-allDomains.forEach(d => {{ const o = document.createElement("option"); o.value = d; o.textContent = d; df.appendChild(o); }});
+const orderedDomains = [];
+if (allDomains.includes("Computing & AI")) orderedDomains.push({{ val: "Computing & AI", lbl: "Computing & AI（含 World Models）" }});
+if (allDomains.includes("World Models")) orderedDomains.push({{ val: "World Models", lbl: "  ↳ World Models（AI 专项）" }});
+allDomains.filter(d => d !== "Computing & AI" && d !== "World Models").forEach(d => orderedDomains.push({{ val: d, lbl: d }}));
+orderedDomains.forEach(item => {{ const o = document.createElement("option"); o.value = item.val; o.textContent = item.lbl; df.appendChild(o); }});
+
+let lastMacroPos = new Map();
+let lastFilteredNodes = [];
+let selectedNodeId = null;
+let inspectorMode = "results";
+
+function hasE1tEdge(nid) {{
+  return (inMap.get(nid) || []).some(e => e.evidence_tier === "E1-t_fulltext_audited");
+}}
+
+function matchYearQuery(year, q) {{
+  if (!year) return false;
+  const rng = q.match(/^(\d{4})\s*[-–~]\s*(\d{4})$/);
+  if (rng) return year >= parseInt(rng[1], 10) && year <= parseInt(rng[2], 10);
+  const ge = q.match(/^>=\s*(\d{4})$/);
+  if (ge) return year >= parseInt(ge[1], 10);
+  const le = q.match(/^<=\s*(\d{4})$/);
+  if (le) return year <= parseInt(le[1], 10);
+  return String(year).includes(q);
+}}
+
+function getFilteredNodes() {{
+  const dom = df.value;
+  const scope = document.getElementById("searchScope").value;
+  const tier = document.getElementById("tierFilter").value;
+  const sortBy = document.getElementById("sortBy").value;
+  const onlyD = document.getElementById("onlyDrillable").checked;
+  const q = document.getElementById("searchBox").value.trim().toLowerCase();
+
+  let list = ATLAS.nodes.filter(n => {{
+    // Hierarchy: selecting "Computing & AI" includes its subfield "World Models"
+    if (dom === "Computing & AI") {{
+      if (n.domain !== "Computing & AI" && n.domain !== "World Models") return false;
+    }} else if (dom !== "ALL" && n.domain !== dom) {{
+      return false;
+    }}
+    if (onlyD && getNodeKind(n) === "leaf") return false;
+    const deg = (inMap.get(n.id)?.length || 0) + (outMap.get(n.id)?.length || 0);
+    if (tier === "MICRO" && !MICRO[n.id]) return false;
+    if (tier === "E1T" && !hasE1tEdge(n.id)) return false;
+    if (tier === "HIGH_CITE" && (n.cited_by_count || 0) < 1000) return false;
+    if (tier === "SUPER_HUB" && deg < 4) return false;
+    if (tier === "RECLASSIFIED" && !n.domain_reclassified_from) return false;
+
+    if (q) {{
+      if (scope === "title") {{
+        if (!(n.title || "").toLowerCase().includes(q) && !(n.summary || "").toLowerCase().includes(q)) return false;
+      }} else if (scope === "author") {{
+        if (!(n.authors || "").toLowerCase().includes(q)) return false;
+      }} else if (scope === "year") {{
+        if (!matchYearQuery(n.year, q)) return false;
+      }} else if (scope === "doi") {{
+        if (!((n.doi || "") + " " + n.id + " " + (n.openalex_id || "")).toLowerCase().includes(q)) return false;
+      }} else {{
+        const hay = ((n.title || "") + " " + (n.authors || "") + " " + (n.year || "") + " " + n.id + " " + (n.doi || "") + " " + (n.domain || "") + " " + (n.summary || "")).toLowerCase();
+        if (q.match(/^(\d{4}\s*[-–~]\s*\d{4}|>=\s*\d{4}|<=\s*\d{4})$/)) {{
+          if (!matchYearQuery(n.year, q)) return false;
+        }} else if (!hay.includes(q)) {{
+          return false;
+        }}
+      }}
+    }}
+    return true;
+  }});
+
+  list.sort((a, b) => {{
+    if (sortBy === "year_asc") return (a.year || 9999) - (b.year || 9999);
+    if (sortBy === "year_desc") return (b.year || 0) - (a.year || 0);
+    if (sortBy === "degree_desc") {{
+      const da = (inMap.get(a.id)?.length || 0) + (outMap.get(a.id)?.length || 0);
+      const db = (inMap.get(b.id)?.length || 0) + (outMap.get(b.id)?.length || 0);
+      return db - da || (b.cited_by_count || 0) - (a.cited_by_count || 0);
+    }}
+    return (b.cited_by_count || 0) - (a.cited_by_count || 0);
+  }});
+  return list;
+}}
+
+window.focusNode = function(id) {{
+  selectedNodeId = id;
+  const cur = viewStack[viewStack.length - 1];
+  if (cur.mode === "macro" && lastMacroPos.has(id)) {{
+    const p = lastMacroPos.get(id);
+    const rect = wrap.getBoundingClientRect();
+    scale = Math.max(scale, 0.95);
+    tx = rect.width * 0.45 - p.x * scale;
+    ty = rect.height * 0.48 - p.y * scale;
+    renderMacro();
+  }}
+  inspectorMode = "detail";
+  selectNode(id);
+}};
+
+window.switchTab = function(mode) {{
+  inspectorMode = mode;
+  if (mode === "results") renderResultsPanel();
+  else if (selectedNodeId) selectNode(selectedNodeId);
+}};
+
+function renderResultsPanel() {{
+  const list = lastFilteredNodes;
+  const show = list.slice(0, 80);
+  const tabHtml = `<div class="tab-bar">
+    <button class="tab-btn active" onclick="switchTab('results')">📋 检索命中 (${{list.length}})</button>
+    <button class="tab-btn" onclick="switchTab('detail')">🔍 节点详情</button>
+  </div>`;
+  if (!list.length) {{
+    document.getElementById("inspector").innerHTML = tabHtml + `<p style="color:#94a3b8">当前视角下没有匹配节点，可切换搜索视角或点击“清空筛选”。</p>`;
+    return;
+  }}
+  const items = show.map(n => {{
+    const col = DOMAIN_COLORS[n.domain] || "#94a3b8";
+    const kind = getNodeKind(n);
+    const deg = (inMap.get(n.id)?.length || 0) + (outMap.get(n.id)?.length || 0);
+    const citeStr = n.cited_by_count != null ? n.cited_by_count.toLocaleString() : "-";
+    const drillBtn = kind !== "leaf" ? `<button class="mini-btn" onclick="event.stopPropagation();drillInto('${{n.id}}')">下钻子谱系</button>` : "";
+    return `<div class="res-item" onclick="focusNode('${{n.id}}')">
+      <div class="res-title">${{n.year || ''}} · ${{n.title.replace(/</g,'&lt;')}}</div>
+      <div class="res-meta">
+        <span><span class="dot" style="background:${{col}}"></span>${{n.domain}}</span>
+        <span>被引 ${{citeStr}} · 度 ${{deg}}</span>
+      </div>
+      <div class="res-actions">
+        <button class="mini-btn" onclick="event.stopPropagation();focusNode('${{n.id}}')">📍 定位详情</button>
+        ${{drillBtn}}
+      </div>
+    </div>`;
+  }}).join("");
+  const tail = list.length > 80 ? `<div style="font-size:11px;color:#64748b;text-align:center;padding:6px">仅展示前 80 / ${{list.length}} 条，可进一步缩小筛选条件</div>` : "";
+  document.getElementById("inspector").innerHTML = tabHtml + items + tail;
+}}
+
+window.applyPreset = function(key) {{
+  viewStack = [{{ mode: "macro", title: "宏观全景" }}];
+  df.value = "ALL";
+  document.getElementById("searchScope").value = "all";
+  document.getElementById("tierFilter").value = "ALL";
+  document.getElementById("sortBy").value = "cited_desc";
+  document.getElementById("onlyDrillable").checked = false;
+  document.getElementById("searchBox").value = "";
+  if (key === "wm") {{ df.value = "World Models"; document.getElementById("sortBy").value = "year_asc"; }}
+  else if (key === "ai_all") {{ df.value = "Computing & AI"; }}
+  else if (key === "phishing") {{ df.value = "Cybersecurity"; document.getElementById("searchBox").value = "phishing"; document.getElementById("sortBy").value = "year_asc"; }}
+  else if (key === "e1t") {{ document.getElementById("tierFilter").value = "E1T"; }}
+  else if (key === "micro") {{ document.getElementById("tierFilter").value = "MICRO"; }}
+  else if (key === "recent") {{ document.getElementById("searchScope").value = "year"; document.getElementById("searchBox").value = "2024-2026"; document.getElementById("sortBy").value = "cited_desc"; }}
+  else if (key === "top5k") {{ document.getElementById("tierFilter").value = "HIGH_CITE"; document.getElementById("sortBy").value = "cited_desc"; }}
+  inspectorMode = "results";
+  resetView();
+  onFilterChange();
+}};
 
 let viewStack = [{{ mode: "macro", title: "宏观全景" }}];
 let tx = 40, ty = 20, scale = 0.62;
@@ -387,20 +587,14 @@ function drawNodeShape(x, y, col, kind, isPillar) {{
 }}
 
 function renderMacro() {{
-  const dom = df.value;
-  const onlyD = document.getElementById("onlyDrillable").checked;
-  const q = document.getElementById("searchBox").value.trim().toLowerCase();
-  const visNodes = ATLAS.nodes.filter(n =>
-    (dom === "ALL" || n.domain === dom) &&
-    (!onlyD || getNodeKind(n) !== "leaf") &&
-    (!q || (n.title + " " + n.authors + " " + n.year + " " + n.id).toLowerCase().includes(q))
-  );
+  const visNodes = getFilteredNodes();
+  lastFilteredNodes = visNodes;
   const visSet = new Set(visNodes.map(n => n.id));
   const visEdges = ATLAS.edges.filter(e => visSet.has(e.source) && visSet.has(e.target));
 
   const domList = Array.from(new Set(visNodes.map(n => n.domain))).sort();
   const years = visNodes.map(n => n.year || 1980);
-  const maxY = Math.max(2025, ...years);
+  const maxY = Math.max(2026, ...years);
   const laneCount = new Map();
   const pos = new Map();
   visNodes.forEach(n => {{
@@ -413,6 +607,7 @@ function renderMacro() {{
     const y = 90 + dIdx * 280 + (slot % 5) * 48;
     pos.set(n.id, {{ x, y }});
   }});
+  lastMacroPos = pos;
 
   let out = `<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker></defs><g id="viewport" transform="translate(${{tx}},${{ty}}) scale(${{scale}})">`;
   [1900,1940,1960,1980,1995,2005,2012,2018,2024].forEach(yr => {{
@@ -437,8 +632,10 @@ function renderMacro() {{
     const cursor = kind === "leaf" ? "default" : "pointer";
     const dbl = kind === "leaf" ? "" : `ondblclick="drillInto('${{n.id}}')"`;
     const titleTip = kind === "leaf" ? "叶子终点（无法下钻）" : (kind === "micro" ? "双击进入微图谱" : "双击查看前序贡献率与子谱系");
+    const hlRing = (n.id === selectedNodeId) ? `<circle cx="${{p.x}}" cy="${{p.y}}" r="22" fill="none" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="4,3"/>` : "";
     out += `<g style="cursor:${{cursor}}" onclick="selectNode('${{n.id}}')" ${{dbl}}>
       <title>${{titleTip}}：${{n.title.replace(/"/g,'&quot;')}}</title>
+      ${{hlRing}}
       ${{drawNodeShape(p.x, p.y, col, kind, isPillar)}}
       <text x="${{p.x + (kind==='leaf' ? 11 : 18)}}" y="${{p.y + 4}}" fill="${{kind==='leaf' ? '#94a3b8' : '#f8fafc'}}" font-size="${{kind==='leaf' ? 10 : 11.5}}" font-weight="${{kind==='leaf' ? '400' : '600'}}">${{n.year || ''}} · ${{label.replace(/</g,'&lt;')}}</text>
     </g>`;
@@ -655,9 +852,17 @@ window.selectNode = function(id) {{
       }}).join("") + `</div>`;
   }}
 
+  selectedNodeId = id;
+  inspectorMode = "detail";
+  const tabHtml = `<div class="tab-bar">
+    <button class="tab-btn" onclick="switchTab('results')">📋 检索命中 (${{lastFilteredNodes.length}})</button>
+    <button class="tab-btn active" onclick="switchTab('detail')">🔍 节点详情</button>
+  </div>`;
+  const domLabel = n.domain === "World Models" ? "Computing & AI › World Models" : n.domain;
   document.getElementById("inspector").innerHTML = `
+    ${{tabHtml}}
     <h2>${{n.title}}</h2>
-    <div>${{kindBadge}}<span class="badge b-domain">${{n.domain}}</span></div>
+    <div>${{kindBadge}}<span class="badge b-domain">${{domLabel}}</span></div>
     ${{drillBtn}}
     ${{contribHtml}}
     <div class="kv"><b>ID:</b> ${{n.id}} · <b>年份:</b> ${{n.year || 'N/A'}}</div>
@@ -669,17 +874,30 @@ window.selectNode = function(id) {{
   `;
 }};
 
-df.addEventListener("change", render);
-document.getElementById("onlyDrillable").addEventListener("change", render);
-document.getElementById("searchBox").addEventListener("input", render);
+function onFilterChange() {{
+  if (viewStack[viewStack.length - 1].mode !== "macro") {{
+    viewStack = [{{ mode: "macro", title: "宏观全景" }}];
+    resetView();
+  }}
+  render();
+  renderResultsPanel();
+}}
+
+df.addEventListener("change", onFilterChange);
+document.getElementById("searchScope").addEventListener("change", onFilterChange);
+document.getElementById("tierFilter").addEventListener("change", onFilterChange);
+document.getElementById("sortBy").addEventListener("change", onFilterChange);
+document.getElementById("onlyDrillable").addEventListener("change", onFilterChange);
+document.getElementById("searchBox").addEventListener("input", onFilterChange);
 render();
+renderResultsPanel();
 </script>
 </body>
 </html>"""
 
     with open(OUT_HTML, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Rendered interactive Explorer v0.4 -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
+    print(f"Rendered interactive Explorer v0.5 -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
 
 
 if __name__ == "__main__":

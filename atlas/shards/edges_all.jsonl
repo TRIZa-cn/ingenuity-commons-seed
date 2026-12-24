@@ -166,3 +166,6 @@
 {"source": "OA_W2035782089", "target": "OA_W4292157289", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 8}
 {"source": "OA_W1980054641", "target": "OA_W4292157289", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 8}
 {"source": "OA_W2016377072", "target": "OA_W4292157289", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 8}
+{"source": "OA_W1626854854", "target": "OA_W1949231392", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 9}
+{"source": "OA_W2060142904", "target": "OA_W1949231392", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 9}
+{"source": "OA_W1615371353", "target": "OA_W1949231392", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 9}

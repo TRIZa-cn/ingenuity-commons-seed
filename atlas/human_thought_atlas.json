@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T10:43:00Z",
+  "generatedAt": "2026-12-24T10:53:03Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 143,
-    "totalEdges": 168,
+    "totalNodes": 148,
+    "totalEdges": 171,
     "curatedPillars": 24,
-    "autoCrawledNodes": 119,
-    "completedRounds": 8,
-    "lastUpdatedAt": "2026-12-24T10:43:00Z"
+    "autoCrawledNodes": 124,
+    "completedRounds": 9,
+    "lastUpdatedAt": "2026-12-24T10:53:03Z"
   },
   "nodes": [
     {
@@ -628,6 +628,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=11,237); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2060142904",
+      "title": "LixCoO2 (0<x<-1): A new cathode material for batteries of high energy density",
+      "authors": "Koichi Mizushima; P. C. Jones; Philip J. Wiseman et al.",
+      "year": 1980,
+      "domain": "Engineering & Hardware",
+      "tier": "L9_AutoAncestor",
+      "doi": "10.1016/0025-5408(80)90012-4",
+      "openalex_id": "https://openalex.org/W2060142904",
+      "cited_by_count": 5160,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9,
+      "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=5,160); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2143462372",
       "title": "Parallel Prefix Computation",
       "authors": "Richard E. Ladner; Michael J. Fischer",
@@ -1058,6 +1074,22 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=141,763); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1615371353",
+      "title": "Nanocomposite polymer electrolytes for lithium batteries",
+      "authors": "Fausto Croce; Giovanni Battista Appetecchi; Lorenzo Persi et al.",
+      "year": 1998,
+      "domain": "Engineering & Hardware",
+      "tier": "L9_AutoAncestor",
+      "doi": "10.1038/28818",
+      "openalex_id": "https://openalex.org/W1615371353",
+      "cited_by_count": 3506,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9,
+      "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=3,506); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1647075334",
       "title": "Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans",
       "authors": "Andrew Z. Fire; Siqun Xu; Mary K. Montgomery et al.",
@@ -1072,6 +1104,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=19,153); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2025516544",
+      "title": "Cramming More Components Onto Integrated Circuits",
+      "authors": "Gordon E. Moore",
+      "year": 1998,
+      "domain": "Engineering & Hardware",
+      "tier": "L9_HighImpactSeed",
+      "doi": "10.1109/jproc.1998.658762",
+      "openalex_id": "https://openalex.org/W2025516544",
+      "cited_by_count": 5582,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9,
+      "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=5,582); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2112796928",
@@ -1184,6 +1232,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=1,650); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1626854854",
+      "title": "Nano-sized transition-metal oxides as negative-electrode materials for lithium-ion batteries",
+      "authors": "Philippe Poizot; Stéphane Laruelle; Sylvie Grugeon et al.",
+      "year": 2000,
+      "domain": "Engineering & Hardware",
+      "tier": "L9_AutoAncestor",
+      "doi": "10.1038/35035045",
+      "openalex_id": "https://openalex.org/W1626854854",
+      "cited_by_count": 8619,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9,
+      "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=8,619); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1920303762",
       "title": "The 21-nucleotide let-7 RNA regulates developmental timing in Caenorhabditis elegans",
       "authors": "Brenda J. Reinhart; Frank John Slack; Michael Basson et al.",
@@ -1198,6 +1262,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=6,107); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1949231392",
+      "title": "Issues and challenges facing rechargeable lithium batteries",
+      "authors": "J.‐M. Tarascon; Michel B. Armand",
+      "year": 2001,
+      "domain": "Engineering & Hardware",
+      "tier": "L9_HighImpactSeed",
+      "doi": "10.1038/35104644",
+      "openalex_id": "https://openalex.org/W1949231392",
+      "cited_by_count": 23661,
+      "ref_count": 48,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9,
+      "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=23,661); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2168909179",
@@ -3446,6 +3526,27 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 8
+    },
+    {
+      "source": "OA_W1626854854",
+      "target": "OA_W1949231392",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9
+    },
+    {
+      "source": "OA_W2060142904",
+      "target": "OA_W1949231392",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9
+    },
+    {
+      "source": "OA_W1615371353",
+      "target": "OA_W1949231392",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 9
     }
   ]
 }

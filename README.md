@@ -1,6 +1,8 @@
-# Ingenuity Commons · 人类思想谱系种子全图 (`ingenuity-commons-seed`)
+# Xinhuo–TRIZa Ingenuity Commons · 薪火倕思人类思想谱系公地 (`ingenuity-commons-seed`)
 
-> An open, append-only, verifiable atlas of human scientific and engineering thought lineage — powered by **TRIZᵃNet** & **Byline** (`Apache-2.0` code + `CC BY-SA 4.0` public graph data).
+> An open, append-only, verifiable atlas of human scientific and engineering thought lineage — **薪火倕思思想谱系** (`Xinhuo–TRIZa Ingenuity Commons`), powered by **TRIZᵃNet** & **Byline** (`Apache-2.0` code + `CC BY-SA 4.0` public graph data).
+>
+> 📐 **核心架构白皮书（解决叶子粒度与同义异表缝合）**：[docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md](docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md)（`LOD Z0–Z3` 多分辨率分层 + TRIZ 受控签名 Snap-Rounding + Append-Only Union-Find 商图）
 
 ## 核心理念 / Core Principles
 

@@ -5,3 +5,4 @@
 {"round": 8, "domain": "Math & GameTheory", "timestamp": "2026-12-24T10:43:00Z", "frontier_expanded": 2, "new_nodes": 7, "new_edges": 6, "total_nodes": 143, "total_edges": 168}
 {"round": 9, "domain": "Engineering & Hardware", "timestamp": "2026-12-24T10:53:03Z", "frontier_expanded": 2, "new_nodes": 5, "new_edges": 3, "total_nodes": 148, "total_edges": 171}
 {"round": 10, "domain": "Computing & AI", "timestamp": "2026-12-24T11:03:04Z", "frontier_expanded": 6, "new_nodes": 9, "new_edges": 10, "total_nodes": 157, "total_edges": 181}
+{"round": 11, "domain": "Physics", "timestamp": "2026-12-24T11:13:23Z", "frontier_expanded": 6, "new_nodes": 11, "new_edges": 12, "total_nodes": 168, "total_edges": 193}

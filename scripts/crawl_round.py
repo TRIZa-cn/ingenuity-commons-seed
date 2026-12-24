@@ -39,6 +39,15 @@ DOMAIN_ROTATION = [
     (
         "Cybersecurity",
         [
+            ("10.1109/tdsc.2006.50", "Detecting Phishing Web Pages with Visual Similarity Assessment Based on Earth Mover's Distance (EMD, Fu, Liu, Deng, IEEE TDSC 2006)"),
+            ("10.1109/tnn.2011.2161999", "Textual and Visual Content-Based Anti-Phishing: A Bayesian Approach (Zhang, Liu, Chow, Liu, IEEE TNN 2011)"),
+            ("10.1109/mic.2006.23", "An Antiphishing Strategy Based on Visual Similarity Assessment (Liu, Deng, Huang, Fu, IEEE IC 2006)"),
+            ("10.1016/j.future.2009.07.012", "Discovering Phishing Target Based on Semantic Link Network (Liu et al., FGCS 2010)"),
+            ("10.1109/mic.2011.103", "Antiphishing through Phishing Target Discovery (Liu et al., IEEE IC 2012)"),
+            ("10.1145/2078827.2078838", "Smartening the Crowds: Computational Techniques for Improving Human Verification to Fight Phishing Scams (Liu, Xiang, Pendleton, Hong, Liu, SOUPS 2011)"),
+            ("10.1145/1143120.1143132", "The Methodology and an Application to Fight against Unicode Attacks (Fu, Deng, Liu, Little, SOUPS 2006)"),
+            ("10.1080/15567280600995501", "REGAP: A Tool for Unicode-Based Web Identity Fraud Detection (Fu, Deng, Liu, JDFP 2006)"),
+            ("10.1109/tpds.2014.2346504", "On Mitigating the Risk of Cross-VM Covert Channels in a Public Cloud (Zhang, Su, Wang, Wang, Liu, Lau, IEEE TPDS 2014)"),
             ("10.1145/359340.359342", "RSA Public-Key Cryptosystem (Rivest, Shamir, Adleman 1978)"),
             ("10.1145/359168.359176", "How to Share a Secret (Shamir Secret Sharing 1979)"),
             ("10.1109/TSE.1987.232894", "An Intrusion-Detection Model (Dorothy Denning 1987)"),
@@ -112,7 +121,8 @@ SELECT_FIELDS = "id,doi,title,publication_year,cited_by_count,authorships,refere
 CYBER_KEYWORDS = (
     "security", "cyber", "cryptograph", "encryption", "cipher", "rsa", "aes", "tls", "ssl",
     "privacy", "differential privacy", "anonymity", "tor ", "intrusion", "malware", "botnet",
-    "ransomware", "phishing", "vulnerabilit", "exploit", "fuzzing", "fuzz", "taint analysis",
+    "ransomware", "phishing", "phish", "antiphishing", "anti-phishing", "unicode attack", "identity fraud",
+    "covert channel", "cross-vm", "vulnerabilit", "exploit", "fuzzing", "fuzz", "taint analysis",
     "symbolic execution", "binary analysis", "memory corruption", "buffer overflow", "rop",
     "return-oriented", "spectre", "meltdown", "rowhammer", "side-channel", "side channel",
     "timing attack", "cache attack", "power analysis", "zero-knowledge", "zero knowledge",

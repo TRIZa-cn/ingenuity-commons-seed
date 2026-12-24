@@ -1,0 +1,2035 @@
+{
+  "schema": "trizanet.idea_lineage_case.v2",
+  "title": "Macro-scale historical idea lineage: Special to General Relativity (1854–1919) with Shapley Edge Weights",
+  "patent_embargo_checked": true,
+  "shapley_note": "Exact cooperative-game Shapley values under two transparent characteristic functions (strict deductive vs historical heuristic). Historiographical sensitivity hypotheses, NOT physical constants.",
+  "shapley_targets": {
+    "R3": {
+      "R1": {
+        "shapley_deductive": 0.6667,
+        "shapley_historical": 0.5483,
+        "shapley_mid": 0.607,
+        "removal_drop_deductive": 0.8,
+        "substitutability_deductive": 0.2
+      },
+      "R12": {
+        "shapley_deductive": 0.2017,
+        "shapley_historical": 0.225,
+        "shapley_mid": 0.213,
+        "removal_drop_deductive": 0.3,
+        "substitutability_deductive": 0.7
+      },
+      "R6": {
+        "shapley_deductive": 0.1317,
+        "shapley_historical": 0.1733,
+        "shapley_mid": 0.153,
+        "removal_drop_deductive": 0.2,
+        "substitutability_deductive": 0.8
+      },
+      "R2": {
+        "shapley_deductive": 0.0,
+        "shapley_historical": 0.0533,
+        "shapley_mid": 0.027,
+        "removal_drop_deductive": 0.0,
+        "substitutability_deductive": 1.0
+      }
+    },
+    "R17": {
+      "R4": {
+        "shapley_deductive": 0.3467,
+        "shapley_historical": 0.3,
+        "shapley_mid": 0.323,
+        "removal_drop_deductive": 0.69,
+        "substitutability_deductive": 0.31
+      },
+      "R13": {
+        "shapley_deductive": 0.3667,
+        "shapley_historical": 0.27,
+        "shapley_mid": 0.318,
+        "removal_drop_deductive": 0.71,
+        "substitutability_deductive": 0.29
+      },
+      "R15": {
+        "shapley_deductive": 0.0933,
+        "shapley_historical": 0.14,
+        "shapley_mid": 0.117,
+        "removal_drop_deductive": 0.16,
+        "substitutability_deductive": 0.84
+      },
+      "R10": {
+        "shapley_deductive": 0.08,
+        "shapley_historical": 0.09,
+        "shapley_mid": 0.085,
+        "removal_drop_deductive": 0.16,
+        "substitutability_deductive": 0.84
+      },
+      "R7": {
+        "shapley_deductive": 0.08,
+        "shapley_historical": 0.13,
+        "shapley_mid": 0.105,
+        "removal_drop_deductive": 0.14,
+        "substitutability_deductive": 0.86
+      },
+      "R16": {
+        "shapley_deductive": 0.0333,
+        "shapley_historical": 0.07,
+        "shapley_mid": 0.052,
+        "removal_drop_deductive": 0.06,
+        "substitutability_deductive": 0.94
+      }
+    }
+  },
+  "nodes": [
+    {
+      "id": "R1",
+      "tier": 1,
+      "col": 0,
+      "slot": 0,
+      "group": "maxwell",
+      "seat": "J. C. Maxwell",
+      "date": "1865",
+      "msgId": "Phil. Trans. 155",
+      "title": "Maxwell Equations",
+      "sub": "Invariant wave speed c",
+      "status": "active",
+      "detail": "Unified electromagnetism predicting constant light speed c independent of source velocity—creating the central contradiction with Galilean relativity.",
+      "subnodes": [
+        {
+          "id": "R1.1",
+          "label": "Displacement Current Term",
+          "actor": "Maxwell (1865)",
+          "kind": "axiom",
+          "ref": "Eqn. (A–H)"
+        },
+        {
+          "id": "R1.2",
+          "label": "Wave Speed c = 1/√(μ₀ε₀)",
+          "actor": "Maxwell (1865)",
+          "kind": "derivation",
+          "ref": "Phil. Trans. 155"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R1.1",
+          "R1.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R1.1": [],
+        "R1.2": []
+      }
+    },
+    {
+      "id": "R2",
+      "tier": 1,
+      "col": 0,
+      "slot": 1,
+      "group": "maxwell",
+      "seat": "Classical physics",
+      "date": "pre-1905",
+      "msgId": "19th-c. optics",
+      "title": "Luminiferous Aether",
+      "sub": "Preferred rest frame",
+      "status": "superseded",
+      "detail": "Hypothesized mechanical medium for light waves; superseded once special relativity rendered a preferred rest frame superfluous.",
+      "subnodes": [
+        {
+          "id": "R2.1",
+          "label": "Absolute Rest Frame Hypothesis",
+          "actor": "19th-c. optics",
+          "kind": "superseded",
+          "ref": "pre-1905"
+        },
+        {
+          "id": "R2.2",
+          "label": "Superfluous After SR Postulates",
+          "actor": "Einstein (1905)",
+          "kind": "falsification",
+          "ref": "Ann. Phys. 17"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R2.1",
+          "R2.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R2.1": [],
+        "R2.2": [
+          {
+            "from": "R6",
+            "type": "falsification_gate",
+            "port_w": 1.0,
+            "note": "Null undercut rest frame",
+            "share_pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "R3",
+      "tier": 1,
+      "col": 2,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "1905",
+      "msgId": "Ann. Phys. 17, 891",
+      "title": "Two SR Postulates",
+      "sub": "Relativity & constant c",
+      "status": "active",
+      "detail": "Derived Lorentz kinematics from two operational axioms without invoking aether. Shapley weights shown on incoming edges (exact 4-player game, 2-model sensitivity).",
+      "shapley": {
+        "R1": {
+          "shapley_deductive": 0.6667,
+          "shapley_historical": 0.5483,
+          "shapley_mid": 0.607,
+          "removal_drop_deductive": 0.8,
+          "substitutability_deductive": 0.2
+        },
+        "R12": {
+          "shapley_deductive": 0.2017,
+          "shapley_historical": 0.225,
+          "shapley_mid": 0.213,
+          "removal_drop_deductive": 0.3,
+          "substitutability_deductive": 0.7
+        },
+        "R6": {
+          "shapley_deductive": 0.1317,
+          "shapley_historical": 0.1733,
+          "shapley_mid": 0.153,
+          "removal_drop_deductive": 0.2,
+          "substitutability_deductive": 0.8
+        },
+        "R2": {
+          "shapley_deductive": 0.0,
+          "shapley_historical": 0.0533,
+          "shapley_mid": 0.027,
+          "removal_drop_deductive": 0.0,
+          "substitutability_deductive": 1.0
+        }
+      },
+      "subnodes": [
+        {
+          "id": "R3.1",
+          "label": "P1: Principle of Relativity",
+          "actor": "Einstein (1905)",
+          "kind": "axiom",
+          "ref": "§1"
+        },
+        {
+          "id": "R3.2",
+          "label": "P2: Constancy of Light Speed c",
+          "actor": "Einstein (1905)",
+          "kind": "axiom",
+          "ref": "§2"
+        },
+        {
+          "id": "R3.3",
+          "label": "Clock Sync & Simultaneity",
+          "actor": "Einstein (1905)",
+          "kind": "derivation",
+          "ref": "§1–§3"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R3.1",
+          "R3.3"
+        ],
+        [
+          "R3.2",
+          "R3.3"
+        ]
+      ],
+      "subnode_inputs": {
+        "R3.1": [
+          {
+            "from": "R1",
+            "type": "actual_adoption",
+            "port_w": 0.15,
+            "note": "EM-mechanics conflict",
+            "share_pct": 58.3
+          },
+          {
+            "from": "R2",
+            "type": "refinement_supersession",
+            "port_w": 1.0,
+            "note": "Discarded foil",
+            "share_pct": 17.3
+          },
+          {
+            "from": "R6",
+            "type": "falsification_gate",
+            "port_w": 0.25,
+            "note": "Indistinguishable frame",
+            "share_pct": 24.5
+          }
+        ],
+        "R3.2": [
+          {
+            "from": "R1",
+            "type": "actual_adoption",
+            "port_w": 0.85,
+            "note": "Constant c wave speed",
+            "share_pct": 81.8
+          },
+          {
+            "from": "R6",
+            "type": "falsification_gate",
+            "port_w": 0.75,
+            "note": "Null aether drift",
+            "share_pct": 18.2
+          }
+        ],
+        "R3.3": [
+          {
+            "from": "R12",
+            "type": "actual_adoption",
+            "port_w": 1.0,
+            "note": "Local time -> clock sync",
+            "share_pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "R4",
+      "tier": 1,
+      "col": 3,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "1907",
+      "msgId": "Jahrb. Radioakt. 4",
+      "title": "Equivalence Principle",
+      "sub": "Free fall ⇔ inertial frame",
+      "status": "active",
+      "detail": "Einstein's 'happiest thought': local equivalence of uniform acceleration and uniform gravity, motivating curved spacetime.",
+      "subnodes": [
+        {
+          "id": "R4.1",
+          "label": "Free-Fall Local Inertial Frame",
+          "actor": "Einstein (1907)",
+          "kind": "axiom",
+          "ref": "§17"
+        },
+        {
+          "id": "R4.2",
+          "label": "Gravitational Redshift Prediction",
+          "actor": "Einstein (1907)",
+          "kind": "prediction",
+          "ref": "§19"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R4.1",
+          "R4.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R4.1": [
+          {
+            "from": "R3",
+            "type": "actual_adoption",
+            "port_w": 1.0,
+            "note": "Local inertial frame",
+            "share_pct": 100.0
+          }
+        ],
+        "R4.2": []
+      }
+    },
+    {
+      "id": "R5",
+      "tier": 1,
+      "col": 4,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "1915",
+      "msgId": "Sitzungsber. Preuss.",
+      "title": "General Covariance",
+      "sub": "Gravity as geometry",
+      "status": "active",
+      "detail": "Restored full diffeomorphism invariance after dissolving the Hole Argument via point-coincidence reasoning.",
+      "subnodes": [
+        {
+          "id": "R5.1",
+          "label": "Diffeomorphism Invariance",
+          "actor": "Einstein (Nov 1915)",
+          "kind": "axiom",
+          "ref": "p. 778"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R6",
+      "tier": 2,
+      "col": 0,
+      "slot": 0,
+      "group": "exp",
+      "seat": "Michelson & Morley",
+      "date": "1887",
+      "msgId": "Am. J. Sci. 34, 333",
+      "title": "Michelson–Morley Null",
+      "sub": "No aether wind detected",
+      "status": "active",
+      "detail": "High-precision interferometry failing to detect Earth's motion through the aether; partially substitutable as motivation alongside other EM null tests.",
+      "subnodes": [
+        {
+          "id": "R6.1",
+          "label": "Null Fringe Shift (< 1/40 exp.)",
+          "actor": "Michelson & Morley",
+          "kind": "experiment",
+          "ref": "1887"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R7",
+      "tier": 2,
+      "col": 0,
+      "slot": 1,
+      "group": "maxwell",
+      "seat": "U. Le Verrier",
+      "date": "1859",
+      "msgId": "C. R. Acad. Sci. 49",
+      "title": "Mercury Anomaly",
+      "sub": "Unexplained ~43″ / century",
+      "status": "active",
+      "detail": "Observed perihelion precession excess unresolved by Newtonian perturbations; acted as decisive falsification/calibration gate in Nov 1915.",
+      "subnodes": [
+        {
+          "id": "R7.1",
+          "label": "43″/century Residual Precession",
+          "actor": "Le Verrier / Newcomb",
+          "kind": "anomaly",
+          "ref": "1859/1882"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R8",
+      "tier": 2,
+      "col": 3,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "1913–14",
+      "msgId": "Z. Math. Phys. 62",
+      "title": "Hole Argument",
+      "sub": "Paused general covariance",
+      "status": "superseded",
+      "detail": "Apparent non-uniqueness of metric inside a matter-free 'hole' that delayed general covariance for ~2 years.",
+      "subnodes": [
+        {
+          "id": "R8.1",
+          "label": "Apparent Determinism Paradox",
+          "actor": "Einstein (1913)",
+          "kind": "blocker",
+          "ref": "Entwurf §12"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R9",
+      "tier": 2,
+      "col": 3,
+      "slot": 1,
+      "group": "math",
+      "seat": "Levi-Civita & Einstein",
+      "date": "1915",
+      "msgId": "1915 letters",
+      "title": "Entwurf Flaws Found",
+      "sub": "Failed Mercury & rotation",
+      "status": "active",
+      "detail": "Correspondence with Levi-Civita plus Mercury (18″ vs 43″) and rotating-frame failures forced abandonment of Entwurf.",
+      "subnodes": [
+        {
+          "id": "R9.1",
+          "label": "Covariance Critique",
+          "actor": "Levi-Civita (1915)",
+          "kind": "critique",
+          "ref": "Letters"
+        },
+        {
+          "id": "R9.2",
+          "label": "Wrong Perihelion (18″ ≠ 43″)",
+          "actor": "Einstein (1915)",
+          "kind": "falsification",
+          "ref": "Oct 1915"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R9.1",
+          "R9.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R9.1": [],
+        "R9.2": [
+          {
+            "from": "R7",
+            "type": "falsification_gate",
+            "port_w": 1.0,
+            "note": "18″ vs 43″ mismatch",
+            "share_pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "R10",
+      "tier": 2,
+      "col": 4,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "Dec 1915",
+      "msgId": "Besso / Ehrenfest",
+      "title": "Point-Coincidence",
+      "sub": "Dissolved hole argument",
+      "status": "active",
+      "detail": "Recognized that only spacetime coincidences of worldlines are physically observable, removing the coordinate-label illusion of the Hole Argument.",
+      "subnodes": [
+        {
+          "id": "R10.1",
+          "label": "Spacetime Coincidence Ontology",
+          "actor": "Einstein (1915)",
+          "kind": "resolution",
+          "ref": "Letter to Besso"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R11",
+      "tier": 3,
+      "col": 0,
+      "slot": 0,
+      "group": "math",
+      "seat": "B. Riemann",
+      "date": "1854/1868",
+      "msgId": "Habilitationsvortrag",
+      "title": "Riemannian Geometry",
+      "sub": "Curved manifolds & metric",
+      "status": "active",
+      "detail": "Intrinsic geometry of n-dimensional curved manifolds defined by the metric tensor gμν.",
+      "subnodes": [
+        {
+          "id": "R11.1",
+          "label": "Metric Line Element ds² = gμν dxμ dxν",
+          "actor": "Riemann (1854)",
+          "kind": "math",
+          "ref": "1868 pub."
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R12",
+      "tier": 3,
+      "col": 1,
+      "slot": 0,
+      "group": "lorentz",
+      "seat": "H. A. Lorentz",
+      "date": "1892–1904",
+      "msgId": "Proc. KNAW 6, 809",
+      "title": "Lorentz Transforms",
+      "sub": "Electromagnetic covariance",
+      "status": "active",
+      "detail": "Derived coordinate transformations keeping Maxwell's equations invariant (with 'local time'). Partially re-derivable from SR postulates.",
+      "subnodes": [
+        {
+          "id": "R12.1",
+          "label": "Length Contraction & Local Time",
+          "actor": "Lorentz (1892–1904)",
+          "kind": "math",
+          "ref": "Proc. KNAW 6"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R13",
+      "tier": 3,
+      "col": 1,
+      "slot": 1,
+      "group": "math",
+      "seat": "Ricci & Levi-Civita",
+      "date": "1901",
+      "msgId": "Math. Ann. 54, 125",
+      "title": "Tensor Calculus",
+      "sub": "Covariant differentiation",
+      "status": "active",
+      "detail": "Absolute differential calculus enabling tensor equations invariant across arbitrary coordinate transformations—indispensable backbone of GR.",
+      "subnodes": [
+        {
+          "id": "R13.1",
+          "label": "Covariant Derivative ∇μ",
+          "actor": "Ricci & Levi-Civita",
+          "kind": "math",
+          "ref": "1901"
+        },
+        {
+          "id": "R13.2",
+          "label": "Riemann / Ricci Curvature Tensors",
+          "actor": "Ricci & Levi-Civita",
+          "kind": "math",
+          "ref": "1901"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R13.1",
+          "R13.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R13.1": [
+          {
+            "from": "R11",
+            "type": "actual_adoption",
+            "port_w": 0.35,
+            "note": "Manifold differential",
+            "share_pct": 100.0
+          }
+        ],
+        "R13.2": [
+          {
+            "from": "R11",
+            "type": "actual_adoption",
+            "port_w": 0.65,
+            "note": "Intrinsic curvature",
+            "share_pct": 100.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "R14",
+      "tier": 3,
+      "col": 2,
+      "slot": 0,
+      "group": "lorentz",
+      "seat": "H. Poincaré",
+      "date": "1905",
+      "msgId": "C. R. Acad. Sci. 140",
+      "title": "Lorentz Group & 4D",
+      "sub": "Relativity principle (EM)",
+      "status": "active",
+      "detail": "Independent group-theoretic formulation of the Lorentz transformations and invariance of Maxwell–Lorentz equations.",
+      "subnodes": [
+        {
+          "id": "R14.1",
+          "label": "Group Structure & 4-Vectors",
+          "actor": "Poincaré (1905)",
+          "kind": "math",
+          "ref": "June 1905"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R15",
+      "tier": 3,
+      "col": 3,
+      "slot": 0,
+      "group": "math",
+      "seat": "H. Minkowski",
+      "date": "1908",
+      "msgId": "Phys. Z. 10, 104",
+      "title": "Minkowski Spacetime",
+      "sub": "Unified 4D metric interval",
+      "status": "active",
+      "detail": "Unified space and time into a single 4D pseudo-Euclidean manifold with invariant interval ds² = −c²dt² + dx² + dy² + dz².",
+      "subnodes": [
+        {
+          "id": "R15.1",
+          "label": "4D Spacetime Interval ds²",
+          "actor": "Minkowski (1908)",
+          "kind": "math",
+          "ref": "Phys. Z. 10"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R16",
+      "tier": 3,
+      "col": 3,
+      "slot": 1,
+      "group": "einstein",
+      "seat": "Einstein & Grossmann",
+      "date": "1913",
+      "msgId": "Entwurf (Teubner)",
+      "title": "Entwurf Theory",
+      "sub": "Restricted covariance",
+      "status": "superseded",
+      "detail": "Crucial intermediate draft introducing the metric tensor gμν as gravitational potential, but abandoning full general covariance.",
+      "subnodes": [
+        {
+          "id": "R16.1",
+          "label": "gμν as Gravitational Potential",
+          "actor": "Einstein & Grossmann",
+          "kind": "kept",
+          "ref": "1913"
+        },
+        {
+          "id": "R16.2",
+          "label": "Non-Covariant Field Eqns.",
+          "actor": "Einstein & Grossmann",
+          "kind": "superseded",
+          "ref": "1913"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R16.1",
+          "R16.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R16.1": [
+          {
+            "from": "R13",
+            "type": "actual_adoption",
+            "port_w": 0.65,
+            "note": "Tensor metric tools",
+            "share_pct": 24.5
+          },
+          {
+            "from": "R15",
+            "type": "actual_adoption",
+            "port_w": 1.0,
+            "note": "4D metric interval",
+            "share_pct": 37.7
+          },
+          {
+            "from": "R4",
+            "type": "actual_adoption",
+            "port_w": 1.0,
+            "note": "Gravity = metric",
+            "share_pct": 37.7
+          }
+        ],
+        "R16.2": [
+          {
+            "from": "R13",
+            "type": "actual_adoption",
+            "port_w": 0.35,
+            "note": "Partial covariance",
+            "share_pct": 15.7
+          },
+          {
+            "from": "R8",
+            "type": "falsification_gate",
+            "port_w": 1.0,
+            "note": "Forced non-cov. eqns",
+            "share_pct": 42.1
+          },
+          {
+            "from": "R9",
+            "type": "falsification_gate",
+            "port_w": 1.0,
+            "note": "Exposed Entwurf failure",
+            "share_pct": 42.1
+          }
+        ]
+      }
+    },
+    {
+      "id": "R17",
+      "tier": 3,
+      "col": 4,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "25 Nov 1915",
+      "msgId": "Sitzungsber. p. 844",
+      "title": "Einstein Field Eqns.",
+      "sub": "Gμν = (8πG/c⁴) Tμν",
+      "status": "active",
+      "detail": "Final generally covariant field equations of gravitation. Shapley weights shown on incoming edges (exact 6-player cooperative game, 2-model sensitivity).",
+      "shapley": {
+        "R4": {
+          "shapley_deductive": 0.3467,
+          "shapley_historical": 0.3,
+          "shapley_mid": 0.323,
+          "removal_drop_deductive": 0.69,
+          "substitutability_deductive": 0.31
+        },
+        "R13": {
+          "shapley_deductive": 0.3667,
+          "shapley_historical": 0.27,
+          "shapley_mid": 0.318,
+          "removal_drop_deductive": 0.71,
+          "substitutability_deductive": 0.29
+        },
+        "R15": {
+          "shapley_deductive": 0.0933,
+          "shapley_historical": 0.14,
+          "shapley_mid": 0.117,
+          "removal_drop_deductive": 0.16,
+          "substitutability_deductive": 0.84
+        },
+        "R10": {
+          "shapley_deductive": 0.08,
+          "shapley_historical": 0.09,
+          "shapley_mid": 0.085,
+          "removal_drop_deductive": 0.16,
+          "substitutability_deductive": 0.84
+        },
+        "R7": {
+          "shapley_deductive": 0.08,
+          "shapley_historical": 0.13,
+          "shapley_mid": 0.105,
+          "removal_drop_deductive": 0.14,
+          "substitutability_deductive": 0.86
+        },
+        "R16": {
+          "shapley_deductive": 0.0333,
+          "shapley_historical": 0.07,
+          "shapley_mid": 0.052,
+          "removal_drop_deductive": 0.06,
+          "substitutability_deductive": 0.94
+        }
+      },
+      "subnodes": [
+        {
+          "id": "R17.1",
+          "label": "Trace-Reversed Ricci Term (−½gμνR)",
+          "actor": "Einstein (25 Nov 1915)",
+          "kind": "breakthrough",
+          "ref": "p. 844"
+        },
+        {
+          "id": "R17.2",
+          "label": "Covariant Energy Conservation ∇μTμν=0",
+          "actor": "Einstein (25 Nov 1915)",
+          "kind": "constraint",
+          "ref": "p. 844"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [
+        [
+          "R17.1",
+          "R17.2"
+        ]
+      ],
+      "subnode_inputs": {
+        "R17.1": [
+          {
+            "from": "R16",
+            "type": "refinement_supersession",
+            "port_w": 1.0,
+            "note": "Kept gμν; dropped non-cov.",
+            "share_pct": 6.9
+          },
+          {
+            "from": "R4",
+            "type": "actual_adoption",
+            "port_w": 0.7,
+            "note": "Free fall -> local metric",
+            "share_pct": 30.0
+          },
+          {
+            "from": "R13",
+            "type": "actual_adoption",
+            "port_w": 0.65,
+            "note": "Ricci curvature tensor",
+            "share_pct": 27.4
+          },
+          {
+            "from": "R15",
+            "type": "actual_adoption",
+            "port_w": 1.0,
+            "note": "4D Lorentz signature",
+            "share_pct": 15.5
+          },
+          {
+            "from": "R10",
+            "type": "refinement_supersession",
+            "port_w": 0.55,
+            "note": "Restores covariance",
+            "share_pct": 6.2
+          },
+          {
+            "from": "R7",
+            "type": "falsification_gate",
+            "port_w": 1.0,
+            "note": "Selects −½gμνR coeff.",
+            "share_pct": 13.9
+          },
+          {
+            "from": "R5",
+            "type": "actual_adoption",
+            "port_w": 0.6,
+            "note": "Covariance principle",
+            "share_pct": 0.0
+          }
+        ],
+        "R17.2": [
+          {
+            "from": "R4",
+            "type": "actual_adoption",
+            "port_w": 0.3,
+            "note": "Universal coupling",
+            "share_pct": 39.3
+          },
+          {
+            "from": "R13",
+            "type": "actual_adoption",
+            "port_w": 0.35,
+            "note": "Bianchi identity / ∇μ",
+            "share_pct": 45.2
+          },
+          {
+            "from": "R10",
+            "type": "refinement_supersession",
+            "port_w": 0.45,
+            "note": "Coordinate independence",
+            "share_pct": 15.5
+          },
+          {
+            "from": "R5",
+            "type": "actual_adoption",
+            "port_w": 0.4,
+            "note": "Covariant conservation",
+            "share_pct": 0.0
+          }
+        ]
+      }
+    },
+    {
+      "id": "R18",
+      "tier": 3,
+      "col": 4,
+      "slot": 1,
+      "group": "lorentz",
+      "seat": "D. Hilbert",
+      "date": "20 Nov 1915",
+      "msgId": "Nachr. Gött.",
+      "title": "Hilbert Action",
+      "sub": "Variational GR derivation",
+      "status": "active",
+      "detail": "Concurrent variational derivation using the Einstein–Hilbert action S = ∫ R √(−g) d⁴x.",
+      "subnodes": [
+        {
+          "id": "R18.1",
+          "label": "δ∫ R √(−g) d⁴x = 0",
+          "actor": "Hilbert (Nov 1915)",
+          "kind": "math",
+          "ref": "Nachr. Gött."
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R19",
+      "tier": 4,
+      "col": 2,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "Einstein / Ives–Stilwell",
+      "date": "1905 / 1938",
+      "msgId": "Ann. Phys. 18, 639",
+      "title": "E = mc² & Dilation",
+      "sub": "Mass–energy; Doppler tests",
+      "status": "active",
+      "detail": "Mass–energy equivalence and transverse Doppler / time-dilation empirical confirmations.",
+      "subnodes": [
+        {
+          "id": "R19.1",
+          "label": "Ives–Stilwell Time Dilation (1938)",
+          "actor": "Ives & Stilwell",
+          "kind": "experiment",
+          "ref": "JOSA 28"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R20",
+      "tier": 4,
+      "col": 4,
+      "slot": 0,
+      "group": "einstein",
+      "seat": "A. Einstein",
+      "date": "18 Nov 1915",
+      "msgId": "Sitzungsber. p. 831",
+      "title": "Mercury 43″/century",
+      "sub": "Matched w/ 0 free params",
+      "status": "active",
+      "detail": "Derived 43″ per century perihelion advance directly from vacuum field equations with zero free parameters.",
+      "subnodes": [
+        {
+          "id": "R20.1",
+          "label": "Zero-Free-Parameter Match",
+          "actor": "Einstein (18 Nov 1915)",
+          "kind": "verify",
+          "ref": "p. 831"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    },
+    {
+      "id": "R21",
+      "tier": 4,
+      "col": 4,
+      "slot": 1,
+      "group": "exp",
+      "seat": "Eddington & Dyson",
+      "date": "1919",
+      "msgId": "Phil. Trans. 220",
+      "title": "Solar Eclipse Test",
+      "sub": "Light bending ~1.75″ verified",
+      "status": "active",
+      "detail": "Sobral & Príncipe eclipse expeditions confirmed the factor-of-2 GR light-bending prediction over Newtonian deflection.",
+      "subnodes": [
+        {
+          "id": "R21.1",
+          "label": "Sobral: 1.98″ ± 0.16″ / Príncipe: 1.61″",
+          "actor": "Eddington & Dyson",
+          "kind": "verify",
+          "ref": "1919"
+        }
+      ],
+      "expandable": false,
+      "internal_edges": []
+    }
+  ],
+  "edges": [
+    {
+      "from": "R1",
+      "to": "R12",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R12.1",
+          "w": 1.0,
+          "note": "EM covariance target"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R1.1",
+          "w": 0.4
+        },
+        {
+          "sub": "R1.2",
+          "w": 0.6
+        }
+      ]
+    },
+    {
+      "from": "R6",
+      "to": "R2",
+      "type": "falsification_gate",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R2.2",
+          "w": 1.0,
+          "note": "Null undercut rest frame"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R6.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R6",
+      "to": "R12",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R12.1",
+          "w": 1.0,
+          "note": "Length contraction"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R6.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R12",
+      "to": "R3",
+      "type": "actual_adoption",
+      "shapley": {
+        "shapley_deductive": 0.2017,
+        "shapley_historical": 0.225,
+        "shapley_mid": 0.213,
+        "removal_drop_deductive": 0.3,
+        "substitutability_deductive": 0.7
+      },
+      "macro_shapley": {
+        "phi": 0.213,
+        "lo": 0.202,
+        "hi": 0.225,
+        "subst": 0.7,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R3.3",
+          "w": 1.0,
+          "note": "Local time -> clock sync"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R12.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R1",
+      "to": "R3",
+      "type": "actual_adoption",
+      "shapley": {
+        "shapley_deductive": 0.6667,
+        "shapley_historical": 0.5483,
+        "shapley_mid": 0.607,
+        "removal_drop_deductive": 0.8,
+        "substitutability_deductive": 0.2
+      },
+      "macro_shapley": {
+        "phi": 0.607,
+        "lo": 0.548,
+        "hi": 0.667,
+        "subst": 0.2,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R3.2",
+          "w": 0.85,
+          "note": "Constant c wave speed"
+        },
+        {
+          "sub": "R3.1",
+          "w": 0.15,
+          "note": "EM-mechanics conflict"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R1.2",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R2",
+      "to": "R3",
+      "type": "refinement_supersession",
+      "shapley": {
+        "shapley_deductive": 0.0,
+        "shapley_historical": 0.0533,
+        "shapley_mid": 0.027,
+        "removal_drop_deductive": 0.0,
+        "substitutability_deductive": 1.0
+      },
+      "macro_shapley": {
+        "phi": 0.027,
+        "lo": 0.0,
+        "hi": 0.053,
+        "subst": 1.0,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R3.1",
+          "w": 1.0,
+          "note": "Discarded foil"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R2.2",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R6",
+      "to": "R3",
+      "type": "falsification_gate",
+      "shapley": {
+        "shapley_deductive": 0.1317,
+        "shapley_historical": 0.1733,
+        "shapley_mid": 0.153,
+        "removal_drop_deductive": 0.2,
+        "substitutability_deductive": 0.8
+      },
+      "macro_shapley": {
+        "phi": 0.153,
+        "lo": 0.132,
+        "hi": 0.173,
+        "subst": 0.8,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R3.2",
+          "w": 0.75,
+          "note": "Null aether drift"
+        },
+        {
+          "sub": "R3.1",
+          "w": 0.25,
+          "note": "Indistinguishable frame"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R6.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R12",
+      "to": "R14",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.71,
+        "lo": 0.674,
+        "hi": 0.746,
+        "subst": 0.285,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R14.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R12.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R3",
+      "to": "R14",
+      "type": "independent_concurrent",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.29,
+        "lo": 0.254,
+        "hi": 0.326,
+        "subst": 0.634,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R14.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R3.1",
+          "w": 0.5
+        },
+        {
+          "sub": "R3.2",
+          "w": 0.5
+        }
+      ]
+    },
+    {
+      "from": "R3",
+      "to": "R19",
+      "type": "empirical_verification",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R19.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R3.2",
+          "w": 0.5
+        },
+        {
+          "sub": "R3.3",
+          "w": 0.5
+        }
+      ]
+    },
+    {
+      "from": "R3",
+      "to": "R15",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R15.1",
+          "w": 1.0,
+          "note": "Invariant light cone"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R3.3",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R14",
+      "to": "R15",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R15.1",
+          "w": 1.0,
+          "note": "4-vector interval"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R14.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R3",
+      "to": "R4",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R4.1",
+          "w": 1.0,
+          "note": "Local inertial frame"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R3.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R11",
+      "to": "R13",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R13.2",
+          "w": 0.65,
+          "note": "Intrinsic curvature"
+        },
+        {
+          "sub": "R13.1",
+          "w": 0.35,
+          "note": "Manifold differential"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R11.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R13",
+      "to": "R16",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.254,
+        "lo": 0.246,
+        "hi": 0.262,
+        "subst": 0.746,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R16.1",
+          "w": 0.65,
+          "note": "Tensor metric tools"
+        },
+        {
+          "sub": "R16.2",
+          "w": 0.35,
+          "note": "Partial covariance"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R13.1",
+          "w": 0.5
+        },
+        {
+          "sub": "R13.2",
+          "w": 0.5
+        }
+      ]
+    },
+    {
+      "from": "R15",
+      "to": "R16",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.254,
+        "lo": 0.246,
+        "hi": 0.262,
+        "subst": 0.746,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R16.1",
+          "w": 1.0,
+          "note": "4D metric interval"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R15.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R4",
+      "to": "R16",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.254,
+        "lo": 0.246,
+        "hi": 0.262,
+        "subst": 0.746,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R16.1",
+          "w": 1.0,
+          "note": "Gravity = metric"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R4.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R8",
+      "to": "R16",
+      "type": "falsification_gate",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.238,
+        "lo": 0.23,
+        "hi": 0.246,
+        "subst": 0.762,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R16.2",
+          "w": 1.0,
+          "note": "Forced non-cov. eqns"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R8.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R16",
+      "to": "R9",
+      "type": "falsification_gate",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.48,
+        "hi": 0.52,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R9.2",
+          "w": 1.0,
+          "note": "Entwurf yielded 18″ vs 43″"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R16.2",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R7",
+      "to": "R9",
+      "type": "falsification_gate",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.48,
+        "hi": 0.52,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_renorm"
+      },
+      "target_ports": [
+        {
+          "sub": "R9.2",
+          "w": 1.0,
+          "note": "18″ vs 43″ mismatch"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R7.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R16",
+      "to": "R17",
+      "type": "refinement_supersession",
+      "shapley": {
+        "shapley_deductive": 0.0333,
+        "shapley_historical": 0.07,
+        "shapley_mid": 0.052,
+        "removal_drop_deductive": 0.06,
+        "substitutability_deductive": 0.94
+      },
+      "macro_shapley": {
+        "phi": 0.052,
+        "lo": 0.033,
+        "hi": 0.07,
+        "subst": 0.94,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 1.0,
+          "note": "Kept gμν; dropped non-cov."
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R16.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R4",
+      "to": "R17",
+      "type": "actual_adoption",
+      "shapley": {
+        "shapley_deductive": 0.3467,
+        "shapley_historical": 0.3,
+        "shapley_mid": 0.323,
+        "removal_drop_deductive": 0.69,
+        "substitutability_deductive": 0.31
+      },
+      "macro_shapley": {
+        "phi": 0.323,
+        "lo": 0.3,
+        "hi": 0.347,
+        "subst": 0.31,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 0.7,
+          "note": "Free fall -> local metric"
+        },
+        {
+          "sub": "R17.2",
+          "w": 0.3,
+          "note": "Universal coupling"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R4.1",
+          "w": 0.8
+        },
+        {
+          "sub": "R4.2",
+          "w": 0.2
+        }
+      ]
+    },
+    {
+      "from": "R13",
+      "to": "R17",
+      "type": "actual_adoption",
+      "shapley": {
+        "shapley_deductive": 0.3667,
+        "shapley_historical": 0.27,
+        "shapley_mid": 0.318,
+        "removal_drop_deductive": 0.71,
+        "substitutability_deductive": 0.29
+      },
+      "macro_shapley": {
+        "phi": 0.318,
+        "lo": 0.27,
+        "hi": 0.367,
+        "subst": 0.29,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 0.65,
+          "note": "Ricci curvature tensor"
+        },
+        {
+          "sub": "R17.2",
+          "w": 0.35,
+          "note": "Bianchi identity / ∇μ"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R13.2",
+          "w": 0.7
+        },
+        {
+          "sub": "R13.1",
+          "w": 0.3
+        }
+      ]
+    },
+    {
+      "from": "R15",
+      "to": "R17",
+      "type": "actual_adoption",
+      "shapley": {
+        "shapley_deductive": 0.0933,
+        "shapley_historical": 0.14,
+        "shapley_mid": 0.117,
+        "removal_drop_deductive": 0.16,
+        "substitutability_deductive": 0.84
+      },
+      "macro_shapley": {
+        "phi": 0.117,
+        "lo": 0.093,
+        "hi": 0.14,
+        "subst": 0.84,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 1.0,
+          "note": "4D Lorentz signature"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R15.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R10",
+      "to": "R17",
+      "type": "refinement_supersession",
+      "shapley": {
+        "shapley_deductive": 0.08,
+        "shapley_historical": 0.09,
+        "shapley_mid": 0.085,
+        "removal_drop_deductive": 0.16,
+        "substitutability_deductive": 0.84
+      },
+      "macro_shapley": {
+        "phi": 0.085,
+        "lo": 0.08,
+        "hi": 0.09,
+        "subst": 0.84,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 0.55,
+          "note": "Restores covariance"
+        },
+        {
+          "sub": "R17.2",
+          "w": 0.45,
+          "note": "Coordinate independence"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R10.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R7",
+      "to": "R17",
+      "type": "falsification_gate",
+      "shapley": {
+        "shapley_deductive": 0.08,
+        "shapley_historical": 0.13,
+        "shapley_mid": 0.105,
+        "removal_drop_deductive": 0.14,
+        "substitutability_deductive": 0.86
+      },
+      "macro_shapley": {
+        "phi": 0.105,
+        "lo": 0.08,
+        "hi": 0.13,
+        "subst": 0.86,
+        "model": "curated_2model_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 1.0,
+          "note": "Selects −½gμνR coeff."
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R7.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R5",
+      "to": "R17",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.0,
+        "lo": 0.0,
+        "hi": 0.0,
+        "subst": 1.0,
+        "model": "co_evolving_restatement"
+      },
+      "target_ports": [
+        {
+          "sub": "R17.1",
+          "w": 0.6,
+          "note": "Covariance principle"
+        },
+        {
+          "sub": "R17.2",
+          "w": 0.4,
+          "note": "Covariant conservation"
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R5.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R10",
+      "to": "R5",
+      "type": "refinement_supersession",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R5.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R10.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R8",
+      "to": "R10",
+      "type": "refinement_supersession",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R10.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R8.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R17",
+      "to": "R18",
+      "type": "independent_concurrent",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      },
+      "target_ports": [
+        {
+          "sub": "R18.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R17.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R17",
+      "to": "R20",
+      "type": "empirical_verification",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R20.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R17.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R7",
+      "to": "R20",
+      "type": "empirical_verification",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.5,
+        "lo": 0.5,
+        "hi": 0.5,
+        "subst": 0.5,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R20.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R7.1",
+          "w": 1.0
+        }
+      ]
+    },
+    {
+      "from": "R17",
+      "to": "R21",
+      "type": "empirical_verification",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.454,
+        "lo": 0.445,
+        "hi": 0.463,
+        "subst": 0.497,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R21.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R17.1",
+          "w": 0.7
+        },
+        {
+          "sub": "R17.2",
+          "w": 0.3
+        }
+      ]
+    },
+    {
+      "from": "R4",
+      "to": "R21",
+      "type": "actual_adoption",
+      "shapley": null,
+      "macro_shapley": {
+        "phi": 0.546,
+        "lo": 0.537,
+        "hi": 0.555,
+        "subst": 0.423,
+        "model": "role_weighted_shapley_exact"
+      },
+      "target_ports": [
+        {
+          "sub": "R21.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [
+        {
+          "sub": "R4.2",
+          "w": 1.0
+        }
+      ]
+    }
+  ]
+}

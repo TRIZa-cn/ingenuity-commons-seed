@@ -1,0 +1,437 @@
+{
+  "schema": "trizanet.idea_lineage_case.v2",
+  "title": "Internet Security: SSL 3.0 / TLS 1.2 to TLS 1.3 (1999–2021)",
+  "nodes": [
+    {
+      "id": "S1",
+      "tier": 1,
+      "col": 0,
+      "slot": 0,
+      "group": "std",
+      "seat": "T. Dierks & E. Rescorla",
+      "date": "1999–2006",
+      "msgId": "RFC 2246 / 4346",
+      "title": "TLS 1.0 / 1.1",
+      "sub": "Legacy MD5/SHA-1 base",
+      "status": "superseded",
+      "detail": "Early IETF TLS standards lacking modern AEAD suites; deprecated by RFC 8996 (2021).",
+      "contributors": [
+        {
+          "name": "T. Dierks",
+          "role": "rfc_author",
+          "share_pct": 40.0
+        },
+        {
+          "name": "C. Allen (RFC 2246)",
+          "role": "rfc_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "E. Rescorla (RFC 4346)",
+          "role": "rfc_author",
+          "share_pct": 40.0
+        }
+      ],
+      "contributor_badge": "T. Dierks 40% · C. Allen 20% · E. Rescorla 40%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S2",
+      "tier": 1,
+      "col": 0,
+      "slot": 1,
+      "group": "std",
+      "seat": "T. Dierks & E. Rescorla",
+      "date": "2008-08",
+      "msgId": "RFC 5246",
+      "title": "TLS 1.2 (AEAD Base)",
+      "sub": "Record layer + AEAD",
+      "status": "active",
+      "detail": "Introduced AEAD cipher suites (e.g. AES-GCM) and SHA-256 PRF alongside legacy RSA/CBC options.",
+      "contributors": [
+        {
+          "name": "T. Dierks",
+          "role": "rfc_author",
+          "share_pct": 50.0
+        },
+        {
+          "name": "E. Rescorla",
+          "role": "rfc_author",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "T. Dierks 50% · E. Rescorla 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S3",
+      "tier": 1,
+      "col": 4,
+      "slot": 0,
+      "group": "bcp",
+      "seat": "E. Rescorla & TLS WG",
+      "date": "2018-08",
+      "msgId": "RFC 8446",
+      "title": "TLS 1.3 (RFC 8446)",
+      "sub": "1-RTT; forced FS + AEAD",
+      "status": "active",
+      "detail": "Major redesign removing static RSA, CBC, compression and renegotiation; 1-RTT handshake with mandatory forward secrecy and AEAD.",
+      "contributors": [
+        {
+          "name": "E. Rescorla (editor)",
+          "role": "rfc_author",
+          "share_pct": 55.0
+        },
+        {
+          "name": "IETF TLS WG Contributors",
+          "role": "working_group",
+          "share_pct": 45.0
+        }
+      ],
+      "contributor_badge": "E. Rescorla 55% · IETF TLS WG Contributors 45%",
+      "subnodes": [
+        {
+          "id": "S3.1",
+          "label": "AEAD-Only Record Framing",
+          "actor": "Rescorla & TLS WG",
+          "kind": "spec",
+          "ref": "RFC 8446 §5",
+          "sub_weight": 0.45,
+          "contributor_badge": "Rescorla 55% · TLS WG 45%"
+        },
+        {
+          "id": "S3.2",
+          "label": "1-RTT Ephemeral DH Handshake",
+          "actor": "Rescorla & TLS WG",
+          "kind": "spec",
+          "ref": "RFC 8446 §4",
+          "sub_weight": 0.55,
+          "contributor_badge": "Rescorla 55% · TLS WG 45%"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S4",
+      "tier": 2,
+      "col": 1,
+      "slot": 0,
+      "group": "gate",
+      "seat": "Möller, Duong & Kotowicz",
+      "date": "2014-10",
+      "msgId": "CVE-2014-3566",
+      "title": "POODLE Attack",
+      "sub": "CBC padding oracle",
+      "status": "active",
+      "detail": "Google Security Team demonstrated downgrade-to-SSLv3 CBC padding oracle plaintext recovery.",
+      "contributors": [
+        {
+          "name": "B. Möller",
+          "role": "researcher",
+          "share_pct": 34.0
+        },
+        {
+          "name": "T. Duong",
+          "role": "researcher",
+          "share_pct": 33.0
+        },
+        {
+          "name": "K. Kotowicz",
+          "role": "researcher",
+          "share_pct": 33.0
+        }
+      ],
+      "contributor_badge": "B. Möller 34% · T. Duong 33% · K. Kotowicz 33%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S5",
+      "tier": 2,
+      "col": 1,
+      "slot": 1,
+      "group": "gate",
+      "seat": "AlFardan / Vanhoef",
+      "date": "2013–14",
+      "msgId": "USENIX / RFC 7465",
+      "title": "RC4 Bias Attacks",
+      "sub": "Keystream recovery",
+      "status": "active",
+      "detail": "Practical statistical keystream bias attacks recovering cookies/secrets from RC4-encrypted TLS traffic.",
+      "contributors": [
+        {
+          "name": "N. AlFardan / K. Paterson et al.",
+          "role": "researcher",
+          "share_pct": 50.0
+        },
+        {
+          "name": "M. Vanhoef / F. Piessens",
+          "role": "researcher",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "N. AlFardan / K. Paterson et al. 50% · M. Vanhoef / F. Piessens 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S6",
+      "tier": 3,
+      "col": 2,
+      "slot": 0,
+      "group": "std",
+      "seat": "Freier / Karlton / Kocher",
+      "date": "2015-06",
+      "msgId": "RFC 7568",
+      "title": "Ban SSL 3.0 (RFC 7568)",
+      "sub": "Deprecated after POODLE",
+      "status": "superseded",
+      "detail": "Historic SSL 3.0 protocol retained for fallback until formally prohibited after POODLE (RFC 7568, 2015).",
+      "contributors": [
+        {
+          "name": "A. Freier / P. Karlton / P. Kocher",
+          "role": "rfc_author",
+          "share_pct": 65.0
+        },
+        {
+          "name": "R. Barnes et al. (RFC 7568)",
+          "role": "rfc_author",
+          "share_pct": 35.0
+        }
+      ],
+      "contributor_badge": "A. Freier / P. Karlton / P. Kocher 65% · R. Barnes et al. 35%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S7",
+      "tier": 3,
+      "col": 2,
+      "slot": 1,
+      "group": "std",
+      "seat": "A. Popov (RFC 7465)",
+      "date": "2015-02",
+      "msgId": "RFC 7465",
+      "title": "Ban RC4 (RFC 7465)",
+      "sub": "Prohibited after bias",
+      "status": "superseded",
+      "detail": "Stream-cipher suites formerly recommended as CBC workaround until prohibited by RFC 7465 (Feb 2015).",
+      "contributors": [
+        {
+          "name": "A. Popov (RFC 7465 author)",
+          "role": "rfc_author",
+          "share_pct": 100.0
+        }
+      ],
+      "contributor_badge": "A. Popov 100%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S8",
+      "tier": 3,
+      "col": 3,
+      "slot": 0,
+      "group": "std",
+      "seat": "IETF TLS 1.3 WG",
+      "date": "2016–18",
+      "msgId": "draft-18..28",
+      "title": "TLS 1.3 Drafts 18–28",
+      "sub": "0-RTT / 1-RTT state mach.",
+      "status": "active",
+      "detail": "Pre-RFC iterative draft specifications audited by formal methods and cross-vendor interop testing.",
+      "contributors": [
+        {
+          "name": "E. Rescorla (draft editor)",
+          "role": "rfc_author",
+          "share_pct": 50.0
+        },
+        {
+          "name": "IETF TLS WG",
+          "role": "working_group",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "E. Rescorla 50% · IETF TLS WG 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S9",
+      "tier": 3,
+      "col": 4,
+      "slot": 0,
+      "group": "bcp",
+      "seat": "Moriarty & Farrell",
+      "date": "2021-03",
+      "msgId": "RFC 8996 (BCP 195)",
+      "title": "RFC 8996 (BCP 195)",
+      "sub": "Deprecate TLS 1.0 & 1.1",
+      "status": "active",
+      "detail": "Best Current Practice formally deprecating TLS 1.0 and TLS 1.1 across the Internet.",
+      "contributors": [
+        {
+          "name": "K. Moriarty",
+          "role": "rfc_author",
+          "share_pct": 50.0
+        },
+        {
+          "name": "S. Farrell",
+          "role": "rfc_author",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "K. Moriarty 50% · S. Farrell 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "S10",
+      "tier": 4,
+      "col": 3,
+      "slot": 0,
+      "group": "ver",
+      "seat": "Bhargavan / Cremers et al.",
+      "date": "2017–18",
+      "msgId": "IEEE S&P / CCS",
+      "title": "ProVerif / Tamarin",
+      "sub": "Symbolic proof & interop",
+      "status": "active",
+      "detail": "Independent symbolic/computational proofs (ProVerif, Tamarin, miTLS) checking TLS 1.3 draft security bounds prior to publication.",
+      "contributors": [
+        {
+          "name": "K. Bhargavan et al. (INRIA)",
+          "role": "researcher",
+          "share_pct": 50.0
+        },
+        {
+          "name": "C. Cremers et al. (Oxford/CISPA)",
+          "role": "researcher",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "K. Bhargavan et al. 50% · C. Cremers et al. 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": "S2",
+      "to": "S3",
+      "type": "actual_adoption",
+      "target_ports": [
+        {
+          "sub": "S3.1",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 0.488,
+        "lo": 0.45,
+        "hi": 0.53,
+        "subst": 0.51,
+        "model": "type_weighted_heuristic"
+      }
+    },
+    {
+      "from": "S2",
+      "to": "S3",
+      "type": "refinement_supersession",
+      "target_ports": [
+        {
+          "sub": "S3.2",
+          "w": 1.0
+        }
+      ],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 0.512,
+        "lo": 0.47,
+        "hi": 0.55,
+        "subst": 0.49,
+        "model": "type_weighted_heuristic"
+      }
+    },
+    {
+      "from": "S4",
+      "to": "S6",
+      "type": "falsification_gate",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "S5",
+      "to": "S7",
+      "type": "falsification_gate",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "S1",
+      "to": "S9",
+      "type": "refinement_supersession",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "S8",
+      "to": "S10",
+      "type": "empirical_verification",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    }
+  ],
+  "patent_embargo_checked": true
+}

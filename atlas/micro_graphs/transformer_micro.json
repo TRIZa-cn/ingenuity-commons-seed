@@ -1,0 +1,880 @@
+{
+  "schema": "trizanet.idea_lineage_case.v2",
+  "title": "AI & LLM: Transformer to ChatGPT (2016–2023)",
+  "nodes": [
+    {
+      "id": "A1",
+      "tier": 1,
+      "col": 1,
+      "slot": 0,
+      "group": "core",
+      "seat": "Vaswani et al. (Google)",
+      "date": "2017-06",
+      "msgId": "arXiv:1706.03762",
+      "title": "Transformer",
+      "sub": "Self-attention seq2seq",
+      "status": "active",
+      "detail": "8-author NeurIPS 2017 paper replacing recurrence with multi-head self-attention; official author footnote notes equal contribution (heuristic share shown across core contributors).",
+      "contributors": [
+        {
+          "name": "A. Vaswani*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "N. Shazeer*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "N. Parmar*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "J. Uszkoreit*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "L. Jones*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "A. Gomez*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "Ł. Kaiser*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        },
+        {
+          "name": "I. Polosukhin*",
+          "role": "paper_author",
+          "share_pct": 12.5
+        }
+      ],
+      "contributor_badge": "A. Vaswani* 12% · N. Shazeer* 12% · N. Parmar* 12% …",
+      "subnodes": [
+        {
+          "id": "A1.1",
+          "label": "Multi-Head Self-Attention",
+          "actor": "Vaswani / Shazeer / Parmar*",
+          "kind": "arch",
+          "ref": "§3.2",
+          "sub_weight": 0.4,
+          "contributor_badge": "Vaswani et al.* (均等署名)"
+        },
+        {
+          "id": "A1.2",
+          "label": "Positional Encoding & Residuals",
+          "actor": "Uszkoreit / Jones / Kaiser*",
+          "kind": "arch",
+          "ref": "§3.5",
+          "sub_weight": 0.3,
+          "contributor_badge": "Uszkoreit et al.* (均等署名)"
+        },
+        {
+          "id": "A1.3",
+          "label": "Encoder–Decoder Stack",
+          "actor": "Gomez / Polosukhin*",
+          "kind": "arch",
+          "ref": "§3.1",
+          "sub_weight": 0.3,
+          "contributor_badge": "Gomez / Polosukhin*"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A2",
+      "tier": 1,
+      "col": 2,
+      "slot": 0,
+      "group": "core",
+      "seat": "OpenAI GPT-3 Team",
+      "date": "2020-05",
+      "msgId": "arXiv:2005.14165",
+      "title": "GPT-3 (175B)",
+      "sub": "Few-shot in-context learning",
+      "status": "active",
+      "detail": "Scaled autoregressive causal Transformer to 175B parameters across 31 authors (grouped by lead/core authors vs. broader team; heuristic reference-only).",
+      "contributors": [
+        {
+          "name": "T. Brown (first)",
+          "role": "paper_author",
+          "share_pct": 18.0
+        },
+        {
+          "name": "B. Mann / N. Ryder",
+          "role": "paper_author",
+          "share_pct": 14.0
+        },
+        {
+          "name": "A. Radford / J. Kaplan",
+          "role": "paper_author",
+          "share_pct": 16.0
+        },
+        {
+          "name": "OpenAI GPT-3 Co-authors (26)",
+          "role": "team",
+          "share_pct": 52.0
+        }
+      ],
+      "contributor_badge": "T. Brown 18% · B. Mann / N. Ryder 14% · A. Radford / J. Kaplan 16% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A3",
+      "tier": 1,
+      "col": 3,
+      "slot": 0,
+      "group": "align",
+      "seat": "OpenAI InstructGPT Team",
+      "date": "2022-03",
+      "msgId": "arXiv:2203.02155",
+      "title": "InstructGPT / ChatGPT",
+      "sub": "SFT + RLHF alignment",
+      "status": "active",
+      "detail": "Aligned GPT-3 checkpoints using supervised fine-tuning and RLHF (PPO over human preference reward models); 17 authors.",
+      "contributors": [
+        {
+          "name": "L. Ouyang (first)",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "J. Wu / X. Jiang",
+          "role": "paper_author",
+          "share_pct": 18.0
+        },
+        {
+          "name": "J. Schulman / R. Lowe (senior)",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "OpenAI Alignment Co-authors",
+          "role": "team",
+          "share_pct": 42.0
+        }
+      ],
+      "contributor_badge": "L. Ouyang 20% · J. Wu / X. Jiang 18% · J. Schulman / R. Lowe 20% …",
+      "subnodes": [
+        {
+          "id": "A3.1",
+          "label": "Supervised Fine-Tuning (SFT)",
+          "actor": "Ouyang et al.",
+          "kind": "method",
+          "ref": "§3.5",
+          "sub_weight": 0.35,
+          "contributor_badge": "Ouyang / Wu et al."
+        },
+        {
+          "id": "A3.2",
+          "label": "Reward Model + PPO (RLHF)",
+          "actor": "Ouyang / Schulman / Lowe",
+          "kind": "method",
+          "ref": "§3.5",
+          "sub_weight": 0.65,
+          "contributor_badge": "Schulman / Lowe / Ouyang"
+        }
+      ],
+      "expandable": true,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A4",
+      "tier": 1,
+      "col": 3,
+      "slot": 1,
+      "group": "align",
+      "seat": "Anthropic AI Safety",
+      "date": "2022-12",
+      "msgId": "arXiv:2212.08073",
+      "title": "Constitutional AI",
+      "sub": "RLAIF self-critique",
+      "status": "active",
+      "detail": "Parallel alignment framework replacing large-scale human harmlessness labels with explicit principle-guided AI feedback (RLAIF).",
+      "contributors": [
+        {
+          "name": "Y. Bai (first)",
+          "role": "paper_author",
+          "share_pct": 22.0
+        },
+        {
+          "name": "S. Kadavath / S. Kundu",
+          "role": "paper_author",
+          "share_pct": 18.0
+        },
+        {
+          "name": "J. Kaplan / S. McCandlish",
+          "role": "paper_author",
+          "share_pct": 18.0
+        },
+        {
+          "name": "Anthropic Co-authors",
+          "role": "team",
+          "share_pct": 42.0
+        }
+      ],
+      "contributor_badge": "Y. Bai 22% · S. Kadavath / S. Kundu 18% · J. Kaplan / S. McCandlish 18% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A5",
+      "tier": 2,
+      "col": 0,
+      "slot": 0,
+      "group": "gate",
+      "seat": "Seq2Seq Analysis",
+      "date": "2016–17",
+      "msgId": "Vaswani §1–2",
+      "title": "RNN Serial Bottleneck",
+      "sub": "O(n) path; no parallel train",
+      "status": "active",
+      "detail": "Sequential hidden-state recursion precludes intra-sequence parallelization and lengthens gradient paths linearly with sequence length.",
+      "contributors": null,
+      "contributor_badge": "Seq2Seq Analysis",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A6",
+      "tier": 2,
+      "col": 0,
+      "slot": 1,
+      "group": "gate",
+      "seat": "Legacy RNN Baseline",
+      "date": "pre-2017",
+      "msgId": "Seq2Seq baseline",
+      "title": "Pure RNN Scaling",
+      "sub": "Superseded baseline",
+      "status": "superseded",
+      "detail": "Premise that stacking deeper/wider recurrent layers suffices for frontier-scale language pretraining.",
+      "contributors": null,
+      "contributor_badge": "Legacy RNN Baseline",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A7",
+      "tier": 2,
+      "col": 2,
+      "slot": 0,
+      "group": "gate",
+      "seat": "Alignment Audit",
+      "date": "2020–21",
+      "msgId": "Ouyang §1",
+      "title": "Misalignment Gate",
+      "sub": "Scale != instruction follow",
+      "status": "active",
+      "detail": "Empirical observation that next-token prediction diverges from safe, truthful, helpful instruction following.",
+      "contributors": null,
+      "contributor_badge": "Alignment Audit",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A8",
+      "tier": 2,
+      "col": 2,
+      "slot": 1,
+      "group": "gate",
+      "seat": "Scale-Only Premise",
+      "date": "2020",
+      "msgId": "Scale-only",
+      "title": "Scale-Only Premise",
+      "sub": "Next-token only",
+      "status": "superseded",
+      "detail": "Superseded hypothesis that scaling next-token loss alone yields reliable conversational assistants.",
+      "contributors": null,
+      "contributor_badge": "Scale-Only Premise",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A9",
+      "tier": 3,
+      "col": 1,
+      "slot": 0,
+      "group": "core",
+      "seat": "Radford et al. (OpenAI)",
+      "date": "2018-06",
+      "msgId": "OpenAI GPT-1",
+      "title": "GPT-1 (Decoder)",
+      "sub": "Causal mask pretrain",
+      "status": "active",
+      "detail": "12-layer causal-masked Transformer decoder pretrained with next-token prediction and fine-tuned on downstream benchmarks.",
+      "contributors": [
+        {
+          "name": "A. Radford (first)",
+          "role": "paper_author",
+          "share_pct": 40.0
+        },
+        {
+          "name": "K. Narasimhan",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "T. Salimans",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "I. Sutskever (last)",
+          "role": "paper_author",
+          "share_pct": 20.0
+        }
+      ],
+      "contributor_badge": "A. Radford 40% · K. Narasimhan 20% · T. Salimans 20% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A10",
+      "tier": 3,
+      "col": 1,
+      "slot": 1,
+      "group": "google",
+      "seat": "Devlin et al. (Google)",
+      "date": "2018-10",
+      "msgId": "NAACL 2019",
+      "title": "BERT (Encoder)",
+      "sub": "MLM + NSP bi-directional",
+      "status": "active",
+      "detail": "Bidirectional Transformer encoder pretrained with masked language modeling (MLM) and next-sentence prediction (NSP); verified from R236.",
+      "contributors": [
+        {
+          "name": "J. Devlin (first)",
+          "role": "paper_author",
+          "share_pct": 40.0
+        },
+        {
+          "name": "M.-W. Chang",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "K. Lee",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "K. Toutanova (last)",
+          "role": "paper_author",
+          "share_pct": 20.0
+        }
+      ],
+      "contributor_badge": "J. Devlin 40% · M.-W. Chang 20% · K. Lee 20% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A11",
+      "tier": 3,
+      "col": 2,
+      "slot": 0,
+      "group": "google",
+      "seat": "Liu et al. (Meta AI)",
+      "date": "2019-07",
+      "msgId": "arXiv:1907.11692",
+      "title": "RoBERTa",
+      "sub": "Dynamic mask; drop NSP",
+      "status": "active",
+      "detail": "Systematically refined BERT's training recipe: dynamic masking, larger batches/data, and removal of NSP loss.",
+      "contributors": [
+        {
+          "name": "Y. Liu (first)",
+          "role": "paper_author",
+          "share_pct": 25.0
+        },
+        {
+          "name": "M. Ott / N. Goyal",
+          "role": "paper_author",
+          "share_pct": 25.0
+        },
+        {
+          "name": "J. Du / M. Joshi",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "L. Zettlemoyer / V. Stoyanov",
+          "role": "paper_author",
+          "share_pct": 30.0
+        }
+      ],
+      "contributor_badge": "Y. Liu 25% · M. Ott / N. Goyal 25% · J. Du / M. Joshi 20% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A12",
+      "tier": 3,
+      "col": 2,
+      "slot": 1,
+      "group": "eval",
+      "seat": "Kaplan et al. (OpenAI)",
+      "date": "2020-01",
+      "msgId": "arXiv:2001.08361",
+      "title": "Kaplan Scaling Law",
+      "sub": "N ∝ C^0.73 (superseded)",
+      "status": "superseded",
+      "detail": "Early compute-optimal scaling estimate favoring parameter count over training tokens under fixed LR schedules.",
+      "contributors": [
+        {
+          "name": "J. Kaplan (first)",
+          "role": "paper_author",
+          "share_pct": 30.0
+        },
+        {
+          "name": "S. McCandlish",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "T. Henighan / D. Amodei",
+          "role": "paper_author",
+          "share_pct": 25.0
+        },
+        {
+          "name": "OpenAI Scaling Co-authors",
+          "role": "team",
+          "share_pct": 25.0
+        }
+      ],
+      "contributor_badge": "J. Kaplan 30% · S. McCandlish 20% · T. Henighan / D. Amodei 25% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A13",
+      "tier": 3,
+      "col": 3,
+      "slot": 0,
+      "group": "google",
+      "seat": "Hoffmann et al. (DeepMind)",
+      "date": "2022-03",
+      "msgId": "arXiv:2203.15556",
+      "title": "Chinchilla Law",
+      "sub": "~20 tokens / param (1:1)",
+      "status": "active",
+      "detail": "Refined scaling exponents with matched cosine LR cycles, showing parameters and training tokens should scale ~1:1.",
+      "contributors": [
+        {
+          "name": "J. Hoffmann*",
+          "role": "paper_author",
+          "share_pct": 22.0
+        },
+        {
+          "name": "S. Borgeaud*",
+          "role": "paper_author",
+          "share_pct": 22.0
+        },
+        {
+          "name": "A. Mensch*",
+          "role": "paper_author",
+          "share_pct": 22.0
+        },
+        {
+          "name": "DeepMind Chinchilla Co-authors",
+          "role": "team",
+          "share_pct": 34.0
+        }
+      ],
+      "contributor_badge": "J. Hoffmann* 22% · S. Borgeaud* 22% · A. Mensch* 22% …",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A14",
+      "tier": 3,
+      "col": 3,
+      "slot": 1,
+      "group": "systems",
+      "seat": "Rabe & Staats (Google)",
+      "date": "2021-12",
+      "msgId": "arXiv:2112.05682",
+      "title": "Mem-Efficient Attn",
+      "sub": "JAX/TPU chunked online",
+      "status": "active",
+      "detail": "Independently derived exact O(1)/O(√N) memory chunked online softmax attention in JAX/TPU without materializing N×N matrices.",
+      "contributors": [
+        {
+          "name": "M. N. Rabe",
+          "role": "paper_author",
+          "share_pct": 50.0
+        },
+        {
+          "name": "C. Staats",
+          "role": "paper_author",
+          "share_pct": 50.0
+        }
+      ],
+      "contributor_badge": "M. N. Rabe 50% · C. Staats 50%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A15",
+      "tier": 3,
+      "col": 4,
+      "slot": 0,
+      "group": "systems",
+      "seat": "Dao et al. (Stanford)",
+      "date": "2022-05",
+      "msgId": "arXiv:2205.14135",
+      "title": "FlashAttention",
+      "sub": "IO-aware SRAM tiling",
+      "status": "active",
+      "detail": "Exact GPU CUDA attention kernel using SRAM tiling and online softmax to minimize HBM memory traffic (R236 verified).",
+      "contributors": [
+        {
+          "name": "T. Dao (first)",
+          "role": "paper_author",
+          "share_pct": 40.0
+        },
+        {
+          "name": "D. Y. Fu",
+          "role": "paper_author",
+          "share_pct": 20.0
+        },
+        {
+          "name": "S. Ermon / A. Rudra / C. Ré",
+          "role": "paper_author",
+          "share_pct": 40.0
+        }
+      ],
+      "contributor_badge": "T. Dao 40% · D. Y. Fu 20% · S. Ermon / A. Rudra / C. Ré 40%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A16",
+      "tier": 3,
+      "col": 4,
+      "slot": 1,
+      "group": "systems",
+      "seat": "Tri Dao (Stanford/Together)",
+      "date": "2023-07",
+      "msgId": "arXiv:2307.08691",
+      "title": "FlashAttention-2",
+      "sub": "2x warp/block parallel",
+      "status": "active",
+      "detail": "Single-author redesign cutting non-matmul FLOPs and re-partitioning thread blocks & warps (~2× speedup; R236 verified).",
+      "contributors": [
+        {
+          "name": "T. Dao (sole author)",
+          "role": "paper_author",
+          "share_pct": 100.0
+        }
+      ],
+      "contributor_badge": "T. Dao 100%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A17",
+      "tier": 4,
+      "col": 1,
+      "slot": 0,
+      "group": "eval",
+      "seat": "WMT14 Benchmark",
+      "date": "2017-06",
+      "msgId": "NeurIPS Table 2",
+      "title": "WMT14 EN–DE / EN–FR",
+      "sub": "28.4 / 41.8 BLEU record",
+      "status": "active",
+      "detail": "Empirical verification of Transformer quality and training-FLOPs efficiency on standard WMT14 translation tasks.",
+      "contributors": [
+        {
+          "name": "Vaswani et al. Eval Team",
+          "role": "paper_author",
+          "share_pct": 60.0
+        },
+        {
+          "name": "WMT14 Shared Task",
+          "role": "community",
+          "share_pct": 40.0
+        }
+      ],
+      "contributor_badge": "Vaswani et al. Eval Team 60% · WMT14 Shared Task 40%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    },
+    {
+      "id": "A18",
+      "tier": 4,
+      "col": 4,
+      "slot": 0,
+      "group": "eval",
+      "seat": "Human Labelers (OpenAI)",
+      "date": "2022-03",
+      "msgId": "Ouyang Fig. 1",
+      "title": "Human Blind Eval",
+      "sub": "1.3B Instruct > 175B GPT-3",
+      "status": "active",
+      "detail": "Blind human preference evaluations on real API prompts verifying RLHF alignment gains.",
+      "contributors": [
+        {
+          "name": "Human Preference Labelers",
+          "role": "community",
+          "share_pct": 55.0
+        },
+        {
+          "name": "OpenAI Eval Team",
+          "role": "paper_author",
+          "share_pct": 45.0
+        }
+      ],
+      "contributor_badge": "Human Preference Labelers 55% · OpenAI Eval Team 45%",
+      "subnodes": [],
+      "expandable": false,
+      "internal_edges": [],
+      "subnode_inputs": {}
+    }
+  ],
+  "edges": [
+    {
+      "from": "A5",
+      "to": "A6",
+      "type": "falsification_gate",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A1",
+      "to": "A9",
+      "type": "actual_adoption",
+      "target_ports": [],
+      "source_ports": [
+        {
+          "sub": "A1.1",
+          "w": 0.6
+        },
+        {
+          "sub": "A1.2",
+          "w": 0.4
+        }
+      ],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A1",
+      "to": "A10",
+      "type": "actual_adoption",
+      "target_ports": [],
+      "source_ports": [
+        {
+          "sub": "A1.1",
+          "w": 0.5
+        },
+        {
+          "sub": "A1.3",
+          "w": 0.5
+        }
+      ],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A1",
+      "to": "A17",
+      "type": "empirical_verification",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A10",
+      "to": "A11",
+      "type": "refinement_supersession",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A2",
+      "to": "A3",
+      "type": "actual_adoption",
+      "target_ports": [
+        {
+          "sub": "A3.1",
+          "w": 0.5
+        },
+        {
+          "sub": "A3.2",
+          "w": 0.5
+        }
+      ],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A7",
+      "to": "A8",
+      "type": "falsification_gate",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A12",
+      "to": "A13",
+      "type": "refinement_supersession",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A14",
+      "to": "A15",
+      "type": "independent_concurrent",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A15",
+      "to": "A16",
+      "type": "refinement_supersession",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A3",
+      "to": "A4",
+      "type": "independent_concurrent",
+      "target_ports": [],
+      "source_ports": [],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    },
+    {
+      "from": "A3",
+      "to": "A18",
+      "type": "empirical_verification",
+      "target_ports": [],
+      "source_ports": [
+        {
+          "sub": "A3.2",
+          "w": 1.0
+        }
+      ],
+      "macro_shapley": {
+        "phi": 1.0,
+        "lo": 1.0,
+        "hi": 1.0,
+        "subst": 0.0,
+        "model": "sole_precursor"
+      }
+    }
+  ],
+  "patent_embargo_checked": true
+}

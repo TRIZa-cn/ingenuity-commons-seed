@@ -1,16 +1,16 @@
 {
-  "schema": "triza.ingenuity.atlas.v0.2",
+  "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T11:13:23Z",
+  "generatedAt": "2026-12-24T11:16:42Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 168,
-    "totalEdges": 193,
+    "totalNodes": 187,
+    "totalEdges": 213,
     "curatedPillars": 24,
-    "autoCrawledNodes": 144,
-    "completedRounds": 11,
-    "lastUpdatedAt": "2026-12-24T11:13:23Z"
+    "autoCrawledNodes": 163,
+    "completedRounds": 12,
+    "lastUpdatedAt": "2026-12-24T11:16:42Z"
   },
   "nodes": [
     {
@@ -630,6 +630,22 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=5,281); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2145964906",
+      "title": "Theorems on factorization and primality testing",
+      "authors": "John M. Pollard",
+      "year": 1974,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": "10.1017/s0305004100049252",
+      "openalex_id": "https://openalex.org/W2145964906",
+      "cited_by_count": 531,
+      "ref_count": 12,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=531); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4292157289",
       "title": "Judgment under Uncertainty: Heuristics and Biases",
       "authors": "Amos Tversky; Daniel J. Kahneman",
@@ -692,6 +708,102 @@
       "ref_count": 11
     },
     {
+      "id": "OA_W1964053266",
+      "title": "A Fast Monte-Carlo Test for Primality",
+      "authors": "Robert M Solovay; Volker Strassen",
+      "year": 1977,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": "10.1137/0206006",
+      "openalex_id": "https://openalex.org/W1964053266",
+      "cited_by_count": 736,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=736); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1991374982",
+      "title": "Special Feature Exhaustive Cryptanalysis of the NBS Data Encryption Standard",
+      "authors": "Whitfield Diffie; Martin E. Hellman",
+      "year": 1977,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": "10.1109/c-m.1977.217750",
+      "openalex_id": "https://openalex.org/W1991374982",
+      "cited_by_count": 738,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=738); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1981455414",
+      "title": "An improved algorithm for computing logarithms overGF(p)and its cryptographic significance (Corresp.)",
+      "authors": "S.C. Pohlig; Martin E. Hellman",
+      "year": 1978,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": "10.1109/tit.1978.1055817",
+      "openalex_id": "https://openalex.org/W1981455414",
+      "cited_by_count": 1458,
+      "ref_count": 10,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,458); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2047925852",
+      "title": "Secure communications over insecure channels",
+      "authors": "Ralph C. Merkle",
+      "year": 1978,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": "10.1145/359460.359473",
+      "openalex_id": "https://openalex.org/W2047925852",
+      "cited_by_count": 989,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=989); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4232836212",
+      "title": "A method for obtaining digital signatures and public-key cryptosystems",
+      "authors": "Ronald L. Rivest; Adi Shamir; Leonard M. Adleman",
+      "year": 1978,
+      "domain": "Cybersecurity",
+      "tier": "L12_HighImpactSeed",
+      "doi": "10.1145/359340.359342",
+      "openalex_id": "https://openalex.org/W4232836212",
+      "cited_by_count": 19260,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 HighImpactSeed (Cybersecurity; OpenAlex cited_by=19,260); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1525451859",
+      "title": "DIGITALIZED SIGNATURES AND PUBLIC-KEY FUNCTIONS AS INTRACTABLE AS FACTORIZATION",
+      "authors": "Michael O. Rabin",
+      "year": 1979,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1525451859",
+      "cited_by_count": 1378,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,378); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2011039300",
       "title": "Computers and Intractability: A Guide to the Theory of NP-Completeness",
       "authors": "Michael R. Garey; David S. Johnson",
@@ -706,6 +818,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=34,997); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2141420453",
+      "title": "How to share a secret",
+      "authors": "Adi Shamir",
+      "year": 1979,
+      "domain": "Cybersecurity",
+      "tier": "L12_HighImpactSeed",
+      "doi": "10.1145/359168.359176",
+      "openalex_id": "https://openalex.org/W2141420453",
+      "cited_by_count": 16433,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 HighImpactSeed (Cybersecurity; OpenAlex cited_by=16,433); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3011865677",
@@ -786,6 +914,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=5,160); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3137092842",
+      "title": "The Byzantine Generals Problem",
+      "authors": "Leslie Lamport; Robert E. Shostak; Marshall C. Pease",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1145/357172.357176",
+      "openalex_id": "https://openalex.org/W3137092842",
+      "cited_by_count": 8176,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=8,176); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1583833196",
@@ -1234,6 +1378,22 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=141,763); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3023478445",
+      "title": "Polynomial-Time Algorithms for Prime Factorization and Discrete Logarithms on a Quantum Computer",
+      "authors": "Peter W. Shor",
+      "year": 1997,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1137/s0097539795293172",
+      "openalex_id": "https://openalex.org/W3023478445",
+      "cited_by_count": 12037,
+      "ref_count": 64,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=12,037); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1615371353",
       "title": "Nanocomposite polymer electrolytes for lithium batteries",
       "authors": "Fausto Croce; Giovanni Battista Appetecchi; Lorenzo Persi et al.",
@@ -1342,6 +1502,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=19,735); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2126087831",
+      "title": "Practical Byzantine fault tolerance",
+      "authors": "Miguel Castro; Barbara H. Liskov",
+      "year": 1999,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2126087831",
+      "cited_by_count": 6045,
+      "ref_count": 80,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=6,045); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4246367117",
@@ -1552,6 +1728,38 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=8,169); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2168676717",
+      "title": "Algorithms for quantum computation: discrete logarithms and factoring",
+      "authors": "Peter W. Shor",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1109/sfcs.1994.365700",
+      "openalex_id": "https://openalex.org/W2168676717",
+      "cited_by_count": 10735,
+      "ref_count": 25,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=10,735); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3038067977",
+      "title": "Quantum cryptography",
+      "authors": "Nicolas Gisin; Grégoire Ribordy; Wolfgang Tittel et al.",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1103/revmodphys.74.145",
+      "openalex_id": "https://openalex.org/W3038067977",
+      "cited_by_count": 10257,
+      "ref_count": 197,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=10,257); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1980269624",
       "title": "The nuclear RNase III Drosha initiates microRNA processing",
       "authors": "Yoontae Lee; Chiyoung Ahn; Jinju Han et al.",
@@ -1678,6 +1886,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=64,856); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1498316612",
+      "title": "Fuzzy Identity-Based Encryption",
+      "authors": "Amit Sahai; Brent R. Waters",
+      "year": 2005,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1007/11426639_27",
+      "openalex_id": "https://openalex.org/W1498316612",
+      "cited_by_count": 5213,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=5,213); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1978337436",
@@ -1824,6 +2048,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=19,938); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2138001464",
+      "title": "Attribute-based encryption for fine-grained access control of encrypted data",
+      "authors": "Vipul Goyal; Omkant Pandey; Amit Sahai et al.",
+      "year": 2006,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1145/1180405.1180418",
+      "openalex_id": "https://openalex.org/W2138001464",
+      "cited_by_count": 5801,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=5,801); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2055313665",
       "title": "Exosome-mediated transfer of mRNAs and microRNAs is a novel mechanism of genetic exchange between cells",
       "authors": "Hadi Valadi; Karin M. Ekström; Apostolos Bossios et al.",
@@ -1838,6 +2078,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=14,118); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2108072891",
+      "title": "Ciphertext-Policy Attribute-Based Encryption",
+      "authors": "John Bethencourt; Amit Sahai; Brent R. Waters",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1109/sp.2007.11",
+      "openalex_id": "https://openalex.org/W2108072891",
+      "cited_by_count": 5837,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=5,837); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2110764733",
@@ -1968,6 +2224,22 @@
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=62,366); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2031533839",
+      "title": "Fully homomorphic encryption using ideal lattices",
+      "authors": "Craig Gentry",
+      "year": 2009,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1145/1536414.1536440",
+      "openalex_id": "https://openalex.org/W2031533839",
+      "cited_by_count": 8762,
+      "ref_count": 41,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=8,762); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2100932663",
       "title": "Origins and Mechanisms of miRNAs and siRNAs",
       "authors": "Richard W. Carthew; Erik J. Sontheimer",
@@ -1998,6 +2270,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=90,499); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3037737784",
+      "title": "Quantum entanglement",
+      "authors": "Ryszard Horodecki; Paweł Horodecki; Michał Horodecki et al.",
+      "year": 2009,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1103/revmodphys.81.865",
+      "openalex_id": "https://openalex.org/W3037737784",
+      "cited_by_count": 13161,
+      "ref_count": 874,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=13,161); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1533861849",
@@ -2541,6 +2829,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=137,305); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2767079719",
+      "title": "Practical Secure Aggregation for Privacy-Preserving Machine Learning",
+      "authors": "Keith Bonawitz; Vladimir Ivanov; Ben Kreuter et al.",
+      "year": 2017,
+      "domain": "Cybersecurity",
+      "tier": "L12_TopDescendant",
+      "doi": "10.1145/3133956.3133982",
+      "openalex_id": "https://openalex.org/W2767079719",
+      "cited_by_count": 6470,
+      "ref_count": 47,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12,
+      "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=6,470); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2787560479",
@@ -4021,6 +4325,146 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11
+    },
+    {
+      "source": "S_DIFFIE_1976",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W1981455414",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2047925852",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W1991374982",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W1964053266",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2145964906",
+      "target": "OA_W4232836212",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W2141420453",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W3023478445",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W2168676717",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W3038067977",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W2031533839",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W3137092842",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "S_DIFFIE_1976",
+      "target": "OA_W2141420453",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W1525451859",
+      "target": "OA_W2141420453",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W3037737784",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W2767079719",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W2126087831",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W2108072891",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W2138001464",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
+    },
+    {
+      "source": "OA_W2141420453",
+      "target": "OA_W1498316612",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 12
     }
   ]
 }

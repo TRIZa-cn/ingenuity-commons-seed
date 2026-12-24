@@ -262,6 +262,7 @@ def render():
         <span class="shape-icon" style="color:#64748b">◆</span><b>虚线小菱形</b> = <b>叶子节点（无法下钻）</b>
       </div>
       <div>
+        <span class="dot" style="background:#14b8a6"></span>World Models &nbsp;
         <span class="dot" style="background:#a78bfa"></span>Computing &amp; AI &nbsp;
         <span class="dot" style="background:#f97316"></span>Cybersecurity &nbsp;
         <span class="dot" style="background:#38bdf8"></span>Physics &nbsp;
@@ -281,13 +282,16 @@ def render():
 const ATLAS = {atlas_js};
 const MICRO = {micro_js};
 const DOMAIN_COLORS = {{
+  "World Models": "#14b8a6",
   "Computing & AI": "#a78bfa",
   "Cybersecurity": "#f97316",
   "Physics": "#38bdf8",
   "Biology & Medicine": "#34d399",
+  "Biology & Med": "#34d399",
   "Math & GameTheory": "#fbbf24",
   "Systems & Standards": "#fb7185",
-  "Engineering & Hardware": "#94a3b8"
+  "Engineering & Hardware": "#94a3b8",
+  "Hardware": "#94a3b8"
 }};
 
 const nodeById = new Map();

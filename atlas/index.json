@@ -2,23 +2,23 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 716,
-    "totalEdges": 907,
+    "totalNodes": 782,
+    "totalEdges": 1003,
     "curatedPillars": 24,
-    "autoCrawledNodes": 692,
-    "completedRounds": 39,
-    "lastUpdatedAt": "2026-12-24T22:52:20Z"
+    "autoCrawledNodes": 758,
+    "completedRounds": 40,
+    "lastUpdatedAt": "2026-12-24T23:01:48Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 907,
-      "bytes": 148271,
-      "sha256": "b48afeeb05986852"
+      "count": 1003,
+      "bytes": 164060,
+      "sha256": "277a1f22d237cc85"
     },
     "shards/nodes_biology_med.jsonl": {
-      "count": 2,
-      "bytes": 1115,
-      "sha256": "201f930902bcdc6b"
+      "count": 10,
+      "bytes": 5550,
+      "sha256": "1cc955decf5dde88"
     },
     "shards/nodes_biology_medicine.jsonl": {
       "count": 49,
@@ -26,14 +26,14 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_computing_ai.jsonl": {
-      "count": 167,
-      "bytes": 91716,
-      "sha256": "3bdf16d2514580bc"
+      "count": 203,
+      "bytes": 111853,
+      "sha256": "62c87ec744a201de"
     },
     "shards/nodes_cybersecurity.jsonl": {
-      "count": 411,
-      "bytes": 226372,
-      "sha256": "9b7c3842359ace36"
+      "count": 413,
+      "bytes": 227523,
+      "sha256": "3f389ec32fd4716d"
     },
     "shards/nodes_engineering_hardware.jsonl": {
       "count": 6,
@@ -46,9 +46,9 @@
       "sha256": "2541e1d3afe01022"
     },
     "shards/nodes_math_gametheory.jsonl": {
-      "count": 13,
-      "bytes": 6570,
-      "sha256": "e7e9ea486f5d06fd"
+      "count": 14,
+      "bytes": 7078,
+      "sha256": "6dee15938111022f"
     },
     "shards/nodes_physics.jsonl": {
       "count": 28,
@@ -59,6 +59,11 @@
       "count": 37,
       "bytes": 19967,
       "sha256": "5163b8f2e64aaa63"
+    },
+    "shards/nodes_world_models.jsonl": {
+      "count": 19,
+      "bytes": 10450,
+      "sha256": "6b3f9fde0e960109"
     }
   }
 }

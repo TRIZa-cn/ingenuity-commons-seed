@@ -1,0 +1,176 @@
+{
+  "schema": "triza.ingenuity.forecast_registry.v1",
+  "domain": "World Models",
+  "sealed_at_utc": "2026-12-24T23:00:00Z",
+  "sealed_at_local": "2026-12-25T07:00:00+08:00",
+  "baseline_snapshot_2026_12_25": {
+    "world_model_title_2025": 551,
+    "world_model_title_2026": 3641,
+    "yoy_growth_2025_to_2026": 6.61
+  },
+  "hypothesis_anchor": "CISH (Contribution Impact Stabilization & Jump Hypothesis): track empirical R(t) vs sealed F(t0, H) across 2027-2030 using Brier Score, Log Score, and CISH convergence residual Delta(t) = |R(t) - F(t0, H)|.",
+  "append_only_policy": "Sealed predictions in this file MUST NEVER be retroactively altered after commit. Future yearly audits append immutable snapshots to atlas/forecasts/scoring_log.jsonl.",
+  "trajectories": [
+    {
+      "id": "T1_HYBRID_LATENT_DIFFUSION",
+      "name": "Latent-Predictive × Pixel-Diffusion Convergence (JEPA/Dreamer + Video Diffusion Hybrid)",
+      "triz_contradiction": "High visual fidelity (pixel diffusion) degrades causal/physical efficiency & long-horizon stability, whereas abstract latent prediction (JEPA/Dreamer) loses fine spatial affordances.",
+      "triz_resolution": "TRIZ Principle 1 (Segmentation) + Principle 24 (Intermediary): hierarchical separation where a JEPA/latent dynamics core governs causal state transitions and an optional lightweight diffusion decoder renders pixels on demand."
+    },
+    {
+      "id": "T2_PERSISTENT_4D_MEMORY",
+      "name": "Persistent 3D/4D Spatial-Causal World Memory (Solving Object Permanence & Loop Closure)",
+      "triz_contradiction": "Context window must be short for real-time interactive latency (<50 ms/frame), yet long enough to preserve object permanence when an agent leaves a scene and returns minutes later.",
+      "triz_resolution": "TRIZ Principle 10 (Prior Action) + Principle 17 (Another Dimension): decouple ephemeral frame tokens from an explicit persistent 3D Gaussian-Splat / 4D neural scene memory queried by spatial coordinates."
+    },
+    {
+      "id": "T3_ACTION_COUNTERFACTUAL_SIM2REAL",
+      "name": "Action-Conditioned Counterfactual Simulators & VLA Closed-Loop Policy Evaluation",
+      "triz_contradiction": "Hand-coded physics engines (MuJoCo/Isaac) guarantee Newtonian consistency but suffer severe Sim2Real visual/contact gaps; learned video world models bridge visuals but lack calibrated action control.",
+      "triz_resolution": "TRIZ Principle 5 (Merging) + Principle 23 (Feedback): closed-loop action-conditioned neural simulators (Genie/Cosmos/UniSim lineage) paired with Vision-Language-Action (VLA) policies for zero-shot policy evaluation and counterfactual safety testing."
+    },
+    {
+      "id": "T4_PHYSICS_GROUNDED_VERIFICATION",
+      "name": "Physics-Grounded & Proof-Carrying World Models (Conservation Auditing & Differentiable Physics Hybrids)",
+      "triz_contradiction": "Pure statistical next-frame prediction achieves visual realism yet violates conservation laws under out-of-distribution interventions (Goodhart / reward hacking in imagination).",
+      "triz_resolution": "TRIZ Principle 11 (Beforehand Cushioning) + Principle 28 (Mechanics Substitution): embed differentiable physics / conservation invariants and uncertainty-aware abstention gates (TRIZa Evidence Gate) inside imagined rollouts."
+    },
+    {
+      "id": "T5_SCIENTIFIC_AND_AGENTIC_SANDBOX",
+      "name": "Scientific World Models as Internal Hypothesis Sandboxes for Autonomous Discovery",
+      "triz_contradiction": "Wet-lab / physical experiments are slow and costly, while pure LLM text reasoning lacks grounded physical dynamics.",
+      "triz_resolution": "TRIZ Principle 26 (Copying) + Principle 40 (Composite Materials): couple symbolic LLM/reasoning planners with learned scientific world simulators (materials, molecules, climate, robotics) for closed-loop experimental design."
+    }
+  ],
+  "propositions": [
+    {
+      "id": "WM-P01",
+      "trajectory": "T1_HYBRID_LATENT_DIFFUSION",
+      "horizon_year": 2027,
+      "statement": "In calendar year 2027, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"JEPA\" will reach >= 1,120 (>= 2.0x the 2026 baseline of 560).",
+      "p0_probability": 0.75,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"JEPA\",publication_year:2027",
+      "baseline_2026": 560,
+      "target_threshold": 1120,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_in_2027",
+        "point_estimate": 1450,
+        "interval_80": [950, 2200]
+      }
+    },
+    {
+      "id": "WM-P02",
+      "trajectory": "T1_HYBRID_LATENT_DIFFUSION",
+      "horizon_year": 2028,
+      "statement": "By end of 2028, combined citations of non-generative latent-prediction JEPA anchors (I-JEPA W4386076428 + V-JEPA W4394861491) will surpass pixel-reconstruction Dreamer anchors (DreamerV2 W3091507139 + DreamerV3 W4409147637), moving ratio from 0.760 (2026-12-25) to > 1.00.",
+      "p0_probability": 0.70,
+      "metric_type": "openalex_citation_crossover",
+      "group_a_ids": ["W4386076428", "W4394861491"],
+      "group_b_ids": ["W3091507139", "W4409147637"],
+      "baseline_2026_ratio": 0.760,
+      "target_threshold": 1.0,
+      "cish_predicted_F_t0_H": {
+        "unit": "citation_ratio_A_over_B_by_2028",
+        "point_estimate": 1.25,
+        "interval_80": [0.92, 1.65]
+      }
+    },
+    {
+      "id": "WM-P03",
+      "trajectory": "T2_PERSISTENT_4D_MEMORY",
+      "horizon_year": 2028,
+      "statement": "Across 2027-2028 combined, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"gaussian splatting\" will reach >= 350 (vs 67 in full-year 2026), reflecting the shift to explicit 3D/4D persistent world memory.",
+      "p0_probability": 0.78,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"gaussian splatting\",publication_year:2027-2028",
+      "baseline_2026": 67,
+      "target_threshold": 350,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_2027_to_2028",
+        "point_estimate": 480,
+        "interval_80": [300, 750]
+      }
+    },
+    {
+      "id": "WM-P04",
+      "trajectory": "T3_ACTION_COUNTERFACTUAL_SIM2REAL",
+      "horizon_year": 2028,
+      "statement": "By end of 2028, combined OpenAlex citations of the interactive world-simulator quartet (Genie W4392182423 + GameNGen W4402704721 + UniSim W4387560742 + NVIDIA Cosmos W4406191642) will reach >= 12,000 (vs 4,477 on 2026-12-25, >= 2.68x).",
+      "p0_probability": 0.74,
+      "metric_type": "openalex_seed_group_citations",
+      "seed_ids": ["W4392182423", "W4402704721", "W4387560742", "W4406191642"],
+      "baseline_2026": 4477,
+      "target_threshold": 12000,
+      "cish_predicted_F_t0_H": {
+        "unit": "combined_citations_by_2028",
+        "point_estimate": 14500,
+        "interval_80": [10500, 21000]
+      }
+    },
+    {
+      "id": "WM-P05",
+      "trajectory": "T3_ACTION_COUNTERFACTUAL_SIM2REAL",
+      "horizon_year": 2028,
+      "statement": "Across 2027-2028 combined, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"vision-language-action\" will reach >= 1,500 (vs 330 in full-year 2026), confirming VLA × World Model co-training and closed-loop Sim2Real evaluation.",
+      "p0_probability": 0.80,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"vision-language-action\",publication_year:2027-2028",
+      "baseline_2026": 330,
+      "target_threshold": 1500,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_2027_to_2028",
+        "point_estimate": 1950,
+        "interval_80": [1300, 3100]
+      }
+    },
+    {
+      "id": "WM-P06",
+      "trajectory": "T4_PHYSICS_GROUNDED_VERIFICATION",
+      "horizon_year": 2029,
+      "statement": "Across 2027-2029 combined, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"physical consistency\" will reach >= 450 (vs 54 in full-year 2026), marking physics-consistency auditing as a mandatory benchmark gate.",
+      "p0_probability": 0.76,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"physical consistency\",publication_year:2027-2029",
+      "baseline_2026": 54,
+      "target_threshold": 450,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_2027_to_2029",
+        "point_estimate": 620,
+        "interval_80": [380, 980]
+      }
+    },
+    {
+      "id": "WM-P07",
+      "trajectory": "T4_PHYSICS_GROUNDED_VERIFICATION",
+      "horizon_year": 2029,
+      "statement": "Across 2027-2029 combined, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"differentiable physics\" will reach >= 120 (vs just 7 in full-year 2026 — a high-signal regime-jump bet on physics-hybrid neural simulators).",
+      "p0_probability": 0.62,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"differentiable physics\",publication_year:2027-2029",
+      "baseline_2026": 7,
+      "target_threshold": 120,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_2027_to_2029",
+        "point_estimate": 150,
+        "interval_80": [75, 280]
+      }
+    },
+    {
+      "id": "WM-P08",
+      "trajectory": "T5_SCIENTIFIC_AND_AGENTIC_SANDBOX",
+      "horizon_year": 2030,
+      "statement": "Across 2027-2030 combined, OpenAlex works whose title/abstract contains BOTH \"world model\" AND \"scientific discovery\" will reach >= 600 (vs 52 in full-year 2026), establishing domain-grounded scientific world models as internal hypothesis sandboxes.",
+      "p0_probability": 0.68,
+      "metric_type": "openalex_filter_count",
+      "openalex_filter": "title_and_abstract.search:\"world model\" AND \"scientific discovery\",publication_year:2027-2030",
+      "baseline_2026": 52,
+      "target_threshold": 600,
+      "cish_predicted_F_t0_H": {
+        "unit": "papers_2027_to_2030",
+        "point_estimate": 820,
+        "interval_80": [450, 1400]
+      }
+    }
+  ]
+}

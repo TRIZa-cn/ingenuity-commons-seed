@@ -34,8 +34,33 @@ VERIFY_SCRIPT = os.path.join(REPO_ROOT, "scripts", "verify_pr.py")
 
 HEADERS = {"User-Agent": "IngenuityCommonsAtlas/0.3 (https://triza.cn; mailto:liuwy@zgclab.edu.cn)"}
 
-# Focused 2-domain rotation: Cybersecurity <-> Computing & AI
+# Focused 3-domain rotation: World Models <-> Cybersecurity <-> Computing & AI
 DOMAIN_ROTATION = [
+    (
+        "World Models",
+        [
+            ("10.1145/122344.122377", "Dyna, an integrated architecture for learning, planning, and reacting (Sutton 1991)"),
+            ("10.1038/nrn2787", "The free-energy principle: a unified brain theory? (Friston 2010)"),
+            ("10.48550/arxiv.1809.01999", "Recurrent World Models Facilitate Policy Evolution (Ha & Schmidhuber 2018)"),
+            ("10.48550/arxiv.1811.04551", "Learning Latent Dynamics for Planning from Pixels (PlaNet, Hafner et al. 2019)"),
+            ("10.48550/arxiv.1912.01603", "Dream to Control: Learning Behaviors by Latent Imagination (Dreamer, Hafner et al. 2020)"),
+            ("10.1038/s41586-020-03051-4", "Mastering Atari, Go, chess and shogi by planning with a learned model (MuZero, Schrittwieser et al. 2020)"),
+            ("10.48550/arxiv.2010.02193", "Mastering Atari with Discrete World Models (DreamerV2, Hafner et al. 2021)"),
+            ("10.1109/cvpr52729.2023.01499", "Self-Supervised Learning from Images with a Joint-Embedding Predictive Architecture (I-JEPA, Assran et al. 2023)"),
+            ("10.1038/s41586-025-08744-2", "Mastering diverse control tasks through world models (DreamerV3, Hafner et al. 2025 Nature)"),
+            ("10.48550/arxiv.2209.00588", "Transformers are Sample-Efficient World Models (IRIS, Micheli et al. 2023)"),
+            ("10.48550/arxiv.2402.15391", "Genie: Generative Interactive Environments (Bruce et al. 2024)"),
+            ("10.48550/arxiv.2404.08471", "Revisiting Feature Prediction for Learning Visual Representations from Video (V-JEPA, Bardes et al. 2024)"),
+            ("10.48550/arxiv.2310.06114", "Learning Interactive Real-World Simulators (UniSim, Yang et al. 2024)"),
+            ("10.48550/arxiv.2408.14837", "Diffusion Models Are Real-Time Game Engines (GameNGen, Valevski et al. 2024/2025)"),
+            ("10.48550/arxiv.2501.03575", "Cosmos World Foundation Model Platform for Physical AI (NVIDIA Cosmos 2025)"),
+            ("10.48550/arxiv.2309.17080", "GAIA-1: A Generative World Model for Autonomous Driving (Hu et al. 2023)"),
+            ("10.48550/arxiv.2206.14176", "DayDreamer: World Models for Physical Robot Learning (Wu et al. 2022/2023)"),
+            ("10.1109/tiv.2024.3398357", "World Models for Autonomous Driving: An Initial Survey (2024)"),
+            ("10.48550/arxiv.1511.09249", "On Learning to Think: Algorithmic Information Theory for Novel Combinations (Schmidhuber 2015)"),
+            ("10.48550/arxiv.1802.03006", "Learning and Querying Fast Generative Models for Reinforcement Learning (Buesing et al. 2018)"),
+        ],
+    ),
     (
         "Cybersecurity",
         [
@@ -133,6 +158,17 @@ CYBER_KEYWORDS = (
     "diffie-hellman", "forward secrecy", "supply chain", "sandbox", "enclave", "sgx", "trustzone",
 )
 
+WORLD_MODEL_KEYWORDS = (
+    "world model", "world models", "world simulator", "world simulation", "world foundation model",
+    "latent dynamics", "latent imagination", "joint-embedding predictive", "i-jepa", "v-jepa", "jepa",
+    "dreamer", "daydreamer", "planet:", "muzero", "genie:", "unisim", "gamengen", "gaia-1",
+    "cosmos world", "model-based reinforcement learning", "model-based rl", "model-based control",
+    "model-based planning", "free-energy principle", "active inference", "predictive processing",
+    "predictive coding", "mental model", "interactive environment", "video prediction",
+    "future frame prediction", "embodied simulator", "physical ai", "counterfactual rollout",
+    "dyna,", "dyna-", "sim2real", "differentiable physics", "neural physics", "intuitive physics",
+)
+
 AI_KEYWORDS = (
     "neural network", "deep learning", "machine learning", "reinforcement learning", "language model",
     "llm", "transformer", "attention", "bert", "gpt", "deepseek", "chain-of-thought", "prompting",
@@ -156,13 +192,17 @@ def classify_domain(work, fallback_domain):
 
     blob = f"{title} | {pt_name} | {sf_name} | {topic_names}"
 
-    # 1. Explicit Cybersecurity signal (in title or primary topic/subfield)
+    # 1. Explicit World Models signal (checked before generic AI so World Models stays distinct)
+    if any(k in title for k in WORLD_MODEL_KEYWORDS):
+        return "World Models"
+
+    # 2. Explicit Cybersecurity signal (in title or primary topic/subfield)
     if any(k in title for k in CYBER_KEYWORDS):
         return "Cybersecurity"
     if any(k in pt_name or k in sf_name for k in ("security", "cryptograph", "privacy", "forensic", "malware", "intrusion", "blockchain")):
         return "Cybersecurity"
 
-    # 2. Computing & AI signal (pure AI/ML/CV/NLP/LLM without security keywords)
+    # 3. Computing & AI signal (pure AI/ML/CV/NLP/LLM without security/world-model keywords)
     if any(k in title for k in AI_KEYWORDS):
         return "Computing & AI"
     if any(k in sf_name or k in pt_name for k in ("artificial intelligence", "computer vision", "machine learning", "natural language", "pattern recognition", "neural network")):

@@ -24,6 +24,7 @@ import re
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ATLAS_JSON = os.path.join(REPO_ROOT, "atlas", "human_thought_atlas.json")
+AMEND_DIR = os.path.join(REPO_ROOT, "atlas", "amendments")
 MICRO_DIR = os.path.join(REPO_ROOT, "atlas", "micro_graphs")
 OUT_HTML = os.path.join(REPO_ROOT, "docs", "index.html")
 
@@ -92,6 +93,34 @@ def enrich_contribution_shares(atlas):
                 if e.get("evidence_tier") == "curated_pillar"
                 else "E0_auto_prior (semantic+citation+recency)"
             )
+
+    # Overlay Append-Only E1-t full-text amendments on top of E0 priors!
+    if os.path.isdir(AMEND_DIR):
+        edge_lookup = {(e["source"], e["target"]): e for e in atlas["edges"]}
+        applied = 0
+        for fn in sorted(os.listdir(AMEND_DIR)):
+            if not fn.endswith(".jsonl"):
+                continue
+            with open(os.path.join(AMEND_DIR, fn), "r", encoding="utf-8") as f:
+                for ln in f:
+                    if not ln.strip():
+                        continue
+                    am = json.loads(ln)
+                    key = (am.get("source"), am.get("target"))
+                    if key in edge_lookup:
+                        e = edge_lookup[key]
+                        e["evidence_tier"] = am.get("evidence_tier", e["evidence_tier"])
+                        e["contrib_share_pct"] = am.get("contrib_share_pct", e["contrib_share_pct"])
+                        e["contrib_basis"] = f"{am.get('evidence_tier')} ({am.get('role_class', '')})"
+                        e["mention_count"] = am.get("mention_count")
+                        e["role_class"] = am.get("role_class")
+                        e["sections_cited"] = am.get("sections_cited") or []
+                        ev = am.get("evidence") or {}
+                        e["evidence_quote"] = ev.get("quote", "")
+                        e["evidence_url"] = ev.get("source_url", "")
+                        e["amendment_id"] = am.get("amendment_id", "")
+                        applied += 1
+        atlas.setdefault("stats", {})["e1tAuditedEdges"] = applied
 
 
 def load_micro_graphs():
@@ -460,13 +489,18 @@ function renderEgo(centerId) {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
     const pct = e.contrib_share_pct ?? 0;
-    const sw = Math.max(1.3, Math.min(5.5, 1.0 + pct / 10.0));
+    const isE1t = e.evidence_tier === "E1-t_fulltext_audited";
+    const isR1 = e.evidence_tier === "R1_unlocated_in_preprint";
+    const col = isE1t ? "#10b981" : (isR1 ? "#64748b" : "#38bdf8");
+    const sw = isR1 ? 1.1 : Math.max(1.4, Math.min(5.8, 1.0 + pct / 9.5));
+    const dash = isR1 ? 'stroke-dasharray="4,4"' : "";
     const mx = (a.x + b.x) / 2;
-    const lx = a.x + (b.x - a.x) * 0.36;
-    const ly = a.y + (b.y - a.y) * 0.28;
-    out += `<path d="M ${{a.x+14}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-18}} ${{b.y}}" fill="none" stroke="#38bdf8" stroke-width="${{sw.toFixed(2)}}" opacity="0.88" marker-end="url(#arr)"/>`;
-    out += `<rect x="${{lx-26}}" y="${{ly-10}}" width="52" height="19" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-width="1.1"/>
-            <text x="${{lx}}" y="${{ly+3}}" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700">${{pct.toFixed(1)}}%</text>`;
+    const lx = a.x + (b.x - a.x) * 0.38;
+    const ly = a.y + (b.y - a.y) * 0.30;
+    out += `<path d="M ${{a.x+14}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-18}} ${{b.y}}" fill="none" stroke="${{col}}" stroke-width="${{sw.toFixed(2)}}" ${{dash}} opacity="${{isR1 ? 0.55 : 0.9}}" marker-end="url(#arr)"/>`;
+    const pillTxt = isR1 ? "R1 · 0%" : (isE1t ? `✓ ${{pct.toFixed(1)}}%` : `${{pct.toFixed(1)}}%`);
+    out += `<rect x="${{lx-32}}" y="${{ly-10}}" width="64" height="19" rx="9" fill="#0f172a" stroke="${{col}}" stroke-width="1.2"/>
+            <text x="${{lx}}" y="${{ly+3}}" text-anchor="middle" fill="${{col}}" font-size="10.5" font-weight="700">${{pillTxt}}</text>`;
   }});
 
   // Outgoing edges with this node's share in the descendant
@@ -567,22 +601,37 @@ window.selectNode = function(id) {{
 
   let contribHtml = "";
   if (inc.length > 0) {{
+    const hasE1t = inc.some(e => e.evidence_tier === "E1-t_fulltext_audited");
+    const hdrBadge = hasE1t
+      ? `<span class="badge" style="margin:0;background:#065f46;color:#6ee7b7;border:1px solid #10b981">✓ E1-t 全文引文核验</span>`
+      : `<span class="badge b-e0" style="margin:0">E0 自动先验 · 待 Byline 核验</span>`;
+    const subNote = hasE1t
+      ? `基于 ar5iv 原文全文章节权重（核心方法/攻击=3×、背景=2×、引言/相关工作=1×）与实质依赖动词实测算得；未在预印本出现的文献诚实标为 R1。`
+      : `综合语义重合 + 对数被引 + 时序衰减归一化；经志愿者 Byline 精读正文后可升级为 E1-t 实证份额。`;
     contribHtml = `<div class="contrib-box">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
         <span style="font-size:12px;font-weight:700;color:#f8fafc">前序工作贡献率排行 (${{inc.length}})</span>
-        <span class="badge b-e0" style="margin:0">E0 自动先验 · 待 Byline 核验</span>
+        ${{hdrBadge}}
       </div>
-      <div style="font-size:11px;color:#94a3b8;margin-bottom:8px">综合语义重合 + 对数被引 + 时序衰减归一化；经志愿者 Byline 精读正文后可升级为 E1-t 实证份额。</div>` +
+      <div style="font-size:11px;color:#94a3b8;margin-bottom:8px">${{subNote}}</div>` +
       inc.map(e => {{
         const sn = nodeById.get(e.source);
         const pct = e.contrib_share_pct ?? 0;
+        const isE1t = e.evidence_tier === "E1-t_fulltext_audited";
+        const isR1 = e.evidence_tier === "R1_unlocated_in_preprint";
         const label = sn ? `${{sn.year || ''}} · ${{sn.title.slice(0, 26)}}` : e.source;
+        const barCol = isE1t ? "linear-gradient(90deg, #059669, #10b981)" : (isR1 ? "#475569" : "linear-gradient(90deg, #0284c7, #38bdf8)");
+        const metaLine = isE1t
+          ? `<div style="font-size:10.5px;color:#6ee7b7;margin-top:2px">正文引用 ×${{e.mention_count}} · ${{e.role_class}}</div>` +
+            (e.evidence_quote ? `<div style="font-size:10px;color:#94a3b8;margin-top:2px;line-height:1.35">${{e.evidence_quote.slice(0, 130).replace(/</g,'&lt;')}}…</div>` : "")
+          : (isR1 ? `<div style="font-size:10.5px;color:#94a3b8;margin-top:2px">R1 弃权：未在 arXiv 预印本参考文献中检出</div>` : "");
         return `<div class="contrib-row">
           <div class="contrib-head">
             <span class="contrib-name" onclick="selectNode('${{e.source}}')" title="${{sn ? sn.title.replace(/"/g,'&quot;') : e.source}}">${{label.replace(/</g,'&lt;')}}</span>
-            <span class="contrib-pct">${{pct.toFixed(1)}}%</span>
+            <span class="contrib-pct" style="color:${{isE1t ? '#10b981' : (isR1 ? '#64748b' : '#38bdf8')}}">${{isR1 ? 'R1' : pct.toFixed(1) + '%'}}</span>
           </div>
-          <div class="bar-bg"><div class="bar-fill" style="width:${{Math.min(100, pct)}}%"></div></div>
+          <div class="bar-bg"><div class="bar-fill" style="width:${{Math.min(100, pct)}}%;background:${{barCol}}"></div></div>
+          ${{metaLine}}
         </div>`;
       }}).join("") + `</div>`;
   }}

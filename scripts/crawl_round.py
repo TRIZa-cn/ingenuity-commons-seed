@@ -67,6 +67,14 @@ DOMAIN_ROTATION = [
             ("10.1145/3243734.3243834", "BGP / RPKI Security & Routing Measurement"),
             ("10.1109/EuroSP.2016.36", "AppScanner: Automatic Fingerprinting of Smartphone Apps from Encrypted Traffic (Taylor et al. 2016)"),
             ("10.1145/3372297.3417250", "Deep Learning Intrusion Detection / Open-World Security"),
+            ("10.1145/2663716.2663755", "The Matter of Heartbleed (Durumeric et al. 2014)"),
+            ("10.1109/ISCA.2014.6853210", "Flipping Bits in Memory Without Accessing Them: Rowhammer (Kim et al. 2014)"),
+            ("10.1145/1315245.1315262", "SoK / Return-Oriented Programming & Exploit Mitigation"),
+            ("10.1109/SP.2019.00055", "SoK: Security and Privacy in Smart Home / IoT & Mirai"),
+            ("10.1145/3133956.3134057", "Understanding the Mirai Botnet / IoT Security"),
+            ("10.1109/SP.2019.00018", "Backstabber's Knife Collection / Open-Source Software Supply Chain Security"),
+            ("10.1109/SP.2018.00020", "Formal Verification of TLS 1.3 (Bhargavan et al. / Cremers et al.)"),
+            ("10.1145/2810103.2813604", "Logjam / Imperfect Forward Secrecy: Diffie-Hellman Fails in Practice (Adrian et al. 2015)"),
         ],
     ),
     (
@@ -99,9 +107,77 @@ def openalex_get(url):
         return json.loads(resp.read().decode("utf-8"))
 
 
+SELECT_FIELDS = "id,doi,title,publication_year,cited_by_count,authorships,referenced_works,primary_topic,topics"
+
+CYBER_KEYWORDS = (
+    "security", "cyber", "cryptograph", "encryption", "cipher", "rsa", "aes", "tls", "ssl",
+    "privacy", "differential privacy", "anonymity", "tor ", "intrusion", "malware", "botnet",
+    "ransomware", "phishing", "vulnerabilit", "exploit", "fuzzing", "fuzz", "taint analysis",
+    "symbolic execution", "binary analysis", "memory corruption", "buffer overflow", "rop",
+    "return-oriented", "spectre", "meltdown", "rowhammer", "side-channel", "side channel",
+    "timing attack", "cache attack", "power analysis", "zero-knowledge", "zero knowledge",
+    "secret sharing", "authentication", "access control", "blockchain", "bitcoin", "smart contract",
+    "adversarial example", "adversarial attack", "adversarial robustness", "membership inference",
+    "model inversion", "backdoor", "trojan", "poisoning", "watermark", "steganograph", "forensic",
+    "encrypted traffic", "anomaly detection", "log anomaly", "bgp", "rpki", "dnssec", "heartbleed",
+    "diffie-hellman", "forward secrecy", "supply chain", "sandbox", "enclave", "sgx", "trustzone",
+)
+
+AI_KEYWORDS = (
+    "neural network", "deep learning", "machine learning", "reinforcement learning", "language model",
+    "llm", "transformer", "attention", "bert", "gpt", "deepseek", "chain-of-thought", "prompting",
+    "diffusion", "generative adversarial", "gan ", "convolutional", "cnn", "resnet", "mobilenet",
+    "yolo", "object detection", "image classification", "image-to-image", "computer vision",
+    "natural language processing", "speech recognition", "distilling the knowledge", "knowledge distillation",
+    "autoencoder", "word2vec", "lstm", "recurrent neural", "feedforward network", "imagenet",
+    "support-vector", "gradient boosting", "representation learning", "foundation model",
+)
+
+
+def classify_domain(work, fallback_domain):
+    """Classify a paper's true domain using OpenAlex primary_topic/topics + title keywords (zero extra API calls)."""
+    title = (work.get("title") or "").lower()
+    pt = work.get("primary_topic") or {}
+    pt_name = (pt.get("display_name") or "").lower()
+    sf_name = ((pt.get("subfield") or {}).get("display_name") or "").lower()
+    fd_name = ((pt.get("field") or {}).get("display_name") or "").lower()
+    dm_name = ((pt.get("domain") or {}).get("display_name") or "").lower()
+    topic_names = " ".join((t.get("display_name") or "").lower() for t in (work.get("topics") or [])[:4])
+
+    blob = f"{title} | {pt_name} | {sf_name} | {topic_names}"
+
+    # 1. Explicit Cybersecurity signal (in title or primary topic/subfield)
+    if any(k in title for k in CYBER_KEYWORDS):
+        return "Cybersecurity"
+    if any(k in pt_name or k in sf_name for k in ("security", "cryptograph", "privacy", "forensic", "malware", "intrusion", "blockchain")):
+        return "Cybersecurity"
+
+    # 2. Computing & AI signal (pure AI/ML/CV/NLP/LLM without security keywords)
+    if any(k in title for k in AI_KEYWORDS):
+        return "Computing & AI"
+    if any(k in sf_name or k in pt_name for k in ("artificial intelligence", "computer vision", "machine learning", "natural language", "pattern recognition", "neural network")):
+        return "Computing & AI"
+
+    # 3. Other major domains from OpenAlex primary_topic
+    if any(k in sf_name or k in pt_name for k in ("hardware", "architecture", "vlsi", "semiconductor", "microprocessor")):
+        return "Hardware"
+    if any(k in sf_name or k in pt_name for k in ("computer networks", "operating system", "distributed", "software", "database", "information systems")):
+        return "Systems & Standards"
+    if "mathematics" in fd_name or "statistics" in sf_name or "game theory" in blob:
+        return "Math & GameTheory"
+    if "physics" in fd_name or "astronomy" in fd_name:
+        return "Physics"
+    if "medicine" in fd_name or "biolog" in fd_name or "neuroscience" in fd_name or "health" in dm_name or "life sciences" in dm_name:
+        return "Biology & Med"
+    if "computer science" in fd_name:
+        return "Computing & AI"
+
+    return fallback_domain
+
+
 def fetch_by_doi(doi):
     q = urllib.parse.quote(f"https://doi.org/{doi}", safe="")
-    url = f"https://api.openalex.org/works/{q}?select=id,doi,title,publication_year,cited_by_count,authorships,referenced_works"
+    url = f"https://api.openalex.org/works/{q}?select={SELECT_FIELDS}"
     try:
         return openalex_get(url)
     except Exception as e:
@@ -113,7 +189,7 @@ def fetch_batch(oa_ids):
     if not oa_ids:
         return []
     short = [x.split("/")[-1] for x in oa_ids[:40]]
-    url = f"https://api.openalex.org/works?filter=openalex:{'|'.join(short)}&per-page=40&select=id,doi,title,publication_year,cited_by_count,authorships,referenced_works"
+    url = f"https://api.openalex.org/works?filter=openalex:{'|'.join(short)}&per-page=40&select={SELECT_FIELDS}"
     try:
         return openalex_get(url).get("results", [])
     except Exception as e:
@@ -124,7 +200,7 @@ def fetch_batch(oa_ids):
 def fetch_forward_citing(oa_id, top_k=6):
     """Fetch highest-cited papers that CITE oa_id (forward lineage extension)."""
     short = oa_id.split("/")[-1]
-    url = f"https://api.openalex.org/works?filter=cites:{short}&sort=cited_by_count:desc&per-page={max(10, top_k + 4)}&select=id,doi,title,publication_year,cited_by_count,authorships,referenced_works"
+    url = f"https://api.openalex.org/works?filter=cites:{short}&sort=cited_by_count:desc&per-page={max(10, top_k + 4)}&select={SELECT_FIELDS}"
     try:
         return openalex_get(url).get("results", [])
     except Exception as e:
@@ -165,6 +241,21 @@ def load_existing():
                         continue
                     e = json.loads(line)
                     edges[(e["source"], e["target"])] = e
+    # Apply Append-Only metadata_patch domain reclassifications in memory so frontier selection never drifts
+    amend_dir = os.path.join(ATLAS_DIR, "amendments")
+    if os.path.isdir(amend_dir):
+        for fn in sorted(os.listdir(amend_dir)):
+            if not fn.endswith(".jsonl"):
+                continue
+            with open(os.path.join(amend_dir, fn), "r", encoding="utf-8") as f:
+                for line in f:
+                    if not line.strip():
+                        continue
+                    am = json.loads(line)
+                    if am.get("action") == "metadata_patch" and am.get("target_type") == "node" and am.get("new_domain"):
+                        tid = am.get("target_id")
+                        if tid in nodes:
+                            nodes[tid]["domain"] = am["new_domain"]
     return nodes, edges, oa_to_id, doi_to_id
 
 
@@ -333,13 +424,14 @@ def main():
                 if oa_id in oa_to_id:
                     anc_nid = oa_to_id[oa_id]
                 else:
-                    n_obj = make_auto_node(anc, domain, round_num, "TopAncestor")
+                    true_dom = classify_domain(anc, domain)
+                    n_obj = make_auto_node(anc, true_dom, round_num, "TopAncestor")
                     anc_nid = n_obj["id"]
                     nodes[anc_nid] = n_obj
                     oa_to_id[oa_id] = anc_nid
                     if n_obj["doi"]:
                         doi_to_id[n_obj["doi"].lower()] = anc_nid
-                    new_nodes_by_domain[domain].append(n_obj)
+                    new_nodes_by_domain[true_dom].append(n_obj)
                 if anc_nid != center_nid and (anc_nid, center_nid) not in edges:
                     e_obj = {
                         "source": anc_nid,
@@ -364,13 +456,14 @@ def main():
             if oa_id in oa_to_id:
                 desc_nid = oa_to_id[oa_id]
             else:
-                n_obj = make_auto_node(desc, domain, round_num, "TopDescendant")
+                true_dom = classify_domain(desc, domain)
+                n_obj = make_auto_node(desc, true_dom, round_num, "TopDescendant")
                 desc_nid = n_obj["id"]
                 nodes[desc_nid] = n_obj
                 oa_to_id[oa_id] = desc_nid
                 if n_obj["doi"]:
                     doi_to_id[n_obj["doi"].lower()] = desc_nid
-                new_nodes_by_domain[domain].append(n_obj)
+                new_nodes_by_domain[true_dom].append(n_obj)
             if center_nid != desc_nid and (center_nid, desc_nid) not in edges:
                 e_obj = {
                     "source": center_nid,

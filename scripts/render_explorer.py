@@ -94,10 +94,11 @@ def enrich_contribution_shares(atlas):
                 else "E0_auto_prior (semantic+citation+recency)"
             )
 
-    # Overlay Append-Only E1-t full-text amendments on top of E0 priors!
+    # Overlay Append-Only E1-t full-text amendments & domain metadata_patch reclassifications!
     if os.path.isdir(AMEND_DIR):
         edge_lookup = {(e["source"], e["target"]): e for e in atlas["edges"]}
         applied = 0
+        reclassified = 0
         for fn in sorted(os.listdir(AMEND_DIR)):
             if not fn.endswith(".jsonl"):
                 continue
@@ -106,6 +107,19 @@ def enrich_contribution_shares(atlas):
                     if not ln.strip():
                         continue
                     am = json.loads(ln)
+                    if am.get("action") == "metadata_patch" and am.get("target_type") == "node" and am.get("new_domain"):
+                        tid = am.get("target_id")
+                        if tid in nodes_by_id:
+                            nd = nodes_by_id[tid]
+                            old_d = am.get("old_domain") or nd.get("domain")
+                            nd["domain"] = am["new_domain"]
+                            nd["domain_reclassified_from"] = old_d
+                            nd["domain_amendment_id"] = am.get("amendment_id", "")
+                            tag = f" [Append-Only 学科纠偏: {old_d} → {am['new_domain']}]"
+                            if tag not in (nd.get("summary") or ""):
+                                nd["summary"] = (nd.get("summary") or "") + tag
+                            reclassified += 1
+                        continue
                     key = (am.get("source"), am.get("target"))
                     if key in edge_lookup:
                         e = edge_lookup[key]
@@ -121,6 +135,7 @@ def enrich_contribution_shares(atlas):
                         e["amendment_id"] = am.get("amendment_id", "")
                         applied += 1
         atlas.setdefault("stats", {})["e1tAuditedEdges"] = applied
+        atlas.setdefault("stats", {})["domainReclassifiedNodes"] = reclassified
 
 
 def load_micro_graphs():

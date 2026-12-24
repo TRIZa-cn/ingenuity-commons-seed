@@ -117,3 +117,16 @@
 {"source": "OA_W1990487336", "target": "OA_W2169244146", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 3}
 {"source": "OA_W2077190448", "target": "OA_W2169244146", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 3}
 {"source": "OA_W2166139447", "target": "OA_W2169244146", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 3}
+{"source": "OA_W1981276685", "target": "OA_W2257979135", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2119717200", "target": "OA_W2257979135", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2100677568", "target": "OA_W2257979135", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2911964244", "target": "OA_W2163605009", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2097117768", "target": "OA_W2163605009", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2949650786", "target": "OA_W2163605009", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2124386111", "target": "OA_W2151103935", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2111308925", "target": "OA_W2151103935", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W22745672", "target": "OA_W2151103935", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2056760934", "target": "OA_W2024060531", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W2011039300", "target": "OA_W2024060531", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W1655990431", "target": "OA_W2024060531", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}
+{"source": "OA_W4300402905", "target": "OA_W1498436455", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 4}

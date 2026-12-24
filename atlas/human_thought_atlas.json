@@ -2,30 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T09:42:08Z",
+  "generatedAt": "2026-12-24T10:12:14Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 94,
-    "totalEdges": 119,
+    "totalNodes": 106,
+    "totalEdges": 132,
     "curatedPillars": 24,
-    "autoCrawledNodes": 70,
-    "crawlRounds": [
-      {
-        "round": 1,
-        "new_nodes": 12,
-        "new_edges": 15
-      },
-      {
-        "round": 2,
-        "new_nodes": 23,
-        "new_edges": 29
-      },
-      {
-        "round": 3,
-        "new_nodes": 35,
-        "new_edges": 54
-      }
-    ]
+    "autoCrawledNodes": 82,
+    "completedRounds": 4,
+    "lastUpdatedAt": "2026-12-24T10:12:14Z"
   },
   "nodes": [
     {
@@ -277,6 +262,22 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W2056760934",
+      "title": "Equation of State Calculations by Fast Computing Machines",
+      "authors": "N. Metropolis; Arianna W. Rosenbluth; M. N. Rosenbluth et al.",
+      "year": 1953,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1063/1.1699114",
+      "openalex_id": "https://openalex.org/W2056760934",
+      "cited_by_count": 47283,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1991133427",
       "title": "Error bounds for convolutional codes and an asymptotically optimum decoding algorithm",
       "authors": "Andrew J. Viterbi",
@@ -387,6 +388,22 @@
       "ref_count": 11
     },
     {
+      "id": "OA_W2011039300",
+      "title": "Computers and Intractability: A Guide to the Theory of NP-Completeness",
+      "authors": "Michael R. Garey; David S. Johnson",
+      "year": 1979,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2011039300",
+      "cited_by_count": 34997,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=34,997); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1803375514",
       "title": "Construction of a genetic linkage map in man using restriction fragment length polymorphisms.",
       "authors": "David Botstein; Ray L. White; Mark H. Skolnick et al.",
@@ -401,6 +418,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=11,237); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W22745672",
+      "title": "Generalizing the Hough transform to detect arbitrary shapes",
+      "authors": "Dana H. Ballard",
+      "year": 1981,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1016/0031-3203(81)90009-1",
+      "openalex_id": "https://openalex.org/W22745672",
+      "cited_by_count": 5160,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=5,160); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1583833196",
@@ -577,6 +610,38 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=1,258); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2100677568",
+      "title": "Learning to Predict by the Methods of Temporal Differences",
+      "authors": "Richard S. Sutton",
+      "year": 1988,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1007/bf00115009",
+      "openalex_id": "https://openalex.org/W2100677568",
+      "cited_by_count": 7223,
+      "ref_count": 26,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=7,223); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2111308925",
+      "title": "A Combined Corner and Edge Detector",
+      "authors": "Chris Harris; M. Stephens",
+      "year": 1988,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.5244/c.2.23",
+      "openalex_id": "https://openalex.org/W2111308925",
+      "cited_by_count": 12158,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=12,158); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1542836032",
       "title": "Abundant class of human DNA polymorphisms which can be typed using the polymerase chain reaction.",
       "authors": "J L Weber; Paula E. May",
@@ -625,6 +690,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=15,292); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2119717200",
+      "title": "Simple Statistical Gradient-Following Algorithms for Connectionist Reinforcement Learning",
+      "authors": "Ronald J. Williams",
+      "year": 1992,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1007/bf00992696",
+      "openalex_id": "https://openalex.org/W2119717200",
+      "cited_by_count": 13236,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=13,236); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W120968873",
       "title": "The 1993–94 Généthon human genetic linkage map",
       "authors": "Gàbor Gyapay; Jean Morissette; Alain Vignal et al.",
@@ -671,6 +752,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=3,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1981276685",
+      "title": "Advances in neural information processing systems 7",
+      "authors": "Krzysztof J. Cios; Mark E. Shields",
+      "year": 1997,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1016/s0925-2312(97)90018-7",
+      "openalex_id": "https://openalex.org/W1981276685",
+      "cited_by_count": 18441,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=18,441); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2064675550",
@@ -733,6 +830,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2124386111",
+      "title": "Object recognition from local scale-invariant features",
+      "authors": "David G. Lowe",
+      "year": 1999,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1109/iccv.1999.790410",
+      "openalex_id": "https://openalex.org/W2124386111",
+      "cited_by_count": 19735,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=19,735); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1493217831",
@@ -813,6 +926,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=28,768); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2911964244",
+      "title": "Random Forests",
+      "authors": "Leo Breiman",
+      "year": 2001,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.1023/a:1010933404324",
+      "openalex_id": "https://openalex.org/W2911964244",
+      "cited_by_count": 180243,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=180,243); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2077190448",
@@ -1375,6 +1504,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=50,260); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2949650786",
+      "title": "Deep Residual Learning for Image Recognition",
+      "authors": "Kaiming He; Xiangyu Zhang; Shaoqing Ren et al.",
+      "year": 2015,
+      "domain": "Computing & AI",
+      "tier": "L4_AutoAncestor",
+      "doi": "10.48550/arxiv.1512.03385",
+      "openalex_id": "https://openalex.org/W2949650786",
+      "cited_by_count": 18775,
+      "ref_count": 46,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=18,775); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2964121744",
       "title": "Adam: A Method for Stochastic Optimization",
       "authors": "D.P. Kingma; L.J. Ba",
@@ -1405,6 +1550,22 @@
       "cited_by_count": 298887,
       "openalex_id": "https://openalex.org/W2194775991",
       "ref_count": 54
+    },
+    {
+      "id": "OA_W2257979135",
+      "title": "Mastering the game of Go with deep neural networks and tree search",
+      "authors": "David Silver; Aja Huang; Chris J. Maddison et al.",
+      "year": 2016,
+      "domain": "Computing & AI",
+      "tier": "L4_HighImpactSeed",
+      "doi": "10.1038/nature16961",
+      "openalex_id": "https://openalex.org/W2257979135",
+      "cited_by_count": 24124,
+      "ref_count": 56,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Round-4 high-impact landmark seed (Computing & AI; cited_by=24,124); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2271840356",
@@ -1452,6 +1613,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2163605009",
+      "title": "ImageNet classification with deep convolutional neural networks",
+      "authors": "Alex Krizhevsky; Ilya Sutskever; Geoffrey E. Hinton",
+      "year": 2017,
+      "domain": "Computing & AI",
+      "tier": "L4_HighImpactSeed",
+      "doi": "10.1145/3065386",
+      "openalex_id": "https://openalex.org/W2163605009",
+      "cited_by_count": 95131,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4,
+      "summary": "Round-4 high-impact landmark seed (Computing & AI; cited_by=95,131); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2626778328",
@@ -2334,6 +2511,97 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3
+    },
+    {
+      "source": "OA_W1981276685",
+      "target": "OA_W2257979135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2119717200",
+      "target": "OA_W2257979135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2100677568",
+      "target": "OA_W2257979135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2911964244",
+      "target": "OA_W2163605009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2097117768",
+      "target": "OA_W2163605009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2949650786",
+      "target": "OA_W2163605009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2124386111",
+      "target": "OA_W2151103935",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2111308925",
+      "target": "OA_W2151103935",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W22745672",
+      "target": "OA_W2151103935",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2024060531",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W2011039300",
+      "target": "OA_W2024060531",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W1655990431",
+      "target": "OA_W2024060531",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
+    },
+    {
+      "source": "OA_W4300402905",
+      "target": "OA_W1498436455",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 4
     }
   ]
 }

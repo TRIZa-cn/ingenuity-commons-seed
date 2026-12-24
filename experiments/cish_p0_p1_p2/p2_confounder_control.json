@@ -1,0 +1,76 @@
+{
+  "by_age_stratum": {
+    "age_2_to_3_young": {
+      "n": 229,
+      "jumps": 66,
+      "jump_rate_pct": 28.8,
+      "auc_yoy_accel": 0.8562,
+      "auc_2y_accel": 0.7685,
+      "auc_recent_share": 0.7225,
+      "auc_cross_bridge": 0.5774
+    },
+    "age_4_to_6_mid": {
+      "n": 266,
+      "jumps": 27,
+      "jump_rate_pct": 10.2,
+      "auc_yoy_accel": 0.9225,
+      "auc_2y_accel": 0.8925,
+      "auc_recent_share": 0.8653,
+      "auc_cross_bridge": 0.5883
+    },
+    "age_ge_7_mature_sleeping_beauty": {
+      "n": 963,
+      "jumps": 37,
+      "jump_rate_pct": 3.8,
+      "auc_yoy_accel": 0.7518,
+      "auc_2y_accel": 0.7928,
+      "auc_recent_share": 0.8153,
+      "auc_cross_bridge": 0.5538
+    }
+  },
+  "by_domain": {
+    "AI & World Models": {
+      "n": 600,
+      "jumps": 91,
+      "auc_yoy_accel": 0.8962,
+      "auc_2y_accel": 0.8838,
+      "auc_recent_share": 0.8702
+    },
+    "Cybersecurity": {
+      "n": 502,
+      "jumps": 20,
+      "auc_yoy_accel": 0.813,
+      "auc_2y_accel": 0.7962,
+      "auc_recent_share": 0.8052
+    },
+    "Physics": {
+      "n": 356,
+      "jumps": 19,
+      "auc_yoy_accel": 0.8138,
+      "auc_2y_accel": 0.864,
+      "auc_recent_share": 0.8209
+    }
+  },
+  "temporal_oos_2020": {
+    "train_n": 879,
+    "test_n": 579,
+    "test_jumps": 34,
+    "baseline_age_domain_cum": {
+      "roc_auc": 0.829,
+      "pr_auc": 0.2798,
+      "brier": 0.0506
+    },
+    "full_with_precursors": {
+      "roc_auc": 0.916,
+      "pr_auc": 0.5998,
+      "brier": 0.0362
+    },
+    "delta_roc_auc": 0.0869,
+    "delta_roc_auc_95ci": [
+      0.048,
+      0.131
+    ],
+    "bootstrap_p_improve": 0.0005,
+    "delta_brier": -0.0144
+  }
+}

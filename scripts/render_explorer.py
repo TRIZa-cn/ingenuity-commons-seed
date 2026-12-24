@@ -384,11 +384,11 @@ function hasE1tEdge(nid) {{
 
 function matchYearQuery(year, q) {{
   if (!year) return false;
-  const rng = q.match(/^(\d{4})\s*[-–~]\s*(\d{4})$/);
+  const rng = q.match(/^(\\d{{4}})\\s*[-–~]\\s*(\\d{{4}})$/);
   if (rng) return year >= parseInt(rng[1], 10) && year <= parseInt(rng[2], 10);
-  const ge = q.match(/^>=\s*(\d{4})$/);
+  const ge = q.match(/^>=\\s*(\\d{{4}})$/);
   if (ge) return year >= parseInt(ge[1], 10);
-  const le = q.match(/^<=\s*(\d{4})$/);
+  const le = q.match(/^<=\\s*(\\d{{4}})$/);
   if (le) return year <= parseInt(le[1], 10);
   return String(year).includes(q);
 }}
@@ -427,7 +427,7 @@ function getFilteredNodes() {{
         if (!((n.doi || "") + " " + n.id + " " + (n.openalex_id || "")).toLowerCase().includes(q)) return false;
       }} else {{
         const hay = ((n.title || "") + " " + (n.authors || "") + " " + (n.year || "") + " " + n.id + " " + (n.doi || "") + " " + (n.domain || "") + " " + (n.summary || "")).toLowerCase();
-        if (q.match(/^(\d{4}\s*[-–~]\s*\d{4}|>=\s*\d{4}|<=\s*\d{4})$/)) {{
+        if (q.match(/^(\\d{{4}}\\s*[-–~]\\s*\\d{{4}}|>=\\s*\\d{{4}}|<=\\s*\\d{{4}})$/)) {{
           if (!matchYearQuery(n.year, q)) return false;
         }} else if (!hay.includes(q)) {{
           return false;

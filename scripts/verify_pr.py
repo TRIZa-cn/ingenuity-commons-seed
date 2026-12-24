@@ -120,7 +120,8 @@ def main():
         if dst not in nodes:
             errors.append(f"Edge {src} -> {dst}: unknown target node {dst}")
         if src in nodes and dst in nodes:
-            sy, dy = nodes[src].get("year"), nodes[dst].get("year")
+            sy = nodes[src].get("first_public_year") or nodes[src].get("year")
+            dy = nodes[dst].get("year")
             if isinstance(sy, int) and isinstance(dy, int) and sy > dy + 1:
                 if e.get("relation") != "retroactive_commentary":
                     errors.append(f"CHRONOLOGY ERROR: {src} ({sy}) -> {dst} ({dy}) points backward in time")

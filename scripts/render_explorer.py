@@ -107,18 +107,24 @@ def enrich_contribution_shares(atlas):
                     if not ln.strip():
                         continue
                     am = json.loads(ln)
-                    if am.get("action") == "metadata_patch" and am.get("target_type") == "node" and am.get("new_domain"):
+                    if am.get("action") == "metadata_patch" and am.get("target_type") == "node":
                         tid = am.get("target_id")
                         if tid in nodes_by_id:
                             nd = nodes_by_id[tid]
-                            old_d = am.get("old_domain") or nd.get("domain")
-                            nd["domain"] = am["new_domain"]
-                            nd["domain_reclassified_from"] = old_d
-                            nd["domain_amendment_id"] = am.get("amendment_id", "")
-                            tag = f" [Append-Only 学科纠偏: {old_d} → {am['new_domain']}]"
-                            if tag not in (nd.get("summary") or ""):
-                                nd["summary"] = (nd.get("summary") or "") + tag
-                            reclassified += 1
+                            if am.get("new_domain"):
+                                old_d = am.get("old_domain") or nd.get("domain")
+                                nd["domain"] = am["new_domain"]
+                                nd["domain_reclassified_from"] = old_d
+                                nd["domain_amendment_id"] = am.get("amendment_id", "")
+                                tag = f" [Append-Only 学科纠偏: {old_d} → {am['new_domain']}]"
+                                if tag not in (nd.get("summary") or ""):
+                                    nd["summary"] = (nd.get("summary") or "") + tag
+                                reclassified += 1
+                            if am.get("new_year"):
+                                nd["year"] = am["new_year"]
+                                nd["first_public_year"] = am.get("first_public_year", am.get("old_year"))
+                                if am.get("venue_issue"):
+                                    nd["venue_issue"] = am["venue_issue"]
                         continue
                     key = (am.get("source"), am.get("target"))
                     if key in edge_lookup:
@@ -865,7 +871,8 @@ window.selectNode = function(id) {{
     <div>${{kindBadge}}<span class="badge b-domain">${{domLabel}}</span></div>
     ${{drillBtn}}
     ${{contribHtml}}
-    <div class="kv"><b>ID:</b> ${{n.id}} · <b>年份:</b> ${{n.year || 'N/A'}}</div>
+    <div class="kv"><b>ID:</b> ${{n.id}} · <b>发表年份:</b> ${{n.year || 'N/A'}}${{n.first_public_year && n.first_public_year !== n.year ? ` <span style="color:#38bdf8">(Online/首公开 ${{n.first_public_year}})</span>` : ''}}</div>
+    ${{n.venue_issue ? `<div class="kv"><b>正式刊期:</b> ${{n.venue_issue}}</div>` : ''}}
     <div class="kv"><b>作者:</b> ${{n.authors}}</div>
     <div class="kv"><b>DOI:</b> ${{doiLink}}</div>
     <div class="kv"><b>OpenAlex 被引:</b> ${{n.cited_by_count != null ? n.cited_by_count.toLocaleString() : '待同步'}}</div>

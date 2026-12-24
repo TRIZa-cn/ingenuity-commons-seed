@@ -1,0 +1,26 @@
+name: Verify Lineage PR (Append-Only & Evidence Gate)
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify-atlas:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout PR with history
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run Schema, Chronology & Append-Only Gate
+        run: |
+          python scripts/verify_pr.py \
+            --atlas-dir atlas \
+            --base-ref origin/${{ github.base_ref }} \
+            --repo-dir .

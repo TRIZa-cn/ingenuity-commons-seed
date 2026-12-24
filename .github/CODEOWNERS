@@ -1,0 +1,13 @@
+# Ingenuity Commons — Domain CODEOWNERS (Multi-Reviewer Routing)
+/atlas/index.json                               @TRIZa-cn/core-maintainers
+/scripts/                                       @TRIZa-cn/core-maintainers
+/.github/                                       @TRIZa-cn/core-maintainers
+
+/atlas/shards/nodes_physics.jsonl               @TRIZa-cn/editors-physics
+/atlas/shards/nodes_computing_ai.jsonl          @TRIZa-cn/editors-cs-ai
+/atlas/shards/nodes_biology_medicine.jsonl      @TRIZa-cn/editors-bio-med
+/atlas/shards/nodes_math_gametheory.jsonl       @TRIZa-cn/editors-math-econ
+/atlas/shards/nodes_systems_standards.jsonl     @TRIZa-cn/editors-systems
+/atlas/shards/nodes_engineering_hardware.jsonl  @TRIZa-cn/editors-hardware
+/atlas/shards/edges_all.jsonl                   @TRIZa-cn/core-maintainers
+/atlas/amendments/                              @TRIZa-cn/core-maintainers

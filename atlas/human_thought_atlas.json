@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T20:33:00Z",
+  "generatedAt": "2026-12-24T21:12:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 549,
-    "totalEdges": 668,
+    "totalNodes": 552,
+    "totalEdges": 692,
     "curatedPillars": 24,
-    "autoCrawledNodes": 525,
-    "completedRounds": 32,
-    "lastUpdatedAt": "2026-12-24T20:33:00Z"
+    "autoCrawledNodes": 528,
+    "completedRounds": 33,
+    "lastUpdatedAt": "2026-12-24T21:12:25Z"
   },
   "nodes": [
     {
@@ -6991,6 +6991,22 @@
       "summary": "Round-31 TopDescendant (Cybersecurity; OpenAlex cited_by=26,943); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2963163009",
+      "title": "MobileNetV2: Inverted Residuals and Linear Bottlenecks",
+      "authors": "Mark B. Sandler; Andrew Howard; Menglong Zhu et al.",
+      "year": 2018,
+      "domain": "Cybersecurity",
+      "tier": "L33_TopDescendant",
+      "doi": "10.1109/cvpr.2018.00474",
+      "openalex_id": "https://openalex.org/W2963163009",
+      "cited_by_count": 39364,
+      "ref_count": 46,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33,
+      "summary": "Round-33 TopDescendant (Cybersecurity; OpenAlex cited_by=39,364); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2964097210",
       "title": "Angora: Efficient Fuzzing by Principled Search",
       "authors": "Peng Chen; Hao Chen",
@@ -7021,6 +7037,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopDescendant (Cybersecurity; OpenAlex cited_by=1,017); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2964309882",
+      "title": "Encoder-Decoder with Atrous Separable Convolution for Semantic Image Segmentation",
+      "authors": "Liang-Chieh Chen; Yukun Zhu; George Papandreou et al.",
+      "year": 2018,
+      "domain": "Cybersecurity",
+      "tier": "L33_TopDescendant",
+      "doi": "10.1007/978-3-030-01234-2_49",
+      "openalex_id": "https://openalex.org/W2964309882",
+      "cited_by_count": 25296,
+      "ref_count": 80,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33,
+      "summary": "Round-33 TopDescendant (Cybersecurity; OpenAlex cited_by=25,296); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "S_TLS13_2018",
@@ -8348,6 +8380,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 15,
       "summary": "Round-15 TopDescendant (Computing & AI; OpenAlex cited_by=40,736); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7133224126",
+      "title": "Chain-Of-Thought Prompting Elicits Reasoning in Large Language Models",
+      "authors": "Jason W. Wei; Xuezhi Wang; Dale Schuurmans et al.",
+      "year": 2022,
+      "domain": "Cybersecurity",
+      "tier": "L33_TopDescendant",
+      "doi": "10.52202/068431-1800",
+      "openalex_id": "https://openalex.org/W7133224126",
+      "cited_by_count": 43224,
+      "ref_count": 81,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33,
+      "summary": "Round-33 TopDescendant (Cybersecurity; OpenAlex cited_by=43,224); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4221159672",
@@ -13442,6 +13490,174 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 32
+    },
+    {
+      "source": "OA_W1686810756",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W3147600416",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2097117768",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2117539524",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W1836465849",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2193145675",
+      "target": "OA_W2612445135",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W2752782242",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W2963163009",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W2946948417",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W2884585870",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W3018757597",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2612445135",
+      "target": "OA_W2964309882",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "C_RESNET_2016",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2108598243",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2095705004",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2117539524",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W1614298861",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2250539671",
+      "target": "OA_W2981852735",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W3135367836",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W3030163527",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W4327810158",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W3138516171",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W7133224126",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
+    },
+    {
+      "source": "OA_W2981852735",
+      "target": "OA_W3098425262",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 33
     }
   ]
 }

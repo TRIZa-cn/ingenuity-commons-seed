@@ -2,18 +2,18 @@
   "schema": "triza.ingenuity.index.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 136,
-    "totalEdges": 162,
+    "totalNodes": 143,
+    "totalEdges": 168,
     "curatedPillars": 24,
-    "autoCrawledNodes": 112,
-    "completedRounds": 7,
-    "lastUpdatedAt": "2026-12-24T10:33:09Z"
+    "autoCrawledNodes": 119,
+    "completedRounds": 8,
+    "lastUpdatedAt": "2026-12-24T10:43:00Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 162,
-      "bytes": 25790,
-      "sha256": "d927edcf5ea3ddda"
+      "count": 168,
+      "bytes": 26756,
+      "sha256": "3e9a95230ffd954f"
     },
     "shards/nodes_biology_medicine.jsonl": {
       "count": 49,
@@ -31,9 +31,9 @@
       "sha256": "6854dac6d75d977c"
     },
     "shards/nodes_math_gametheory.jsonl": {
-      "count": 3,
-      "bytes": 1192,
-      "sha256": "a4e4e3d57c607d42"
+      "count": 10,
+      "bytes": 4958,
+      "sha256": "2b8fb24861fc3210"
     },
     "shards/nodes_physics.jsonl": {
       "count": 14,

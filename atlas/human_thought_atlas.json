@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T10:33:09Z",
+  "generatedAt": "2026-12-24T10:43:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 136,
-    "totalEdges": 162,
+    "totalNodes": 143,
+    "totalEdges": 168,
     "curatedPillars": 24,
-    "autoCrawledNodes": 112,
-    "completedRounds": 7,
-    "lastUpdatedAt": "2026-12-24T10:33:09Z"
+    "autoCrawledNodes": 119,
+    "completedRounds": 8,
+    "lastUpdatedAt": "2026-12-24T10:43:00Z"
   },
   "nodes": [
     {
@@ -326,6 +326,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2027047704",
+      "title": "Risk, Ambiguity, and the Savage Axioms",
+      "authors": "Daniel Ellsberg",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "tier": "L8_AutoAncestor",
+      "doi": "10.2307/1884324",
+      "openalex_id": "https://openalex.org/W2027047704",
+      "cited_by_count": 9683,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=9,683); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1996413343",
       "title": "Broken Symmetries and the Masses of Gauge Bosons",
       "authors": "Peter W. Higgs",
@@ -358,6 +374,22 @@
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,961); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4252707658",
+      "title": "Risk Aversion in the Small and in the Large",
+      "authors": "John W. Pratt",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "tier": "L8_AutoAncestor",
+      "doi": "10.2307/1913738",
+      "openalex_id": "https://openalex.org/W4252707658",
+      "cited_by_count": 6971,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=6,971); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1991133427",
       "title": "Error bounds for convolutional codes and an asymptotically optimum decoding algorithm",
       "authors": "Andrew J. Viterbi",
@@ -372,6 +404,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2016377072",
+      "title": "Subjective probability: A judgment of representativeness",
+      "authors": "Daniel J. Kahneman; Amos Tversky",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "tier": "L8_AutoAncestor",
+      "doi": "10.1016/0010-0285(72)90016-3",
+      "openalex_id": "https://openalex.org/W2016377072",
+      "cited_by_count": 6096,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=6,096); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2075510082",
@@ -406,6 +454,38 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=16,253); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1980054641",
+      "title": "On the psychology of prediction.",
+      "authors": "Daniel J. Kahneman; Amos Tversky",
+      "year": 1973,
+      "domain": "Math & GameTheory",
+      "tier": "L8_AutoAncestor",
+      "doi": "10.1037/h0034747",
+      "openalex_id": "https://openalex.org/W1980054641",
+      "cited_by_count": 7432,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=7,432); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2035782089",
+      "title": "Availability: A heuristic for judging frequency and probability",
+      "authors": "Amos Tversky; Daniel J. Kahneman",
+      "year": 1973,
+      "domain": "Math & GameTheory",
+      "tier": "L8_AutoAncestor",
+      "doi": "10.1016/0010-0285(73)90033-9",
+      "openalex_id": "https://openalex.org/W2035782089",
+      "cited_by_count": 12338,
+      "ref_count": 28,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=12,338); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1573503290",
       "title": "Beyond Regression : \"New Tools for Prediction and Analysis in the Behavioral Sciences",
       "authors": "Paul J. Werbos",
@@ -436,6 +516,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=5,281); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4292157289",
+      "title": "Judgment under Uncertainty: Heuristics and Biases",
+      "authors": "Amos Tversky; Daniel J. Kahneman",
+      "year": 1974,
+      "domain": "Math & GameTheory",
+      "tier": "L8_HighImpactSeed",
+      "doi": "10.1126/science.185.4157.1124",
+      "openalex_id": "https://openalex.org/W4292157289",
+      "cited_by_count": 43827,
+      "ref_count": 12,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Round-8 high-impact landmark seed (Math & GameTheory; cited_by=43,827); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "S_TCPIP_1974",
@@ -498,6 +594,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=34,997); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3011865677",
+      "title": "Prospect Theory: An Analysis of Decision under Risk",
+      "authors": "Daniel J. Kahneman; Amos Tversky",
+      "year": 1979,
+      "domain": "Math & GameTheory",
+      "tier": "L8_HighImpactSeed",
+      "doi": "10.2307/1914185",
+      "openalex_id": "https://openalex.org/W3011865677",
+      "cited_by_count": 73482,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8,
+      "summary": "Round-8 high-impact landmark seed (Math & GameTheory; cited_by=73,482); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1803375514",
@@ -3292,6 +3404,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 7
+    },
+    {
+      "source": "OA_W4292157289",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
+    },
+    {
+      "source": "OA_W2027047704",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
+    },
+    {
+      "source": "OA_W4252707658",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
+    },
+    {
+      "source": "OA_W2035782089",
+      "target": "OA_W4292157289",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
+    },
+    {
+      "source": "OA_W1980054641",
+      "target": "OA_W4292157289",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
+    },
+    {
+      "source": "OA_W2016377072",
+      "target": "OA_W4292157289",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 8
     }
   ]
 }

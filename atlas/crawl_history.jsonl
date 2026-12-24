@@ -2,3 +2,4 @@
 {"round": 5, "domain": "Physics", "timestamp": "2026-12-24T10:13:12Z", "frontier_expanded": 2, "new_nodes": 8, "new_edges": 6, "total_nodes": 114, "total_edges": 138}
 {"round": 6, "domain": "Biology & Medicine", "timestamp": "2026-12-24T10:23:16Z", "frontier_expanded": 6, "new_nodes": 11, "new_edges": 15, "total_nodes": 125, "total_edges": 153}
 {"round": 7, "domain": "Systems & Standards", "timestamp": "2026-12-24T10:33:09Z", "frontier_expanded": 6, "new_nodes": 11, "new_edges": 9, "total_nodes": 136, "total_edges": 162}
+{"round": 8, "domain": "Math & GameTheory", "timestamp": "2026-12-24T10:43:00Z", "frontier_expanded": 2, "new_nodes": 7, "new_edges": 6, "total_nodes": 143, "total_edges": 168}

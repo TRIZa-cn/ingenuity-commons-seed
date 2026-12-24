@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T23:27:09Z",
+  "generatedAt": "2026-12-24T23:37:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 835,
-    "totalEdges": 1104,
+    "totalNodes": 840,
+    "totalEdges": 1127,
     "curatedPillars": 24,
-    "autoCrawledNodes": 811,
-    "completedRounds": 43,
-    "lastUpdatedAt": "2026-12-24T23:27:09Z"
+    "autoCrawledNodes": 816,
+    "completedRounds": 44,
+    "lastUpdatedAt": "2026-12-24T23:37:00Z"
   },
   "nodes": [
     {
@@ -6448,6 +6448,22 @@
       "summary": "Round-29 HighImpactSeed (Cybersecurity; OpenAlex cited_by=817); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2150066425",
+      "title": "Are we ready for autonomous driving? The KITTI vision benchmark suite",
+      "authors": "Andreas Geiger; Philip Lenz; R. Urtasun",
+      "year": 2012,
+      "domain": "Computing & AI",
+      "tier": "L44_TopAncestor",
+      "doi": "10.1109/cvpr.2012.6248074",
+      "openalex_id": "https://openalex.org/W2150066425",
+      "cited_by_count": 19283,
+      "ref_count": 48,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44,
+      "summary": "Round-44 TopAncestor (Computing & AI; OpenAlex cited_by=19,283); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2160815625",
       "title": "Deep Neural Networks for Acoustic Modeling in Speech Recognition: The Shared Views of Four Research Groups",
       "authors": "Geoffrey E. Hinton; Li Deng; Dong Yu et al.",
@@ -7214,6 +7230,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopDescendant (Biology & Med; OpenAlex cited_by=3,318); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2157331557",
+      "title": "Learning Phrase Representations using RNN Encoder–Decoder for Statistical Machine Translation",
+      "authors": "Kyunghyun Cho; Bart van Merriënboer; Çağlar Gülçehre et al.",
+      "year": 2014,
+      "domain": "Computing & AI",
+      "tier": "L44_TopAncestor",
+      "doi": "10.3115/v1/d14-1179",
+      "openalex_id": "https://openalex.org/W2157331557",
+      "cited_by_count": 28880,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44,
+      "summary": "Round-44 TopAncestor (Computing & AI; OpenAlex cited_by=28,880); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2161819186",
@@ -11038,6 +11070,22 @@
       "summary": "Round-13 TopDescendant (Computing & AI; OpenAlex cited_by=27,516); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3034314779",
+      "title": "PV-RCNN: Point-Voxel Feature Set Abstraction for 3D Object Detection",
+      "authors": "Shaoshuai Shi; Chaoxu Guo; Li Jiang et al.",
+      "year": 2020,
+      "domain": "Computing & AI",
+      "tier": "L44_TopDescendant",
+      "doi": "10.1109/cvpr42600.2020.01054",
+      "openalex_id": "https://openalex.org/W3034314779",
+      "cited_by_count": 3105,
+      "ref_count": 47,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44,
+      "summary": "Round-44 TopDescendant (Computing & AI; OpenAlex cited_by=3,105); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3034552520",
       "title": "ECA-Net: Efficient Channel Attention for Deep Convolutional Neural Networks",
       "authors": "Qilong Wang; Banggu Wu; Pengfei Zhu et al.",
@@ -11100,6 +11148,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 15,
       "summary": "Round-15 TopDescendant (Computing & AI; OpenAlex cited_by=20,364); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3035564946",
+      "title": "BDD100K: A Diverse Driving Dataset for Heterogeneous Multitask Learning",
+      "authors": "Fisher Yu; Haofeng Chen; Xin Wang et al.",
+      "year": 2020,
+      "domain": "Computing & AI",
+      "tier": "L44_TopDescendant",
+      "doi": "10.1109/cvpr42600.2020.00271",
+      "openalex_id": "https://openalex.org/W3035564946",
+      "cited_by_count": 5182,
+      "ref_count": 40,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44,
+      "summary": "Round-44 TopDescendant (Computing & AI; OpenAlex cited_by=5,182); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3036167779",
@@ -13292,6 +13356,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopDescendant (Cybersecurity; OpenAlex cited_by=9,670); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7126180855",
+      "title": "Causal World Modeling for Robot Control",
+      "authors": "Lin Li; Qihang Zhang; Yiming Luo et al.",
+      "year": 2026,
+      "domain": "World Models",
+      "tier": "L44_TopDescendant",
+      "doi": "10.15607/rss.2026.xxii.016",
+      "openalex_id": "https://openalex.org/W7126180855",
+      "cited_by_count": 767,
+      "ref_count": 91,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44,
+      "summary": "Round-44 TopDescendant (World Models; OpenAlex cited_by=767); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W7130552073",
@@ -21070,6 +21150,167 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 43
+    },
+    {
+      "source": "C_RESNET_2016",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2108598243",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W639708223",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W1861492603",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2105934661",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2150066425",
+      "target": "OA_W3035172746",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W3195577433",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W3035564946",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W3167095230",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W3039448353",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W3034314779",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W3035172746",
+      "target": "OA_W4402353985",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2964121744",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W1959608418",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2736601468",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2145339207",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2157331557",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W2257979135",
+      "target": "OA_W4409147637",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W4409147637",
+      "target": "OA_W4417261359",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W4409147637",
+      "target": "OA_W4406191642",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W4409147637",
+      "target": "OA_W7130552073",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W4409147637",
+      "target": "OA_W4404360744",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
+    },
+    {
+      "source": "OA_W4409147637",
+      "target": "OA_W7126180855",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 44
     }
   ]
 }

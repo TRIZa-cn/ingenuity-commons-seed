@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T10:12:14Z",
+  "generatedAt": "2026-12-24T10:13:12Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 106,
-    "totalEdges": 132,
+    "totalNodes": 114,
+    "totalEdges": 138,
     "curatedPillars": 24,
-    "autoCrawledNodes": 82,
-    "completedRounds": 4,
-    "lastUpdatedAt": "2026-12-24T10:12:14Z"
+    "autoCrawledNodes": 90,
+    "completedRounds": 5,
+    "lastUpdatedAt": "2026-12-24T10:13:12Z"
   },
   "nodes": [
     {
@@ -278,6 +278,38 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1996413343",
+      "title": "Broken Symmetries and the Masses of Gauge Bosons",
+      "authors": "Peter W. Higgs",
+      "year": 1964,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1103/physrevlett.13.508",
+      "openalex_id": "https://openalex.org/W1996413343",
+      "cited_by_count": 10457,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=10,457); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1998768335",
+      "title": "Global Conservation Laws and Massless Particles",
+      "authors": "Gerald S. Guralnik; Carl R. Hagen; T. W. B. Kibble",
+      "year": 1964,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1103/physrevlett.13.585",
+      "openalex_id": "https://openalex.org/W1998768335",
+      "cited_by_count": 5961,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,961); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1991133427",
       "title": "Error bounds for convolutional codes and an asymptotically optimum decoding algorithm",
       "authors": "Andrew J. Viterbi",
@@ -370,6 +402,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2019709661",
+      "title": "Discovery of a pulsar in a binary system",
+      "authors": "Russell A Hulse; Joseph H. Taylor",
+      "year": 1975,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1086/181708",
+      "openalex_id": "https://openalex.org/W2019709661",
+      "cited_by_count": 2982,
+      "ref_count": 0,
+      "expandable": false,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=2,982); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "S_DIFFIE_1976",
@@ -1056,6 +1104,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,368); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1989170879",
+      "title": "Evolution of Binary Black-Hole Spacetimes",
+      "authors": "Frans Pretorius",
+      "year": 2005,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1103/physrevlett.95.121101",
+      "openalex_id": "https://openalex.org/W1989170879",
+      "cited_by_count": 1952,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=1,952); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1990487336",
       "title": "Intervening Sequences of Regularly Spaced Prokaryotic Repeats Derive from Foreign Genetic Elements",
       "authors": "Francisco J. M. Mojica; Chc)sar D�ez-Villase�or; Jes�s Garc�a-Mart�nez et al.",
@@ -1280,6 +1344,22 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=25,505); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2019149276",
+      "title": "Asymptotic formulae for likelihood-based tests of new physics",
+      "authors": "Glen Cowan; Kyle Stuart Cranmer; Eilam Gross et al.",
+      "year": 2011,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1140/epjc/s10052-011-1554-0",
+      "openalex_id": "https://openalex.org/W2019149276",
+      "cited_by_count": 5835,
+      "ref_count": 18,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,835); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2120503144",
       "title": "CRISPR RNA maturation by trans-encoded small RNA and host factor RNase III",
       "authors": "Elitza M. Deltcheva; Krzysztof Chylinski; Cynthia Mira Sharma et al.",
@@ -1310,6 +1390,22 @@
       "cited_by_count": 20822,
       "openalex_id": "https://openalex.org/W2045435533",
       "ref_count": 47
+    },
+    {
+      "id": "OA_W1858542512",
+      "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+      "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+      "year": 2012,
+      "domain": "Physics",
+      "tier": "L5_HighImpactSeed",
+      "doi": "10.1016/j.physletb.2012.08.020",
+      "openalex_id": "https://openalex.org/W1858542512",
+      "cited_by_count": 18258,
+      "ref_count": 144,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Round-5 high-impact landmark seed (Physics; cited_by=18,258); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3147600416",
@@ -1406,6 +1502,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=62,498); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1994870116",
+      "title": "Advanced Virgo: a second-generation interferometric gravitational wave detector",
+      "authors": "Fausto Acernese; Michalis Agathos; Kazuhiro Agatsuma et al.",
+      "year": 2014,
+      "domain": "Physics",
+      "tier": "L5_AutoAncestor",
+      "doi": "10.1088/0264-9381/32/2/024001",
+      "openalex_id": "https://openalex.org/W1994870116",
+      "cited_by_count": 5154,
+      "ref_count": 62,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,154); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2095705004",
@@ -1550,6 +1662,22 @@
       "cited_by_count": 298887,
       "openalex_id": "https://openalex.org/W2194775991",
       "ref_count": 54
+    },
+    {
+      "id": "OA_W2252795400",
+      "title": "Observation of Gravitational Waves from a Binary Black Hole Merger",
+      "authors": "B. P. Abbott; R. Abbott; T. D. Abbott et al.",
+      "year": 2016,
+      "domain": "Physics",
+      "tier": "L5_HighImpactSeed",
+      "doi": "10.1103/physrevlett.116.061102",
+      "openalex_id": "https://openalex.org/W2252795400",
+      "cited_by_count": 21858,
+      "ref_count": 107,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5,
+      "summary": "Round-5 high-impact landmark seed (Physics; cited_by=21,858); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2257979135",
@@ -2602,6 +2730,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4
+    },
+    {
+      "source": "OA_W1994870116",
+      "target": "OA_W2252795400",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
+    },
+    {
+      "source": "OA_W2019709661",
+      "target": "OA_W2252795400",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
+    },
+    {
+      "source": "OA_W1989170879",
+      "target": "OA_W2252795400",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
+    },
+    {
+      "source": "OA_W1996413343",
+      "target": "OA_W1858542512",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
+    },
+    {
+      "source": "OA_W1998768335",
+      "target": "OA_W1858542512",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
+    },
+    {
+      "source": "OA_W2019149276",
+      "target": "OA_W1858542512",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 5
     }
   ]
 }

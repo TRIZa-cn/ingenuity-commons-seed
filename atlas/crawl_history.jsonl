@@ -13,3 +13,4 @@
 {"round": 16, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T11:51:50Z", "frontier_expanded": 2, "new_nodes": 24, "new_edges": 24, "total_nodes": 261, "total_edges": 303}
 {"round": 17, "domain": "Computing & AI", "mode": "bidirectional_top6", "timestamp": "2026-12-24T12:30:44Z", "frontier_expanded": 2, "new_nodes": 20, "new_edges": 20, "total_nodes": 281, "total_edges": 323}
 {"round": 18, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T12:31:40Z", "frontier_expanded": 2, "new_nodes": 20, "new_edges": 21, "total_nodes": 301, "total_edges": 344}
+{"round": 19, "domain": "Computing & AI", "mode": "bidirectional_top6", "timestamp": "2026-12-24T12:41:41Z", "frontier_expanded": 2, "new_nodes": 13, "new_edges": 18, "total_nodes": 314, "total_edges": 362}

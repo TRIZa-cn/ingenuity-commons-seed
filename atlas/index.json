@@ -2,18 +2,18 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 301,
-    "totalEdges": 344,
+    "totalNodes": 314,
+    "totalEdges": 362,
     "curatedPillars": 24,
-    "autoCrawledNodes": 277,
-    "completedRounds": 18,
-    "lastUpdatedAt": "2026-12-24T12:31:40Z"
+    "autoCrawledNodes": 290,
+    "completedRounds": 19,
+    "lastUpdatedAt": "2026-12-24T12:41:41Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 344,
-      "bytes": 55672,
-      "sha256": "983fa27bde0ba344"
+      "count": 362,
+      "bytes": 58606,
+      "sha256": "959543486b9dc24b"
     },
     "shards/nodes_biology_medicine.jsonl": {
       "count": 49,
@@ -21,9 +21,9 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_computing_ai.jsonl": {
-      "count": 108,
-      "bytes": 58988,
-      "sha256": "4a138f0b412b5a7a"
+      "count": 121,
+      "bytes": 66377,
+      "sha256": "3d3ef3086a13244c"
     },
     "shards/nodes_cybersecurity.jsonl": {
       "count": 83,

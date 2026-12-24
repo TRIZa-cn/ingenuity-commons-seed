@@ -1,21 +1,97 @@
 """
-Ingenuity Commons — Interactive Macro-to-Micro Explorer Renderer
-================================================================
-Renders docs/index.html with:
-1. Real double-click drill-down + breadcrumb navigation:
-   - Micro-graph pillars (Relativity 21n, Transformer 18n, TLS 1.3 10n) -> Gold double-ring circle
-   - Drillable lineage hubs (degree >= 2) -> Bright double-ring circle (drills into local upstream/downstream ego graph)
-   - Non-drillable leaf nodes (degree <= 1 and no micro-graph) -> Distinct small dashed Diamond shape (no drill-down cursor)
-2. Domain filters (including Computing & AI and Cybersecurity), search, zoom/pan, and bidirectional edge display.
+Ingenuity Commons — Interactive Macro-to-Micro Explorer Renderer (v0.4)
+=====================================================================
+Upgrades:
+1. Predecessor Contribution Share Estimation (前序工作贡献率):
+   - For E1-t micro-graphs with verified Shapley/macro_shapley weights -> displays verified E1-t % (gold/green).
+   - For E0 auto-crawled edges -> computes a transparent, reproducible E0 structural+semantic prior %
+     combining (a) lexical overlap with target title/abstract, (b) log(1 + cited_by), and (c) recency decay,
+     normalized to sum to 100% across each target's incoming predecessors (explicitly badged as E0 prior).
+2. Clean non-overlapping Ego-Graph layout:
+   - Left column (upstream predecessors): labels right-aligned to the left of nodes (zero curve overlap!).
+   - Edge stroke width proportional to contribution share + crisp percentage pill label on every incoming curve!
+   - Right Inspector panel displays a ranked Predecessor Contribution Share Bar Chart.
+3. Distinct visual shapes:
+   - Gold double-ring circle (★) = deep micro-graph available
+   - Bright double-ring circle (◎) = drillable lineage hub (degree >= 2)
+   - Dashed small diamond (◆) = non-drillable leaf node
 """
 
 import json
+import math
 import os
+import re
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ATLAS_JSON = os.path.join(REPO_ROOT, "atlas", "human_thought_atlas.json")
 MICRO_DIR = os.path.join(REPO_ROOT, "atlas", "micro_graphs")
 OUT_HTML = os.path.join(REPO_ROOT, "docs", "index.html")
+
+STOPWORDS = {
+    "a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "with", "by",
+    "from", "via", "using", "based", "towards", "toward", "into", "as", "at",
+    "new", "deep", "large", "model", "models", "method", "methods", "system",
+    "systems", "analysis", "study", "paper", "auto", "crawled", "round",
+    "foundational", "ancestor", "descendant", "awaiting", "volunteer", "byline",
+    "audit", "openalex", "high", "impact", "seed",
+}
+
+
+def tokenize(text):
+    toks = re.findall(r"[a-z0-9]{3,}", (text or "").lower())
+    return {t for t in toks if t not in STOPWORDS}
+
+
+def enrich_contribution_shares(atlas):
+    """Compute transparent E0 prior contribution shares (%) for every target's incoming predecessors."""
+    nodes_by_id = {n["id"]: n for n in atlas["nodes"]}
+    incoming = {}
+    for e in atlas["edges"]:
+        incoming.setdefault(e["target"], []).append(e)
+
+    for target_id, in_edges in incoming.items():
+        tnode = nodes_by_id.get(target_id)
+        if not tnode:
+            continue
+        t_toks = tokenize(tnode.get("title", "") + " " + tnode.get("summary", ""))
+        t_year = tnode.get("year") or 2020
+
+        raw_scores = []
+        for e in in_edges:
+            snode = nodes_by_id.get(e["source"])
+            if not snode:
+                raw_scores.append(1.0)
+                continue
+            s_toks = tokenize(snode.get("title", "") + " " + snode.get("summary", ""))
+            # 1. Semantic lexical overlap (1.0 base + 4.5 * Jaccard overlap)
+            inter = len(t_toks & s_toks)
+            union = max(1, len(t_toks | s_toks))
+            sem_score = 1.0 + 4.5 * (inter / union)
+
+            # 2. Log citation impact
+            cited = snode.get("cited_by_count") or 500
+            cite_score = math.log10(10.0 + max(0, cited))
+
+            # 3. Recency / directness decay (closer in time -> slightly higher direct inspiration prior)
+            s_year = snode.get("year") or t_year
+            gap = max(0, t_year - s_year)
+            recency_score = 1.0 / (1.0 + 0.035 * gap)
+
+            # 4. Curated pillar / relation boost
+            pillar_boost = 1.35 if e.get("evidence_tier") == "curated_pillar" else 1.0
+
+            score = sem_score * cite_score * recency_score * pillar_boost
+            raw_scores.append(max(0.01, score))
+
+        total_score = sum(raw_scores) or 1.0
+        for e, sc in zip(in_edges, raw_scores):
+            share_pct = round(100.0 * sc / total_score, 1)
+            e["contrib_share_pct"] = share_pct
+            e["contrib_basis"] = (
+                "curated_pillar_prior"
+                if e.get("evidence_tier") == "curated_pillar"
+                else "E0_auto_prior (semantic+citation+recency)"
+            )
 
 
 def load_micro_graphs():
@@ -45,10 +121,17 @@ def load_micro_graphs():
             })
         m_edges = []
         for e in raw.get("edges", []):
+            phi = None
+            ms = e.get("macro_shapley") or e.get("shapley")
+            if isinstance(ms, dict) and isinstance(ms.get("phi"), (int, float)):
+                phi = round(ms["phi"] * 100.0, 1)
+            elif isinstance(ms, (int, float)):
+                phi = round(ms * 100.0, 1)
             m_edges.append({
                 "source": e.get("from"),
                 "target": e.get("to"),
                 "relation": e.get("type", "lineage"),
+                "contrib_share_pct": phi,
             })
         res[nid] = {"label": label, "nodes": m_nodes, "edges": m_edges}
     return res
@@ -56,6 +139,7 @@ def load_micro_graphs():
 
 def render():
     atlas = json.load(open(ATLAS_JSON, "r", encoding="utf-8"))
+    enrich_contribution_shares(atlas)
     micro = load_micro_graphs()
     atlas_js = json.dumps(atlas, ensure_ascii=False)
     micro_js = json.dumps(micro, ensure_ascii=False)
@@ -64,7 +148,7 @@ def render():
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
-<title>Ingenuity Commons — 人类思想谱系交互全图 (可下钻版)</title>
+<title>Ingenuity Commons — 人类思想谱系交互全图 (含前序贡献率与下钻)</title>
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
   body {{ background: #0a0f1c; color: #e2e8f0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; }}
@@ -82,18 +166,27 @@ def render():
   #canvasWrap {{ flex: 1; position: relative; overflow: hidden; cursor: grab; }}
   #canvasWrap:active {{ cursor: grabbing; }}
   svg {{ width: 100%; height: 100%; }}
-  aside {{ width: 350px; background: #111827; border-left: 1px solid #1e293b; padding: 16px; overflow-y: auto; font-size: 13px; line-height: 1.55; }}
+  aside {{ width: 370px; background: #111827; border-left: 1px solid #1e293b; padding: 16px; overflow-y: auto; font-size: 13px; line-height: 1.55; }}
   aside h2 {{ font-size: 15px; color: #f8fafc; margin-bottom: 8px; }}
   .badge {{ display: inline-block; padding: 2px 8px; border-radius: 10px; font-size: 11px; margin-right: 5px; margin-bottom: 6px; }}
   .b-micro {{ background: #d97706; color: #fff; }}
   .b-hub {{ background: #0284c7; color: #fff; }}
   .b-leaf {{ background: #334155; color: #94a3b8; border: 1px dashed #64748b; }}
   .b-domain {{ background: #312e81; color: #c7d2fe; }}
+  .b-e0 {{ background: #1e293b; color: #38bdf8; border: 1px solid #0284c7; }}
   .kv {{ margin: 6px 0; color: #cbd5e1; }}
   .kv b {{ color: #94a3b8; font-weight: 600; }}
   .drill-cta {{ width: 100%; margin: 10px 0; padding: 8px 12px; border-radius: 6px; border: none; font-size: 13px; font-weight: 600; cursor: pointer; background: #0284c7; color: #fff; }}
   .drill-cta:hover {{ background: #0369a1; }}
   .drill-disabled {{ width: 100%; margin: 10px 0; padding: 8px 12px; border-radius: 6px; border: 1px dashed #475569; font-size: 12px; background: #0f172a; color: #64748b; text-align: center; }}
+  .contrib-box {{ background: #0f172a; border: 1px solid #1e293b; border-radius: 8px; padding: 10px; margin: 10px 0; }}
+  .contrib-row {{ margin: 7px 0; }}
+  .contrib-head {{ display: flex; justify-content: space-between; font-size: 12px; margin-bottom: 3px; gap: 6px; }}
+  .contrib-name {{ color: #e2e8f0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; cursor: pointer; }}
+  .contrib-name:hover {{ color: #38bdf8; text-decoration: underline; }}
+  .contrib-pct {{ color: #38bdf8; font-weight: 700; flex-shrink: 0; }}
+  .bar-bg {{ height: 6px; background: #1e293b; border-radius: 3px; overflow: hidden; }}
+  .bar-fill {{ height: 100%; background: linear-gradient(90deg, #0284c7, #38bdf8); border-radius: 3px; }}
   .legend {{ position: absolute; left: 14px; bottom: 14px; background: rgba(15,23,42,0.94); border: 1px solid #334155; border-radius: 8px; padding: 9px 13px; font-size: 11px; color: #cbd5e1; pointer-events: none; line-height: 1.7; }}
   .dot {{ display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }}
   .shape-icon {{ display: inline-block; font-weight: 700; margin-right: 3px; }}
@@ -102,7 +195,7 @@ def render():
 <body>
 <header>
   <div>
-    <h1>Ingenuity Commons · 人类思想谱系交互全图（Macro-to-Micro Drilldown）</h1>
+    <h1>Ingenuity Commons · 人类思想谱系交互全图（含前序贡献率 &amp; 下钻）</h1>
     <div class="stats" id="statsBar"></div>
   </div>
   <div class="controls">
@@ -113,16 +206,16 @@ def render():
   </div>
 </header>
 <div id="breadcrumbBar">
-  <span id="crumbText">当前视图：<b>宏观全景</b>（双击 <b>◎ 双环圆</b> 下钻；<b>◆ 虚线菱形</b> 为叶子终点，不可下钻）</span>
+  <span id="crumbText">当前视图：<b>宏观全景</b>（双击 <b>◎ 双环圆</b> 下钻看前序贡献率；<b>◆ 虚线菱形</b> 为叶子终点）</span>
   <button id="backBtn" class="crumb-btn" style="display:none" onclick="goBack()">← 返回上一层</button>
 </div>
 <main>
   <div id="canvasWrap"><svg id="svg"></svg>
     <div class="legend">
       <div>
-        <span class="shape-icon" style="color:#fbbf24">◎</span><b>金色双环圆</b> = 含已挂接微图谱（双击进入深层微观谱系） &nbsp;
-        <span class="shape-icon" style="color:#38bdf8">◎</span><b>双环实心圆</b> = 可下钻枢纽（双击看上下游子图） &nbsp;
-        <span class="shape-icon" style="color:#64748b">◆</span><b>虚线小菱形</b> = <b>叶子节点（无法下钻，无需双击）</b>
+        <span class="shape-icon" style="color:#fbbf24">◎</span><b>金色双环圆</b> = 含已挂接微图谱（含 E1-t/Shapley 贡献率） &nbsp;
+        <span class="shape-icon" style="color:#38bdf8">◎</span><b>双环实心圆</b> = 可下钻枢纽（边粗细与 % = 前序 E0 初估贡献率） &nbsp;
+        <span class="shape-icon" style="color:#64748b">◆</span><b>虚线小菱形</b> = <b>叶子节点（无法下钻）</b>
       </div>
       <div>
         <span class="dot" style="background:#a78bfa"></span>Computing &amp; AI &nbsp;
@@ -136,8 +229,8 @@ def render():
     </div>
   </div>
   <aside id="inspector">
-    <h2>节点详情 &amp; 下钻控制</h2>
-    <p style="color:#94a3b8">单击任意节点查看被引数、DOI、上游前驱与下游延伸；<b>双击双环圆节点（◎）</b>即可下钻展开子谱系；<b>虚线小菱形（◆）</b>表示当前无法下钻的叶子终点。</p>
+    <h2>节点详情 &amp; 前序贡献率</h2>
+    <p style="color:#94a3b8">单击任意节点即可在右侧查看<b>前序工作贡献率排行榜</b>；<b>双击双环圆（◎）</b>下钻后，每条上游连线上都会直接显示贡献率百分比与粗细权重。</p>
   </aside>
 </main>
 <script>
@@ -153,19 +246,19 @@ const DOMAIN_COLORS = {{
   "Engineering & Hardware": "#94a3b8"
 }};
 
-// Precompute degree & drillability for every macro node
+const nodeById = new Map();
 const inMap = new Map(), outMap = new Map();
-ATLAS.nodes.forEach(n => {{ inMap.set(n.id, []); outMap.set(n.id, []); }});
+ATLAS.nodes.forEach(n => {{ nodeById.set(n.id, n); inMap.set(n.id, []); outMap.set(n.id, []); }});
 ATLAS.edges.forEach(e => {{
   if (outMap.has(e.source)) outMap.get(e.source).push(e);
   if (inMap.has(e.target)) inMap.get(e.target).push(e);
 }});
 
 function getNodeKind(n) {{
-  if (MICRO[n.id]) return "micro"; // Gold double-ring: has dedicated micro-graph
+  if (MICRO[n.id]) return "micro";
   const deg = (inMap.get(n.id)?.length || 0) + (outMap.get(n.id)?.length || 0);
-  if (deg >= 2) return "hub";      // Bright double-ring: drillable local subgraph
-  return "leaf";                   // Dashed diamond: non-drillable leaf
+  if (deg >= 2) return "hub";
+  return "leaf";
 }}
 
 const drillableCount = ATLAS.nodes.filter(n => getNodeKind(n) !== "leaf").length;
@@ -177,7 +270,6 @@ const allDomains = Array.from(new Set(ATLAS.nodes.map(n => n.domain))).sort();
 const df = document.getElementById("domainFilter");
 allDomains.forEach(d => {{ const o = document.createElement("option"); o.value = d; o.textContent = d; df.appendChild(o); }});
 
-// View stack: each item is {{ mode: "macro" | "micro" | "ego", nodeId?: string, title: string }}
 let viewStack = [{{ mode: "macro", title: "宏观全景" }}];
 let tx = 40, ty = 20, scale = 0.62;
 const svg = document.getElementById("svg");
@@ -197,7 +289,7 @@ function applyTf() {{ const g = document.getElementById("viewport"); if (g) g.se
 function resetView() {{
   const cur = viewStack[viewStack.length - 1];
   if (cur.mode === "macro") {{ tx = 40; ty = 20; scale = 0.62; }}
-  else {{ tx = 50; ty = 40; scale = 0.92; }}
+  else {{ tx = 30; ty = 30; scale = 0.85; }}
   applyTf();
 }}
 
@@ -217,10 +309,10 @@ window.goBack = function() {{
 }};
 
 window.drillInto = function(id) {{
-  const n = ATLAS.nodes.find(x => x.id === id);
+  const n = nodeById.get(id);
   if (!n) return;
   const kind = getNodeKind(n);
-  if (kind === "leaf") return; // Leaf cannot drill down
+  if (kind === "leaf") return;
   if (kind === "micro") {{
     viewStack.push({{ mode: "micro", nodeId: id, title: `微图谱：${{n.title.slice(0, 28)}}` }});
   }} else {{
@@ -228,21 +320,19 @@ window.drillInto = function(id) {{
   }}
   resetView();
   render();
+  selectNode(id);
 }};
 
 function drawNodeShape(x, y, col, kind, isPillar) {{
   if (kind === "leaf") {{
-    // Distinct small dashed diamond (non-drillable leaf)
     const d = 7;
     return `<polygon points="${{x}},${{y-d}} ${{x+d}},${{y}} ${{x}},${{y+d}} ${{x-d}},${{y}}" fill="#0f172a" stroke="#64748b" stroke-width="1.6" stroke-dasharray="2.5,1.5"/>`;
   }}
   if (kind === "micro") {{
-    // Gold double-ring circle (deep micro-graph available)
     return `<circle cx="${{x}}" cy="${{y}}" r="17" fill="none" stroke="#fbbf24" stroke-width="2" stroke-dasharray="4,2"/>
             <circle cx="${{x}}" cy="${{y}}" r="12" fill="${{col}}" stroke="#fbbf24" stroke-width="2.2"/>
             <text x="${{x}}" y="${{y+4}}" text-anchor="middle" fill="#0a0f1c" font-size="11" font-weight="800">★</text>`;
   }}
-  // Drillable hub: bright double-ring circle
   const r = isPillar ? 12 : 9;
   return `<circle cx="${{x}}" cy="${{y}}" r="${{r+4}}" fill="none" stroke="${{col}}" stroke-width="1.3" opacity="0.7"/>
           <circle cx="${{x}}" cy="${{y}}" r="${{r}}" fill="${{isPillar ? col : '#1e293b'}}" stroke="${{col}}" stroke-width="2.2"/>`;
@@ -285,8 +375,10 @@ function renderMacro() {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
     const isAuto = e.evidence_tier === "E0_auto_citation_crawl";
+    const pct = e.contrib_share_pct || 15;
+    const sw = Math.max(1.0, Math.min(4.2, 0.8 + pct / 18));
     const mx = (a.x + b.x) / 2;
-    out += `<path d="M ${{a.x}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x}} ${{b.y}}" fill="none" stroke="${{isAuto ? '#475569' : '#38bdf8'}}" stroke-width="${{isAuto ? 1.2 : 2.1}}" stroke-dasharray="${{isAuto ? '5,4' : ''}}" opacity="${{isAuto ? 0.6 : 0.85}}" marker-end="url(#arr)"/>`;
+    out += `<path d="M ${{a.x}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x}} ${{b.y}}" fill="none" stroke="${{isAuto ? '#475569' : '#38bdf8'}}" stroke-width="${{sw.toFixed(2)}}" stroke-dasharray="${{isAuto ? '5,4' : ''}}" opacity="${{isAuto ? 0.6 : 0.85}}" marker-end="url(#arr)"/>`;
   }});
   visNodes.forEach(n => {{
     const p = pos.get(n.id);
@@ -296,7 +388,7 @@ function renderMacro() {{
     const label = (n.title.length > 32 ? n.title.slice(0, 31) + "…" : n.title);
     const cursor = kind === "leaf" ? "default" : "pointer";
     const dbl = kind === "leaf" ? "" : `ondblclick="drillInto('${{n.id}}')"`;
-    const titleTip = kind === "leaf" ? "叶子终点（无法下钻）" : (kind === "micro" ? "双击进入微图谱" : "双击查看上下游子谱系");
+    const titleTip = kind === "leaf" ? "叶子终点（无法下钻）" : (kind === "micro" ? "双击进入微图谱" : "双击查看前序贡献率与子谱系");
     out += `<g style="cursor:${{cursor}}" onclick="selectNode('${{n.id}}')" ${{dbl}}>
       <title>${{titleTip}}：${{n.title.replace(/"/g,'&quot;')}}</title>
       ${{drawNodeShape(p.x, p.y, col, kind, isPillar)}}
@@ -312,8 +404,8 @@ function renderMicro(parentId) {{
   if (!mg) return;
   const pos = new Map();
   mg.nodes.forEach((n, idx) => {{
-    const x = 120 + (n.col != null ? n.col : (idx % 5)) * 270;
-    const y = 100 + (n.slot != null ? n.slot : Math.floor(idx / 5)) * 115;
+    const x = 130 + (n.col != null ? n.col : (idx % 5)) * 280;
+    const y = 100 + (n.slot != null ? n.slot : Math.floor(idx / 5)) * 120;
     pos.set(n.id, {{ x, y }});
   }});
   let out = `<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#fbbf24"/></marker></defs><g id="viewport" transform="translate(${{tx}},${{ty}}) scale(${{scale}})">`;
@@ -321,7 +413,13 @@ function renderMicro(parentId) {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
     const mx = (a.x + b.x) / 2;
-    out += `<path d="M ${{a.x+100}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-100}} ${{b.y}}" fill="none" stroke="#fbbf24" stroke-width="1.8" opacity="0.8" marker-end="url(#arr)"/>`;
+    const my = (a.y + b.y) / 2;
+    const sw = e.contrib_share_pct ? Math.max(1.4, Math.min(4.8, 1.0 + e.contrib_share_pct / 16)) : 1.8;
+    out += `<path d="M ${{a.x+100}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-100}} ${{b.y}}" fill="none" stroke="#fbbf24" stroke-width="${{sw.toFixed(2)}}" opacity="0.82" marker-end="url(#arr)"/>`;
+    if (e.contrib_share_pct != null) {{
+      out += `<rect x="${{mx-24}}" y="${{my-10}}" width="48" height="18" rx="9" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
+              <text x="${{mx}}" y="${{my+3}}" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700">${{e.contrib_share_pct}}%</text>`;
+    }}
   }});
   mg.nodes.forEach(n => {{
     const p = pos.get(n.id);
@@ -337,43 +435,93 @@ function renderMicro(parentId) {{
 }}
 
 function renderEgo(centerId) {{
-  const center = ATLAS.nodes.find(x => x.id === centerId);
+  const center = nodeById.get(centerId);
   if (!center) return;
-  const incE = inMap.get(centerId) || [];
-  const outE = outMap.get(centerId) || [];
-  const upNodes = incE.map(e => ATLAS.nodes.find(x => x.id === e.source)).filter(Boolean);
-  const dnNodes = outE.map(e => ATLAS.nodes.find(x => x.id === e.target)).filter(Boolean);
+  const incE = [...(inMap.get(centerId) || [])].sort((a, b) => (b.contrib_share_pct || 0) - (a.contrib_share_pct || 0));
+  const outE = [...(outMap.get(centerId) || [])].sort((a, b) => (b.contrib_share_pct || 0) - (a.contrib_share_pct || 0));
+  const upNodes = incE.map(e => nodeById.get(e.source)).filter(Boolean);
+  const dnNodes = outE.map(e => nodeById.get(e.target)).filter(Boolean);
 
   const pos = new Map();
-  const cy = Math.max(260, Math.max(upNodes.length, dnNodes.length) * 45);
-  pos.set(centerId, {{ x: 560, y: cy }});
-  upNodes.forEach((n, i) => pos.set(n.id, {{ x: 140, y: 90 + i * 85 }}));
-  dnNodes.forEach((n, i) => pos.set(n.id, {{ x: 980, y: 90 + i * 85 }}));
+  const maxRows = Math.max(1, upNodes.length, dnNodes.length);
+  const cy = 90 + ((maxRows - 1) * 78) / 2;
+  const leftX = 390, centerX = 760, rightX = 1130;
+  pos.set(centerId, {{ x: centerX, y: cy }});
+  upNodes.forEach((n, i) => pos.set(n.id, {{ x: leftX, y: 90 + i * 78 }}));
+  dnNodes.forEach((n, i) => pos.set(n.id, {{ x: rightX, y: 90 + i * 78 }}));
 
   let out = `<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#38bdf8"/></marker></defs><g id="viewport" transform="translate(${{tx}},${{ty}}) scale(${{scale}})">`;
-  out += `<text x="140" y="45" fill="#94a3b8" font-size="13" font-weight="700">← 上游思想前驱 (${{upNodes.length}})</text>`;
-  out += `<text x="510" y="45" fill="#38bdf8" font-size="13" font-weight="700">当前焦点节点</text>`;
-  out += `<text x="950" y="45" fill="#34d399" font-size="13" font-weight="700">下游延伸影响 (${{dnNodes.length}}) →</text>`;
+  out += `<text x="${{leftX-16}}" y="42" text-anchor="end" fill="#38bdf8" font-size="13" font-weight="700">← 上游前序工作 (${{upNodes.length}} · 按贡献率降序)</text>`;
+  out += `<text x="${{centerX}}" y="42" text-anchor="middle" fill="#fbbf24" font-size="13" font-weight="700">当前焦点节点</text>`;
+  out += `<text x="${{rightX+16}}" y="42" text-anchor="start" fill="#34d399" font-size="13" font-weight="700">下游延伸影响 (${{dnNodes.length}}) →</text>`;
 
-  [...incE, ...outE].forEach(e => {{
+  // Incoming edges with stroke width proportional to contribution share + crisp % pill label!
+  incE.forEach(e => {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
+    const pct = e.contrib_share_pct ?? 0;
+    const sw = Math.max(1.3, Math.min(5.5, 1.0 + pct / 10.0));
     const mx = (a.x + b.x) / 2;
-    out += `<path d="M ${{a.x}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x}} ${{b.y}}" fill="none" stroke="#38bdf8" stroke-width="1.8" opacity="0.8" marker-end="url(#arr)"/>`;
+    const lx = a.x + (b.x - a.x) * 0.36;
+    const ly = a.y + (b.y - a.y) * 0.28;
+    out += `<path d="M ${{a.x+14}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-18}} ${{b.y}}" fill="none" stroke="#38bdf8" stroke-width="${{sw.toFixed(2)}}" opacity="0.88" marker-end="url(#arr)"/>`;
+    out += `<rect x="${{lx-26}}" y="${{ly-10}}" width="52" height="19" rx="9" fill="#0f172a" stroke="#38bdf8" stroke-width="1.1"/>
+            <text x="${{lx}}" y="${{ly+3}}" text-anchor="middle" fill="#38bdf8" font-size="10.5" font-weight="700">${{pct.toFixed(1)}}%</text>`;
   }});
 
-  [center, ...upNodes, ...dnNodes].forEach(n => {{
+  // Outgoing edges with this node's share in the descendant
+  outE.forEach(e => {{
+    const a = pos.get(e.source), b = pos.get(e.target);
+    if (!a || !b) return;
+    const pct = e.contrib_share_pct ?? 0;
+    const mx = (a.x + b.x) / 2;
+    const lx = a.x + (b.x - a.x) * 0.64;
+    const ly = a.y + (b.y - a.y) * 0.72;
+    out += `<path d="M ${{a.x+18}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-14}} ${{b.y}}" fill="none" stroke="#34d399" stroke-width="1.8" opacity="0.78" marker-end="url(#arr)"/>`;
+    if (pct > 0) {{
+      out += `<rect x="${{lx-24}}" y="${{ly-9}}" width="48" height="17" rx="8" fill="#0f172a" stroke="#34d399" stroke-width="0.9"/>
+              <text x="${{lx}}" y="${{ly+3}}" text-anchor="middle" fill="#34d399" font-size="9.5" font-weight="600">${{pct.toFixed(0)}}%</text>`;
+    }}
+  }});
+
+  // Draw Left nodes (labels right-aligned to the LEFT of the node -> ZERO curve overlap!)
+  upNodes.forEach(n => {{
     const p = pos.get(n.id);
     const col = DOMAIN_COLORS[n.domain] || "#94a3b8";
     const kind = getNodeKind(n);
-    const cursor = (kind === "leaf" || n.id === centerId) ? "default" : "pointer";
-    const dbl = (kind === "leaf" || n.id === centerId) ? "" : `ondblclick="drillInto('${{n.id}}')"`;
-    const lbl = (n.title.length > 36 ? n.title.slice(0, 35) + "…" : n.title);
+    const cursor = kind === "leaf" ? "default" : "pointer";
+    const dbl = kind === "leaf" ? "" : `ondblclick="drillInto('${{n.id}}')"`;
+    const lbl = (n.title.length > 34 ? n.title.slice(0, 33) + "…" : n.title);
     out += `<g style="cursor:${{cursor}}" onclick="selectNode('${{n.id}}')" ${{dbl}}>
-      ${{drawNodeShape(p.x, p.y, col, kind, n.id === centerId)}}
-      <text x="${{p.x + 18}}" y="${{p.y + 4}}" fill="#f8fafc" font-size="12" font-weight="${{n.id===centerId?'700':'500'}}">${{n.year || ''}} · ${{lbl.replace(/</g,'&lt;')}}</text>
+      ${{drawNodeShape(p.x, p.y, col, kind, false)}}
+      <text x="${{p.x - 18}}" y="${{p.y + 4}}" text-anchor="end" fill="#e2e8f0" font-size="11.5" font-weight="500">${{n.year || ''}} · ${{lbl.replace(/</g,'&lt;')}}</text>
     </g>`;
   }});
+
+  // Draw Center node (label centered ABOVE node -> ZERO curve overlap!)
+  const cp = pos.get(centerId);
+  const ccol = DOMAIN_COLORS[center.domain] || "#f97316";
+  const clbl = (center.title.length > 36 ? center.title.slice(0, 35) + "…" : center.title);
+  out += `<g style="cursor:pointer" onclick="selectNode('${{centerId}}')">
+    ${{drawNodeShape(cp.x, cp.y, ccol, getNodeKind(center), true)}}
+    <rect x="${{cp.x-150}}" y="${{cp.y-46}}" width="300" height="24" rx="6" fill="rgba(15,23,42,0.92)" stroke="${{ccol}}" stroke-width="1"/>
+    <text x="${{cp.x}}" y="${{cp.y-30}}" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700">${{center.year || ''}} · ${{clbl.replace(/</g,'&lt;')}}</text>
+  </g>`;
+
+  // Draw Right nodes (labels left-aligned to the RIGHT of node -> ZERO curve overlap!)
+  dnNodes.forEach(n => {{
+    const p = pos.get(n.id);
+    const col = DOMAIN_COLORS[n.domain] || "#94a3b8";
+    const kind = getNodeKind(n);
+    const cursor = kind === "leaf" ? "default" : "pointer";
+    const dbl = kind === "leaf" ? "" : `ondblclick="drillInto('${{n.id}}')"`;
+    const lbl = (n.title.length > 34 ? n.title.slice(0, 33) + "…" : n.title);
+    out += `<g style="cursor:${{cursor}}" onclick="selectNode('${{n.id}}')" ${{dbl}}>
+      ${{drawNodeShape(p.x, p.y, col, kind, false)}}
+      <text x="${{p.x + 18}}" y="${{p.y + 4}}" text-anchor="start" fill="#e2e8f0" font-size="11.5" font-weight="500">${{n.year || ''}} · ${{lbl.replace(/</g,'&lt;')}}</text>
+    </g>`;
+  }});
+
   out += `</g>`;
   svg.innerHTML = out;
 }}
@@ -390,9 +538,13 @@ window.selectMicroNode = function(parentId, mid) {{
   const mg = MICRO[parentId];
   const n = mg?.nodes.find(x => x.id === mid);
   if (!n) return;
+  const inc = (mg.edges || []).filter(e => e.target === mid);
+  const barHtml = inc.length ? `<div class="contrib-box"><div style="font-size:12px;color:#fbbf24;font-weight:700;margin-bottom:6px">★ 微图谱核验前序贡献率 (Shapley / Prior)</div>` +
+    inc.map(e => `<div class="contrib-row"><div class="contrib-head"><span>${{e.source}} (${{e.relation}})</span><span style="color:#fbbf24;font-weight:700">${{e.contrib_share_pct != null ? e.contrib_share_pct + '%' : '待标定'}}</span></div></div>`).join("") + `</div>` : "";
   document.getElementById("inspector").innerHTML = `
     <h2>${{n.title}}</h2>
     <div><span class="badge b-micro">微图谱节点 · ${{n.id}}</span><span class="badge b-domain">${{n.date || ''}}</span></div>
+    ${{barHtml}}
     <div class="kv"><b>层级:</b> ${{n.tier || 'N/A'}}</div>
     <div class="kv"><b>摘要:</b> ${{n.sub || ''}}</div>
     <div class="kv"><b>详情:</b> ${{n.detail || '暂无补充'}}</div>
@@ -400,10 +552,10 @@ window.selectMicroNode = function(parentId, mid) {{
 }};
 
 window.selectNode = function(id) {{
-  const n = ATLAS.nodes.find(x => x.id === id);
+  const n = nodeById.get(id);
   if (!n) return;
   const kind = getNodeKind(n);
-  const inc = inMap.get(id) || [];
+  const inc = [...(inMap.get(id) || [])].sort((a, b) => (b.contrib_share_pct || 0) - (a.contrib_share_pct || 0));
   const outE = outMap.get(id) || [];
   const doiLink = n.doi ? `<a href="https://doi.org/${{n.doi}}" target="_blank" style="color:#38bdf8">${{n.doi}}</a>` : "历史经典 / 无 DOI";
   const kindBadge = kind === "micro"
@@ -411,20 +563,41 @@ window.selectNode = function(id) {{
     : (kind === "hub" ? `<span class="badge b-hub">◎ 可下钻枢纽（度数 ${{inc.length+outE.length}}）</span>` : `<span class="badge b-leaf">◆ 叶子终点（无法下钻）</span>`);
   const drillBtn = kind === "leaf"
     ? `<div class="drill-disabled">◆ 当前为叶子终点（无下级可下钻，无需双击）</div>`
-    : `<button class="drill-cta" onclick="drillInto('${{n.id}}')">🔍 下钻展开该节点${{kind==='micro' ? '微图谱' : '上下游子谱系'}}</button>`;
+    : `<button class="drill-cta" onclick="drillInto('${{n.id}}')">🔍 下钻展开该节点${{kind==='micro' ? '微图谱' : '前序贡献率子谱系'}}</button>`;
+
+  let contribHtml = "";
+  if (inc.length > 0) {{
+    contribHtml = `<div class="contrib-box">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
+        <span style="font-size:12px;font-weight:700;color:#f8fafc">前序工作贡献率排行 (${{inc.length}})</span>
+        <span class="badge b-e0" style="margin:0">E0 自动先验 · 待 Byline 核验</span>
+      </div>
+      <div style="font-size:11px;color:#94a3b8;margin-bottom:8px">综合语义重合 + 对数被引 + 时序衰减归一化；经志愿者 Byline 精读正文后可升级为 E1-t 实证份额。</div>` +
+      inc.map(e => {{
+        const sn = nodeById.get(e.source);
+        const pct = e.contrib_share_pct ?? 0;
+        const label = sn ? `${{sn.year || ''}} · ${{sn.title.slice(0, 26)}}` : e.source;
+        return `<div class="contrib-row">
+          <div class="contrib-head">
+            <span class="contrib-name" onclick="selectNode('${{e.source}}')" title="${{sn ? sn.title.replace(/"/g,'&quot;') : e.source}}">${{label.replace(/</g,'&lt;')}}</span>
+            <span class="contrib-pct">${{pct.toFixed(1)}}%</span>
+          </div>
+          <div class="bar-bg"><div class="bar-fill" style="width:${{Math.min(100, pct)}}%"></div></div>
+        </div>`;
+      }}).join("") + `</div>`;
+  }}
 
   document.getElementById("inspector").innerHTML = `
     <h2>${{n.title}}</h2>
     <div>${{kindBadge}}<span class="badge b-domain">${{n.domain}}</span></div>
     ${{drillBtn}}
+    ${{contribHtml}}
     <div class="kv"><b>ID:</b> ${{n.id}} · <b>年份:</b> ${{n.year || 'N/A'}}</div>
     <div class="kv"><b>作者:</b> ${{n.authors}}</div>
     <div class="kv"><b>DOI:</b> ${{doiLink}}</div>
     <div class="kv"><b>OpenAlex 被引:</b> ${{n.cited_by_count != null ? n.cited_by_count.toLocaleString() : '待同步'}}</div>
     <div class="kv"><b>证据层级:</b> <code>${{n.evidence_tier}}</code> (Round ${{n.crawler_round ?? 0}})</div>
-    <div class="kv"><b>摘要:</b> ${{n.summary || ''}}</div>
-    <div class="kv"><b>← 上游思想前驱 (${{inc.length}}):</b><br/>${{inc.map(e => '← ' + e.source + ' (' + e.relation + ')').join('<br/>') || '无'}}</div>
-    <div class="kv"><b>→ 下游延伸影响 (${{outE.length}}):</b><br/>${{outE.map(e => '→ ' + e.target + ' (' + e.relation + ')').join('<br/>') || '无'}}</div>
+    <div class="kv"><b>→ 下游延伸影响 (${{outE.length}}):</b><br/>${{outE.map(e => {{ const dn = nodeById.get(e.target); return '→ ' + (dn ? (dn.year + ' ' + dn.title.slice(0, 28)) : e.target); }}).join('<br/>') || '无'}}</div>
   `;
 }};
 
@@ -438,7 +611,7 @@ render();
 
     with open(OUT_HTML, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Rendered interactive Explorer -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
+    print(f"Rendered interactive Explorer v0.4 -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
 
 
 if __name__ == "__main__":

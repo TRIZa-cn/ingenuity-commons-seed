@@ -22,3 +22,4 @@
 {"round": 25, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T15:33:01Z", "frontier_expanded": 2, "new_nodes": 23, "new_edges": 24, "total_nodes": 417, "total_edges": 500}
 {"round": 26, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T15:52:58Z", "frontier_expanded": 2, "new_nodes": 25, "new_edges": 24, "total_nodes": 442, "total_edges": 524}
 {"round": 27, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T19:22:10Z", "frontier_expanded": 2, "new_nodes": 21, "new_edges": 24, "total_nodes": 463, "total_edges": 548}
+{"round": 28, "domain": "Cybersecurity", "mode": "bidirectional_top6", "timestamp": "2026-12-24T19:22:51Z", "frontier_expanded": 2, "new_nodes": 17, "new_edges": 24, "total_nodes": 480, "total_edges": 572}

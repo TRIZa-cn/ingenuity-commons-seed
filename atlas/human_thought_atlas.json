@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.2",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T10:13:12Z",
+  "generatedAt": "2026-12-24T10:23:16Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 114,
-    "totalEdges": 138,
+    "totalNodes": 125,
+    "totalEdges": 153,
     "curatedPillars": 24,
-    "autoCrawledNodes": 90,
-    "completedRounds": 5,
-    "lastUpdatedAt": "2026-12-24T10:13:12Z"
+    "autoCrawledNodes": 101,
+    "completedRounds": 6,
+    "lastUpdatedAt": "2026-12-24T10:23:16Z"
   },
   "nodes": [
     {
@@ -802,6 +802,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=3,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2135046866",
+      "title": "Regression Shrinkage and Selection Via the Lasso",
+      "authors": "Robert John Tibshirani",
+      "year": 1996,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1111/j.2517-6161.1996.tb02080.x",
+      "openalex_id": "https://openalex.org/W2135046866",
+      "cited_by_count": 62794,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=62,794); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1981276685",
       "title": "Advances in neural information processing systems 7",
       "authors": "Krzysztof J. Cios; Mark E. Shields",
@@ -1072,6 +1088,22 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=3,088); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2116424844",
+      "title": "Therapeutic silencing of an endogenous gene by systemic administration of modified siRNAs",
+      "authors": "Jürgen Soutschek; Akin Akinc; Birgit Bramlage et al.",
+      "year": 2004,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1038/nature03121",
+      "openalex_id": "https://openalex.org/W2116424844",
+      "cited_by_count": 2429,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,429); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2151103935",
       "title": "Distinctive Image Features from Scale-Invariant Keypoints",
       "authors": "David G. Lowe",
@@ -1184,6 +1216,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=7,668); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2100495367",
+      "title": "Reducing the Dimensionality of Data with Neural Networks",
+      "authors": "Geoffrey E. Hinton; Ruslan R. Salakhutdinov",
+      "year": 2006,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1126/science.1127647",
+      "openalex_id": "https://openalex.org/W2100495367",
+      "cited_by_count": 25603,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=25,603); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2128017662",
       "title": "Scalable Recognition with a Vocabulary Tree",
       "authors": "David Nistér; Henrik Stewénius",
@@ -1248,6 +1296,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,792); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2120451046",
+      "title": "Genomewide Association Analysis of Coronary Artery Disease",
+      "authors": "Nilesh J. Samani; Jeanette Erdmann; Alistair S. Hall et al.",
+      "year": 2007,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1056/nejmoa072366",
+      "openalex_id": "https://openalex.org/W2120451046",
+      "cited_by_count": 2254,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,254); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2169244146",
       "title": "CRISPR Provides Acquired Resistance Against Viruses in Prokaryotes",
       "authors": "Rodolphe Barrangou; Christophe Fremaux; Hélène Deveau et al.",
@@ -1296,6 +1360,22 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=3,057); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2117130368",
+      "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
+      "authors": "Ronan Collobert; Jason E Weston",
+      "year": 2008,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1145/1390156.1390177",
+      "openalex_id": "https://openalex.org/W2117130368",
+      "cited_by_count": 6839,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=6,839); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2100932663",
       "title": "Origins and Mechanisms of miRNAs and siRNAs",
       "authors": "Richard W. Carthew; Erik J. Sontheimer",
@@ -1342,6 +1422,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=25,505); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2115801316",
+      "title": "Biological, clinical and population relevance of 95 loci for blood lipids",
+      "authors": "Tanya M. Teslovich; Kiran Musunuru; Albert V. Smith et al.",
+      "year": 2010,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1038/nature09270",
+      "openalex_id": "https://openalex.org/W2115801316",
+      "cited_by_count": 3751,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=3,751); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2152435464",
+      "title": "From noncoding variant to phenotype via SORT1 at the 1p13 cholesterol locus",
+      "authors": "Kiran Musunuru; Alanna Strong; Maria D. Frank-Kamenetsky et al.",
+      "year": 2010,
+      "domain": "Biology & Medicine",
+      "tier": "L6_HighImpactSeed",
+      "doi": "10.1038/nature09266",
+      "openalex_id": "https://openalex.org/W2152435464",
+      "cited_by_count": 1244,
+      "ref_count": 36,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Round-6 high-impact landmark seed (Biology & Medicine; cited_by=1,244); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2019149276",
@@ -1788,6 +1900,70 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W3007643904",
+      "title": "Cryo-EM structure of the 2019-nCoV spike in the prefusion conformation",
+      "authors": "Daniel Wrapp; Nianshuang Wang; Kizzmekia S. Corbett et al.",
+      "year": 2020,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1126/science.abb2507",
+      "openalex_id": "https://openalex.org/W3007643904",
+      "cited_by_count": 9188,
+      "ref_count": 42,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=9,188); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3010233963",
+      "title": "The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases: Estimation and Application",
+      "authors": "Stephen A. Lauer; Kyra H. Grantz; Qifang Bi et al.",
+      "year": 2020,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.7326/m20-0504",
+      "openalex_id": "https://openalex.org/W3010233963",
+      "cited_by_count": 6724,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=6,724); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3093367571",
+      "title": "Safety and Immunogenicity of Two RNA-Based Covid-19 Vaccine Candidates",
+      "authors": "Edward E. Walsh; Robert W. Frenck; Ann Regina Falsey et al.",
+      "year": 2020,
+      "domain": "Biology & Medicine",
+      "tier": "L6_AutoAncestor",
+      "doi": "10.1056/nejmoa2027906",
+      "openalex_id": "https://openalex.org/W3093367571",
+      "cited_by_count": 2681,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,681); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3111255098",
+      "title": "Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine",
+      "authors": "Fernando P. Polack; Stephen James Thomas; Nicholas R.E. Kitchin et al.",
+      "year": 2020,
+      "domain": "Biology & Medicine",
+      "tier": "L6_HighImpactSeed",
+      "doi": "10.1056/nejmoa2034577",
+      "openalex_id": "https://openalex.org/W3111255098",
+      "cited_by_count": 16202,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6,
+      "summary": "Round-6 high-impact landmark seed (Biology & Medicine; cited_by=16,202); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "B_ALPHAFOLD2_2021",
@@ -2772,6 +2948,111 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 5
+    },
+    {
+      "source": "OA_W2115801316",
+      "target": "OA_W2152435464",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W2116424844",
+      "target": "OA_W2152435464",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W2120451046",
+      "target": "OA_W2152435464",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W3007643904",
+      "target": "OA_W3111255098",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W3010233963",
+      "target": "OA_W3111255098",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W3093367571",
+      "target": "OA_W3111255098",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W2135046866",
+      "target": "OA_W2095705004",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W3147600416",
+      "target": "OA_W2095705004",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W2100495367",
+      "target": "OA_W2095705004",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W1686810756",
+      "target": "OA_W2117539524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W1861492603",
+      "target": "OA_W2117539524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W1614298861",
+      "target": "OA_W2117539524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W1614298861",
+      "target": "OA_W2153579005",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W1498436455",
+      "target": "OA_W2153579005",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
+    },
+    {
+      "source": "OA_W2117130368",
+      "target": "OA_W2153579005",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 6
     }
   ]
 }

@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-24T15:52:58Z",
+  "generatedAt": "2026-12-24T19:22:10Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 442,
-    "totalEdges": 524,
+    "totalNodes": 463,
+    "totalEdges": 548,
     "curatedPillars": 24,
-    "autoCrawledNodes": 418,
-    "completedRounds": 26,
-    "lastUpdatedAt": "2026-12-24T15:52:58Z"
+    "autoCrawledNodes": 439,
+    "completedRounds": 27,
+    "lastUpdatedAt": "2026-12-24T19:22:10Z"
   },
   "nodes": [
     {
@@ -754,6 +754,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 5,
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=2,982); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2165612380",
+      "title": "A vector space model for automatic indexing",
+      "authors": "Gerard Salton; A. Wong; Chul‐Su Yang",
+      "year": 1975,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1145/361219.361220",
+      "openalex_id": "https://openalex.org/W2165612380",
+      "cited_by_count": 9506,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=9,506); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1507524061",
@@ -2896,6 +2912,22 @@
       "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,429); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2133665775",
+      "title": "Image quality assessment: from error visibility to structural similarity",
+      "authors": "Zhou Wang; Alan Conrad Bovik; Hamid R. Sheikh et al.",
+      "year": 2004,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1109/tip.2003.819861",
+      "openalex_id": "https://openalex.org/W2133665775",
+      "cited_by_count": 72305,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=72,305); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2151103935",
       "title": "Distinctive Image Features from Scale-Invariant Keypoints",
       "authors": "David G. Lowe",
@@ -3232,6 +3264,22 @@
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=5,801); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2911978475",
+      "title": "Differential Privacy",
+      "authors": "Cynthia Dwork",
+      "year": 2006,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1007/11787006_1",
+      "openalex_id": "https://openalex.org/W2911978475",
+      "cited_by_count": 7554,
+      "ref_count": 18,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=7,554); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2007087405",
       "title": "An overview of anomaly detection techniques: Existing solutions and latest technological trends",
       "authors": "Animesh Patcha; Jung-Min Jerry Park",
@@ -3472,6 +3520,22 @@
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=1,246); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2040228409",
+      "title": "Resolving Individuals Contributing Trace Amounts of DNA to Highly Complex Mixtures Using High-Density SNP Genotyping Microarrays",
+      "authors": "Nils Homer; Szabolcs Szelinger; Margot Redman et al.",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1371/journal.pgen.1000167",
+      "openalex_id": "https://openalex.org/W2040228409",
+      "cited_by_count": 1521,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=1,521); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2047804403",
       "title": "Modular toolkit for Data Processing (MDP): a Python data processing framework",
       "authors": "Tiziano Zito; Niko Wilbert; WiskottLaurenz et al.",
@@ -3518,6 +3582,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 21,
       "summary": "Round-21 TopAncestor (Computing & AI; OpenAlex cited_by=8,559); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135930857",
+      "title": "Robust De-anonymization of Large Sparse Datasets",
+      "authors": "Arvind Narayanan; Vitaly Shmatikov",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1109/sp.2008.33",
+      "openalex_id": "https://openalex.org/W2135930857",
+      "cited_by_count": 3289,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=3,289); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2142889610",
@@ -3598,6 +3678,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=1,522); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1515782956",
+      "title": "Estimation of the Warfarin Dose with Clinical and Pharmacogenetic Data",
+      "authors": "The International Warfarin Pharmacogenetics Consortium",
+      "year": 2009,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1056/nejmoa0809329",
+      "openalex_id": "https://openalex.org/W1515782956",
+      "cited_by_count": 1728,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=1,728); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2031533839",
@@ -3726,6 +3822,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopDescendant (Cybersecurity; OpenAlex cited_by=17,150); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2130325614",
+      "title": "Convolutional deep belief networks for scalable unsupervised learning of hierarchical representations",
+      "authors": "Honglak Lee; Roger Grosse; Rajesh Ranganath et al.",
+      "year": 2009,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1145/1553374.1553453",
+      "openalex_id": "https://openalex.org/W2130325614",
+      "cited_by_count": 2829,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=2,829); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2133990480",
@@ -3950,6 +4062,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 6,
       "summary": "Round-6 high-impact landmark seed (Biology & Medicine; cited_by=1,244); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2185917628",
+      "title": "Implementation and Benchmarking of Perceptual Image Hash Functions",
+      "authors": "Christoph Zauner",
+      "year": 2010,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2185917628",
+      "cited_by_count": 432,
+      "ref_count": 33,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=432); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4294541781",
@@ -4640,6 +4768,22 @@
       "summary": "Round-15 TopAncestor (Computing & AI; OpenAlex cited_by=16,198); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2145287260",
+      "title": "DeepFace: Closing the Gap to Human-Level Performance in Face Verification",
+      "authors": "Yaniv Taigman; Ming Yang; Marc’Aurelio Ranzato et al.",
+      "year": 2014,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1109/cvpr.2014.220",
+      "openalex_id": "https://openalex.org/W2145287260",
+      "cited_by_count": 8117,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=8,117); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2149933564",
       "title": "How transferable are features in deep neural networks?",
       "authors": "Jason Yosinski; Jeff Clune; Yoshua Bengio et al.",
@@ -4864,6 +5008,22 @@
       "summary": "Round-15 TopAncestor (Computing & AI; OpenAlex cited_by=45,933); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2051267297",
+      "title": "Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures",
+      "authors": "Matt Fredrikson; Somesh Jha; Thomas Ristenpart",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "tier": "L27_HighImpactSeed",
+      "doi": "10.1145/2810103.2813677",
+      "openalex_id": "https://openalex.org/W2051267297",
+      "cited_by_count": 4452,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,452); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2097117768",
       "title": "Going deeper with convolutions",
       "authors": "Christian Szegedy; Wei Liu; Yangqing Jia et al.",
@@ -4894,6 +5054,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=50,260); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2119359024",
+      "title": "Cutting the Gordian Knot: A Look Under the Hood of Ransomware Attacks",
+      "authors": "Amin Kharraz; William Robertson; Davide Balzarotti et al.",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": "10.1007/978-3-319-20550-2_1",
+      "openalex_id": "https://openalex.org/W2119359024",
+      "cited_by_count": 626,
+      "ref_count": 18,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=626); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2145339207",
@@ -5120,6 +5296,22 @@
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=376); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2461373307",
+      "title": "UNVEIL: a large-scale, automated approach to detecting ransomware",
+      "authors": "Amin Kharraz; Sajjad Arshad; Collin Mulliner et al.",
+      "year": 2016,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2461373307",
+      "cited_by_count": 587,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=587); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2473418344",
       "title": "Deep Learning with Differential Privacy",
       "authors": "Martín Abadi; Andy Chu; Ian J. Goodfellow et al.",
@@ -5341,6 +5533,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 HighImpactSeed (Cybersecurity; OpenAlex cited_by=12,306); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2535690855",
+      "title": "Membership Inference Attacks Against Machine Learning Models",
+      "authors": "Reza Shokri; Marco Stronati; Congzheng Song et al.",
+      "year": 2017,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1109/sp.2017.41",
+      "openalex_id": "https://openalex.org/W2535690855",
+      "cited_by_count": 8301,
+      "ref_count": 35,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=8,301); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2552465644",
@@ -5807,6 +6015,22 @@
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=16,321); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2794855529",
+      "title": "Surveylance: Automatically Detecting Online Survey Scams",
+      "authors": "Amin Kharraz; William Robertson; Engin Kirda",
+      "year": 2018,
+      "domain": "Cybersecurity",
+      "tier": "L27_HighImpactSeed",
+      "doi": "10.1109/sp.2018.00044",
+      "openalex_id": "https://openalex.org/W2794855529",
+      "cited_by_count": 94,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 HighImpactSeed (Cybersecurity; OpenAlex cited_by=94); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2798302089",
       "title": "Robust Physical-World Attacks on Deep Learning Visual Classification",
       "authors": "Kevin Eykholt; Ivan Evtimov; Earlence Fernandes et al.",
@@ -5998,6 +6222,22 @@
       "summary": "Round-16 HighImpactSeed (Cybersecurity; OpenAlex cited_by=2,913); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2784874046",
+      "title": "ArcFace: Additive Angular Margin Loss for Deep Face Recognition",
+      "authors": "Jiankang Deng; Jia Guo; Jing Yang et al.",
+      "year": 2019,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1109/tpami.2021.3087709",
+      "openalex_id": "https://openalex.org/W2784874046",
+      "cited_by_count": 8963,
+      "ref_count": 126,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=8,963); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2897312833",
       "title": "Gorilla in our midst: An online behavioral experiment builder",
       "authors": "Alexander Leslie Anwyl-Irvine; Jessica Massonnié; Adam Flitton et al.",
@@ -6044,6 +6284,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopDescendant (Cybersecurity; OpenAlex cited_by=987); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2911975451",
+      "title": "Outguard: Detecting In-Browser Covert Cryptocurrency Mining in the Wild",
+      "authors": "Amin Kharraz; Zane Ma; Paul Murley et al.",
+      "year": 2019,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1145/3308558.3313665",
+      "openalex_id": "https://openalex.org/W2911975451",
+      "cited_by_count": 128,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=128); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2912924812",
@@ -6766,6 +7022,22 @@
       "summary": "Round-14 TopDescendant (Cybersecurity; OpenAlex cited_by=14,295); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4205935045",
+      "title": "Phishing Attacks Detection A Machine Learning-Based Approach",
+      "authors": "Fatima Salahdine; Zakaria El Mrabet; Naima Kaabouch",
+      "year": 2021,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1109/uemcon53757.2021.9666627",
+      "openalex_id": "https://openalex.org/W4205935045",
+      "cited_by_count": 132,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=132); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3155072588",
       "title": "Image Super-Resolution Via Iterative Refinement",
       "authors": "Chitwan Saharia; Jonathan Ho; William Chan et al.",
@@ -6796,6 +7068,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=501); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4210763735",
+      "title": "The role of artificial intelligence and machine learning in wireless networks security: principle, practice and challenges",
+      "authors": "Muhammad Mohsin Waqas; Shanshan Tu; Zahid Halim et al.",
+      "year": 2022,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1007/s10462-022-10143-2",
+      "openalex_id": "https://openalex.org/W4210763735",
+      "cited_by_count": 210,
+      "ref_count": 181,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=210); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4226002507",
@@ -6860,6 +7148,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopDescendant (Cybersecurity; OpenAlex cited_by=17,575); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4318275388",
+      "title": "A Comprehensive Survey of Recent Internet Measurement Techniques for Cyber Security",
+      "authors": "Morteza Safaei Pour; Christelle Nader; Kurt Friday et al.",
+      "year": 2023,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1016/j.cose.2023.103123",
+      "openalex_id": "https://openalex.org/W4318275388",
+      "cited_by_count": 172,
+      "ref_count": 350,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=172); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4327810158",
@@ -7036,6 +7340,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 21,
       "summary": "Round-21 TopDescendant (Computing & AI; OpenAlex cited_by=33,717); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4403600666",
+      "title": "ChatPhishDetector: Detecting Phishing Sites Using Large Language Models",
+      "authors": "Takashi Koide; Hiroki Nakano; Daiki Chiba",
+      "year": 2024,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1109/access.2024.3483905",
+      "openalex_id": "https://openalex.org/W4403600666",
+      "cited_by_count": 102,
+      "ref_count": 44,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=102); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4403760382",
+      "title": "Pitfalls in Machine Learning for Computer Security",
+      "authors": "Daniel J. Arp; Erwin Quiring; Feargus Pendlebury et al.",
+      "year": 2024,
+      "domain": "Cybersecurity",
+      "tier": "L27_TopDescendant",
+      "doi": "10.1145/3643456",
+      "openalex_id": "https://openalex.org/W4403760382",
+      "cited_by_count": 285,
+      "ref_count": 135,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27,
+      "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=285); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4362515116",
@@ -10722,6 +11058,174 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26
+    },
+    {
+      "source": "OA_W2911964244",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2133665775",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2165612380",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2119359024",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2461373307",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2185917628",
+      "target": "OA_W2794855529",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W4403760382",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W4210763735",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W4318275388",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W4205935045",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W2911975451",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2794855529",
+      "target": "OA_W4403600666",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2145287260",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2911978475",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2135930857",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2130325614",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W1515782956",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2040228409",
+      "target": "OA_W2051267297",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W3195577433",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W2995022099",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W2473418344",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W3021654819",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W2784874046",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
+    },
+    {
+      "source": "OA_W2051267297",
+      "target": "OA_W2535690855",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 27
     }
   ]
 }

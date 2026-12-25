@@ -588,14 +588,31 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
 
     new_papers, new_edges = [], []
 
+    def count_ar5iv_mentions(bib_map, sections):
+        cc = defaultdict(lambda: {"total": 0, "core": 0, "substantive": 0})
+        ref_re = re.compile(r'href="[^"]*#([^"]+)"')
+        for _title, _w, stype, chunk in sections:
+            for m in ref_re.finditer(chunk):
+                bid = m.group(1)
+                if bid not in bib_map:
+                    continue
+                cc[bid]["total"] += 1
+                if stype == "core_method_or_exp":
+                    cc[bid]["core"] += 1
+                ctx = chunk[max(0, m.start() - 180) : min(len(chunk), m.end() + 180)]
+                if SUBSTANTIVE_RE.search(ctx):
+                    cc[bid]["substantive"] += 1
+        return cc
+
     def process_one(item):
         n, aid, _ = item
-        html = fetch_ar5iv_html(aid)
+        html, _src_url = fetch_ar5iv_html(aid)
         if not html or len(html) < 5000:
             return None
-        bib_map, cite_counts = parse_ar5iv(html)
-        if len(bib_map) < 8:
+        bib_map, sections = parse_ar5iv(html)
+        if len(bib_map) < 8 or not sections:
             return None
+        cite_counts = count_ar5iv_mentions(bib_map, sections)
         if sum(v.get("core", 0) for v in cite_counts.values()) == 0:
             return None
 
@@ -603,7 +620,7 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
         dom = n.get("domain") or "Computing & AI"
         if dom in ("Biology & Medicine", "Biology & Med") and ("arxiv" in str(n.get("doi") or "").lower()):
             dom = "Computing & AI"
-        regime = "burst" if (pub_year >= 2023 and dom in ("World Models", "Computing & AI")) else "steady"
+        regime = "burst" if pub_year >= 2023 else "steady"
 
         chosen_pairs = []
         used_bids = set()
@@ -614,7 +631,7 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
             pn = nodes.get(e["source"])
             if not pn or pn["id"] in used_nids:
                 continue
-            bid = match_predecessor_to_bib(pn, bib_map)
+            bid, _sc = match_predecessor_to_bib(pn, bib_map)
             if bid and bid not in used_bids and cite_counts.get(bid, {}).get("total", 0) > 0:
                 chosen_pairs.append((pn, bid))
                 used_bids.add(bid)
@@ -984,6 +1001,13 @@ def load_or_bootstrap():
         if (e["target_id"], e["source_id"]) not in existing_edge_keys:
             cur["edges"].append(e)
             existing_edge_keys.add((e["target_id"], e["source_id"]))
+    # Ensure clean objective temporal regime on ar5iv (year >= 2023 = burst, < 2023 = steady)
+    for p in cur["papers"]:
+        if p.get("ecosystem") == "ar5iv":
+            p["regime"] = "burst" if int(p.get("year") or 0) >= 2023 else "steady"
+    for e in cur["edges"]:
+        if e.get("ecosystem") == "ar5iv":
+            e["regime"] = "burst" if int(e.get("target_year") or 0) >= 2023 else "steady"
     return cur
 
 

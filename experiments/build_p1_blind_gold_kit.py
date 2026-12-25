@@ -244,6 +244,8 @@ def build_html_workbench(items, annotator_id: str) -> str:
   </div>
   <div class="controls">
     <button class="btn-muted" onclick="toggleUnlabeled()">Show Unlabeled Only</button>
+    <button class="btn-muted" onclick="document.getElementById('resumeFile').click()">Import / Resume JSON</button>
+    <input id="resumeFile" type="file" accept=".json" style="display:none" onchange="importJSON(event)"/>
     <button class="btn-primary" onclick="exportJSON()">Export JSON</button>
     <button class="btn-green" onclick="exportCSV()">Export CSV</button>
   </div>
@@ -251,7 +253,7 @@ def build_html_workbench(items, annotator_id: str) -> str:
 <main>
   <div class="rubric">
     <b>Blind Annotation Protocol (Pre-Registered, Zero Parser Labels Shown):</b><br/>
-    Judge whether the <b>Target Paper</b> substantively depends on the <b>Cited Precursor</b> for its methods, algorithms, protocols, datasets, reagents, assays, mathematical derivations, or primary experimental baselines — versus citing it solely for background framing, motivation, literature overview, or general discussion.<br/>
+    Annotator A and Annotator B score the <b>same 150 edges in independent randomized order</b>, organized into <b>3 balanced blocks of 50 items each</b> (Block 1 = items 1–50, Block 2 = 51–100, Block 3 = 101–150; each block contains exactly 25 arXiv + 25 PubMed Central links). Stopping cleanly after Block 1 (50) or Block 2 (100) still yields a balanced stratified gold subset. Use <b>Import / Resume JSON</b> to continue on another device or hand off remaining blocks.<br/>
     • <b>CORE_METHOD</b>: Substantive methodological, experimental, protocol, dataset, reagent, or primary-baseline reliance.<br/>
     • <b>BACKGROUND_ONLY</b>: Framing, motivation, related-work overview, or general discussion mention without direct methodological use.<br/>
     • <b>AMBIGUOUS</b>: Insufficient snippet evidence or genuinely borderline (use sparingly; click source link if full context is needed).
@@ -260,14 +262,37 @@ def build_html_workbench(items, annotator_id: str) -> str:
 </main>
 <script>
 const ITEMS = {items_json};
-const STORE_KEY = "cish_p1_gold150_annotator_{annotator_id}";
+const STORE_KEY = "cish_p1_gold150_v2_annotator_{annotator_id}";
 let state = JSON.parse(localStorage.getItem(STORE_KEY) || "{{}}");
 let onlyUnlabeled = false;
 
 function save() {{
   localStorage.setItem(STORE_KEY, JSON.stringify(state));
   const done = ITEMS.filter(x => state[x.gold_id] && state[x.gold_id].label).length;
-  document.getElementById("progressTxt").textContent = `${{done}} / ${{ITEMS.length}} completed (auto-saved locally)`;
+  const b1 = ITEMS.filter(x => x.block === 1 && state[x.gold_id] && state[x.gold_id].label).length;
+  const b2 = ITEMS.filter(x => x.block === 2 && state[x.gold_id] && state[x.gold_id].label).length;
+  const b3 = ITEMS.filter(x => x.block === 3 && state[x.gold_id] && state[x.gold_id].label).length;
+  document.getElementById("progressTxt").textContent = `${{done}}/${{ITEMS.length}} done (Block 1: ${{b1}}/50 · Block 2: ${{b2}}/50 · Block 3: ${{b3}}/50 · auto-saved)`;
+}}
+function importJSON(ev) {{
+  const f = ev.target.files && ev.target.files[0];
+  if (!f) return;
+  const reader = new FileReader();
+  reader.onload = () => {{
+    try {{
+      const data = JSON.parse(reader.result);
+      let loaded = 0;
+      (data.annotations || []).forEach(a => {{
+        if (a.gold_id && (a.label || a.note)) {{
+          state[a.gold_id] = {{ label: a.label || "", note: a.note || "", ts: new Date().toISOString() }};
+          if (a.label) loaded++;
+        }}
+      }});
+      save(); render();
+      alert(`Resumed ${{loaded}} labeled items from ${{f.name}}.`);
+    }} catch (err) {{ alert("Invalid JSON file: " + err.message); }}
+  }};
+  reader.readAsText(f);
 }}
 function setLabel(gid, lbl) {{
   if (!state[gid]) state[gid] = {{}};
@@ -299,6 +324,7 @@ function render() {{
       : `<div class="passage"><i>No inline snippet cached; please click the full-text link above to verify in context.</i></div>`;
     div.innerHTML = `
       <div class="meta">
+        <span class="badge" style="background:#dbeafe;color:#1e3a8a">Block ${{it.block}} · #${{it.display_pos}}</span>
         <span class="badge">${{it.gold_id}}</span>
         <span class="badge">${{esc(it.ecosystem_label)}}</span>
         <span class="badge">${{esc(it.domain)}}</span>
@@ -415,14 +441,21 @@ def main():
 
     samp_arx = stratified_sample(elig_arx, 75)
     samp_pmc = stratified_sample(elig_pmc, 75)
-    combined = samp_arx + samp_pmc
-    rng.shuffle(combined)
-    assert len(combined) == 150
+    # Assign 3 balanced blocks of 50 (each block = 25 arXiv + 25 PMC) so partial completion stays balanced!
+    rng.shuffle(samp_arx)
+    rng.shuffle(samp_pmc)
+    combined_with_block = []
+    for blk in (1, 2, 3):
+        sl = slice((blk - 1) * 25, blk * 25)
+        blk_items = [(blk, e) for e in (samp_arx[sl] + samp_pmc[sl])]
+        rng.shuffle(blk_items)
+        combined_with_block.extend(blk_items)
+    assert len(combined_with_block) == 150
 
-    print(f"Sampled 150 stratified edges (ar5iv={len(samp_arx)}, pmc={len(samp_pmc)}). Fetching verbatim contexts...")
+    print(f"Sampled 150 stratified edges across 3 balanced 50-item blocks (25 ar5iv + 25 pmc each). Fetching verbatim contexts...")
 
-    def enrich(idx_edge):
-        idx, e = idx_edge
+    def enrich(idx_blk_edge):
+        idx, (blk, e) = idx_blk_edge
         gid = f"GOLD-{idx+1:03d}"
         pr = paper_map.get(e["target_id"], {})
         t_title = pr.get("title") or e["target_id"]
@@ -435,8 +468,10 @@ def main():
             url = f"https://ar5iv.labs.arxiv.org/html/{aid}" if aid else f"https://openalex.org/{e['target_id'].replace('OA_','')}"
             passages, status = extract_ar5iv_contexts(aid, e.get("source_title", ""))
             eco_lbl = "arXiv / ar5iv"
+        snip_status = "cached" if passages else f"snippet_missing_use_fulltext_link ({status})"
         blind_item = {
             "gold_id": gid,
+            "block": blk,
             "ecosystem_label": eco_lbl,
             "domain": e["domain"],
             "target_id": e["target_id"],
@@ -444,11 +479,12 @@ def main():
             "target_year": e.get("target_year") or pr.get("year"),
             "source_title": e.get("source_title", ""),
             "fulltext_url": url,
-            "snippet_status": status,
+            "snippet_status": snip_status,
             "passages": passages,
         }
         key_item = {
             "gold_id": gid,
+            "block": blk,
             "ecosystem": e["ecosystem"],
             "domain": e["domain"],
             "regime": e["regime"],
@@ -465,30 +501,40 @@ def main():
 
     blind_items, key_items = [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
-        for bi, ki in ex.map(enrich, enumerate(combined)):
+        for bi, ki in ex.map(enrich, enumerate(combined_with_block)):
             blind_items.append(bi)
             key_items.append(ki)
 
     ok_snips = sum(1 for x in blind_items if x["passages"])
     print(f"Context extraction complete: {ok_snips}/150 items have verbatim inline passages cached.")
 
-    # Write blind HTML workbenches for Annotator A & Annotator B
-    for ann in ("A", "B"):
+    # Build INDEPENDENT within-block randomized orders for Annotator A vs Annotator B!
+    for ann, ann_seed in (("A", 2026122501), ("B", 2026122502)):
+        rng_ann = random.Random(ann_seed)
+        ordered = []
+        pos = 1
+        for blk in (1, 2, 3):
+            sub = [dict(x) for x in blind_items if x["block"] == blk]
+            rng_ann.shuffle(sub)
+            for item in sub:
+                item["display_pos"] = pos
+                pos += 1
+                ordered.append(item)
         (OUT_DIR / f"annotator_{ann}_blind_workbench.html").write_text(
-            build_html_workbench(blind_items, ann), encoding="utf-8"
+            build_html_workbench(ordered, ann), encoding="utf-8", newline="\n"
         )
 
-    # Write blind CSV (zero parser labels!)
+    # Write blind CSV (zero parser labels; includes block & explicit snippet_status!)
     csv_path = OUT_DIR / "p1_gold_150_blind.csv"
     with open(csv_path, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.writer(f)
-        w.writerow(["gold_id", "ecosystem", "domain", "target_year", "target_title", "source_title", "fulltext_url", "section_1", "passage_1", "annotator_label", "annotator_note"])
+        w.writerow(["block", "gold_id", "ecosystem", "domain", "target_year", "target_title", "source_title", "fulltext_url", "snippet_status", "section_1", "passage_1", "annotator_label", "annotator_note"])
         for x in blind_items:
             p1_sec = x["passages"][0]["section"] if x["passages"] else ""
             p1_txt = x["passages"][0]["snippet"] if x["passages"] else ""
-            w.writerow([x["gold_id"], x["ecosystem_label"], x["domain"], x["target_year"], x["target_title"], x["source_title"], x["fulltext_url"], p1_sec, p1_txt, "", ""])
+            w.writerow([x["block"], x["gold_id"], x["ecosystem_label"], x["domain"], x["target_year"], x["target_title"], x["source_title"], x["fulltext_url"], x["snippet_status"], p1_sec, p1_txt, "", ""])
 
-    # Write sealed parser key (SEPARATE file, SHA-256 hashed)
+    # Write sealed parser key as EXACT LF UTF-8 bytes & hash exact written bytes!
     key_payload = {
         "schema": "triza.cish.p1_gold_sealed_key.v1",
         "warning": "DO NOT OPEN BEFORE COMPLETING DUAL-BLIND HUMAN ANNOTATION",
@@ -496,34 +542,38 @@ def main():
         "n_total": len(key_items),
         "items": key_items,
     }
-    key_txt = json.dumps(key_payload, ensure_ascii=False, indent=2)
-    key_sha = hashlib.sha256(key_txt.encode("utf-8")).hexdigest()
-    (OUT_DIR / "sealed_parser_key_DO_NOT_OPEN.json").write_text(key_txt, encoding="utf-8")
+    key_bytes = (json.dumps(key_payload, ensure_ascii=False, indent=2) + "\n").encode("utf-8")
+    key_path = OUT_DIR / "sealed_parser_key_DO_NOT_OPEN.json"
+    key_path.write_bytes(key_bytes)
+    key_sha = hashlib.sha256(key_path.read_bytes()).hexdigest()
 
-    # Write preregistration manifest
+    # Write preregistration manifest (exact LF bytes)
     manifest = {
         "schema": "triza.cish.p1_gold_prereg_manifest.v1",
-        "created_utc": "2026-12-25T14:05:00Z",
+        "created_utc": "2026-12-25T15:12:00Z",
         "irb_status": "Not human-subjects research: internal domain-expert corpus validation on public open-access articles.",
         "sampling_seed": 20261225,
+        "annotator_order_seeds": {"A": 2026122501, "B": 2026122502},
+        "balanced_blocks": {"count": 3, "items_per_block": 50, "ar5iv_per_block": 25, "pmc_per_block": 25},
         "sample_size": 150,
         "ecosystem_split": {"ar5iv": 75, "pmc_biomed": 75},
         "verbatim_passages_cached": ok_snips,
+        "missing_snippet_items": 150 - ok_snips,
         "sealed_key_sha256": key_sha,
         "primary_metrics": [
-            "Inter-annotator raw agreement, Cohen's kappa (95% CI), Gwet's AC1",
+            "Inter-annotator raw agreement, Cohen's kappa (95% CI), Gwet's AC1 (full 150 or completed balanced blocks)",
             "Parser vs Human Consensus Accuracy, Precision, Recall, F1 (overall, arXiv, PMC)",
             "Human-consensus PMC vs arXiv background-only gap & Rogan-Gladen calibrated full-corpus estimate"
         ],
     }
-    (OUT_DIR / "prereg_manifest_150.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+    (OUT_DIR / "prereg_manifest_150.json").write_bytes((json.dumps(manifest, ensure_ascii=False, indent=2) + "\n").encode("utf-8"))
 
-    # Mirror blind files to shared paper directory (excluding sealed key? keep sealed key only in repo!)
+    # Mirror blind files to shared paper directory (excluding sealed key)
     SHARED_GOLD.mkdir(parents=True, exist_ok=True)
     for fn in ("annotator_A_blind_workbench.html", "annotator_B_blind_workbench.html", "p1_gold_150_blind.csv", "prereg_manifest_150.json"):
         (SHARED_GOLD / fn).write_bytes((OUT_DIR / fn).read_bytes())
     print(f"Kit ready in {OUT_DIR} and mirrored (blind files only) to {SHARED_GOLD}")
-    print(f"Sealed key SHA-256: {key_sha}")
+    print(f"Verified disk Sealed Key SHA-256: {key_sha}")
 
 
 if __name__ == "__main__":

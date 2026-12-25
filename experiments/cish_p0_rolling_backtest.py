@@ -312,6 +312,9 @@ def main():
             log_err = abs(math.log10(max(1.0, realized_5y)) - math.log10(max(1.0, pred_5y)))
             rel_err = abs(realized_5y - pred_5y) / max(1.0, pred_5y)
 
+            # Note: legacy 3-label bucket below groups small-scale (R>2F, R<100) into CONVERGED;
+            # CISH v2.1 exact 4-bin mutually exclusive classification (strict [0.5F, 2F] 79.42%,
+            # small-scale R>2F&R<100 2.81%, jump 7.78%, decay 9.99%) is computed in cish_p0_wsb_and_cluster_audit.py.
             if ratio > 2.0 and realized_5y >= 100:
                 regime = "REGIME_JUMP"
             elif ratio < 0.5:

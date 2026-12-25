@@ -80,21 +80,25 @@ def run_scoring(key_path: Path, ann_a_path: Path, ann_b_path: Path, adj_path: Pa
         adj_map = {x["gold_id"]: x["label"] for x in json.loads(adj_path.read_text(encoding="utf-8"))["annotations"]}
 
     gids = sorted(key.keys())
-    la = [a_map.get(g, "") for g in gids]
-    lb = [b_map.get(g, "") for g in gids]
+    valid_lbls = ("BACKGROUND_ONLY", "CORE_METHOD")
+    a_done = sum(1 for g in gids if a_map.get(g) in valid_lbls)
+    b_done = sum(1 for g in gids if b_map.get(g) in valid_lbls)
+    overlap_gids = [g for g in gids if a_map.get(g) in valid_lbls and b_map.get(g) in valid_lbls]
+    la = [a_map.get(g, "") for g in overlap_gids]
+    lb = [b_map.get(g, "") for g in overlap_gids]
     iaa = cohen_kappa(la, lb)
 
-    # Consensus labels (exact agreement or adjudicated)
+    # Consensus labels (exact agreement on overlapping items, or adjudicated)
     consensus = {}
     disagreements = []
-    for g in gids:
+    for g in overlap_gids:
         va, vb = a_map.get(g, ""), b_map.get(g, "")
-        if va and va == vb and va in ("BACKGROUND_ONLY", "CORE_METHOD"):
+        if va and va == vb and va in valid_lbls:
             consensus[g] = va
-        elif g in adj_map and adj_map[g] in ("BACKGROUND_ONLY", "CORE_METHOD"):
+        elif g in adj_map and adj_map[g] in valid_lbls:
             consensus[g] = adj_map[g]
         else:
-            disagreements.append({"gold_id": g, "A": va, "B": vb})
+            disagreements.append({"gold_id": g, "block": key[g].get("block"), "A": va, "B": vb})
 
     def eval_subset(eco=None):
         sub_g = [g for g in consensus if eco is None or key[g]["ecosystem"] == eco]
@@ -109,8 +113,25 @@ def run_scoring(key_path: Path, ann_a_path: Path, ann_b_path: Path, adj_path: Pa
     arx = eval_subset("ar5iv")
     pmc = eval_subset("pmc_biomed")
 
+    block_completion = {}
+    for blk in (1, 2, 3):
+        bg = [g for g in gids if key[g].get("block") == blk]
+        block_completion[f"block_{blk}"] = {
+            "total": len(bg),
+            "annotator_A_done": sum(1 for g in bg if a_map.get(g) in valid_lbls),
+            "annotator_B_done": sum(1 for g in bg if b_map.get(g) in valid_lbls),
+            "both_done": sum(1 for g in bg if a_map.get(g) in valid_lbls and b_map.get(g) in valid_lbls),
+        }
+
     report = {
         "schema": "triza.cish.p1_gold_score_report.v1",
+        "completion_summary": {
+            "total_items": len(gids),
+            "annotator_A_labeled": a_done,
+            "annotator_B_labeled": b_done,
+            "both_labeled_overlap": len(overlap_gids),
+            "by_balanced_block": block_completion,
+        },
         "inter_annotator_agreement": iaa,
         "consensus_count": len(consensus),
         "unresolved_disagreements_count": len(disagreements),

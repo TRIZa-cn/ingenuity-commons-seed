@@ -1,17 +1,28 @@
 {
   "schema": "triza.cish.p1_gold_prereg_manifest.v1",
-  "created_utc": "2026-12-25T14:05:00Z",
+  "created_utc": "2026-12-25T15:12:00Z",
   "irb_status": "Not human-subjects research: internal domain-expert corpus validation on public open-access articles.",
   "sampling_seed": 20261225,
+  "annotator_order_seeds": {
+    "A": 2026122501,
+    "B": 2026122502
+  },
+  "balanced_blocks": {
+    "count": 3,
+    "items_per_block": 50,
+    "ar5iv_per_block": 25,
+    "pmc_per_block": 25
+  },
   "sample_size": 150,
   "ecosystem_split": {
     "ar5iv": 75,
     "pmc_biomed": 75
   },
   "verbatim_passages_cached": 141,
-  "sealed_key_sha256": "38fdb2e7b6e9eee433deb7328d5caaf8ac086fa0c66975a4b704701071f78fce",
+  "missing_snippet_items": 9,
+  "sealed_key_sha256": "c7b62f9df5424291d9ec75db3cdd3829b5329a724af151dc48b720e2d8183041",
   "primary_metrics": [
-    "Inter-annotator raw agreement, Cohen's kappa (95% CI), Gwet's AC1",
+    "Inter-annotator raw agreement, Cohen's kappa (95% CI), Gwet's AC1 (full 150 or completed balanced blocks)",
     "Parser vs Human Consensus Accuracy, Precision, Recall, F1 (overall, arXiv, PMC)",
     "Human-consensus PMC vs arXiv background-only gap & Rogan-Gladen calibrated full-corpus estimate"
   ]

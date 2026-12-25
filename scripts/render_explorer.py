@@ -376,36 +376,36 @@ def render():
       <button id="btnAboutEn" class="lang-btn" onclick="setAboutLang('en')">English Manifesto</button>
     </div>
     <div id="aboutZh">
-      <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 倕思 = TRIZ<sup>a</sup>，薪火 = Ingenuity Commons（简称 TIC）</p>
+      <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 「倕思」= TRIZ<sup>a</sup> + Ingenuity（百工巧思），「薪火」= Commons（人类知识公地），全称 TRIZ<sup>a</sup> Ingenuity Commons（简称 TIC）</p>
       <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（TRIZ<sup>a</sup>，<a href="https://triza.cn" target="_blank">triza.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。</p>
       <p>为此，我们依托 TRIZ<sup>a</sup> 平台搭建了开放协作网络 <b>倕思网（TRIZ<sup>a</sup>Net）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TRIZ<sup>a</sup> Ingenuity Commons，简称 TIC）</b>，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
       <h3>你可以这样参与 TIC 共建</h3>
       <ol>
-        <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系及准确双时间戳（首公开年 + 正式发表年）。</li>
-        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（全图“只增不删”，每份修订永久署名留痕）。</li>
+        <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系，并支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>；当前首批节点已标注并持续补全）。</li>
+        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（证据字段升级为 <code>E1-t_fulltext_audited</code>，全图“只增不删”，每份修订永久署名留痕）。</li>
         <li><b>零隐私顾虑地贡献本人工作</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未发表或申请专利的成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
       </ol>
       <h3>开源许可与开放研究进展</h3>
       <ul>
         <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
-        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科 1,453 篇论文实证四联主图</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH 论文英文手稿</a>。</li>
+        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科（AI/世界模型、网络安全、物理）1,453 篇论文实证四联主图</a> · <a href="CISH_arXiv_v1.1.pdf" target="_blank">CISH 论文 arXiv v1.1 PDF</a>（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.1_arXiv_Ready.md" target="_blank">Markdown 原稿</a>）。</li>
         <li><b>联系与加入</b>：通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
       </ul>
     </div>
     <div id="aboutEn" style="display:none">
-      <p style="color:#5eead4;font-weight:600">Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup> · TRIZ<sup>a</sup> Ingenuity Commons (TIC)</p>
+      <p style="color:#5eead4;font-weight:600">Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup> · TRIZ<sup>a</sup> Ingenuity Commons (TIC; Chinese: 倕思薪火 — Chuisī fuses TRIZ<sup>a</sup> + Ingenuity; Xīnhuǒ embodies the open knowledge Commons)</p>
       <p>Over the past several years, Wenyin Liu and collaborators built <b>TRIZ<sup>a</sup> (<a href="https://triza.cn" target="_blank">triza.cn</a>)</b>, an end-to-end ideation and development platform grounded in TRIZ methodology. Across real scientific and engineering projects, these principles and tools proved effective in practice. We now open our experience and tooling to researchers and builders worldwide to explore how AI can genuinely accelerate rigorous innovation rather than amplify citation noise.</p>
       <p>Built atop the open collaboration network <b>TRIZ<sup>a</sup>Net</b>, we launch <b>TRIZ<sup>a</sup> Ingenuity Commons (TIC)</b> and invite volunteers across all disciplines to co-build an open, auditable, interactive <b>Atlas of Human Thought Lineage</b>.</p>
       <h3>How You Can Contribute</h3>
       <ol>
-        <li><b>Curate Domain Lineage</b>: Add landmark papers, inventions, predecessor–successor links, and verified dual timestamps (first-public priority year + formal print year) in your field.</li>
-        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC, institutional repositories) and submit Append-Only Pull Requests—history is never erased, and every verified amendment carries permanent attribution.</li>
+        <li><b>Curate Domain Lineage</b>: Add landmark papers, inventions, predecessor–successor links, and optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>; annotated on initial seed nodes and expanding).</li>
+        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC, institutional repositories) and submit Append-Only Pull Requests upgrading edges to <code>E1-t_fulltext_audited</code>—history is never erased, and every verified amendment carries permanent attribution.</li>
         <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts or pending patents can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
       </ol>
       <h3>Open Licenses &amp; Companion Research</h3>
       <ul>
         <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data.</li>
-        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 4-Panel Empirical Figure</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH Preprint Manuscript</a>.</li>
+        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 4-Panel Figure (1,453 papers across AI/World Models, Cybersecurity &amp; Physics)</a> · <a href="CISH_arXiv_v1.1.pdf" target="_blank">CISH Preprint v1.1 (PDF)</a>.</li>
         <li><b>Join Us</b>: Open a GitHub Issue or PR at <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a> or contact <code>liuwy@zgclab.edu.cn</code>.</li>
       </ul>
     </div>
@@ -449,12 +449,12 @@ git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
 
 # 2. 在本机离线审计未发表草稿（零云端泄露）或生成脱敏贡献谱系
 node triza-paper-audit/bin/paper-audit.mjs --input my_audit_spec.json
-node triza-byline/bin/byline-lineage.mjs --input my_lineage.json --mode contribution2d
+node triza-byline/bin/byline-lineage.mjs --in my_lineage.json --mode contribution2d
 
 # 3. Fork ingenuity-commons-seed，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
 python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
-# 校验 PASS 后提交 GitHub Pull Request，经自动 CI 与维护者复核后永久署名并入全图！</pre>
-    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>正在投稿或申请专利的工作可仅提交含 SHA-256 摘要的 <code>commit_manifest</code> 占位（不暴露正文），待正式公开后再追加补全节点与边。</p>
+# 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核（提交者不可自批，AI 仅做初筛）后永久署名并入全图！</pre>
+    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>正在投稿或申请专利的工作可按 <code>triza.ingenuity.placeholder_commitment.v1</code> 仅提交含 SHA-256 <code>commitmentDigest</code> 的未拆分占位回执（不暴露正文，详见 <code>VOLUNTEER-CONTRIBUTION-GUIDE.md</code>），待正式公开后再追加补全节点与边。</p>
   </div>
 </div>
 <script>

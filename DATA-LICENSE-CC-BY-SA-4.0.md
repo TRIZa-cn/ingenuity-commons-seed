@@ -1,9 +1,9 @@
-# 倕思人类思想谱系公共图谱数据许可与署名规范（CC BY-SA 4.0）
-# Ingenuity Commons — Public Lineage Graph Data License & Attribution Policy
+# 倕思薪火（TIC）公共思想谱系数据许可与署名规范（CC BY-SA 4.0）
+# TRIZᵃ Ingenuity Commons (TIC) — Public Lineage Graph Data License & Attribution Policy
 
 - **数据许可证（Data License）**：Creative Commons Attribution-ShareAlike 4.0 International (**CC BY-SA 4.0**)
 - **官方协议全文**：https://creativecommons.org/licenses/by-sa/4.0/legalcode
-- **适用对象**：本协议适用于“倕思人类思想谱系公共图谱（Ingenuity Commons / TRIZa Public Lineage Graph）”中由志愿者与研究机构公开提交并合入的**去标识化结构化谱系数据**（包括节点元数据、有向依赖/启发边、证据等级徽章、匿名化贡献份额汇总与公开文献引用关系）。
+- **适用对象**：本协议适用于 **「倕思薪火」人类思想谱系计划（TRIZᵃ Ingenuity Commons，简称 TIC）** 公共数据仓（`ingenuity-commons-seed`）中由志愿者与研究机构公开提交并合入的**去标识化结构化谱系数据**（包括节点元数据、有向依赖/启发边、证据等级徽章、匿名化贡献份额汇总与公开文献引用关系）。
 
 ---
 

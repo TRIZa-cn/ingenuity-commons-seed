@@ -5,7 +5,7 @@
 # 倕思薪火 · TRIZ<sup>a</sup> Ingenuity Commons (TIC)
 
 > **以倕思之法，传人类思想薪火** · *Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup>*  
-> 倕思 = **TRIZ<sup>a</sup>**，薪火 = **Ingenuity Commons**，简称 **TIC**。  
+> **称谓层级**：计划全称 **「倕思薪火」人类思想谱系计划 / TRIZ<sup>a</sup> Ingenuity Commons（简称 TIC）**（其中「倕思」= **TRIZ<sup>a</sup> + Ingenuity** 百工巧思，「薪火」= **Commons** 人类知识公地）；交互门户称 **TIC 人类思想谱系交互全图**；本仓库为 **TIC 公共数据仓（`ingenuity-commons-seed`）**。  
 > 🌐 **在线交互全图 / Live Interactive Atlas**：https://triza-cn.github.io/ingenuity-commons-seed/  
 > ⚖️ **开源许可 / Licenses**：代码 **Apache-2.0** · 公共谱系数据 **CC BY-SA 4.0**
 
@@ -21,9 +21,10 @@
 
 Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</sup> ([triza.cn](https://triza.cn))**, an end-to-end ideation and development platform grounded in TRIZ methodology. Having validated these methods across real scientific and engineering projects, we now open our experience and tooling via the collaboration network **TRIZ<sup>a</sup>Net** to launch **TRIZ<sup>a</sup> Ingenuity Commons (TIC)**—an open, append-only, verifiable **Atlas of Human Thought Lineage**. We invite researchers, engineers, students, and domain enthusiasts worldwide to co-build and audit the atlas via GitHub Pull Requests, with zero privacy leakage (unpublished manuscripts support **Commit-Now, Reveal-Later** SHA-256 placeholders).
 
-目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈与系统标准等 **1,000+ 核心节点、1,500+ 有向边与 260+ 条合法全文 E1-t 核验记录**，支持多视角搜索与双击下钻查看前序工作贡献率）：
+目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈与系统标准等 **1,150+ 核心节点、1,660+ 有向边与 670 条 Append-Only 核验/补正记录**，支持多视角搜索与双击下钻查看前序工作贡献率）：
 - 🌐 **在线交互全图**：https://triza-cn.github.io/ingenuity-commons-seed/
-- 📊 **CISH 跨三学科实证四联主图**：[docs/fig_cish_p0_p1_p2.svg](docs/fig_cish_p0_p1_p2.svg)
+- 📊 **CISH 跨三学科（AI/世界模型、网络安全、物理）1,453 篇论文实证四联主图**：[docs/fig_cish_p0_p1_p2.svg](docs/fig_cish_p0_p1_p2.svg)
+- 📄 **CISH 论文 arXiv v1.1 完整稿**：[docs/CISH_arXiv_v1.1.pdf](docs/CISH_arXiv_v1.1.pdf) · [docs/CISH_Manuscript_v1.1_arXiv_Ready.md](docs/CISH_Manuscript_v1.1_arXiv_Ready.md)
 - 🔮 **World Models 2026–2030 盲封前瞻预测协议**：[docs/WORLD-MODELS-FORECAST-2026-2030.md](docs/WORLD-MODELS-FORECAST-2026-2030.md)
 - 📐 **核心架构白皮书（LOD 分层 + Snap-Rounding + Append-Only 商图）**：[docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md](docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md)
 
@@ -48,15 +49,15 @@ git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
 
 # 第 2 步：在本机离线审计草稿或生成脱敏贡献谱系（绝不上传云端）
 node triza-paper-audit/bin/paper-audit.mjs --input my_audit_spec.json
-node triza-byline/bin/byline-lineage.mjs --input my_lineage.json --mode contribution2d
+node triza-byline/bin/byline-lineage.mjs --in my_lineage.json --mode contribution2d
 
 # 第 3 步：Fork 本仓库，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
 cd ingenuity-commons-seed
 python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
-# 校验 PASS 后提交 GitHub Pull Request，经自动 CI 与多人审核后永久署名并入全图！
+# 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核（提交者不可自批，AI 仅做初筛）后永久署名并入全图！
 ```
 
-> **保密期零顾虑（Commit-Now, Reveal-Later）**：尚未发表的论文或待审专利可先仅提交含 `SHA-256` 摘要的承诺占位（不暴露正文），待正式公开后再以追加方式补全节点与边。
+> **保密期零顾虑（Commit-Now, Reveal-Later）**：尚未发表的论文或待审专利可按 `triza.ingenuity.placeholder_commitment.v1`（字段 `placeholderId` / `commitmentDigest`，详见 [VOLUNTEER-CONTRIBUTION-GUIDE.md](VOLUNTEER-CONTRIBUTION-GUIDE.md)）先仅提交含 `SHA-256` 摘要的承诺占位（不暴露正文），待正式公开后再以追加方式补全节点与边。
 
 ---
 
@@ -75,6 +76,6 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
 - `atlas/amendments/`：E1-t 全文审计、学科纠偏与双时间戳补正日志
 - `atlas/forecasts/`：2026–2030 World Models SHA-256 盲封前瞻预测登记表与逐年评分日志
 - `docs/`：GitHub Pages 交互全图（`index.html`）、架构白皮书、CISH 实证报告与论文草稿
-- `experiments/`：CISH P0（1,453 篇论文 10 年滚动回测）、P1（42 篇 ar5iv 全文审计）与 P2（样本外突变前兆）完全可复现脚本
+- `experiments/`：CISH P0（1,453 篇跨三学科论文 10 年滚动回测）、P1（78 篇 / 496 边 ar5iv `E1-t_fulltext_audited` 审计与爆发期空心引用检验）与 P2（严格时序样本外突变前兆）完全可复现脚本
 - **许可协议**：代码遵循 [LICENSE](LICENSE)（Apache-2.0），公共谱系数据遵循 [DATA-LICENSE-CC-BY-SA-4.0.md](DATA-LICENSE-CC-BY-SA-4.0.md)（CC BY-SA 4.0）。
 - **联系团队**：访问 https://triza.cn 或提交 GitHub Issue / PR，学术合作可联系 `liuwy@zgclab.edu.cn`。

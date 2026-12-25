@@ -1,6 +1,6 @@
-# Ingenuity Commons — 版本控制、纠错与多人审核治理规范 (v1.0)
+# 倕思薪火 · TRIZᵃ Ingenuity Commons (TIC) — 版本控制、纠错与多人审核治理规范 (v1.1)
 
-> **核心原则**：AI 自动抽取的大图、子图以及新旧图谱的「缝补处（Seam / Stitching Edges）」**天然默认可能出错**。所有自动抽取结果一律标为 `E0_auto_citation_crawl`（待核验候选），只有经过**志愿者（人工或自动工具）提交标准化补正 PR + CI 自动门禁 + 多人独立审核批准**后，才能进入主干并升级为 `E1-t`（已见证真值）或标记为 `disputed / superseded`。**历史记录永不删除、永不覆盖，所有纠错以 Append-Only 补正事件永久留痕。**
+> **核心原则**：AI 自动抽取的大图、子图以及新旧图谱的「缝补处（Seam / Stitching Edges）」**天然默认可能出错**。所有自动抽取结果一律标为 `E0_auto_citation_crawl`（待核验候选），只有经过**志愿者（人工或自动工具）提交标准化补正 PR + CI 自动门禁 + 多人独立审核批准**后，才能进入主干并升级为 `E1-t_fulltext_audited`（已见证真值）或标记为 `disputed / superseded`。**历史记录永不删除、永不覆盖，所有纠错以 Append-Only 补正事件永久留痕。**
 
 ---
 
@@ -11,7 +11,7 @@
 | `ERR_AI_HALLUCINATED_EDGE` | AI 自动抽取或参考文献爬虫误把“顺带提及/无关引用”标成实质依赖 | 追加 `amendment` 事件，将边状态置为 `retracted_edge` 或降级为 `passing_mention`，附原文页码/段落引文证据。 |
 | `ERR_SEAM_MISALIGNMENT` | **子图并入大图的缝补处出错**（挂载到错误父节点、重复建节点未合并、跨学科桥接张冠李戴） | 追加 `seam_rebind` 或 `node_alias_merge` 事件，把原错误缝补边标为 `superseded`，同时新增正确缝补边与对齐证据。 |
 | `ERR_CHRONOLOGY_OR_METADATA` | 年份倒挂（后发论文指向先发论文）、DOI/作者/标题错误 | 追加 `metadata_patch` 事件，附 Crossref/OpenAlex/官方公告原始 URL 与哈希。 |
-| `ERR_UPGRADE_E0_TO_E1T` | 志愿者用人工阅读或本地 `triza-byline` 验证了某条 `E0` 候选边确为实质思想继承 | 追加 `evidence_upgrade` 事件，将 `E0_auto_citation_crawl` 升级为 `E1-t_verified`，附可复验引文片段与 `byline` 摘要哈希。 |
+| `ERR_UPGRADE_E0_TO_E1T` | 志愿者用人工阅读或本地 `triza-byline` 验证了某条 `E0` 候选边确为实质思想继承 | 追加 `evidence_upgrade` 事件，将 `E0_auto_citation_crawl` 升级为 `E1-t_fulltext_audited`，附可复验引文片段与 `byline` 摘要哈希。 |
 
 ---
 

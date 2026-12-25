@@ -1,6 +1,6 @@
 # 志愿者接入指南：先承诺占位、公开再补齐（零隐私/零机密泄露）
 
-欢迎加入 **倕思人类思想谱系工程（Ingenuity Commons）**！  
+欢迎加入 **「倕思薪火」人类思想谱系计划（TRIZᵃ Ingenuity Commons，简称 TIC）**！  
 很多研究者担心“我的论文还没发、专利还没报，现在提交子图会泄露核心思路”。为此，我们专门设计了 **“双阶段接入模式（Commit-Now, Reveal-Later）”**——你在保密期内**不需要公开任何未发表细节**，只需先交一枚不可逆哈希承诺占位，等论文发表或专利公开后再按时限展开补齐！
 
 ---
@@ -46,4 +46,4 @@
    node bin/byline-render.mjs  --in my_lineage_sanitized.json --out my_explorer.html --view unified
    ```
    打开 `my_explorer.html` 确认无 API Key、无原始聊天正文、无私人联系方式；
-3. **提交 PR / 上传至 `triza.cn`**：仅提交 `my_lineage_sanitized.json` + `my_rollup.json`，系统按 **CC BY-SA 4.0** 自动校验哈希并按 DOI/arXiv/RFC 锚点并入“倕思人类思想谱系全图”。
+3. **提交 PR / 上传至 `triza.cn`**：仅提交 `my_lineage_sanitized.json` + `my_rollup.json`，系统按 **CC BY-SA 4.0** 自动校验哈希并按 DOI/arXiv/RFC 锚点并入 **TIC 人类思想谱系交互全图**（经自动 CI 与 ≥2 名独立人类审核员复核后合并）。

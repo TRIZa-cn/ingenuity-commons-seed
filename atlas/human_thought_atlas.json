@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T00:47:03Z",
+  "generatedAt": "2026-12-25T00:57:18Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 902,
-    "totalEdges": 1234,
+    "totalNodes": 938,
+    "totalEdges": 1270,
     "curatedPillars": 24,
-    "autoCrawledNodes": 878,
-    "completedRounds": 49,
-    "lastUpdatedAt": "2026-12-25T00:47:03Z"
+    "autoCrawledNodes": 914,
+    "completedRounds": 50,
+    "lastUpdatedAt": "2026-12-25T00:57:18Z"
   },
   "nodes": [
     {
@@ -131,6 +131,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=364); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1717383561",
+      "title": "2. The Interpretation of Dreams",
+      "authors": "Sigmund Freud; Joyce Crick; Ritchie Robertson et al.",
+      "year": 1913,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1093/owc/9780199537587.001.0001",
+      "openalex_id": "https://openalex.org/W1717383561",
+      "cited_by_count": 2844,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=2,844); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "P_GR_1916",
@@ -550,6 +566,22 @@
       "summary": "Round-48 TopAncestor (Computing & AI; OpenAlex cited_by=618); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1986936900",
+      "title": "The Psychology of Interpersonal Relations.",
+      "authors": "Theodore Mead Newcomb; Fritz Heider",
+      "year": 1958,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.2307/2089062",
+      "openalex_id": "https://openalex.org/W1986936900",
+      "cited_by_count": 2867,
+      "ref_count": 140,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=2,867); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2040870580",
       "title": "The perceptron: A probabilistic model for information storage and organization in the brain.",
       "authors": "Frank F. Rosenblatt",
@@ -564,6 +596,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=19,990); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1697596806",
+      "title": "Identity and the life cycle: Selected papers.",
+      "authors": "Erik Homburger Erikson",
+      "year": 1959,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1697596806",
+      "cited_by_count": 1203,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,203); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2053566542",
@@ -660,6 +708,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=3,498); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1585013689",
+      "title": "Motivation reconsidered: The concept of competence.",
+      "authors": "Robert Winthrop White",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1037/14156-005",
+      "openalex_id": "https://openalex.org/W1585013689",
+      "cited_by_count": 1190,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,190); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1526146785",
@@ -822,6 +886,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1831475266",
+      "title": "Identity : youth, and crisis",
+      "authors": "Erik Homburger Erikson",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1831475266",
+      "cited_by_count": 17324,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=17,324); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1878893887",
       "title": "Human Memory: A Proposed System and its Control Processes",
       "authors": "Richard C. Atkinson; Richard M. Shiffrin",
@@ -918,6 +998,22 @@
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=6,096); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2046677541",
+      "title": "Universals and cultural differences in facial expressions of emotion.",
+      "authors": "Paul Ekman",
+      "year": 1972,
+      "domain": "Cybersecurity",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2046677541",
+      "cited_by_count": 3366,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=3,366); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2075510082",
       "title": "Characteristics of Random Nets of Analog Neuron-Like Elements",
       "authors": "Shun-Ichi Amarimber",
@@ -964,6 +1060,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 22,
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=938); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W565121618",
+      "title": "Anxiety: Current Trends in Theory and Research",
+      "authors": "Charles Donald Spielberger",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W565121618",
+      "cited_by_count": 1353,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,353); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1514875444",
@@ -1078,6 +1190,22 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=5,281); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1777859530",
+      "title": "An approach to environmental psychology",
+      "authors": "Albert Mehrabian; James A. Russell",
+      "year": 1974,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1777859530",
+      "cited_by_count": 8819,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=8,819); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2145964906",
       "title": "Theorems on factorization and primality testing",
       "authors": "John M. Pollard",
@@ -1188,6 +1316,22 @@
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=817); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1519477688",
+      "title": "To have or to be?",
+      "authors": "Erich Fromm",
+      "year": 1976,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1519477688",
+      "cited_by_count": 758,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=758); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2012857639",
       "title": "Riemann's hypothesis and tests for primality",
       "authors": "Gary Lee Miller",
@@ -1268,6 +1412,22 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=738); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2003653478",
+      "title": "Evidence for a three-factor theory of emotions",
+      "authors": "James A. Russell; Albert Mehrabian",
+      "year": 1977,
+      "domain": "Cybersecurity",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1016/0092-6566(77)90037-x",
+      "openalex_id": "https://openalex.org/W2003653478",
+      "cited_by_count": 2601,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,601); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2023299380",
       "title": "A Transformation System for Developing Recursive Programs",
       "authors": "Rod M. Burstall; John Darlington",
@@ -1330,6 +1490,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=8,812); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1493636223",
+      "title": "Against Our Will: Men, Women and Rape",
+      "authors": "Daniel F. Hobbs; Susan Brownmiller",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.2307/582736",
+      "openalex_id": "https://openalex.org/W1493636223",
+      "cited_by_count": 538,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=538); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1550621568",
+      "title": "Social Learning Theory.",
+      "authors": "Jackson Kytle; Albert Bandura",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.2307/2065952",
+      "openalex_id": "https://openalex.org/W1550621568",
+      "cited_by_count": 3508,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981455414",
@@ -1396,6 +1588,22 @@
       "summary": "Round-12 HighImpactSeed (Cybersecurity; OpenAlex cited_by=19,260); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1491087240",
+      "title": "Quasi-experimentation : design & analysis issues for field settings",
+      "authors": "Thomas D. Cook; Donald Thomas Campbell",
+      "year": 1979,
+      "domain": "Math & GameTheory",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1491087240",
+      "cited_by_count": 15784,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Math & GameTheory; OpenAlex cited_by=15,784); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1525451859",
       "title": "DIGITALIZED SIGNATURES AND PUBLIC-KEY FUNCTIONS AS INTRACTABLE AS FACTORIZATION",
       "authors": "Michael O. Rabin",
@@ -1426,6 +1634,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=34,997); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2046220546",
+      "title": "A psychological taxonomy of trait-descriptive terms: The interpersonal domain.",
+      "authors": "Jerry S. Wiggins",
+      "year": 1979,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1037/0022-3514.37.3.395",
+      "openalex_id": "https://openalex.org/W2046220546",
+      "cited_by_count": 1881,
+      "ref_count": 61,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,881); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2056418346",
+      "title": "The robust beauty of improper linear models in decision making.",
+      "authors": "Robyn Mason Dawes",
+      "year": 1979,
+      "domain": "Cybersecurity",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1037/0003-066x.34.7.571",
+      "openalex_id": "https://openalex.org/W2056418346",
+      "cited_by_count": 2279,
+      "ref_count": 45,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,279); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2141420453",
@@ -1684,6 +1924,22 @@
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=6,906); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967741051",
+      "title": "The negative side of social interaction: Impact on psychological well-being.",
+      "authors": "Karen S. Rook",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1037/0022-3514.46.5.1097",
+      "openalex_id": "https://openalex.org/W1967741051",
+      "cited_by_count": 1993,
+      "ref_count": 38,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,993); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2112246162",
       "title": "Neurons with graded response have collective computational properties like those of two-state neurons.",
       "authors": "John J. Hopfield",
@@ -1730,6 +1986,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=3,892); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1576632858",
+      "title": "The Man Who Mistook His Wife for a Hat and Other Clinical Tales",
+      "authors": "Oliver W. Sacks",
+      "year": 1985,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1576632858",
+      "cited_by_count": 449,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=449); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2042492924",
@@ -1808,6 +2080,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopAncestor (Computing & AI; OpenAlex cited_by=4,136); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1520548237",
+      "title": "The cultural biography of things: commoditization as process",
+      "authors": "Igor Kopytoff",
+      "year": 1986,
+      "domain": "Biology & Med",
+      "tier": "L50_TopAncestor",
+      "doi": "10.1017/cbo9780511819582.004",
+      "openalex_id": "https://openalex.org/W1520548237",
+      "cited_by_count": 6617,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=6,617); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2010526455",
@@ -1986,6 +2274,22 @@
       "summary": "Round-14 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,354); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2162153512",
+      "title": "Self-discrepancy: A theory relating self and affect.",
+      "authors": "Edward Tory Higgins",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/0033-295x.94.3.319",
+      "openalex_id": "https://openalex.org/W2162153512",
+      "cited_by_count": 10292,
+      "ref_count": 140,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=10,292); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1511715654",
       "title": "A cognitive theory of consciousness",
       "authors": "Bernard J. Baars",
@@ -2114,6 +2418,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=12,158); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2148905283",
+      "title": "Development and validation of brief measures of positive and negative affect: The PANAS scales.",
+      "authors": "David Watson; Lee Anna Clark; Auke Tellegen",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/0022-3514.54.6.1063",
+      "openalex_id": "https://openalex.org/W2148905283",
+      "cited_by_count": 50869,
+      "ref_count": 50,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=50,869); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2154642048",
       "title": "Learning Internal Representations by Error Propagation",
       "authors": "David E. Rumelhart; Geoffrey E. Hinton; R. J. Williams",
@@ -2160,6 +2480,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,164); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1964924375",
+      "title": "Who is the Celebrity Endorser? Cultural Foundations of the Endorsement Process",
+      "authors": "Grant David McCracken",
+      "year": 1989,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1086/209217",
+      "openalex_id": "https://openalex.org/W1964924375",
+      "cited_by_count": 4884,
+      "ref_count": 38,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=4,884); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1970606468",
@@ -2482,6 +2818,22 @@
       "summary": "Round-47 TopAncestor (Biology & Med; OpenAlex cited_by=3,901); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2097780989",
+      "title": "Culture and the Self: Implications for Cognition, Emotion, and Motivation",
+      "authors": "Hazel Rose Markus; Shinobu Kitayama",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.4324/9781315051888-16",
+      "openalex_id": "https://openalex.org/W2097780989",
+      "cited_by_count": 26717,
+      "ref_count": 189,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=26,717); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2150884987",
       "title": "Adaptive Mixtures of Local Experts",
       "authors": "Robert A. Jacobs; Michael I. Jordan; Steven J. Nowlan et al.",
@@ -2706,6 +3058,22 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=12,064); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2167557160",
+      "title": "Measuring emotion: The self-assessment manikin and the semantic differential",
+      "authors": "Margaret M. Bradley; Peter J. Lang",
+      "year": 1994,
+      "domain": "Computing & AI",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1016/0005-7916(94)90063-9",
+      "openalex_id": "https://openalex.org/W2167557160",
+      "cited_by_count": 12225,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Computing & AI; OpenAlex cited_by=12,225); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2334782222",
       "title": "Markov Decision Processes: Discrete Stochastic Dynamic Programming",
       "authors": "Martin L. Puterman",
@@ -2864,6 +3232,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,180); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2030441548",
+      "title": "Effects of feedback intervention on performance: A historical review, a meta-analysis, and a preliminary feedback intervention theory.",
+      "authors": "Avraham N. Kluger; Angelo S. DeNisi",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/0033-2909.119.2.254",
+      "openalex_id": "https://openalex.org/W2030441548",
+      "cited_by_count": 8513,
+      "ref_count": 257,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,513); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2107726111",
@@ -3122,6 +3506,22 @@
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=12,037); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3121590070",
+      "title": "Dimensions of Brand Personality",
+      "authors": "Jennifer Lynn Aaker",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1177/002224379703400304",
+      "openalex_id": "https://openalex.org/W3121590070",
+      "cited_by_count": 11583,
+      "ref_count": 39,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=11,583); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4233188495",
       "title": "A threat in the air: How stereotypes shape intellectual identity and performance.",
       "authors": "Claude M. Steele",
@@ -3314,6 +3714,22 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=77,225); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2113136459",
+      "title": "Consumers and Their Brands: Developing Relationship Theory in Consumer Research",
+      "authors": "Susan M. Fournier",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1086/209515",
+      "openalex_id": "https://openalex.org/W2113136459",
+      "cited_by_count": 11180,
+      "ref_count": 43,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=11,180); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2113242816",
       "title": "The random subspace method for constructing decision forests",
       "authors": "Tin Kam Ho",
@@ -3422,6 +3838,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=2,895); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1965574139",
+      "title": "Whence Consumer Loyalty?",
+      "authors": "Richard L. Oliver",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1177/00222429990634s105",
+      "openalex_id": "https://openalex.org/W1965574139",
+      "cited_by_count": 17948,
+      "ref_count": 33,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=17,948); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2008620264",
@@ -3888,6 +4320,38 @@
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=1,101); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2023991906",
+      "title": "Does Doing Good Always Lead to Doing Better? Consumer Reactions to Corporate Social Responsibility",
+      "authors": "Sankar Sen; CB Bhattacharya",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1509/jmkr.38.2.225.18838",
+      "openalex_id": "https://openalex.org/W2023991906",
+      "cited_by_count": 6267,
+      "ref_count": 41,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=6,267); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2048385562",
+      "title": "The Influence of Culture, Community, and the Nested‐Self in the Stress Process: Advancing Conservation of Resources Theory",
+      "authors": "Stevan E. Hobfoll",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1111/1464-0597.00062",
+      "openalex_id": "https://openalex.org/W2048385562",
+      "cited_by_count": 9568,
+      "ref_count": 112,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=9,568); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2112036188",
       "title": "Completely Derandomized Self-Adaptation in Evolution Strategies",
       "authors": "Nikolaus Hansen; Andreas Ostermeier",
@@ -3902,6 +4366,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 45,
       "summary": "Round-45 TopAncestor (Computing & AI; OpenAlex cited_by=6,035); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2127625785",
+      "title": "The job demands-resources model of burnout.",
+      "authors": "Evangelia Demerouti; Arnold B. Bakker; Friedhelm Nachreiner et al.",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/0021-9010.86.3.499",
+      "openalex_id": "https://openalex.org/W2127625785",
+      "cited_by_count": 22310,
+      "ref_count": 135,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=22,310); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2151972741",
@@ -4014,6 +4494,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=535); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1997397294",
+      "title": "Social and Psychological Resources and Adaptation",
+      "authors": "Stevan E. Hobfoll",
+      "year": 2002,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/1089-2680.6.4.307",
+      "openalex_id": "https://openalex.org/W1997397294",
+      "cited_by_count": 6130,
+      "ref_count": 114,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=6,130); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2041688602",
@@ -4384,6 +4880,22 @@
       "summary": "Round-36 TopAncestor (Hardware; OpenAlex cited_by=2,731); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2134031328",
+      "title": "Core affect and the psychological construction of emotion.",
+      "authors": "James A. Russell",
+      "year": 2003,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1037/0033-295x.110.1.145",
+      "openalex_id": "https://openalex.org/W2134031328",
+      "cited_by_count": 8024,
+      "ref_count": 197,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,024); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2164634022",
       "title": "Methods for identifying versioned and plagiarized documents",
       "authors": "Timothy C. Hoad; Justin W. Zobel",
@@ -4640,6 +5152,22 @@
       "summary": "Round-23 TopAncestor (Computing & AI; OpenAlex cited_by=744); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2162042436",
+      "title": "Coping: Pitfalls and Promise",
+      "authors": "Susan Folkman; Judith T. Moskowitz",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1146/annurev.psych.55.090902.141456",
+      "openalex_id": "https://openalex.org/W2162042436",
+      "cited_by_count": 5351,
+      "ref_count": 118,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,351); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1488058190",
       "title": "Cache Attacks and Countermeasures: The Case of AES",
       "authors": "Dag Arne Osvik; Adi Shamir; Eran Tromer",
@@ -4800,6 +5328,22 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=561); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2072544276",
+      "title": "Burnout and work engagement among teachers",
+      "authors": "Jari Hakanen; Arnold B. Bakker; Wilmar B. Schaufeli",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1016/j.jsp.2005.11.001",
+      "openalex_id": "https://openalex.org/W2072544276",
+      "cited_by_count": 5306,
+      "ref_count": 57,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,306); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2083381199",
       "title": "Conserved Seed Pairing, Often Flanked by Adenosines, Indicates that Thousands of Human Genes are MicroRNA Targets",
       "authors": "Benjamin P. Lewis; Christopher B. Burge; David P. Bartel",
@@ -4910,6 +5454,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=2,239); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2170518204",
+      "title": "Consumer Culture Theory (CCT): Twenty Years of Research",
+      "authors": "Eric J. Arnould; Craig J. Thompson",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1086/426626",
+      "openalex_id": "https://openalex.org/W2170518204",
+      "cited_by_count": 5751,
+      "ref_count": 172,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,751); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2182775229",
@@ -9629,6 +10189,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 23,
       "summary": "Round-23 TopDescendant (Computing & AI; OpenAlex cited_by=25,650); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2625774310",
+      "title": "Conservation of Resources in the Organizational Context: The Reality of Resources and Their Consequences",
+      "authors": "Stevan E. Hobfoll; Jonathon R. B. Halbesleben; Jean‐Pierre Neveu et al.",
+      "year": 2017,
+      "domain": "Biology & Med",
+      "tier": "L50_TopDescendant",
+      "doi": "10.1146/annurev-orgpsych-032117-104640",
+      "openalex_id": "https://openalex.org/W2625774310",
+      "cited_by_count": 8198,
+      "ref_count": 153,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50,
+      "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,198); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2626778328",
@@ -23052,6 +23628,258 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49
+    },
+    {
+      "source": "OA_W1831475266",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1491087240",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1550621568",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1717383561",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1967741051",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W565121618",
+      "target": "OA_W4248161867",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W2127625785",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W2048385562",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W2625774310",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W1997397294",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W2162042436",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W4248161867",
+      "target": "OA_W2072544276",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1777859530",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2046677541",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1986936900",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2003653478",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2056418346",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2046220546",
+      "target": "OA_W2149628368",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2148905283",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2097780989",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2167557160",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2162153512",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2030441548",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2149628368",
+      "target": "OA_W2134031328",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1520548237",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1697596806",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1585013689",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1519477688",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1493636223",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W1576632858",
+      "target": "OA_W2054347393",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W1965574139",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W3121590070",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W2113136459",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W2023991906",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W2170518204",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
+    },
+    {
+      "source": "OA_W2054347393",
+      "target": "OA_W1964924375",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 50
     }
   ]
 }

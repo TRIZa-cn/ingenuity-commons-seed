@@ -44,3 +44,4 @@
 {"round": 47, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T00:26:56Z", "frontier_expanded": 3, "new_nodes": 15, "new_edges": 24, "total_nodes": 870, "total_edges": 1199}
 {"round": 48, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T00:36:55Z", "frontier_expanded": 3, "new_nodes": 16, "new_edges": 18, "total_nodes": 886, "total_edges": 1217}
 {"round": 49, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T00:47:03Z", "frontier_expanded": 3, "new_nodes": 16, "new_edges": 17, "total_nodes": 902, "total_edges": 1234}
+{"round": 50, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T00:57:18Z", "frontier_expanded": 3, "new_nodes": 36, "new_edges": 36, "total_nodes": 938, "total_edges": 1270}

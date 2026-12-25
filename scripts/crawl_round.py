@@ -217,7 +217,9 @@ def classify_domain(work, fallback_domain):
         return "Math & GameTheory"
     if "physics" in fd_name or "astronomy" in fd_name:
         return "Physics"
-    if "medicine" in fd_name or "biolog" in fd_name or "neuroscience" in fd_name or "health" in dm_name or "life sciences" in dm_name:
+    if "medicine" in fd_name or "biolog" in fd_name or "neuroscience" in fd_name or "psycholog" in fd_name or "health" in dm_name or "life sciences" in dm_name:
+        return "Biology & Med"
+    if "social sciences" in dm_name or "arts" in dm_name or "humanities" in fd_name or "education" in fd_name or "linguist" in sf_name:
         return "Biology & Med"
     if "computer science" in fd_name:
         return "Computing & AI"

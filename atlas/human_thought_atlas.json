@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T00:25:27Z",
+  "generatedAt": "2026-12-25T00:26:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 855,
-    "totalEdges": 1175,
+    "totalNodes": 870,
+    "totalEdges": 1199,
     "curatedPillars": 24,
-    "autoCrawledNodes": 831,
-    "completedRounds": 46,
-    "lastUpdatedAt": "2026-12-25T00:25:27Z"
+    "autoCrawledNodes": 846,
+    "completedRounds": 47,
+    "lastUpdatedAt": "2026-12-25T00:26:56Z"
   },
   "nodes": [
     {
@@ -452,6 +452,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=19,990); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2053566542",
+      "title": "The information available in brief visual presentations.",
+      "authors": "George Sperling",
+      "year": 1960,
+      "domain": "World Models",
+      "tier": "L47_TopAncestor",
+      "doi": "10.1037/h0093759",
+      "openalex_id": "https://openalex.org/W2053566542",
+      "cited_by_count": 4752,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=4,752); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2105934661",
@@ -1762,6 +1778,22 @@
       "summary": "Round-14 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,354); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1511715654",
+      "title": "A cognitive theory of consciousness",
+      "authors": "Bernard J. Baars",
+      "year": 1988,
+      "domain": "World Models",
+      "tier": "L47_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1511715654",
+      "cited_by_count": 5041,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=5,041); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1613359937",
       "title": "Capabilities of three-layered perceptrons",
       "authors": "Irie; Miyake",
@@ -2160,6 +2192,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=365); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2085989895",
+      "title": "Preface: Cerebral Cortex Has Come of Age",
+      "authors": "Patricia S. Goldman; Pasko T. Rakic",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "tier": "L47_TopAncestor",
+      "doi": "10.1093/cercor/1.1.1-a",
+      "openalex_id": "https://openalex.org/W2085989895",
+      "cited_by_count": 3901,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (Biology & Med; OpenAlex cited_by=3,901); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2150884987",
@@ -4240,6 +4288,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,368); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1978476682",
+      "title": "Breakdown of Cortical Effective Connectivity During Sleep",
+      "authors": "Marcello Massimini; Fabio Ferrarelli; Reto Huber et al.",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L47_TopAncestor",
+      "doi": "10.1126/science.1117256",
+      "openalex_id": "https://openalex.org/W1978476682",
+      "cited_by_count": 1842,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (Biology & Med; OpenAlex cited_by=1,842); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1989170879",
       "title": "Evolution of Binary Black-Hole Spacetimes",
       "authors": "Frans Pretorius",
@@ -6032,6 +6096,22 @@
       "summary": "Round-38 HighImpactSeed (Cybersecurity; OpenAlex cited_by=39); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2015303758",
+      "title": "Experimental and Theoretical Approaches to Conscious Processing",
+      "authors": "Stanislas Dehaene; Jean‐Pierre Changeux",
+      "year": 2011,
+      "domain": "World Models",
+      "tier": "L47_TopAncestor",
+      "doi": "10.1016/j.neuron.2011.03.018",
+      "openalex_id": "https://openalex.org/W2015303758",
+      "cited_by_count": 4042,
+      "ref_count": 340,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=4,042); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2019149276",
       "title": "Asymptotic formulae for likelihood-based tests of new physics",
       "authors": "Glen Cowan; Kyle Stuart Cranmer; Eilam Gross et al.",
@@ -7022,6 +7102,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=143); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969469858",
+      "title": "From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0",
+      "authors": "Masafumi Oizumi; Larissa Albantakis; Giulio Tononi",
+      "year": 2014,
+      "domain": "World Models",
+      "tier": "L47_TopAncestor",
+      "doi": "10.1371/journal.pcbi.1003588",
+      "openalex_id": "https://openalex.org/W1969469858",
+      "cited_by_count": 1832,
+      "ref_count": 61,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=1,832); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1994870116",
@@ -8160,6 +8256,22 @@
       "summary": "Round-36 TopDescendant (Cybersecurity; OpenAlex cited_by=789); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2339840868",
+      "title": "Neural correlates of consciousness: progress and problems",
+      "authors": "Christof Koch; Marcello Massimini; Mélanie Boly et al.",
+      "year": 2016,
+      "domain": "World Models",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1038/nrn.2016.22",
+      "openalex_id": "https://openalex.org/W2339840868",
+      "cited_by_count": 2220,
+      "ref_count": 242,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (World Models; OpenAlex cited_by=2,220); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2340897893",
       "title": "The Cityscapes Dataset for Semantic Urban Scene Understanding",
       "authors": "Marius Cordts; Mohamed Omran; Sebastian Ramos et al.",
@@ -9197,6 +9309,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 28,
       "summary": "Round-28 HighImpactSeed (Cybersecurity; OpenAlex cited_by=759); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2765831433",
+      "title": "What is consciousness, and could machines have it?",
+      "authors": "Stanislas Dehaene; Hakwan C. Lau; Sid Kouider",
+      "year": 2017,
+      "domain": "World Models",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1126/science.aan8871",
+      "openalex_id": "https://openalex.org/W2765831433",
+      "cited_by_count": 1256,
+      "ref_count": 90,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (World Models; OpenAlex cited_by=1,256); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2766447205",
@@ -10878,6 +11006,22 @@
       "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=9,188); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3009555114",
+      "title": "Conscious Processing and the Global Neuronal Workspace Hypothesis",
+      "authors": "George A. Mashour; Pieter R. Roelfsema; Jean‐Pierre Changeux et al.",
+      "year": 2020,
+      "domain": "World Models",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1016/j.neuron.2020.01.026",
+      "openalex_id": "https://openalex.org/W3009555114",
+      "cited_by_count": 1791,
+      "ref_count": 249,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (World Models; OpenAlex cited_by=1,791); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3010233963",
       "title": "The Incubation Period of Coronavirus Disease 2019 (COVID-19) From Publicly Reported Confirmed Cases: Estimation and Application",
       "authors": "Stephen A. Lauer; Kyra H. Grantz; Qifang Bi et al.",
@@ -11500,6 +11644,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=4,749); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3113180287",
+      "title": "Recovery from disorders of consciousness: mechanisms, prognosis and emerging therapies",
+      "authors": "Brian L. Edlow; Jan Claassen; Nicholas D. Schiff et al.",
+      "year": 2020,
+      "domain": "Biology & Med",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1038/s41582-020-00428-x",
+      "openalex_id": "https://openalex.org/W3113180287",
+      "cited_by_count": 873,
+      "ref_count": 292,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (Biology & Med; OpenAlex cited_by=873); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3116286104",
@@ -12142,6 +12302,22 @@
       "summary": "Round-28 HighImpactSeed (Cybersecurity; OpenAlex cited_by=903); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4225414052",
+      "title": "Theories of consciousness",
+      "authors": "Anil K. Seth; Tim Bayne",
+      "year": 2022,
+      "domain": "World Models",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1038/s41583-022-00587-4",
+      "openalex_id": "https://openalex.org/W4225414052",
+      "cited_by_count": 1721,
+      "ref_count": 169,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (World Models; OpenAlex cited_by=1,721); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4226002507",
       "title": "Masked Autoencoders Are Scalable Vision Learners",
       "authors": "Kaiming He; Xinlei Chen; Saining Xie et al.",
@@ -12652,6 +12828,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 41,
       "summary": "Round-41 TopDescendant (World Models; OpenAlex cited_by=1,064); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4387700987",
+      "title": "Integrated information theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms",
+      "authors": "Larissa Albantakis; Leonardo S. Barbosa; Graham Findlay et al.",
+      "year": 2023,
+      "domain": "Cybersecurity",
+      "tier": "L47_TopDescendant",
+      "doi": "10.1371/journal.pcbi.1011465",
+      "openalex_id": "https://openalex.org/W4387700987",
+      "cited_by_count": 844,
+      "ref_count": 71,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (Cybersecurity; OpenAlex cited_by=844); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4389326242",
@@ -13598,6 +13790,38 @@
       "summary": "Round-24 TopDescendant (Cybersecurity; OpenAlex cited_by=9,670); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4417100212",
+      "title": "X-VLA: Soft-Prompted Transformer as Scalable Cross-Embodiment Vision-Language-Action Model",
+      "authors": "Jinliang Zheng; Jianxiong Li; Zhihao Wang et al.",
+      "year": 2026,
+      "domain": "Computing & AI",
+      "tier": "L47_TopDescendant",
+      "doi": "10.48550/arxiv.2510.10274",
+      "openalex_id": "https://openalex.org/W4417100212",
+      "cited_by_count": 667,
+      "ref_count": 91,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (Computing & AI; OpenAlex cited_by=667); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7125496427",
+      "title": "Cosmos Policy: Fine-Tuning Video Models for Visuomotor Control and Planning",
+      "authors": "Moo Jin Kim; Yihuai Gao; Tsung-Yi Lin et al.",
+      "year": 2026,
+      "domain": "Cybersecurity",
+      "tier": "L47_TopDescendant",
+      "doi": "10.48550/arxiv.2601.16163",
+      "openalex_id": "https://openalex.org/W7125496427",
+      "cited_by_count": 765,
+      "ref_count": 46,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (Cybersecurity; OpenAlex cited_by=765); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W7126180855",
       "title": "Causal World Modeling for Robot Control",
       "authors": "Lin Li; Qihang Zhang; Yiming Luo et al.",
@@ -13628,6 +13852,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopDescendant (World Models; OpenAlex cited_by=1,169); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7138923929",
+      "title": "Fast-WAM: Do World Action Models Need Test-time Future Imagination?",
+      "authors": "Tianyuan Yuan; Zibin Dong; Yicheng Liu et al.",
+      "year": 2026,
+      "domain": "World Models",
+      "tier": "L47_TopDescendant",
+      "doi": "10.48550/arxiv.2603.16666",
+      "openalex_id": "https://openalex.org/W7138923929",
+      "cited_by_count": 894,
+      "ref_count": 37,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47,
+      "summary": "Round-47 TopDescendant (World Models; OpenAlex cited_by=894); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W7161117413",
@@ -21887,6 +22127,174 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 46
+    },
+    {
+      "source": "C_RESNET_2016",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2963341956",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2626778328",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W3135367836",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W3030163527",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4322718191",
+      "target": "OA_W4414674749",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W4417261359",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W7130552073",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W7138923929",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W7126180855",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W7125496427",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W4414674749",
+      "target": "OA_W4417100212",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2015303758",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2085989895",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W1978476682",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W1969469858",
+      "target": "OA_W2394834952",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W2339840868",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W3009555114",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W4225414052",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W2765831433",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W3113180287",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
+    },
+    {
+      "source": "OA_W2394834952",
+      "target": "OA_W4387700987",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 47
     }
   ]
 }

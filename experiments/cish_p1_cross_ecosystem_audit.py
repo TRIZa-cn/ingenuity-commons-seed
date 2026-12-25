@@ -19,6 +19,7 @@ Output:
 """
 
 import argparse
+import concurrent.futures
 import hashlib
 import json
 import math
@@ -27,6 +28,7 @@ import re
 import socket
 import statistics
 import sys
+import threading
 import time
 import urllib.parse
 import urllib.request
@@ -360,130 +362,146 @@ def save_state(state):
     os.replace(tmp, CROSS_OUT)
 
 
+def audit_single_pmc_paper(r, domain_label, regime_label, max_refs_per_paper=8):
+    pmcid = r.get("pmcid")
+    title_raw = r.get("title") or ""
+    if not pmcid or "RETRACTED" in title_raw.upper() or "LITERATURE REVIEW" in title_raw.upper():
+        return None
+    pub_year = int(r.get("pubYear") or 0)
+    if pub_year < 2012 or pub_year > 2026:
+        return None
+    try:
+        xml_txt = http_get_text(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML", timeout=20, retries=1)
+        refs, cite_stats, has_method_sec = parse_pmc_jats(xml_txt)
+    except Exception:
+        return None
+    if not has_method_sec or len(refs) < 10:
+        return None
+    cited_doi_refs = [rf for rid, rf in refs.items() if rf["doi"] and cite_stats[rid]["total"] > 0]
+    if len(cited_doi_refs) < 5:
+        return None
+    oa_map = resolve_dois_openalex([rf["doi"] for rf in cited_doi_refs[:35]])
+    resolved = []
+    for rf in cited_doi_refs:
+        oa = oa_map.get(rf["doi"])
+        if oa:
+            resolved.append((rf, oa))
+    if len(resolved) < 5:
+        return None
+    resolved.sort(key=lambda pair: pair[1]["cited_by_count"], reverse=True)
+    chosen = resolved[:max_refs_per_paper]
+    preds_meta = [pair[1] for pair in chosen]
+    e0_shares = compute_e0_shares(pub_year, preds_meta)
+
+    raw_e1 = []
+    per_edge_rec = []
+    for (rf, oa), e0_pct in zip(chosen, e0_shares):
+        st = cite_stats[rf["rid"]]
+        score = 1.0 * st["total"] + 3.0 * st["method"] + 1.5 * st["substantive"]
+        raw_e1.append(score)
+        per_edge_rec.append((rf, oa, st, e0_pct, score))
+    e1_sum = sum(raw_e1) or 1.0
+
+    paper_edges = []
+    e0_vec, e1_vec = [], []
+    for rf, oa, st, e0_pct, score in per_edge_rec:
+        e1_pct = round(100.0 * score / e1_sum, 2)
+        e0_vec.append(e0_pct)
+        e1_vec.append(e1_pct)
+        hollow = (st["method"] == 0 and st["total"] > 0)
+        core_dep = (st["method"] >= 1)
+        paper_edges.append({
+            "ecosystem": "pmc_biomed",
+            "domain": domain_label,
+            "regime": regime_label,
+            "target_id": pmcid,
+            "target_year": pub_year,
+            "source_id": oa["id"] or ("doi:" + rf["doi"]),
+            "source_doi": rf["doi"],
+            "source_title": (oa["title"] or rf["title"])[:110],
+            "source_cited_by": oa["cited_by_count"],
+            "located_in_bib": True,
+            "total_mentions": st["total"],
+            "method_mentions": st["method"],
+            "results_mentions": st["results"],
+            "intro_disc_mentions": st["intro_disc"],
+            "substantive_mentions": st["substantive"],
+            "e0_share_pct": e0_pct,
+            "e1t_share_pct": e1_pct,
+            "hollow_citation": hollow,
+            "core_method_dependency": core_dep,
+        })
+
+    e0_top = max(range(len(e0_vec)), key=lambda idx: e0_vec[idx])
+    e1_top = max(range(len(e1_vec)), key=lambda idx: e1_vec[idx])
+    paper_obj = {
+        "paper_id": pmcid,
+        "ecosystem": "pmc_biomed",
+        "domain": domain_label,
+        "regime": regime_label,
+        "title": title_raw[:140],
+        "year": pub_year,
+        "journal": r.get("journalTitle") or "",
+        "total_refs_in_paper": len(refs),
+        "audited_edges": len(paper_edges),
+        "located_edges": len(paper_edges),
+        "hollow_edges": sum(1 for e in paper_edges if e["hollow_citation"]),
+        "core_method_edges": sum(1 for e in paper_edges if e["core_method_dependency"]),
+        "top1_match": (e0_top == e1_top),
+        "xml_sha256_prefix": hashlib.sha256(xml_txt.encode("utf-8", errors="ignore")).hexdigest()[:16],
+    }
+    return paper_obj, paper_edges
+
+
 def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, state=None, max_refs_per_paper=8):
     new_papers = []
     new_edges = []
     if target_n <= 0:
         return new_papers, new_edges
     per_q = max(1, math.ceil(target_n / max(1, len(queries))))
+    lock = threading.Lock()
 
     for qi, q in enumerate(queries):
         if len(new_papers) >= target_n:
             break
-        added_this_q = 0
         results = get_pmc_candidates_cached(q, f"{domain_label}_q{qi}")
-        for r in results:
-            if added_this_q >= per_q or len(new_papers) >= target_n:
-                break
-            pmcid = r.get("pmcid")
-            title_raw = r.get("title") or ""
-            if not pmcid or pmcid in seen_ids or "RETRACTED" in title_raw.upper() or "LITERATURE REVIEW" in title_raw.upper():
-                continue
-            pub_year = int(r.get("pubYear") or 0)
-            if pub_year < 2012 or pub_year > 2026:
-                continue
-            # Fetch JATS XML
-            try:
-                xml_txt = http_get_text(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML", timeout=22)
-                refs, cite_stats, has_method_sec = parse_pmc_jats(xml_txt)
-            except Exception:
-                continue
-            if not has_method_sec or len(refs) < 10:
-                continue
-            # Filter refs with DOIs that appear in body text
-            cited_doi_refs = [rf for rid, rf in refs.items() if rf["doi"] and cite_stats[rid]["total"] > 0]
-            if len(cited_doi_refs) < 5:
-                continue
-            oa_map = resolve_dois_openalex([rf["doi"] for rf in cited_doi_refs[:35]])
-            resolved = []
-            for rf in cited_doi_refs:
-                oa = oa_map.get(rf["doi"])
-                if oa:
-                    resolved.append((rf, oa))
-            if len(resolved) < 5:
-                continue
-            # Sort by OpenAlex cited_by_count desc (matching ar5iv top-k predecessor protocol)
-            resolved.sort(key=lambda pair: pair[1]["cited_by_count"], reverse=True)
-            chosen = resolved[:max_refs_per_paper]
-
-            preds_meta = [pair[1] for pair in chosen]
-            e0_shares = compute_e0_shares(pub_year, preds_meta)
-
-            raw_e1 = []
-            per_edge_rec = []
-            for (rf, oa), e0_pct in zip(chosen, e0_shares):
-                st = cite_stats[rf["rid"]]
-                score = 1.0 * st["total"] + 3.0 * st["method"] + 1.5 * st["substantive"]
-                raw_e1.append(score)
-                per_edge_rec.append((rf, oa, st, e0_pct, score))
-            e1_sum = sum(raw_e1) or 1.0
-
-            paper_edges = []
-            e0_vec, e1_vec = [], []
-            for rf, oa, st, e0_pct, score in per_edge_rec:
-                e1_pct = round(100.0 * score / e1_sum, 2)
-                e0_vec.append(e0_pct)
-                e1_vec.append(e1_pct)
-                hollow = (st["method"] == 0 and st["total"] > 0)
-                core_dep = (st["method"] >= 1)
-                edge_obj = {
-                    "ecosystem": "pmc_biomed",
-                    "domain": domain_label,
-                    "regime": regime_label,
-                    "target_id": pmcid,
-                    "target_year": pub_year,
-                    "source_id": oa["id"] or ("doi:" + rf["doi"]),
-                    "source_doi": rf["doi"],
-                    "source_title": (oa["title"] or rf["title"])[:110],
-                    "source_cited_by": oa["cited_by_count"],
-                    "located_in_bib": True,
-                    "total_mentions": st["total"],
-                    "method_mentions": st["method"],
-                    "results_mentions": st["results"],
-                    "intro_disc_mentions": st["intro_disc"],
-                    "substantive_mentions": st["substantive"],
-                    "e0_share_pct": e0_pct,
-                    "e1t_share_pct": e1_pct,
-                    "hollow_citation": hollow,
-                    "core_method_dependency": core_dep,
-                }
-                paper_edges.append(edge_obj)
-
-            e0_top = max(range(len(e0_vec)), key=lambda idx: e0_vec[idx])
-            e1_top = max(range(len(e1_vec)), key=lambda idx: e1_vec[idx])
-            top1_match = (e0_top == e1_top)
-            paper_obj = {
-                "paper_id": pmcid,
-                "ecosystem": "pmc_biomed",
-                "domain": domain_label,
-                "regime": regime_label,
-                "title": (r.get("title") or "")[:140],
-                "year": pub_year,
-                "journal": r.get("journalTitle") or "",
-                "total_refs_in_paper": len(refs),
-                "audited_edges": len(paper_edges),
-                "located_edges": len(paper_edges),
-                "hollow_edges": sum(1 for e in paper_edges if e["hollow_citation"]),
-                "core_method_edges": sum(1 for e in paper_edges if e["core_method_dependency"]),
-                "top1_match": top1_match,
-                "xml_sha256_prefix": hashlib.sha256(xml_txt.encode("utf-8", errors="ignore")).hexdigest()[:16],
-            }
-            seen_ids.add(pmcid)
-            new_papers.append(paper_obj)
-            new_edges.extend(paper_edges)
-            added_this_q += 1
-            if state is not None:
-                state["papers"].append(paper_obj)
-                state["edges"].extend(paper_edges)
-                if len(new_papers) % 3 == 0:
-                    save_state(state)
-            print(
-                f"  +PMC [{len(new_papers):02d}] ({pub_year}, {domain_label}) {pmcid} | "
-                f"edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)} | {paper_obj['title'][:48]}",
-                flush=True,
-            )
-            time.sleep(0.2)
-
+        # Filter unseen candidates in deterministic order; take small waves of 4 concurrently
+        unseen = [
+            r for r in results
+            if r.get("pmcid") and r["pmcid"] not in seen_ids
+            and "RETRACTED" not in (r.get("title") or "").upper()
+            and "LITERATURE REVIEW" not in (r.get("title") or "").upper()
+        ]
+        added_this_q = 0
+        idx = 0
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            while idx < len(unseen) and added_this_q < per_q and len(new_papers) < target_n:
+                need = min(per_q - added_this_q, target_n - len(new_papers))
+                wave = unseen[idx : idx + max(4, need + 2)]
+                idx += len(wave)
+                futs = [pool.submit(audit_single_pmc_paper, r, domain_label, regime_label, max_refs_per_paper) for r in wave]
+                for fut in concurrent.futures.as_completed(futs):
+                    res = fut.result()
+                    if not res:
+                        continue
+                    paper_obj, paper_edges = res
+                    with lock:
+                        if paper_obj["paper_id"] in seen_ids or added_this_q >= per_q or len(new_papers) >= target_n:
+                            continue
+                        seen_ids.add(paper_obj["paper_id"])
+                        new_papers.append(paper_obj)
+                        new_edges.extend(paper_edges)
+                        added_this_q += 1
+                        if state is not None:
+                            state["papers"].append(paper_obj)
+                            state["edges"].extend(paper_edges)
+                            if len(new_papers) % 4 == 0:
+                                save_state(state)
+                        print(
+                            f"  +PMC [{len(new_papers):02d}] ({paper_obj['year']}, {domain_label}) {paper_obj['paper_id']} | "
+                            f"edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)} | {paper_obj['title'][:48]}",
+                            flush=True,
+                        )
     return new_papers, new_edges
 
 

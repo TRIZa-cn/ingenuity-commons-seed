@@ -791,11 +791,189 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
     return new_papers, new_edges
 
 
-def audit_ar5iv_extra(target_n, seen_ids, state=None, max_refs_per_paper=8):
-    """Expand ar5iv using local unaudited Atlas shards first (zero OpenAlex search!), then OpenAlex fallback."""
+def audit_ar5iv_from_arxiv_api(target_n, seen_ids, state=None, max_refs_per_paper=8):
+    """100% OpenAlex-API-free ar5iv expansion via official arXiv Atom API + local 2,800-work reference index."""
+    import glob
     if target_n <= 0:
         return [], []
-    new_papers, new_edges = audit_ar5iv_from_local_shards(target_n, seen_ids, state=state, max_refs_per_paper=max_refs_per_paper)
+    # Build local reference index (same as audit_ar5iv_from_local_shards)
+    shard_dir = os.path.join(REPO_ROOT, "atlas", "shards")
+    nodes = {}
+    for fp in sorted(glob.glob(os.path.join(shard_dir, "nodes_*.jsonl"))):
+        with open(fp, "r", encoding="utf-8") as f:
+            for ln in f:
+                if ln.strip():
+                    n = json.loads(ln)
+                    nodes[n["id"]] = n
+    p0_path = os.path.join(OUT_DIR, "p0_longitudinal_works.json")
+    if os.path.exists(p0_path):
+        for w in json.load(open(p0_path, "r", encoding="utf-8")).get("works", []):
+            wid = "OA_" + str(w.get("id", "")).split("/")[-1]
+            if wid not in nodes and w.get("title"):
+                nodes[wid] = {
+                    "id": wid,
+                    "title": w.get("title") or "",
+                    "year": w.get("publication_year"),
+                    "cited_by_count": w.get("cited_by_count") or 0,
+                    "domain": w.get("_bucket") or "Physics",
+                }
+    stop_w = {"the", "and", "for", "with", "from", "that", "this", "using", "via", "towards", "based", "neural", "model", "models", "learning", "deep", "network", "networks", "analysis", "system", "systems", "study", "method", "approach", "data", "large", "high"}
+    inv_idx = defaultdict(list)
+    node_tokens = {}
+    for nid, n in nodes.items():
+        toks = [w for w in re.sub(r"[^a-z0-9\s]", " ", (n.get("title") or "").lower()).split() if len(w) >= 4]
+        if len(toks) < 2:
+            continue
+        tset = set(toks)
+        node_tokens[nid] = (tset, int(n.get("year") or 0), int(n.get("cited_by_count") or 0))
+        rare = [w for w in tset if w not in stop_w][:5] or list(tset)[:3]
+        for w in rare:
+            inv_idx[w].append(nid)
+
+    arxiv_queries = [
+        ("Computing & AI", "cat:cs.LG+AND+all:transformer", 0),
+        ("World Models", "cat:cs.AI+AND+all:%22world+model%22", 0),
+        ("Cybersecurity", "cat:cs.CR+AND+(all:adversarial+OR+all:malware+OR+all:vulnerability)", 0),
+        ("Physics", "cat:quant-ph+AND+(all:quantum+OR+all:entanglement)", 0),
+        ("Math & Stat", "cat:stat.ML+AND+(all:bayesian+OR+all:diffusion+OR+all:optimization)", 0),
+    ]
+    cands = []
+    for dom, q, start in arxiv_queries:
+        url = f"https://export.arxiv.org/api/query?search_query={q}&start={start}&max_results=35&sortBy=relevance&sortOrder=descending"
+        try:
+            xml_txt = http_get_text(url, timeout=15, retries=0)
+            root = ET.fromstring(xml_txt)
+        except Exception:
+            continue
+        for entry in root.iter():
+            if local_tag(entry.tag) != "entry":
+                continue
+            eid = "".join(entry.find("{http://www.w3.org/2005/Atom}id").itertext()).strip() if entry.find("{http://www.w3.org/2005/Atom}id") is not None else ""
+            m = re.search(r"(\d{4}\.\d{4,5})", eid)
+            if not m:
+                continue
+            aid = m.group(1)
+            pid = f"ARXIV_{aid}"
+            if aid in seen_ids or pid in seen_ids:
+                continue
+            title_el = entry.find("{http://www.w3.org/2005/Atom}title")
+            pub_el = entry.find("{http://www.w3.org/2005/Atom}published")
+            title = " ".join("".join(title_el.itertext()).split()) if title_el is not None else aid
+            pub_yr = int((pub_el.text or "2022")[:4]) if pub_el is not None else 2022
+            cands.append((pid, aid, dom, title, pub_yr))
+        time.sleep(0.35)
+
+    def count_ar5iv_mentions(bib_map, sections):
+        cc = defaultdict(lambda: {"total": 0, "core": 0, "substantive": 0})
+        ref_re = re.compile(r'href="[^"]*#([^"]+)"')
+        for _title, _w, stype, chunk in sections:
+            for m in ref_re.finditer(chunk):
+                bid = m.group(1)
+                if bid not in bib_map:
+                    continue
+                cc[bid]["total"] += 1
+                if stype == "core_method_or_exp":
+                    cc[bid]["core"] += 1
+                ctx = chunk[max(0, m.start() - 180) : min(len(chunk), m.end() + 180)]
+                if SUBSTANTIVE_RE.search(ctx):
+                    cc[bid]["substantive"] += 1
+        return cc
+
+    new_papers, new_edges = [], []
+    tried = 0
+    for pid, aid, dom, title, pub_yr in cands:
+        if len(new_papers) >= target_n or tried >= max(36, target_n * 3):
+            break
+        tried += 1
+        try:
+            res = fetch_ar5iv_html(aid)
+            html_txt = res[0] if isinstance(res, tuple) else res
+            if not html_txt or len(html_txt) < 4000:
+                continue
+            bib_map, sections = parse_ar5iv(html_txt)
+        except Exception:
+            continue
+        if len(bib_map) < 8 or not any(stype == "core_method_or_exp" for _, _, stype, _ in sections):
+            continue
+        cc = count_ar5iv_mentions(bib_map, sections)
+        matched = {}
+        for bid, btxt in bib_map.items():
+            if cc[bid]["total"] <= 0:
+                continue
+            btoks = set(w for w in re.sub(r"[^a-z0-9\s]", " ", btxt.lower()).split() if len(w) >= 4)
+            if len(btoks) < 3:
+                continue
+            cand_nids = set()
+            for w in btoks:
+                if w in inv_idx:
+                    cand_nids.update(inv_idx[w])
+            best_nid, best_ov = None, 0.0
+            for cid in cand_nids:
+                tset, cyr, _ccnt = node_tokens[cid]
+                if cyr and cyr > pub_yr + 1:
+                    continue
+                ov = len(tset & btoks) / max(1, len(tset))
+                if ov > best_ov and ov >= 0.62 and len(tset & btoks) >= 3:
+                    best_ov = ov
+                    best_nid = cid
+            if best_nid and best_nid not in matched:
+                matched[best_nid] = (nodes[best_nid], cc[bid]["total"], cc[bid]["core"], cc[bid]["substantive"])
+        if len(matched) < 4:
+            continue
+        chosen = sorted(matched.values(), key=lambda x: x[0].get("cited_by_count") or 0, reverse=True)[:max_refs_per_paper]
+        e0_shares = compute_e0_shares(pub_yr, [{"cited_by_count": x[0].get("cited_by_count") or 0, "year": x[0].get("year")} for x in chosen])
+        recs = []
+        for (pn, tot, meth, sub), e0_pct in zip(chosen, e0_shares):
+            sc = 1.0 * tot + 3.0 * meth + 1.5 * sub
+            recs.append((pn, tot, meth, sub, e0_pct, sc))
+        e1_sum = sum(x[5] for x in recs) or 1.0
+        regime = "burst" if pub_yr >= 2023 else "steady"
+        paper_edges, e0_vec, e1_vec = [], [], []
+        for pn, tot, meth, sub, e0_pct, sc in recs:
+            e1_pct = round(100.0 * sc / e1_sum, 2)
+            e0_vec.append(e0_pct)
+            e1_vec.append(e1_pct)
+            paper_edges.append({
+                "ecosystem": "ar5iv", "domain": dom, "regime": regime,
+                "target_id": pid, "target_arxiv_id": aid, "target_year": pub_yr,
+                "source_id": pn["id"], "source_title": (pn.get("title") or "")[:110],
+                "source_cited_by": pn.get("cited_by_count") or 0, "located_in_bib": True,
+                "total_mentions": tot, "method_mentions": meth, "substantive_mentions": sub,
+                "e0_share_pct": e0_pct, "e1t_share_pct": e1_pct,
+                "hollow_citation": (meth == 0 and tot > 0), "core_method_dependency": (meth >= 1),
+            })
+        e0_top = max(range(len(e0_vec)), key=lambda i: e0_vec[i])
+        e1_top = max(range(len(e1_vec)), key=lambda i: e1_vec[i])
+        paper_obj = {
+            "paper_id": pid, "arxiv_id": aid, "ecosystem": "ar5iv", "domain": dom, "regime": regime,
+            "title": title[:140], "year": pub_yr, "total_refs_in_paper": len(bib_map),
+            "audited_edges": len(paper_edges), "located_edges": len(paper_edges),
+            "hollow_edges": sum(1 for e in paper_edges if e["hollow_citation"]),
+            "core_method_edges": sum(1 for e in paper_edges if e["core_method_dependency"]),
+            "top1_match": (e0_top == e1_top),
+        }
+        seen_ids.update([pid, aid])
+        new_papers.append(paper_obj)
+        new_edges.extend(paper_edges)
+        if state is not None:
+            state["papers"].append(paper_obj)
+            state["edges"].extend(paper_edges)
+            if len(new_papers) % 4 == 0:
+                save_state(state)
+        print(f"  +AR5IV-API [{len(new_papers):02d}] ({pub_yr}, {dom}) arXiv:{aid} | edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)}", flush=True)
+    return new_papers, new_edges
+
+
+def audit_ar5iv_extra(target_n, seen_ids, state=None, max_refs_per_paper=8):
+    """Expand ar5iv using official arXiv Atom API + local reference index (0 OpenAlex calls!), then fallback."""
+    if target_n <= 0:
+        return [], []
+    new_papers, new_edges = audit_ar5iv_from_arxiv_api(target_n, seen_ids, state=state, max_refs_per_paper=max_refs_per_paper)
+    if len(new_papers) >= target_n:
+        return new_papers, new_edges
+    loc_p, loc_e = audit_ar5iv_from_local_shards(target_n - len(new_papers), seen_ids, state=state, max_refs_per_paper=max_refs_per_paper)
+    new_papers.extend(loc_p)
+    new_edges.extend(loc_e)
     if len(new_papers) >= target_n:
         return new_papers, new_edges
     per_cohort = max(3, math.ceil((target_n - len(new_papers)) / len(ARXIV_OPENALEX_COHORTS)))

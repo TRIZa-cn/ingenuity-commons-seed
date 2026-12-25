@@ -70,12 +70,16 @@ def main():
     p1_before = json.loads(P1_JSON.read_text(encoding="utf-8"))
     n_before = len(p1_before["papers"])
 
-    # 1. Expand P1 if < 1000 papers (hard 240s wall-time cap so rounds never hang)
+    # 1. Expand P1 if < 1000 papers (alternate odd=ar5iv, even=PMC for balanced speed)
     if n_before < 1000:
+        p1_args = (
+            ["--pmc-burst", "0", "--pmc-steady", "0", "--ar5iv-extra", "16"]
+            if (args.iter % 2 == 1)
+            else ["--pmc-burst", "8", "--pmc-steady", "8", "--ar5iv-extra", "0"]
+        )
         try:
             r1 = subprocess.run(
-                [sys.executable, str(REPO / "experiments" / "cish_p1_cross_ecosystem_audit.py"),
-                 "--pmc-burst", "8", "--pmc-steady", "8", "--ar5iv-extra", "12"],
+                [sys.executable, str(REPO / "experiments" / "cish_p1_cross_ecosystem_audit.py")] + p1_args,
                 cwd=str(REPO),
                 capture_output=True,
                 text=True,

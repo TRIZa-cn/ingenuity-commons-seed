@@ -830,21 +830,23 @@ def audit_ar5iv_from_arxiv_api(target_n, seen_ids, state=None, max_refs_per_pape
         for w in rare:
             inv_idx[w].append(nid)
 
+    offset = (len(seen_ids) // 5) % 90
     arxiv_queries = [
-        ("Computing & AI", "cat:cs.LG+AND+all:transformer", 0),
-        ("World Models", "cat:cs.AI+AND+all:%22world+model%22", 0),
-        ("Cybersecurity", "cat:cs.CR+AND+(all:adversarial+OR+all:malware+OR+all:vulnerability)", 0),
-        ("Physics", "cat:quant-ph+AND+(all:quantum+OR+all:entanglement)", 0),
-        ("Math & Stat", "cat:stat.ML+AND+(all:bayesian+OR+all:diffusion+OR+all:optimization)", 0),
+        ("Physics", "cat:quant-ph+AND+(all:quantum+OR+all:entanglement)", offset),
+        ("Cybersecurity", "cat:cs.CR+AND+(all:adversarial+OR+all:malware+OR+all:vulnerability+OR+all:cryptography)", offset),
+        ("Math & Stat", "cat:stat.ML+AND+(all:bayesian+OR+all:diffusion+OR+all:optimization)", offset),
+        ("World Models", "cat:cs.AI+AND+(all:%22world+model%22+OR+all:reinforcement+OR+all:planning)", offset),
+        ("Computing & AI", "cat:cs.LG+AND+all:transformer", offset),
     ]
-    cands = []
+    by_dom_cands = []
     for dom, q, start in arxiv_queries:
-        url = f"https://export.arxiv.org/api/query?search_query={q}&start={start}&max_results=35&sortBy=relevance&sortOrder=descending"
+        url = f"https://export.arxiv.org/api/query?search_query={q}&start={start}&max_results=25&sortBy=relevance&sortOrder=descending"
         try:
             xml_txt = http_get_text(url, timeout=15, retries=0)
             root = ET.fromstring(xml_txt)
         except Exception:
             continue
+        dom_list = []
         for entry in root.iter():
             if local_tag(entry.tag) != "entry":
                 continue
@@ -860,8 +862,16 @@ def audit_ar5iv_from_arxiv_api(target_n, seen_ids, state=None, max_refs_per_pape
             pub_el = entry.find("{http://www.w3.org/2005/Atom}published")
             title = " ".join("".join(title_el.itertext()).split()) if title_el is not None else aid
             pub_yr = int((pub_el.text or "2022")[:4]) if pub_el is not None else 2022
-            cands.append((pid, aid, dom, title, pub_yr))
+            dom_list.append((pid, aid, dom, title, pub_yr))
+        by_dom_cands.append(dom_list)
         time.sleep(0.35)
+    # Round-robin interleave across all 5 domains so every round balances Physics/Cyber/Math/WM/AI!
+    cands = []
+    max_len = max((len(x) for x in by_dom_cands), default=0)
+    for idx_rr in range(max_len):
+        for dl in by_dom_cands:
+            if idx_rr < len(dl):
+                cands.append(dl[idx_rr])
 
     def count_ar5iv_mentions(bib_map, sections):
         cc = defaultdict(lambda: {"total": 0, "core": 0, "substantive": 0})

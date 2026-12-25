@@ -813,7 +813,7 @@ def audit_ar5iv_extra(target_n, seen_ids, state=None, max_refs_per_paper=8):
             works = json.loads(http_get_text(url, timeout=20)).get("results", [])
         except Exception:
             continue
-        for w in works:
+        for w in works[:25]:
             if added_here >= per_cohort or len(new_papers) >= target_n:
                 break
             oa_id = w.get("id", "")
@@ -1135,11 +1135,11 @@ def main():
     print(f"Loaded baseline: {len(papers)} papers, {len(edges)} located E1-t edges.", flush=True)
 
     if not args.recompute_only:
-        audit_ar5iv_extra(args.ar5iv_extra, seen_ids, state=state)
-        save_state(state)
         audit_pmc_cohort(PMC_BURST_QUERIES, "Biomed_Burst", "burst", args.pmc_burst, seen_ids, state=state)
         save_state(state)
         audit_pmc_cohort(PMC_STEADY_QUERIES, "Biomed_Steady", "steady", args.pmc_steady, seen_ids, state=state)
+        save_state(state)
+        audit_ar5iv_extra(args.ar5iv_extra, seen_ids, state=state)
 
     save_state(state)
     summary = state["summary"]

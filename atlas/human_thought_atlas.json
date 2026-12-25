@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T11:59:46Z",
+  "generatedAt": "2026-12-25T17:43:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1158,
+    "totalNodes": 1160,
     "totalEdges": 1676,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1134,
-    "completedRounds": 72,
-    "lastUpdatedAt": "2026-12-25T11:59:46Z"
+    "autoCrawledNodes": 1136,
+    "completedRounds": 75,
+    "lastUpdatedAt": "2026-12-25T17:43:04Z"
   },
   "nodes": [
     {
@@ -10480,6 +10480,22 @@
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=89); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2069268700",
+      "title": "VCCFinder: Finding Potential Vulnerabilities in Open-Source Projects to Assist Code Audits",
+      "authors": "Henning Perl; Sergej Dechand; Matthew Smith et al.",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "tier": "L73_HighImpactSeed",
+      "doi": "10.1145/2810103.2813604",
+      "openalex_id": "https://openalex.org/W2069268700",
+      "cited_by_count": 345,
+      "ref_count": 26,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 73,
+      "summary": "Round-73 HighImpactSeed (Cybersecurity; OpenAlex cited_by=345); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2096733369",
       "title": "FaceNet: A unified embedding for face recognition and clustering",
       "authors": "Florian Schroff; Dmitry Kalenichenko; James F. Philbin",
@@ -12797,6 +12813,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Systems & Standards; OpenAlex cited_by=21); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2883748642",
+      "title": "Bulletproofs: Short Proofs for Confidential Transactions and More",
+      "authors": "Benedikt Bünz; Jonathan Bootle; Dan Boneh et al.",
+      "year": 2018,
+      "domain": "Cybersecurity",
+      "tier": "L73_HighImpactSeed",
+      "doi": "10.1109/sp.2018.00020",
+      "openalex_id": "https://openalex.org/W2883748642",
+      "cited_by_count": 1754,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 73,
+      "summary": "Round-73 HighImpactSeed (Cybersecurity; OpenAlex cited_by=1,754); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2883994809",

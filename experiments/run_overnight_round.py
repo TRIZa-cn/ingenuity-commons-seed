@@ -95,7 +95,7 @@ def main():
     try:
         r2 = subprocess.run(
             [sys.executable, str(REPO / "scripts" / "crawl_round.py"),
-             "--domain", dom, "--max-frontier", "2", "--top-k", "6"],
+             "--domain", dom, "--seeds-per-round", "2", "--top-k", "6"],
             cwd=str(REPO),
             capture_output=True,
             text=True,

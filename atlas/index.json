@@ -2,12 +2,12 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 1158,
+    "totalNodes": 1160,
     "totalEdges": 1676,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1134,
-    "completedRounds": 72,
-    "lastUpdatedAt": "2026-12-25T11:59:46Z"
+    "autoCrawledNodes": 1136,
+    "completedRounds": 75,
+    "lastUpdatedAt": "2026-12-25T17:43:04Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
@@ -31,9 +31,9 @@
       "sha256": "f17d633fcb274639"
     },
     "shards/nodes_cybersecurity.jsonl": {
-      "count": 431,
-      "bytes": 237563,
-      "sha256": "a08f717a2d977620"
+      "count": 433,
+      "bytes": 238718,
+      "sha256": "75dbc2c9bc48c75c"
     },
     "shards/nodes_engineering_hardware.jsonl": {
       "count": 6,

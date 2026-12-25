@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T06:30:22Z",
+  "generatedAt": "2026-12-25T06:51:05Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1082,
-    "totalEdges": 1549,
+    "totalNodes": 1096,
+    "totalEdges": 1582,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1058,
-    "completedRounds": 61,
-    "lastUpdatedAt": "2026-12-25T06:30:22Z"
+    "autoCrawledNodes": 1072,
+    "completedRounds": 62,
+    "lastUpdatedAt": "2026-12-25T06:51:05Z"
   },
   "nodes": [
     {
@@ -1780,6 +1780,22 @@
       "summary": "Round-12 HighImpactSeed (Cybersecurity; OpenAlex cited_by=16,433); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2163178194",
+      "title": "An algorithm for planning collision-free paths among polyhedral obstacles",
+      "authors": "Tomás Lozano‐Pérez; Michael A. Wesley",
+      "year": 1979,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1145/359156.359164",
+      "openalex_id": "https://openalex.org/W2163178194",
+      "cited_by_count": 2695,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,695); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3011865677",
       "title": "Prospect Theory: An Analysis of Decision under Risk",
       "authors": "Daniel J. Kahneman; Amos Tversky",
@@ -2036,6 +2052,22 @@
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=6,906); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2150500908",
+      "title": "Spatial Planning: A Configuration Space Approach",
+      "authors": "Tomás Lozano‐Pérez",
+      "year": 1983,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1109/tc.1983.1676196",
+      "openalex_id": "https://openalex.org/W2150500908",
+      "cited_by_count": 2389,
+      "ref_count": 33,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,389); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1967741051",
       "title": "The negative side of social interaction: Impact on psychological well-being.",
       "authors": "Karen S. Rook",
@@ -2130,6 +2162,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,239); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2115091574",
+      "title": "Time-Optimal Control of Robotic Manipulators Along Specified Paths",
+      "authors": "James E. Bobrow; Steven Dubowsky; James S.K.-L. Gibson",
+      "year": 1985,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1177/027836498500400301",
+      "openalex_id": "https://openalex.org/W2115091574",
+      "cited_by_count": 1530,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,530); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2144752539",
@@ -2834,6 +2882,22 @@
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=1,784); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1971998222",
+      "title": "Optimal paths for a car that goes both forwards and backwards",
+      "authors": "James A. Reeds; Lawrence A. Shepp",
+      "year": 1990,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.2140/pjm.1990.145.367",
+      "openalex_id": "https://openalex.org/W1971998222",
+      "cited_by_count": 1741,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,741); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2002934700",
       "title": "An empirical study of the reliability of UNIX utilities",
       "authors": "Barton P. Miller; Lars Fredriksen; Bryan So",
@@ -2944,6 +3008,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopAncestor (Computing & AI; OpenAlex cited_by=8,745); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W101508493",
+      "title": "Robot Motion Planning",
+      "authors": "Jean‐Claude Latombe",
+      "year": 1991,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1007/978-1-4615-4022-9",
+      "openalex_id": "https://openalex.org/W101508493",
+      "cited_by_count": 6960,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=6,960); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1978301848",
+      "title": "Robot Motion Planning: A Distributed Representation Approach",
+      "authors": "Jérôme Barraquand; Jean‐Claude Latombe",
+      "year": 1991,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1177/027836499101000604",
+      "openalex_id": "https://openalex.org/W1978301848",
+      "cited_by_count": 1135,
+      "ref_count": 25,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,135); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1980035368",
@@ -3136,6 +3232,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=1,543); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2110144538",
+      "title": "Exact robot navigation using artificial potential functions",
+      "authors": "Elon D. Rimon; Daniel E. Koditschek",
+      "year": 1992,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1109/70.163777",
+      "openalex_id": "https://openalex.org/W2110144538",
+      "cited_by_count": 2159,
+      "ref_count": 35,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,159); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2119717200",
@@ -3392,6 +3504,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=1,373); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2065297540",
+      "title": "Flatness and defect of non-linear systems: introductory theory and examples",
+      "authors": "Michel Fliess; Jean Lévine; Philippe Martin et al.",
+      "year": 1995,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1080/00207179508921959",
+      "openalex_id": "https://openalex.org/W2065297540",
+      "cited_by_count": 3599,
+      "ref_count": 44,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=3,599); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2118615399",
@@ -4880,6 +5008,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=180,243); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W390146837",
+      "title": "Random Graphs",
+      "authors": "Béla Bollobás",
+      "year": 2001,
+      "domain": "Math & GameTheory",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1017/cbo9780511814068",
+      "openalex_id": "https://openalex.org/W390146837",
+      "cited_by_count": 5100,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (Math & GameTheory; OpenAlex cited_by=5,100); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1513618424",
       "title": "Modern Applied Statistics with S",
       "authors": "William Norman Venables; Brian David Ripley",
@@ -5454,6 +5598,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 22,
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=1,022); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W630423399",
+      "title": "Random Geometric Graphs",
+      "authors": "Mathew D. Penrose",
+      "year": 2003,
+      "domain": "Math & GameTheory",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1093/acprof:oso/9780198506263.001.0001",
+      "openalex_id": "https://openalex.org/W630423399",
+      "cited_by_count": 3249,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (Math & GameTheory; OpenAlex cited_by=3,249); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W144423133",
@@ -6046,6 +6206,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=1,908); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1424654272",
+      "title": "Planning Algorithms",
+      "authors": "Steven M. LaValle",
+      "year": 2006,
+      "domain": "World Models",
+      "tier": "L62_TopAncestor",
+      "doi": "10.1017/cbo9780511546877",
+      "openalex_id": "https://openalex.org/W1424654272",
+      "cited_by_count": 9567,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=9,567); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1625390266",
@@ -8928,6 +9104,22 @@
       "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=1,832); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1976930960",
+      "title": "Informed RRT*: Optimal sampling-based path planning focused via direct sampling of an admissible ellipsoidal heuristic",
+      "authors": "Jonathan D. Gammell; Siddhartha S Srinivasa; Timothy D. Barfoot",
+      "year": 2014,
+      "domain": "World Models",
+      "tier": "L62_TopDescendant",
+      "doi": "10.1109/iros.2014.6942976",
+      "openalex_id": "https://openalex.org/W1976930960",
+      "cited_by_count": 1739,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopDescendant (World Models; OpenAlex cited_by=1,739); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1994870116",
       "title": "Advanced Virgo: a second-generation interferometric gravitational wave detector",
       "authors": "Fausto Acernese; Michalis Agathos; Kazuhiro Agatsuma et al.",
@@ -9822,6 +10014,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=413); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2306644740",
+      "title": "A Review of Motion Planning Techniques for Automated Vehicles",
+      "authors": "David Gonzalez; Joshué Perez; Vicente Milanés et al.",
+      "year": 2015,
+      "domain": "World Models",
+      "tier": "L62_TopDescendant",
+      "doi": "10.1109/tits.2015.2498841",
+      "openalex_id": "https://openalex.org/W2306644740",
+      "cited_by_count": 1992,
+      "ref_count": 140,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopDescendant (World Models; OpenAlex cited_by=1,992); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2474699623",
@@ -11677,6 +11885,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=415); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2783963507",
+      "title": "Planning and Decision-Making for Autonomous Vehicles",
+      "authors": "Wilko Schwarting; Javier Alonso–Mora; Daniela L. Rus",
+      "year": 2018,
+      "domain": "World Models",
+      "tier": "L62_TopDescendant",
+      "doi": "10.1146/annurev-control-060117-105157",
+      "openalex_id": "https://openalex.org/W2783963507",
+      "cited_by_count": 1373,
+      "ref_count": 150,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62,
+      "summary": "Round-62 TopDescendant (World Models; OpenAlex cited_by=1,373); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2786019934",
@@ -28137,6 +28361,237 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61
+    },
+    {
+      "source": "OA_W101508493",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2163178194",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2150500908",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2110144538",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1516027685",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1978301848",
+      "target": "OA_W2128990851",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2128990851",
+      "target": "OA_W1481356306",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2128990851",
+      "target": "OA_W2000359213",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2128990851",
+      "target": "OA_W2343568200",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2128990851",
+      "target": "OA_W2953303875",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2128990851",
+      "target": "OA_W2110762409",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1424654272",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W101508493",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W390146837",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W630423399",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1516027685",
+      "target": "OA_W1481356306",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W2343568200",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W2953303875",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W2306644740",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W1976930960",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W2783963507",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1481356306",
+      "target": "OA_W2142224528",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W101508493",
+      "target": "OA_W2000359213",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2065297540",
+      "target": "OA_W2000359213",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1971998222",
+      "target": "OA_W2000359213",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2115091574",
+      "target": "OA_W2000359213",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W1978301848",
+      "target": "OA_W2000359213",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W3003533476",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W2343568200",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W2953303875",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W2110762409",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
+    },
+    {
+      "source": "OA_W2000359213",
+      "target": "OA_W2306644740",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 62
     }
   ]
 }

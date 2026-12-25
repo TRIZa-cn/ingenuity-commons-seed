@@ -77,6 +77,10 @@ PMC_BURST_QUERIES = [
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"mRNA vaccine" OR TITLE:"lipid nanoparticle") AND (PUB_YEAR:[2021 TO 2026])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"AlphaFold" OR TITLE:"protein structure prediction") AND (PUB_YEAR:[2021 TO 2026])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"single-cell RNA" OR TITLE:"spatial transcriptomics") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"CAR-T" OR TITLE:"checkpoint blockade" OR TITLE:"PD-1") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"organoid" OR TITLE:"cell atlas") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"foundation model" OR TITLE:"deep learning") AND (TITLE:"clinical" OR TITLE:"pathology") AND (PUB_YEAR:[2022 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"circulating tumor DNA" OR TITLE:"liquid biopsy") AND (PUB_YEAR:[2021 TO 2026])',
 ]
 
 PMC_STEADY_QUERIES = [
@@ -84,12 +88,19 @@ PMC_STEADY_QUERIES = [
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"cohort" AND TITLE:"mortality") AND (PUB_YEAR:[2014 TO 2020])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"enzyme" OR TITLE:"crystal structure") AND (PUB_YEAR:[2014 TO 2020])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"electrophysiology" OR TITLE:"patch-clamp" OR TITLE:"synaptic") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"genome-wide association" OR TITLE:"GWAS") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"functional MRI" OR TITLE:"neuroimaging") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"heart failure" OR TITLE:"myocardial") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"metagenomics" OR TITLE:"gut microbiota") AND (PUB_YEAR:[2014 TO 2020])',
 ]
 
 ARXIV_OPENALEX_COHORTS = [
     ("World Models", "burst", 'locations.source.id:S4306400194,title.search:world model,publication_year:2023-2026,cited_by_count:>3'),
     ("Physics", "steady", 'locations.source.id:S4306400194,title.search:quantum|superconductivity|gravitational|cosmology|topological,publication_year:2015-2021,cited_by_count:>25'),
+    ("Physics", "burst", 'locations.source.id:S4306400194,title.search:quantum error correction|superconductor|gravitational wave|fusion plasma,publication_year:2023-2026,cited_by_count:>5'),
     ("Cybersecurity", "steady", 'locations.source.id:S4306400194,title.search:intrusion|phishing|vulnerability|malware|adversarial|cryptography,publication_year:2015-2022,cited_by_count:>15'),
+    ("Cybersecurity", "burst", 'locations.source.id:S4306400194,title.search:jailbreak|prompt injection|ransomware|post-quantum cryptography|side-channel,publication_year:2023-2026,cited_by_count:>5'),
+    ("Math & Stat", "steady", 'locations.source.id:S4306400194,title.search:bayesian|causal inference|optimal transport|stochastic differential|concentration inequality,publication_year:2015-2022,cited_by_count:>25'),
 ]
 
 
@@ -330,7 +341,7 @@ def get_pmc_candidates_cached(q, cache_key):
         + "&resultType=lite&pageSize=100&sort=CITED+desc&format=json"
     )
     try:
-        data = json.loads(http_get_text(u, timeout=45, retries=1))
+        data = json.loads(http_get_text(u, timeout=15, retries=0))
         res = [
             {
                 "pmcid": r.get("pmcid"),
@@ -354,7 +365,18 @@ def get_pmc_candidates_cached(q, cache_key):
 
 
 def save_state(state):
+    # Enforce exact papers[] <-> edges[] internal closure on every save
+    by_tid = defaultdict(list)
+    for e in state["edges"]:
+        by_tid[e.get("target_id")].append(e)
+    for pr in state["papers"]:
+        es = by_tid.get(pr.get("paper_id"), [])
+        pr["located_edges"] = len(es)
+        pr["hollow_edges"] = sum(1 for e in es if e.get("hollow_citation"))
+        pr["core_method_edges"] = sum(1 for e in es if e.get("core_method_dependency"))
+        pr["zero_anchor_edges"] = sum(1 for e in es if not e.get("hollow_citation") and not e.get("core_method_dependency"))
     state["summary"] = compute_summary(state["papers"], state["edges"])
+    state["summary"]["papers_table_closed_with_edges"] = True
     os.makedirs(OUT_DIR, exist_ok=True)
     tmp = CROSS_OUT + ".tmp"
     with open(tmp, "w", encoding="utf-8") as f:
@@ -371,7 +393,7 @@ def audit_single_pmc_paper(r, domain_label, regime_label, max_refs_per_paper=8):
     if pub_year < 2012 or pub_year > 2026:
         return None
     try:
-        xml_txt = http_get_text(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML", timeout=20, retries=1)
+        xml_txt = http_get_text(f"https://www.ebi.ac.uk/europepmc/webservices/rest/{pmcid}/fullTextXML", timeout=12, retries=0)
         refs, cite_stats, has_method_sec = parse_pmc_jats(xml_txt)
     except Exception:
         return None
@@ -461,7 +483,7 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
     per_q = max(1, math.ceil(target_n / max(1, len(queries))))
     lock = threading.Lock()
 
-    for qi, q in enumerate(queries):
+    for qi, q in reversed(list(enumerate(queries))):
         if len(new_papers) >= target_n:
             break
         results = get_pmc_candidates_cached(q, f"{domain_label}_q{qi}")
@@ -474,8 +496,11 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
         ]
         added_this_q = 0
         idx = 0
+        max_try_q = max(12, per_q * 4)
+        empty_waves = 0
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            while idx < len(unseen) and added_this_q < per_q and len(new_papers) < target_n:
+            while idx < min(len(unseen), max_try_q) and added_this_q < per_q and len(new_papers) < target_n and empty_waves < 2:
+                wave_added = 0
                 need = min(per_q - added_this_q, target_n - len(new_papers))
                 wave = unseen[idx : idx + max(4, need + 2)]
                 idx += len(wave)
@@ -492,6 +517,7 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
                         new_papers.append(paper_obj)
                         new_edges.extend(paper_edges)
                         added_this_q += 1
+                        wave_added += 1
                         if state is not None:
                             state["papers"].append(paper_obj)
                             state["edges"].extend(paper_edges)
@@ -502,6 +528,7 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
                             f"edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)} | {paper_obj['title'][:48]}",
                             flush=True,
                         )
+                empty_waves = 0 if wave_added > 0 else (empty_waves + 1)
     return new_papers, new_edges
 
 
@@ -734,8 +761,9 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
 
     lock = threading.Lock()
     idx = 0
+    max_local_try = max(16, target_n * 2)
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        while idx < len(cands) and len(new_papers) < target_n:
+        while idx < min(len(cands), max_local_try) and len(new_papers) < target_n:
             wave = cands[idx : idx + max(8, target_n - len(new_papers) + 4)]
             idx += len(wave)
             futs = [pool.submit(process_one, it) for it in wave]
@@ -1107,11 +1135,11 @@ def main():
     print(f"Loaded baseline: {len(papers)} papers, {len(edges)} located E1-t edges.", flush=True)
 
     if not args.recompute_only:
+        audit_ar5iv_extra(args.ar5iv_extra, seen_ids, state=state)
+        save_state(state)
         audit_pmc_cohort(PMC_BURST_QUERIES, "Biomed_Burst", "burst", args.pmc_burst, seen_ids, state=state)
         save_state(state)
         audit_pmc_cohort(PMC_STEADY_QUERIES, "Biomed_Steady", "steady", args.pmc_steady, seen_ids, state=state)
-        save_state(state)
-        audit_ar5iv_extra(args.ar5iv_extra, seen_ids, state=state)
 
     save_state(state)
     summary = state["summary"]

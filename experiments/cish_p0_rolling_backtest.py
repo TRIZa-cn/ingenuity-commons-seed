@@ -65,18 +65,43 @@ def fetch_works_batch(short_ids):
     return out
 
 
-def fetch_domain_supplement(field_id, year_range="2008-2019", n=100):
-    """Fetch balanced Physics papers from OpenAlex (field C121332964 / Physics and Astronomy = 31)."""
-    url = (
-        f"https://api.openalex.org/works?filter=primary_topic.field.id:fields/{field_id},"
-        f"publication_year:{year_range},cited_by_count:>30&sort=cited_by_count:desc&per-page={n}"
-        "&select=id,doi,title,publication_year,cited_by_count,counts_by_year,primary_topic,topics,referenced_works_count,ids"
-    )
-    try:
-        return oa_get(url).get("results", [])
-    except Exception as e:
-        print(f"  [WARN] supplement {field_id}: {e}")
-        return []
+def fetch_stratified_domain(filter_expr, target_new=400, seed=20261225):
+    """Fetch reproducible stratified sample (50% high-impact + 50% deterministic mid-tier sample=N&seed=...) from OpenAlex."""
+    sel = "id,doi,title,publication_year,cited_by_count,counts_by_year,primary_topic,topics,referenced_works_count,ids"
+    results = []
+    seen = set()
+    half = max(50, target_new // 2)
+    # Stratum 1: High-impact (top cited)
+    for page in (1, 2):
+        if len(results) >= half:
+            break
+        per = min(200, half - len(results) + 40)
+        url = f"https://api.openalex.org/works?filter={filter_expr},publication_year:2008-2019,cited_by_count:>300&sort=cited_by_count:desc&per-page={per}&page={page}&select={sel}"
+        try:
+            for w in oa_get(url).get("results", []):
+                if w["id"] not in seen:
+                    seen.add(w["id"])
+                    results.append(w)
+        except Exception as e:
+            print(f"  [WARN] high-impact {filter_expr} p{page}: {e}")
+        time.sleep(0.15)
+
+    # Stratum 2: Deterministic mid-impact random sample (30-300 citations, eliminates celebrity selection bias!)
+    rem = max(50, target_new - len(results) + 60)
+    per_mid = min(200, rem)
+    for s_off in (0, 1):
+        if len(results) >= target_new + 60:
+            break
+        url = f"https://api.openalex.org/works?filter={filter_expr},publication_year:2008-2019,cited_by_count:30-300&sample={per_mid}&seed={seed + s_off}&per-page={per_mid}&select={sel}"
+        try:
+            for w in oa_get(url).get("results", []):
+                if w["id"] not in seen:
+                    seen.add(w["id"])
+                    results.append(w)
+        except Exception as e:
+            print(f"  [WARN] mid-tier {filter_expr} s{s_off}: {e}")
+        time.sleep(0.15)
+    return results
 
 
 def compute_roc_auc(labels, scores):
@@ -196,19 +221,37 @@ def main():
     print("Atlas OpenAlex counts by bucket:", {k: len(v) for k, v in dom_buckets.items()})
     all_ids = list(node_to_bucket.keys())
     works = fetch_works_batch(all_ids)
-
-    # Supplement Physics (OpenAlex field 31 = Physics and Astronomy) so all 3 domains have N >= 100 papers!
-    phys_sup = fetch_domain_supplement(31, year_range="2008-2019", n=120)
     seen = {w["id"].split("/")[-1] for w in works}
-    added_phys = 0
-    for w in phys_sup:
-        sid = w["id"].split("/")[-1]
-        if sid not in seen:
-            works.append(w)
-            node_to_bucket[sid] = "Physics"
-            seen.add(sid)
-            added_phys += 1
-    print(f"Fetched {len(works)} total works with counts_by_year (+{added_phys} OpenAlex Physics supplement).")
+
+    # Count how many 2008-2019 eligible papers each bucket already has, then expand each bucket to ~520 eligible papers!
+    TARGET_PER_DOMAIN = 520
+    supplements = [
+        ("AI & World Models", "primary_topic.subfield.id:subfields/1702"),
+        ("Cybersecurity", "concepts.id:C38652104"),
+        ("Physics", "primary_topic.field.id:fields/31"),
+    ]
+    for dom_name, flt in supplements:
+        cur_elig = sum(
+            1 for w in works
+            if node_to_bucket.get(w["id"].split("/")[-1]) == dom_name
+            and isinstance(w.get("publication_year"), int)
+            and w["publication_year"] <= 2018
+        )
+        need = max(0, TARGET_PER_DOMAIN - cur_elig)
+        if need > 0:
+            extra = fetch_stratified_domain(flt, target_new=need + 40, seed=20261225)
+            added = 0
+            for w in extra:
+                if added >= need:
+                    break
+                sid = w["id"].split("/")[-1]
+                if sid not in seen:
+                    works.append(w)
+                    node_to_bucket[sid] = dom_name
+                    seen.add(sid)
+                    added += 1
+            print(f"  + Expanded {dom_name:18s}: existing_elig={cur_elig} + added={added} -> target ~{TARGET_PER_DOMAIN}")
+    print(f"Fetched {len(works)} total works with counts_by_year across all 3 domains.")
 
     # Save raw longitudinal dataset for full reproducibility
     with open(os.path.join(OUT_DIR, "p0_longitudinal_works.json"), "w", encoding="utf-8") as f:

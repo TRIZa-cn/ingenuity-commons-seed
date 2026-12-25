@@ -22,8 +22,9 @@ def esc(s):
     return str(s).replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
 
 # ================= PANEL A: Log-Log Convergence vs Jump =================
+ov = p0_p2["p0_summary"]["overall"]
 ax0, ay0, aw, ah = 75, 72, 530, 345
-parts.append(f'<text x="{ax0}" y="{ay0-12}" font-size="12.5" font-weight="700" fill="#0f172a">a  P0: Cross-3-Domain 10-Year Rolling Backtest (N=1,458, 579 papers)</text>')
+parts.append(f'<text x="{ax0}" y="{ay0-12}" font-size="12.5" font-weight="700" fill="#0f172a">a  P0: Cross-3-Domain 10-Year Rolling Backtest (N={ov["n_obs"]:,}, {ov["unique_papers"]:,} papers)</text>')
 parts.append(f'<rect x="{ax0}" y="{ay0}" width="{aw}" height="{ah}" fill="#fafcff" stroke="#cbd5e1" stroke-width="1"/>')
 
 lx_min, lx_max = 0.7, 5.2
@@ -78,11 +79,13 @@ for lbl, fx, ry, dx, dy in [
 parts.append(f'<text x="{ax0+aw/2}" y="{ay0+ah+34}" text-anchor="middle" font-size="10.5" fill="#334155">Causal 5-Year Forecast F(t0, H) [strictly pre-t0 citations]</text>')
 parts.append(f'<text x="22" y="{ay0+ah/2}" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 22 {ay0+ah/2})">Realized 5-Year Citations R(H)</text>')
 parts.append(f'<rect x="{ax0+10}" y="{ay0+ah-32}" width="320" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1" opacity="0.94"/>')
-parts.append(f'<text x="{ax0+18}" y="{ay0+ah-17}" font-size="9.5" font-weight="600" fill="#0f172a">Spearman rho = 0.954 | Converged = 87.0% | Jumps = 8.9%</text>')
+parts.append(f'<text x="{ax0+18}" y="{ay0+ah-17}" font-size="9.5" font-weight="600" fill="#0f172a">Spearman rho = {ov["spearman_F_vs_R"]:.3f} | Converged = {ov["converged_pct"]:.1f}% | Jumps = {ov["regime_jump_pct"]:.1f}%</text>')
 
 # ================= PANEL B: Domain Heterogeneity =================
 bx0, by0, bw, bh = 690, 72, 540, 345
-parts.append(f'<text x="{bx0}" y="{by0-12}" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Phase Split — AI Jumps 3.8x Cybersecurity</text>')
+ai_j = p0_p2["p0_summary"]["by_domain"]["AI & World Models"]["regime_jump_pct"]
+cy_j = max(0.1, p0_p2["p0_summary"]["by_domain"]["Cybersecurity"]["regime_jump_pct"])
+parts.append(f'<text x="{bx0}" y="{by0-12}" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Phase Split — AI Jumps {ai_j/cy_j:.1f}x Cybersecurity</text>')
 parts.append(f'<rect x="{bx0}" y="{by0}" width="{bw}" height="{bh}" fill="#fafcff" stroke="#cbd5e1" stroke-width="1"/>')
 
 dom_list = ["AI & World Models", "Physics", "Cybersecurity"]

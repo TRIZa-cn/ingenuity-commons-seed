@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T00:24:26Z",
+  "generatedAt": "2026-12-25T00:25:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 849,
-    "totalEdges": 1151,
+    "totalNodes": 855,
+    "totalEdges": 1175,
     "curatedPillars": 24,
-    "autoCrawledNodes": 825,
-    "completedRounds": 45,
-    "lastUpdatedAt": "2026-12-25T00:24:26Z"
+    "autoCrawledNodes": 831,
+    "completedRounds": 46,
+    "lastUpdatedAt": "2026-12-25T00:25:27Z"
   },
   "nodes": [
     {
@@ -12046,6 +12046,22 @@
       "summary": "Round-15 TopDescendant (Computing & AI; OpenAlex cited_by=3,687); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3168867926",
+      "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+      "authors": "J. Edward Hu; Yelong Shen; Phillip Wallis et al.",
+      "year": 2022,
+      "domain": "Computing & AI",
+      "tier": "L46_TopAncestor",
+      "doi": "10.48550/arxiv.2106.09685",
+      "openalex_id": "https://openalex.org/W3168867926",
+      "cited_by_count": 44219,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopAncestor (Computing & AI; OpenAlex cited_by=44,219); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4205974944",
       "title": "A Survey on Differential Privacy for Unstructured Data Content",
       "authors": "Ying Zhao; Jinjun Chen",
@@ -12140,6 +12156,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopDescendant (Computing & AI; OpenAlex cited_by=17,645); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4226182655",
+      "title": "BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation",
+      "authors": "Junnan Li; Dongxu Li; Caiming Xiong et al.",
+      "year": 2022,
+      "domain": "Computing & AI",
+      "tier": "L46_TopAncestor",
+      "doi": "10.48550/arxiv.2201.12086",
+      "openalex_id": "https://openalex.org/W4226182655",
+      "cited_by_count": 10013,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopAncestor (Computing & AI; OpenAlex cited_by=10,013); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4226292196",
@@ -12364,6 +12396,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 27,
       "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=172); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4318718936",
+      "title": "BLIP-2: Bootstrapping Language-Image Pre-training with Frozen Image Encoders and Large Language Models",
+      "authors": "Junnan Li; Dongxu Li; Silvio Savarese et al.",
+      "year": 2023,
+      "domain": "Computing & AI",
+      "tier": "L46_TopAncestor",
+      "doi": "10.48550/arxiv.2301.12597",
+      "openalex_id": "https://openalex.org/W4318718936",
+      "cited_by_count": 13875,
+      "ref_count": 43,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopAncestor (Computing & AI; OpenAlex cited_by=13,875); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4322706916",
@@ -12652,6 +12700,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopDescendant (Cybersecurity; OpenAlex cited_by=10,201); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4390041933",
+      "title": "Gemini: A Family of Highly Capable Multimodal Models",
+      "authors": "Gemini Robotics Team; Rohan Anil; Sebastian Borgeaud et al.",
+      "year": 2023,
+      "domain": "Computing & AI",
+      "tier": "L46_TopAncestor",
+      "doi": "10.48550/arxiv.2312.11805",
+      "openalex_id": "https://openalex.org/W4390041933",
+      "cited_by_count": 13613,
+      "ref_count": 115,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopAncestor (Computing & AI; OpenAlex cited_by=13,613); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4390204305",
@@ -13374,6 +13438,22 @@
       "summary": "Round-41 TopDescendant (Computing & AI; OpenAlex cited_by=888); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4414051084",
+      "title": "FAST: Efficient Action Tokenization for Vision-Language-Action Models",
+      "authors": "Karl Pertsch; Kyle Stachowicz; Brian Ichter et al.",
+      "year": 2025,
+      "domain": "World Models",
+      "tier": "L46_TopDescendant",
+      "doi": "10.15607/rss.2025.xxi.012",
+      "openalex_id": "https://openalex.org/W4414051084",
+      "cited_by_count": 1325,
+      "ref_count": 65,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopDescendant (World Models; OpenAlex cited_by=1,325); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4414079054",
       "title": "π₀: A Vision-Language-Action Flow Model for General Robot Control",
       "authors": "Kevin Black; Noah Brown; Danny Driess et al.",
@@ -13420,6 +13500,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 45,
       "summary": "Round-45 TopDescendant (World Models; OpenAlex cited_by=3,256); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4414898213",
+      "title": "SmolVLA: A Vision-Language-Action Model for Affordable and Efficient Robotics",
+      "authors": "Mustafa Shukor; Dana Aubakirova; Francesco Capuano et al.",
+      "year": 2025,
+      "domain": "World Models",
+      "tier": "L46_TopDescendant",
+      "doi": "10.48550/arxiv.2506.01844",
+      "openalex_id": "https://openalex.org/W4414898213",
+      "cited_by_count": 1120,
+      "ref_count": 78,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46,
+      "summary": "Round-46 TopDescendant (World Models; OpenAlex cited_by=1,120); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4414901575",
@@ -21623,6 +21719,174 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 45
+    },
+    {
+      "source": "OA_W3135367836",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W3168867926",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4322718191",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W2978017171",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4318718936",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4226182655",
+      "target": "OA_W4399695759",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4414079054",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4414674749",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4414901575",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4417261359",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4406191642",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W4414051084",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W3135367836",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4327810158",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "B_ALPHAFOLD2_2021",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4312933868",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W2978017171",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4390041933",
+      "target": "OA_W4414079054",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W4414674749",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W4414901575",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W4417261359",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W4414051084",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W7130552073",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
+    },
+    {
+      "source": "OA_W4414079054",
+      "target": "OA_W4414898213",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 46
     }
   ]
 }

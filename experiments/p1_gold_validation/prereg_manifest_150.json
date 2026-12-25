@@ -1,0 +1,18 @@
+{
+  "schema": "triza.cish.p1_gold_prereg_manifest.v1",
+  "created_utc": "2026-12-25T14:05:00Z",
+  "irb_status": "Not human-subjects research: internal domain-expert corpus validation on public open-access articles.",
+  "sampling_seed": 20261225,
+  "sample_size": 150,
+  "ecosystem_split": {
+    "ar5iv": 75,
+    "pmc_biomed": 75
+  },
+  "verbatim_passages_cached": 141,
+  "sealed_key_sha256": "38fdb2e7b6e9eee433deb7328d5caaf8ac086fa0c66975a4b704701071f78fce",
+  "primary_metrics": [
+    "Inter-annotator raw agreement, Cohen's kappa (95% CI), Gwet's AC1",
+    "Parser vs Human Consensus Accuracy, Precision, Recall, F1 (overall, arXiv, PMC)",
+    "Human-consensus PMC vs arXiv background-only gap & Rogan-Gladen calibrated full-corpus estimate"
+  ]
+}

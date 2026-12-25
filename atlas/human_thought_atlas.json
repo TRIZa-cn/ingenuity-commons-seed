@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T00:26:56Z",
+  "generatedAt": "2026-12-25T00:36:55Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 870,
-    "totalEdges": 1199,
+    "totalNodes": 886,
+    "totalEdges": 1217,
     "curatedPillars": 24,
-    "autoCrawledNodes": 846,
-    "completedRounds": 47,
-    "lastUpdatedAt": "2026-12-25T00:26:56Z"
+    "autoCrawledNodes": 862,
+    "completedRounds": 48,
+    "lastUpdatedAt": "2026-12-25T00:36:55Z"
   },
   "nodes": [
     {
@@ -56,6 +56,22 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W2751379301",
+      "title": "The Principles of Psychology",
+      "authors": "William James",
+      "year": 1891,
+      "domain": "World Models",
+      "tier": "L48_TopAncestor",
+      "doi": "10.30936/1606-951x-2018-20-3/4-27-64",
+      "openalex_id": "https://openalex.org/W2751379301",
+      "cited_by_count": 9249,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=9,249); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2036887984",
       "title": "VII. Note on regression and inheritance in the case of two parents",
       "authors": "Karl Pearson",
@@ -99,6 +115,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2029886459",
+      "title": "AN EXPERIMENTAL STUDY OF THE OCULAR REACTIONS OF THE INSANE FROM PHOTOGRAPHIC RECORDS.",
+      "authors": "Allen Ross Diefendorf; Raymond Dodge",
+      "year": 1908,
+      "domain": "World Models",
+      "tier": "L48_TopAncestor",
+      "doi": "10.1093/brain/31.3.451",
+      "openalex_id": "https://openalex.org/W2029886459",
+      "cited_by_count": 364,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=364); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "P_GR_1916",
@@ -438,6 +470,70 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1970533835",
+      "title": "An Analysis of Perceptual Confusions Among Some English Consonants",
+      "authors": "George Armitage Miller; Patricia E. Nicely",
+      "year": 1955,
+      "domain": "World Models",
+      "tier": "L48_TopAncestor",
+      "doi": "10.1121/1.1907526",
+      "openalex_id": "https://openalex.org/W1970533835",
+      "cited_by_count": 2155,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=2,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2153339042",
+      "title": "Human memory and the storage of information",
+      "authors": "George Armitage Miller",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "tier": "L48_TopAncestor",
+      "doi": "10.1109/tit.1956.1056815",
+      "openalex_id": "https://openalex.org/W2153339042",
+      "cited_by_count": 290,
+      "ref_count": 12,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=290); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2037783424",
+      "title": "Simple reaction time as a function of time uncertainty.",
+      "authors": "Edmund T. Klemmer",
+      "year": 1957,
+      "domain": "Biology & Med",
+      "tier": "L48_TopAncestor",
+      "doi": "10.1037/h0046227",
+      "openalex_id": "https://openalex.org/W2037783424",
+      "cited_by_count": 170,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=170); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2056359789",
+      "title": "A mechanical model for human attention and immediate memory.",
+      "authors": "Donald Eric Broadbent",
+      "year": 1957,
+      "domain": "Computing & AI",
+      "tier": "L48_TopAncestor",
+      "doi": "10.1037/h0047313",
+      "openalex_id": "https://openalex.org/W2056359789",
+      "cited_by_count": 618,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopAncestor (Computing & AI; OpenAlex cited_by=618); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2040870580",
       "title": "The perceptron: A probabilistic model for information storage and organization in the brain.",
       "authors": "Frank F. Rosenblatt",
@@ -708,6 +804,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1878893887",
+      "title": "Human Memory: A Proposed System and its Control Processes",
+      "authors": "Richard C. Atkinson; Richard M. Shiffrin",
+      "year": 1968,
+      "domain": "Cybersecurity",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1016/s0079-7421(08)60422-3",
+      "openalex_id": "https://openalex.org/W1878893887",
+      "cited_by_count": 11264,
+      "ref_count": 87,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (Cybersecurity; OpenAlex cited_by=11,264); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2074231493",
@@ -1170,6 +1282,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=8,907); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2156046656",
+      "title": "Controlled and automatic human information processing: II. Perceptual learning, automatic attending and a general theory.",
+      "authors": "Richard M. Shiffrin; Walter Schneider",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1037/0033-295x.84.2.127",
+      "openalex_id": "https://openalex.org/W2156046656",
+      "cited_by_count": 8812,
+      "ref_count": 111,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=8,812); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981455414",
@@ -2114,6 +2242,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=1,067); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2075509776",
+      "title": "The Role of Consciousness in Second Language Learning1",
+      "authors": "RICHARD W. SCHMIDT",
+      "year": 1990,
+      "domain": "World Models",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1093/applin/11.2.129",
+      "openalex_id": "https://openalex.org/W2075509776",
+      "cited_by_count": 7748,
+      "ref_count": 93,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=7,748); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2078226168",
       "title": "Learning Sequential Decision Rules Using Simulation Models and Competition",
       "authors": "John J. Grefenstette; Connie Loggia Ramsey; Alan C. Schultz",
@@ -2498,6 +2642,38 @@
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=1,373); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2118615399",
+      "title": "Neural Mechanisms of Selective Visual Attention",
+      "authors": "Robert Desimone; John Duncan",
+      "year": 1995,
+      "domain": "Computing & AI",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1146/annurev.ne.18.030195.001205",
+      "openalex_id": "https://openalex.org/W2118615399",
+      "cited_by_count": 9825,
+      "ref_count": 140,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (Computing & AI; OpenAlex cited_by=9,825); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2164446969",
+      "title": "On a confusion about a function of consciousness",
+      "authors": "Ned Block",
+      "year": 1995,
+      "domain": "World Models",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1017/s0140525x00038188",
+      "openalex_id": "https://openalex.org/W2164446969",
+      "cited_by_count": 4612,
+      "ref_count": 146,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=4,612); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4239510810",
       "title": "Support-Vector Networks",
       "authors": "Corinna Cortes; Vladimir N. Vapnik",
@@ -2624,6 +2800,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=2,467); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1747565446",
+      "title": "The capacity of visual working memory for features and conjunctions",
+      "authors": "Steven J. Luck; Edward K. Vogel",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1038/36846",
+      "openalex_id": "https://openalex.org/W1747565446",
+      "cited_by_count": 4797,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=4,797); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981276685",
@@ -3086,6 +3278,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=6,045); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2150375089",
+      "title": "Perceptual symbol systems",
+      "authors": "Lawrence W. Barsalou",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1017/s0140525x99002149",
+      "openalex_id": "https://openalex.org/W2150375089",
+      "cited_by_count": 7884,
+      "ref_count": 450,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=7,884); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2152761983",
@@ -3888,6 +4096,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=6,315); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2066785847",
+      "title": "Working memory: looking back and looking forward",
+      "authors": "Alan Baddeley",
+      "year": 2003,
+      "domain": "World Models",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1038/nrn1201",
+      "openalex_id": "https://openalex.org/W2066785847",
+      "cited_by_count": 7255,
+      "ref_count": 154,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=7,255); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2110395205",
       "title": "Introduction to flash memory",
       "authors": "R. Bez; Emilio Camerlenghi; Alberto Modelli et al.",
@@ -4110,6 +4334,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=2,500); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2114900706",
+      "title": "An information integration theory of consciousness",
+      "authors": "Giulio Tononi",
+      "year": 2004,
+      "domain": "World Models",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1186/1471-2202-5-42",
+      "openalex_id": "https://openalex.org/W2114900706",
+      "cited_by_count": 4084,
+      "ref_count": 56,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=4,084); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2116424844",
@@ -6174,6 +6414,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopAncestor (Cybersecurity; OpenAlex cited_by=992); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2096707172",
+      "title": "Working Memory: Theories, Models, and Controversies",
+      "authors": "Alan Baddeley",
+      "year": 2011,
+      "domain": "World Models",
+      "tier": "L48_TopDescendant",
+      "doi": "10.1146/annurev-psych-120710-100422",
+      "openalex_id": "https://openalex.org/W2096707172",
+      "cited_by_count": 6149,
+      "ref_count": 114,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48,
+      "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=6,149); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2114275288",
@@ -22295,6 +22551,132 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 47
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2075509776",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2066785847",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2096707172",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2164446969",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2114900706",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1511715654",
+      "target": "OA_W2015303758",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W1970533835",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2056359789",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2029886459",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2153339042",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2037783424",
+      "target": "OA_W2053566542",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W1878893887",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W2118615399",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W2156046656",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W2150375089",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W1747565446",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
+    },
+    {
+      "source": "OA_W2053566542",
+      "target": "OA_W2164446969",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 48
     }
   ]
 }

@@ -14,20 +14,26 @@ import time
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from crawl_round import ATLAS_DIR, SHARDS_DIR, classify_domain, fetch_batch, load_existing, rebuild_index, RENDER_SCRIPT, VERIFY_SCRIPT, HISTORY_PATH
+import argparse
 import subprocess
 
 OUT_AMEND = os.path.join(ATLAS_DIR, "amendments", "domain_reclassification_20261225.jsonl")
 
 
 def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--domain", default="Cybersecurity")
+    args = ap.parse_args()
+    src_dom = args.domain
+
     nodes, edges, oa_to_id, _ = load_existing()
     cyber_auto = [
         n for n in nodes.values()
-        if n.get("domain") == "Cybersecurity"
+        if n.get("domain") == src_dom
         and n.get("evidence_tier") == "E0_auto_citation_crawl"
         and n.get("openalex_id")
     ]
-    print(f"Auditing {len(cyber_auto)} auto-crawled Cybersecurity nodes in batches of 40...")
+    print(f"Auditing {len(cyber_auto)} auto-crawled {src_dom} nodes in batches of 40...")
 
     os.makedirs(os.path.dirname(OUT_AMEND), exist_ok=True)
     ts = time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
@@ -41,8 +47,8 @@ def main():
             w = by_oa.get(n["openalex_id"])
             if not w:
                 continue
-            true_dom = classify_domain(w, "Cybersecurity")
-            if true_dom != "Cybersecurity":
+            true_dom = classify_domain(w, src_dom)
+            if true_dom != src_dom:
                 pt = (w.get("primary_topic") or {}).get("display_name") or "N/A"
                 sf = ((w.get("primary_topic") or {}).get("subfield") or {}).get("display_name") or "N/A"
                 am = {
@@ -51,9 +57,9 @@ def main():
                     "target_id": n["id"],
                     "action": "metadata_patch",
                     "error_code": "E0_DOMAIN_DRIFT",
-                    "old_domain": "Cybersecurity",
+                    "old_domain": src_dom,
                     "new_domain": true_dom,
-                    "reason": f"E0 crawler inherited Cybersecurity tag from cross-domain citation; OpenAlex primary_topic='{pt}' (subfield='{sf}') classifies as '{true_dom}'.",
+                    "reason": f"E0 crawler inherited {src_dom} tag from cross-domain citation; OpenAlex primary_topic='{pt}' (subfield='{sf}') classifies as '{true_dom}'.",
                     "evidence": {
                         "source_url": n["openalex_id"],
                         "primary_topic": pt,

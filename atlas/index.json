@@ -2,23 +2,23 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 1184,
-    "totalEdges": 1720,
+    "totalNodes": 1226,
+    "totalEdges": 1788,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1160,
-    "completedRounds": 90,
-    "lastUpdatedAt": "2026-12-25T22:36:42Z"
+    "autoCrawledNodes": 1202,
+    "completedRounds": 93,
+    "lastUpdatedAt": "2026-12-25T23:40:38Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 1720,
-      "bytes": 282086,
-      "sha256": "0070416b4c69de4c"
+      "count": 1788,
+      "bytes": 293266,
+      "sha256": "9275177c80168880"
     },
     "shards/nodes_biology_med.jsonl": {
-      "count": 80,
-      "bytes": 43317,
-      "sha256": "1d0ffba0bd1b254f"
+      "count": 81,
+      "bytes": 43867,
+      "sha256": "53416db93e160168"
     },
     "shards/nodes_biology_medicine.jsonl": {
       "count": 49,
@@ -26,14 +26,14 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_computing_ai.jsonl": {
-      "count": 335,
-      "bytes": 185935,
-      "sha256": "5c3330daae8f30f4"
+      "count": 355,
+      "bytes": 196963,
+      "sha256": "c9f19ad1442bb9b5"
     },
     "shards/nodes_cybersecurity.jsonl": {
-      "count": 433,
-      "bytes": 238718,
-      "sha256": "75dbc2c9bc48c75c"
+      "count": 443,
+      "bytes": 244197,
+      "sha256": "63e0abf13f2ff3d1"
     },
     "shards/nodes_engineering_hardware.jsonl": {
       "count": 6,
@@ -46,24 +46,24 @@
       "sha256": "668ad2c7cf61c709"
     },
     "shards/nodes_math_gametheory.jsonl": {
-      "count": 20,
-      "bytes": 10198,
-      "sha256": "9840dcdbaf053848"
+      "count": 26,
+      "bytes": 13420,
+      "sha256": "1d04582d35f2d60d"
     },
     "shards/nodes_physics.jsonl": {
-      "count": 30,
-      "bytes": 15627,
-      "sha256": "ff7e0b066cd43b6e"
+      "count": 31,
+      "bytes": 16119,
+      "sha256": "085a567d04ceab33"
     },
     "shards/nodes_systems_standards.jsonl": {
-      "count": 41,
-      "bytes": 22126,
-      "sha256": "ae3c6eec1cdfdf78"
+      "count": 43,
+      "bytes": 23204,
+      "sha256": "5fe54d398a6c0d86"
     },
     "shards/nodes_world_models.jsonl": {
-      "count": 186,
-      "bytes": 101839,
-      "sha256": "efa122fcfb929d23"
+      "count": 188,
+      "bytes": 102913,
+      "sha256": "299af40fa18e59b3"
     }
   }
 }

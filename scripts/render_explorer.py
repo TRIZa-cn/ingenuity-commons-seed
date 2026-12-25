@@ -198,7 +198,7 @@ def render():
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
-<title>Ingenuity Commons — 人类思想谱系交互全图 (含前序贡献率与下钻)</title>
+<title>倕思薪火 · TRIZa Ingenuity Commons (TIC) — 人类思想谱系交互全图</title>
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
   body {{ background: #0a0f1c; color: #e2e8f0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; }}
@@ -222,6 +222,26 @@ def render():
   .res-actions {{ margin-top: 5px; display: flex; gap: 6px; }}
   .mini-btn {{ padding: 2px 8px; font-size: 11px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #38bdf8; cursor: pointer; }}
   .mini-btn:hover {{ background: #0284c7; color: #fff; }}
+  .cta-pill {{ background: linear-gradient(90deg, #0284c7, #0d9488) !important; color: #fff !important; border: none !important; font-weight: 600; }}
+  .cta-pill:hover {{ filter: brightness(1.12); }}
+  .modal-backdrop {{ display: none; position: fixed; inset: 0; background: rgba(2,6,23,0.78); z-index: 999; align-items: center; justify-content: center; padding: 20px; }}
+  .modal-backdrop.open {{ display: flex; }}
+  .modal-card {{ width: min(820px, 96vw); max-height: 86vh; overflow-y: auto; background: #0f172a; border: 1px solid #334155; border-radius: 12px; padding: 22px 26px; color: #e2e8f0; box-shadow: 0 24px 60px rgba(0,0,0,0.55); line-height: 1.65; font-size: 13.5px; }}
+  .modal-head {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 10px; margin-bottom: 14px; }}
+  .modal-head h2 {{ font-size: 17px; color: #38bdf8; margin: 0; }}
+  .modal-close {{ background: #1e293b; color: #cbd5e1; border: 1px solid #334155; border-radius: 6px; padding: 4px 10px; cursor: pointer; font-size: 13px; }}
+  .modal-close:hover {{ background: #ef4444; color: #fff; border-color: #ef4444; }}
+  .modal-card h3 {{ font-size: 14.5px; color: #5eead4; margin: 14px 0 6px; }}
+  .modal-card p {{ margin: 6px 0; color: #cbd5e1; }}
+  .modal-card ul, .modal-card ol {{ margin: 6px 0 8px 20px; color: #cbd5e1; }}
+  .modal-card li {{ margin: 4px 0; }}
+  .modal-card a {{ color: #38bdf8; text-decoration: none; }}
+  .modal-card a:hover {{ text-decoration: underline; }}
+  .modal-card pre {{ background: #020617; border: 1px solid #1e293b; border-radius: 8px; padding: 10px 12px; overflow-x: auto; font-size: 12px; color: #a5f3fc; margin: 8px 0; }}
+  .tool-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 10px; margin: 10px 0; }}
+  .tool-card {{ background: #111827; border: 1px solid #1e293b; border-radius: 8px; padding: 11px 13px; }}
+  .tool-card b {{ color: #f8fafc; font-size: 13px; }}
+  .tool-card .sub {{ font-size: 11.5px; color: #94a3b8; margin: 4px 0 7px; }}
   #breadcrumbBar {{ padding: 6px 18px; background: #0f172a; border-bottom: 1px solid #1e293b; font-size: 12px; color: #94a3b8; display: flex; align-items: center; justify-content: space-between; }}
   .crumb-btn {{ background: #0284c7; color: #fff; border: none; border-radius: 5px; padding: 3px 10px; font-size: 12px; cursor: pointer; }}
   .crumb-btn:hover {{ background: #0369a1; }}
@@ -258,7 +278,7 @@ def render():
 <body>
 <header>
   <div>
-    <h1>Ingenuity Commons · 人类思想谱系交互全图（含前序贡献率 &amp; 下钻）</h1>
+    <h1>🔥 倕思薪火 · TRIZa Ingenuity Commons (TIC) — 人类思想谱系交互全图</h1>
     <div class="stats" id="statsBar"></div>
   </div>
   <div class="controls">
@@ -287,6 +307,8 @@ def render():
     </select>
     <label><input type="checkbox" id="onlyDrillable" /> 仅可下钻</label>
     <button onclick="resetView()">复位全景</button>
+    <button class="cta-pill" onclick="openModal('aboutModal')">🔥 关于 TIC · 招募倡议</button>
+    <button class="cta-pill" onclick="openModal('toolsModal')" style="background:linear-gradient(90deg,#4f46e5,#0284c7)!important">🧰 工具下载 &amp; 参与指南</button>
   </div>
 </header>
 <div class="quick-bar">
@@ -329,6 +351,76 @@ def render():
     <p style="color:#94a3b8">单击任意节点即可在右侧查看<b>前序工作贡献率排行榜</b>；<b>双击双环圆（◎）</b>下钻后，每条上游连线上都会直接显示贡献率百分比与粗细权重。</p>
   </aside>
 </main>
+
+<div id="aboutModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('aboutModal')">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2>🔥 倕思薪火 · TRIZa Ingenuity Commons (TIC) 志愿者招募倡议书</h2>
+      <button class="modal-close" onclick="closeModal('aboutModal')">✕ 关闭</button>
+    </div>
+    <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 倕思 = TRIZa，薪火 = Ingenuity Commons（简称 TIC）</p>
+    <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（<a href="https://triza.cn" target="_blank">TRIZa.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。</p>
+    <p>为此，我们依托倕思平台搭建了开放协作网络 <b>倕思网（TRIZaNet）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TRIZa Ingenuity Commons，简称 TIC）</b>，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
+    <h3>你可以这样参与 TIC 共建</h3>
+    <ol>
+      <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系及准确双时间戳（首公开年 + 正式发表年）。</li>
+      <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（全图“只增不删”，每份修订永久署名留痕）。</li>
+      <li><b>零隐私顾虑地贡献本人工作</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未发表或申请专利的成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
+    </ol>
+    <h3>开源许可与研究进展</h3>
+    <ul>
+      <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
+      <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科 1,453 篇论文实证四联主图</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH 论文英文手稿草稿</a>。</li>
+      <li><b>联系与加入</b>：欢迎通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
+    </ul>
+  </div>
+</div>
+
+<div id="toolsModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('toolsModal')">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h2>🧰 倕思薪火 (TIC) 工具下载与 3 步参与指南</h2>
+      <button class="modal-close" onclick="closeModal('toolsModal')">✕ 关闭</button>
+    </div>
+    <p>所有核心审计与谱系工具均坚持 <b>100% 本地优先、离线可跑、零云端上传</b>，保障科研草稿与商业机密安全。</p>
+    <div class="tool-grid">
+      <div class="tool-card">
+        <b>1. 倕思桌面端 &amp; 插件下载中心</b>
+        <div class="sub">TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（含问题分析、构思、决策、谱系）。</div>
+        <a href="https://triza.cn/app/#downloads" target="_blank">前往 triza.cn/app/#downloads →</a>
+      </div>
+      <div class="tool-card">
+        <b>2. triza-byline（过程溯源与谱系 CLI）</b>
+        <div class="sub">Apache-2.0 · 生成人机协作与参考文献二维贡献谱系（R(t) 与 F(t,H) 分栏）、交互 DAG 渲染与防刷门禁。</div>
+        <a href="https://github.com/TRIZa-cn/triza-byline" target="_blank">GitHub: TRIZa-cn/triza-byline →</a>
+      </div>
+      <div class="tool-card">
+        <b>3. triza-paper-audit v1.0.1（本地论文诚信审计）</b>
+        <div class="sub">Apache-2.0 · 离线集成 statcheck、GRIM/GRIMMER、Carlisle、SPRITE、MT19937 RNG 匹配、FDRS、pHash/Copy-Move 图像取证与硬件 Roofline。</div>
+        <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">GitHub: TRIZa-cn/triza-paper-audit →</a>
+      </div>
+      <div class="tool-card">
+        <b>4. TIC 人类思想谱系公地数据仓</b>
+        <div class="sub">CC BY-SA 4.0 数据 + Apache-2.0 校验脚本 · 开放 PR 通道，支持在线预览与本地离线复算。</div>
+        <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">GitHub: ingenuity-commons-seed →</a>
+      </div>
+    </div>
+    <h3>3 步参与共建（5 分钟上手）</h3>
+    <pre># 1. 克隆并安装本地开源工具（Node.js &gt;= 20 / Python &gt;= 3.10）
+git clone https://github.com/TRIZa-cn/triza-byline.git
+git clone https://github.com/TRIZa-cn/triza-paper-audit.git
+git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
+
+# 2. 在本机离线审计未发表草稿（零云端泄露）或生成脱敏贡献谱系
+node triza-paper-audit/bin/paper-audit.mjs --input my_audit_spec.json
+node triza-byline/bin/byline-lineage.mjs --input my_lineage.json --mode contribution2d
+
+# 3. Fork ingenuity-commons-seed，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
+python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
+# 校验 PASS 后提交 GitHub Pull Request，经自动 CI 与维护者复核后永久署名并入全图！</pre>
+    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>正在投稿或申请专利的工作可仅提交含 SHA-256 摘要的 <code>commit_manifest</code> 占位（不暴露正文），待正式公开后再追加补全节点与边。</p>
+  </div>
+</div>
 <script>
 const ATLAS = {atlas_js};
 const MICRO = {micro_js};
@@ -881,6 +973,10 @@ window.selectNode = function(id) {{
   `;
 }};
 
+window.openModal = function(id) {{ document.getElementById(id)?.classList.add("open"); }};
+window.closeModal = function(id) {{ document.getElementById(id)?.classList.remove("open"); }};
+window.addEventListener("keydown", e => {{ if (e.key === "Escape") {{ closeModal("aboutModal"); closeModal("toolsModal"); }} }});
+
 function onFilterChange() {{
   if (viewStack[viewStack.length - 1].mode !== "macro") {{
     viewStack = [{{ mode: "macro", title: "宏观全景" }}];
@@ -904,7 +1000,7 @@ renderResultsPanel();
 
     with open(OUT_HTML, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Rendered interactive Explorer v0.5 -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
+    print(f"Rendered interactive Explorer v0.6 (TIC) -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
 
 
 if __name__ == "__main__":

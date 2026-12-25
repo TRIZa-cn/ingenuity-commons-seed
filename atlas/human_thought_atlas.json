@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T02:07:03Z",
+  "generatedAt": "2026-12-25T02:16:58Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1029,
-    "totalEdges": 1425,
+    "totalNodes": 1040,
+    "totalEdges": 1442,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1005,
-    "completedRounds": 57,
-    "lastUpdatedAt": "2026-12-25T02:07:03Z"
+    "autoCrawledNodes": 1016,
+    "completedRounds": 58,
+    "lastUpdatedAt": "2026-12-25T02:16:58Z"
   },
   "nodes": [
     {
@@ -4480,6 +4480,22 @@
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=625); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2141664020",
+      "title": "RRT-connect: An efficient approach to single-query path planning",
+      "authors": "James J. Kuffner Jr.; Steven M. LaValle",
+      "year": 2000,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.1109/robot.2000.844730",
+      "openalex_id": "https://openalex.org/W2141664020",
+      "cited_by_count": 4765,
+      "ref_count": 26,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=4,765); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2143668817",
       "title": "The Earth Mover's Distance as a Metric for Image Retrieval",
       "authors": "Yossi Rubner; Carlo Tomasi; Leonidas J. Guibas",
@@ -4638,6 +4654,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=1,101); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2000359213",
+      "title": "Randomized Kinodynamic Planning",
+      "authors": "Steven M. LaValle; James J. Kuffner Jr.",
+      "year": 2001,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.1177/02783640122067453",
+      "openalex_id": "https://openalex.org/W2000359213",
+      "cited_by_count": 3683,
+      "ref_count": 61,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=3,683); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2023991906",
@@ -7328,6 +7360,22 @@
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,492); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2107338474",
+      "title": "Optimal trajectory generation for dynamic street scenarios in a Frenét Frame",
+      "authors": "Moritz Werling; Julius Ziegler; Sören Kammel et al.",
+      "year": 2010,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.1109/robot.2010.5509799",
+      "openalex_id": "https://openalex.org/W2107338474",
+      "cited_by_count": 1220,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=1,220); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2115801316",
       "title": "Biological, clinical and population relevance of 95 loci for blood lipids",
       "authors": "Tanya M. Teslovich; Kiran Musunuru; Albert V. Smith et al.",
@@ -8046,6 +8094,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopDescendant (World Models; OpenAlex cited_by=2,868); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2126316555",
+      "title": "A Survey of Monte Carlo Tree Search Methods",
+      "authors": "Cameron Browne; Edward J. Powley; Daniel Whitehouse et al.",
+      "year": 2012,
+      "domain": "Computing & AI",
+      "tier": "L58_TopDescendant",
+      "doi": "10.1109/tciaig.2012.2186810",
+      "openalex_id": "https://openalex.org/W2126316555",
+      "cited_by_count": 4344,
+      "ref_count": 202,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (Computing & AI; OpenAlex cited_by=4,344); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2136649349",
@@ -9950,6 +10014,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 19,
       "summary": "Round-19 TopDescendant (Computing & AI; OpenAlex cited_by=16,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2343568200",
+      "title": "A Survey of Motion Planning and Control Techniques for Self-Driving Urban Vehicles",
+      "authors": "Brian A. Paden; Michal Čáp; Sze Zheng Yong et al.",
+      "year": 2016,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.1109/tiv.2016.2578706",
+      "openalex_id": "https://openalex.org/W2343568200",
+      "cited_by_count": 3408,
+      "ref_count": 152,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=3,408); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2394834952",
@@ -14366,6 +14446,22 @@
       "summary": "Round-30 TopDescendant (Cybersecurity; OpenAlex cited_by=1,765); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4288099666",
+      "title": "Classifier-Free Diffusion Guidance",
+      "authors": "Jonathan Ho; Tim Salimans",
+      "year": 2022,
+      "domain": "Computing & AI",
+      "tier": "L58_TopAncestor",
+      "doi": "10.48550/arxiv.2207.12598",
+      "openalex_id": "https://openalex.org/W4288099666",
+      "cited_by_count": 9876,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopAncestor (Computing & AI; OpenAlex cited_by=9,876); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4293085090",
       "title": "A Novel Technique for Accelerating Live Migration in Cloud Computing",
       "authors": "Ambika Gupta; Suyel Namasudra",
@@ -14540,6 +14636,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 41,
       "summary": "Round-41 HighImpactSeed (World Models; OpenAlex cited_by=551); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4303647933",
+      "title": "Flow Matching for Generative Modeling",
+      "authors": "Yaron Lipman; Ricky T. Q. Chen; Heli Ben-Hamu et al.",
+      "year": 2023,
+      "domain": "Computing & AI",
+      "tier": "L58_TopAncestor",
+      "doi": "10.48550/arxiv.2210.02747",
+      "openalex_id": "https://openalex.org/W4303647933",
+      "cited_by_count": 10721,
+      "ref_count": 39,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopAncestor (Computing & AI; OpenAlex cited_by=10,721); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4304195432",
@@ -16334,6 +16446,22 @@
       "summary": "Round-44 TopDescendant (World Models; OpenAlex cited_by=767); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W7128357184",
+      "title": "DreamDojo: A Generalist Robot World Model from Large-Scale Human Videos",
+      "authors": "Shenyuan Gao; William Liang; Kaiyuan Zheng et al.",
+      "year": 2026,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.48550/arxiv.2602.06949",
+      "openalex_id": "https://openalex.org/W7128357184",
+      "cited_by_count": 300,
+      "ref_count": 120,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=300); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W7130552073",
       "title": "World Action Models are Zero-shot Policies",
       "authors": "Seonghyeon Ye; Yunhao Ge; Kaiyuan Zheng et al.",
@@ -16398,6 +16526,38 @@
       "summary": "Round-53 TopDescendant (World Models; OpenAlex cited_by=663); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W7151757339",
+      "title": "StarVLA: A Lego-like Codebase for Vision-Language-Action Model Developing",
+      "authors": "StarVLA Community",
+      "year": 2026,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.48550/arxiv.2604.05014",
+      "openalex_id": "https://openalex.org/W7151757339",
+      "cited_by_count": 324,
+      "ref_count": 78,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=324); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7155019052",
+      "title": "$π_{0.7}$: a Steerable Generalist Robotic Foundation Model with Emergent Capabilities",
+      "authors": "Physical Intelligence; Bo Ai; Ali Amin et al.",
+      "year": 2026,
+      "domain": "Computing & AI",
+      "tier": "L58_TopDescendant",
+      "doi": "10.48550/arxiv.2604.15483",
+      "openalex_id": "https://openalex.org/W7155019052",
+      "cited_by_count": 264,
+      "ref_count": 102,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (Computing & AI; OpenAlex cited_by=264); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W7161117413",
       "title": "Spatio-temporal graph neural networks for zero-day intrusion detection in low-altitude autonomous UAV swarms",
       "authors": "Mahmoud Elshabrawy Mohamed; Dina Mohamed; Khaled Alosman",
@@ -16444,6 +16604,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopDescendant (Computing & AI; OpenAlex cited_by=141); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7167635130",
+      "title": "RoboDojo: A Unified Sim-and-Real Benchmark for Comprehensive Evaluation of Generalist Robot Manipulation Policies",
+      "authors": "Tianxing Chen; Yue Chen; Zixuan Li et al.",
+      "year": 2026,
+      "domain": "World Models",
+      "tier": "L58_TopDescendant",
+      "doi": "10.48550/arxiv.2607.04434",
+      "openalex_id": "https://openalex.org/W7167635130",
+      "cited_by_count": 335,
+      "ref_count": 68,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58,
+      "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=335); awaiting volunteer Byline E1-t audit."
     }
   ],
   "edges": [
@@ -26421,6 +26597,125 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57
+    },
+    {
+      "source": "OA_W131069610",
+      "target": "OA_W2141664020",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W131069610",
+      "target": "OA_W2126316555",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W131069610",
+      "target": "OA_W2000359213",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W131069610",
+      "target": "OA_W2343568200",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W131069610",
+      "target": "OA_W2107338474",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W3168867926",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W3001279689",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W3195577433",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W4303647933",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W4288099666",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W4399695759",
+      "target": "OA_W7130552073",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7138923929",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7163380451",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7167635130",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7151757339",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7128357184",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
+    },
+    {
+      "source": "OA_W7130552073",
+      "target": "OA_W7155019052",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 58
     }
   ]
 }

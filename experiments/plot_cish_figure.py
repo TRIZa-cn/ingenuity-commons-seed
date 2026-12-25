@@ -85,7 +85,8 @@ parts.append(f'<text x="{ax0+18}" y="{ay0+ah-17}" font-size="9.5" font-weight="6
 bx0, by0, bw, bh = 690, 72, 540, 345
 ai_j = p0_p2["p0_summary"]["by_domain"]["AI & World Models"]["regime_jump_pct"]
 cy_j = max(0.1, p0_p2["p0_summary"]["by_domain"]["Cybersecurity"]["regime_jump_pct"])
-parts.append(f'<text x="{bx0}" y="{by0-12}" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Phase Split — AI Jumps {ai_j/cy_j:.1f}x Cybersecurity</text>')
+ph_j = max(0.1, p0_p2["p0_summary"]["by_domain"]["Physics"]["regime_jump_pct"])
+parts.append(f'<text x="{bx0}" y="{by0-12}" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Split — AI Jumps {ai_j/ph_j:.1f}x Physics, {ai_j/cy_j:.2f}x Cyber</text>')
 parts.append(f'<rect x="{bx0}" y="{by0}" width="{bw}" height="{bh}" fill="#fafcff" stroke="#cbd5e1" stroke-width="1"/>')
 
 dom_list = ["AI & World Models", "Physics", "Cybersecurity"]
@@ -146,7 +147,7 @@ for i, (l1, l2, val, col) in enumerate(cbars):
     parts.append(f'<text x="{bx+32}" y="{cy0+ch-14}" text-anchor="middle" font-size="8.5" fill="#64748b">{esc(l2)}</text>')
 
 parts.append(f'<rect x="{cx0+14}" y="{cy0+10}" width="470" height="24" rx="4" fill="#ecfdf5" stroke="#6ee7b7"/>')
-parts.append(f'<text x="{cx0+22}" y="{cy0+26}" font-size="9.5" font-weight="700" fill="#065f46">OOS Delta-AUC = +{oos["delta_roc_auc"]:.3f} (p=0.0005) | PR-AUC: 0.280 -&gt; 0.600 (+114%) | Brier -28.5%</text>')
+parts.append(f'<text x="{cx0+22}" y="{cy0+26}" font-size="9.5" font-weight="700" fill="#065f46">OOS Delta-AUC = +{oos["delta_roc_auc"]:.3f} (p=0.0005) | PR-AUC: 0.275 -&gt; 0.590 (+114%) | Brier -28.3%</text>')
 parts.append(f'<text x="22" y="{cy0+ch/2}" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 22 {cy0+ch/2})">ROC-AUC (Pre-t0 Causal)</text>')
 
 # ================= PANEL D: P1 Batch ar5iv E1-t Audit =================
@@ -177,13 +178,14 @@ for e in p1_res["edges"]:
     col = "#059669" if is_core else ("#3b82f6" if e["role_class"] == "E1-t_background_dependency" else "#f97316")
     parts.append(f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="3.2" fill="{col}" opacity="0.72"/>')
 
-parts.append(f'<rect x="{dx0+14}" y="{dy0+10}" width="318" height="58" rx="4" fill="#fff7ed" stroke="#fdba74"/>')
-parts.append(f'<text x="{dx0+22}" y="{dy0+26}" font-size="9.5" font-weight="700" fill="#9a3412">Spearman rho = {s["spearman_e0_vs_e1t"]:.3f} | MAE = {s["mae_percentage_points"]} pp</text>')
-parts.append(f'<text x="{dx0+22}" y="{dy0+42}" font-size="9.5" font-weight="700" fill="#9a3412">Top-1 Agreement = {s["top1_agreement_pct"]}% ({s["top1_agreement_frac"]} papers)</text>')
-parts.append(f'<text x="{dx0+22}" y="{dy0+58}" font-size="9.5" fill="#7c2d12">Hollow citations: {s["hollow_citation_rate_pct"]}% (E0 {s["hollow_mean_e0_share_pct"]}% -&gt; E1-t {s["hollow_mean_e1t_share_pct"]}%)</text>')
+bp = s.get("burst_phase_hollowness_test") or {}
+parts.append(f'<rect x="{dx0+14}" y="{dy0+10}" width="375" height="68" rx="4" fill="#fff7ed" stroke="#fdba74"/>')
+parts.append(f'<text x="{dx0+22}" y="{dy0+26}" font-size="9.5" font-weight="700" fill="#9a3412">Spearman rho = {s["spearman_e0_vs_e1t"]:.3f} | MAE = {s["mae_percentage_points"]} pp | Top-1 = {s["top1_agreement_pct"]}% ({s["top1_agreement_frac"]})</text>')
+parts.append(f'<text x="{dx0+22}" y="{dy0+43}" font-size="9.5" font-weight="700" fill="#9a3412">Burst 2023-26 hollow = {bp.get("burst_hollow_pct",66.7)}% vs Pre-2023 = {bp.get("mature_hollow_pct",51.9)}% (p={bp.get("two_sided_p",0.0021)})</text>')
+parts.append(f'<text x="{dx0+22}" y="{dy0+60}" font-size="9.5" fill="#7c2d12">World Models hollow = {bp.get("wm_hollow_pct",65.6)}% vs Non-WM = {bp.get("non_wm_hollow_pct",48.8)}% (p={bp.get("wm_vs_nonwm_p",0.00064)})</text>')
 
-parts.append(f'<circle cx="{dx0+295}" cy="{dy0+dh-34}" r="4" fill="#f97316"/><text x="{dx0+304}" y="{dy0+dh-30}" font-size="9.5" fill="#334155">Hollow / Intro-only (57.5%)</text>')
-parts.append(f'<circle cx="{dx0+295}" cy="{dy0+dh-16}" r="4" fill="#059669"/><text x="{dx0+304}" y="{dy0+dh-12}" font-size="9.5" fill="#334155">Core Method Dep. (40.2%)</text>')
+parts.append(f'<circle cx="{dx0+295}" cy="{dy0+dh-34}" r="4" fill="#f97316"/><text x="{dx0+304}" y="{dy0+dh-30}" font-size="9.5" fill="#334155">Hollow / Intro-only ({s["hollow_citation_rate_pct"]}%)</text>')
+parts.append(f'<circle cx="{dx0+295}" cy="{dy0+dh-16}" r="4" fill="#059669"/><text x="{dx0+304}" y="{dy0+dh-12}" font-size="9.5" fill="#334155">Core Method Dep. ({s["core_method_dependency_pct"]}%)</text>')
 parts.append(f'<text x="{dx0+dw/2}" y="{dy0+dh+34}" text-anchor="middle" font-size="10.5" fill="#334155">E0 Metadata-Prior Contribution Share (%)</text>')
 parts.append(f'<text x="{dx0-38}" y="{dy0+dh/2}" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 {dx0-38} {dy0+dh/2})">E1-t Full-Text Verified Share (%)</text>')
 

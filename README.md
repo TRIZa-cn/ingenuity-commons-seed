@@ -1,16 +1,25 @@
-# 🔥 倕思薪火 · TRIZa Ingenuity Commons (TIC)
+<p align="center">
+  <img src="docs/tic-logo.svg" alt="TRIZa Ingenuity Commons (TIC) Logo" width="72" height="72" />
+</p>
 
-> **以倕思之法，传人类思想薪火** — 倕思 = **TRIZa**，薪火 = **Ingenuity Commons**，简称 **TIC**。  
-> 在线交互全图：https://triza-cn.github.io/ingenuity-commons-seed/  
-> 开源协议：代码 **Apache-2.0** · 公共谱系数据 **CC BY-SA 4.0**（永不闭源垄断）
+# 倕思薪火 · TRIZ<sup>a</sup> Ingenuity Commons (TIC)
+
+> **以倕思之法，传人类思想薪火** · *Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup>*  
+> 倕思 = **TRIZ<sup>a</sup>**，薪火 = **Ingenuity Commons**，简称 **TIC**。  
+> 🌐 **在线交互全图 / Live Interactive Atlas**：https://triza-cn.github.io/ingenuity-commons-seed/  
+> ⚖️ **开源许可 / Licenses**：代码 **Apache-2.0** · 公共谱系数据 **CC BY-SA 4.0**
 
 ---
 
 ## 一、「倕思薪火」人类思想谱系计划（TIC）志愿者招募倡议书
 
-过去几年，刘文印带领团队基于 TRIZ 创新理论，开发了端到端的创新构思与研发平台 **倕思（[TRIZa.cn](https://triza.cn)）**。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。
+过去几年，刘文印带领团队基于 TRIZ 创新理论，开发了端到端的创新构思与研发平台 **倕思（TRIZ<sup>a</sup>，[triza.cn](https://triza.cn)）**。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。
 
-为此，我们依托倕思平台搭建了开放协作网络 **倕思网（TRIZaNet）**，正式发起 **「倕思薪火」人类思想谱系计划（TRIZa Ingenuity Commons，简称 TIC）**，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 **人类思想谱系交互全图**。
+为此，我们依托 TRIZ<sup>a</sup> 平台搭建了开放协作网络 **倕思网（TRIZ<sup>a</sup>Net）**，正式发起 **「倕思薪火」人类思想谱系计划（TRIZ<sup>a</sup> Ingenuity Commons，简称 TIC）**，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 **人类思想谱系交互全图**。
+
+### Call for Volunteers — TRIZ<sup>a</sup> Ingenuity Commons (TIC)
+
+Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</sup> ([triza.cn](https://triza.cn))**, an end-to-end ideation and development platform grounded in TRIZ methodology. Having validated these methods across real scientific and engineering projects, we now open our experience and tooling via the collaboration network **TRIZ<sup>a</sup>Net** to launch **TRIZ<sup>a</sup> Ingenuity Commons (TIC)**—an open, append-only, verifiable **Atlas of Human Thought Lineage**. We invite researchers, engineers, students, and domain enthusiasts worldwide to co-build and audit the atlas via GitHub Pull Requests, with zero privacy leakage (unpublished manuscripts support **Commit-Now, Reveal-Later** SHA-256 placeholders).
 
 目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈与系统标准等 **1,000+ 核心节点、1,500+ 有向边与 260+ 条合法全文 E1-t 核验记录**，支持多视角搜索与双击下钻查看前序工作贡献率）：
 - 🌐 **在线交互全图**：https://triza-cn.github.io/ingenuity-commons-seed/

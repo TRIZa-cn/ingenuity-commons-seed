@@ -3373,7 +3373,7 @@
 <text x="22" y="244.5" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 22 244.5)">Realized 5-Year Citations R(H)</text>
 <rect x="85" y="385" width="320" height="22" rx="4" fill="#ffffff" stroke="#cbd5e1" opacity="0.94"/>
 <text x="93" y="400" font-size="9.5" font-weight="600" fill="#0f172a">Spearman rho = 0.957 | Converged = 82.2% | Jumps = 7.8%</text>
-<text x="690" y="60" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Phase Split — AI Jumps 2.9x Cybersecurity</text>
+<text x="690" y="60" font-size="12.5" font-weight="700" fill="#0f172a">b  P0: Domain Split — AI Jumps 6.5x Physics, 2.95x Cyber</text>
 <rect x="690" y="72" width="540" height="345" fill="#fafcff" stroke="#cbd5e1" stroke-width="1"/>
 <text x="815" y="136" text-anchor="end" font-size="10.5" font-weight="700" fill="#1e293b">AI &amp; World Models</text>
 <text x="815" y="151" text-anchor="end" font-size="9" fill="#64748b">n=1100 (482 papers)</text>
@@ -3436,9 +3436,9 @@
 <text x="537" y="822" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">Mature (&gt;=7y)</text>
 <text x="537" y="836" text-anchor="middle" font-size="8.5" fill="#64748b">Sleeping Beauty</text>
 <rect x="89" y="505" width="470" height="24" rx="4" fill="#ecfdf5" stroke="#6ee7b7"/>
-<text x="97" y="521" font-size="9.5" font-weight="700" fill="#065f46">OOS Delta-AUC = +0.075 (p=0.0005) | PR-AUC: 0.280 -&gt; 0.600 (+114%) | Brier -28.5%</text>
+<text x="97" y="521" font-size="9.5" font-weight="700" fill="#065f46">OOS Delta-AUC = +0.075 (p=0.0005) | PR-AUC: 0.275 -&gt; 0.590 (+114%) | Brier -28.3%</text>
 <text x="22" y="672.5" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 22 672.5)">ROC-AUC (Pre-t0 Causal)</text>
-<text x="690" y="483" font-size="12.5" font-weight="700" fill="#0f172a">d  P1: Batch ar5iv Full-Text E1-t Audit (42 papers, 266 edges)</text>
+<text x="690" y="483" font-size="12.5" font-weight="700" fill="#0f172a">d  P1: Batch ar5iv Full-Text E1-t Audit (60 papers, 418 edges)</text>
 <rect x="690" y="495" width="540" height="355" fill="#fafcff" stroke="#cbd5e1" stroke-width="1"/>
 <line x1="708.0" y1="495" x2="708.0" y2="850" stroke="#e2e8f0" stroke-width="0.7"/>
 <text x="708.0" y="865" text-anchor="middle" font-size="9.5" fill="#475569">0%</text>
@@ -3723,12 +3723,164 @@
 <circle cx="940.6" cy="670.5" r="3.2" fill="#059669" opacity="0.72"/>
 <circle cx="876.3" cy="722.3" r="3.2" fill="#059669" opacity="0.72"/>
 <circle cx="892.5" cy="748.0" r="3.2" fill="#059669" opacity="0.72"/>
-<rect x="704" y="505" width="318" height="58" rx="4" fill="#fff7ed" stroke="#fdba74"/>
-<text x="712" y="521" font-size="9.5" font-weight="700" fill="#9a3412">Spearman rho = 0.444 | MAE = 8.43 pp</text>
-<text x="712" y="537" font-size="9.5" font-weight="700" fill="#9a3412">Top-1 Agreement = 28.6% (12/42 papers)</text>
-<text x="712" y="553" font-size="9.5" fill="#7c2d12">Hollow citations: 57.5% (E0 14.9% -&gt; E1-t 9.4%)</text>
-<circle cx="985" cy="816" r="4" fill="#f97316"/><text x="994" y="820" font-size="9.5" fill="#334155">Hollow / Intro-only (57.5%)</text>
-<circle cx="985" cy="834" r="4" fill="#059669"/><text x="994" y="838" font-size="9.5" fill="#334155">Core Method Dep. (40.2%)</text>
+<circle cx="743.7" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="750.6" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="757.6" cy="754.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="741.3" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="758.4" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="754.5" cy="790.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="755.3" cy="781.2" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="761.5" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="758.4" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="758.4" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="740.6" cy="736.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="756.8" cy="790.3" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="758.4" cy="808.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="751.4" cy="808.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="744.4" cy="823.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="730.5" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="753.7" cy="808.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="743.7" cy="816.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="749.1" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="752.2" cy="801.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="749.9" cy="792.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="760.7" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="774.7" cy="809.4" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="777.8" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="770.0" cy="792.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="753.0" cy="792.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="748.3" cy="801.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="756.8" cy="801.1" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="752.2" cy="801.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="750.6" cy="784.5" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="763.1" cy="759.7" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="749.1" cy="784.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="753.7" cy="809.4" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="741.3" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="759.2" cy="797.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="756.8" cy="804.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="780.9" cy="769.6" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="793.3" cy="804.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="795.6" cy="755.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="770.8" cy="741.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="766.2" cy="797.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="757.6" cy="819.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="773.1" cy="797.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="760.7" cy="797.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="758.4" cy="804.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="798.7" cy="804.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="773.9" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="830.5" cy="797.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="804.9" cy="684.6" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="745.2" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="764.6" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="754.5" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="777.8" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="777.8" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="779.3" cy="816.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="760.7" cy="807.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="794.1" cy="665.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="801.0" cy="760.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="850.7" cy="685.0" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="807.2" cy="804.4" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="801.8" cy="793.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="763.8" cy="804.4" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="791.7" cy="793.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="763.8" cy="823.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="772.4" cy="793.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="795.6" cy="760.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="778.6" cy="740.2" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="850.7" cy="819.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="818.9" cy="819.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="783.2" cy="797.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="780.1" cy="783.3" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="771.6" cy="819.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="763.1" cy="611.6" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="798.7" cy="804.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="834.4" cy="571.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="822.0" cy="809.4" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="804.1" cy="784.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="824.3" cy="823.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="792.5" cy="823.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="797.2" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="793.3" cy="735.6" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="799.5" cy="808.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="822.0" cy="808.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="779.3" cy="774.2" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="813.5" cy="653.1" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="818.1" cy="791.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="785.5" cy="756.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="802.6" cy="791.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="818.9" cy="808.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="911.2" cy="676.3" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="897.2" cy="683.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="812.7" cy="772.5" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="790.2" cy="825.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="739.0" cy="822.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="777.0" cy="811.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="778.6" cy="786.6" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="732.8" cy="815.2" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="867.7" cy="573.1" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="820.4" cy="755.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="849.9" cy="822.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="754.5" cy="822.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="787.1" cy="797.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="801.0" cy="783.7" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="850.7" cy="811.9" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="822.0" cy="788.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="808.8" cy="712.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="834.4" cy="750.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="811.9" cy="788.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="811.9" cy="750.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="836.7" cy="788.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="805.7" cy="788.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="825.9" cy="805.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="815.0" cy="805.3" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="806.5" cy="732.7" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="806.5" cy="732.7" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="790.2" cy="639.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="843.7" cy="792.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="811.1" cy="792.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="820.4" cy="817.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="870.1" cy="656.8" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="861.5" cy="792.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="816.6" cy="690.4" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="845.2" cy="794.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="833.6" cy="794.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="849.9" cy="602.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="836.7" cy="794.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="825.1" cy="794.1" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="832.1" cy="762.1" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="818.9" cy="766.7" r="3.2" fill="#3b82f6" opacity="0.72"/>
+<circle cx="853.8" cy="766.7" r="3.2" fill="#3b82f6" opacity="0.72"/>
+<circle cx="855.3" cy="678.0" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="832.8" cy="766.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="827.4" cy="796.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="835.2" cy="766.7" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="843.7" cy="698.3" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="796.4" cy="741.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="877.0" cy="815.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="860.8" cy="815.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="822.8" cy="815.2" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="822.0" cy="656.0" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="810.4" cy="804.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="813.5" cy="716.9" r="3.2" fill="#3b82f6" opacity="0.72"/>
+<circle cx="864.6" cy="782.5" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="842.9" cy="738.5" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="841.4" cy="804.0" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="850.7" cy="695.0" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="847.6" cy="756.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="835.2" cy="791.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="863.9" cy="756.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="832.8" cy="756.8" r="3.2" fill="#f97316" opacity="0.72"/>
+<circle cx="844.5" cy="687.9" r="3.2" fill="#059669" opacity="0.72"/>
+<circle cx="800.3" cy="791.6" r="3.2" fill="#f97316" opacity="0.72"/>
+<rect x="704" y="505" width="375" height="68" rx="4" fill="#fff7ed" stroke="#fdba74"/>
+<text x="712" y="521" font-size="9.5" font-weight="700" fill="#9a3412">Spearman rho = 0.468 | MAE = 8.25 pp | Top-1 = 31.7% (19/60)</text>
+<text x="712" y="538" font-size="9.5" font-weight="700" fill="#9a3412">Burst 2023-26 hollow = 66.7% vs Pre-2023 = 51.9% (p=0.0021)</text>
+<text x="712" y="555" font-size="9.5" fill="#7c2d12">World Models hollow = 65.6% vs Non-WM = 48.8% (p=0.00064)</text>
+<circle cx="985" cy="816" r="4" fill="#f97316"/><text x="994" y="820" font-size="9.5" fill="#334155">Hollow / Intro-only (59.1%)</text>
+<circle cx="985" cy="834" r="4" fill="#059669"/><text x="994" y="838" font-size="9.5" fill="#334155">Core Method Dep. (38.8%)</text>
 <text x="960.0" y="884" text-anchor="middle" font-size="10.5" fill="#334155">E0 Metadata-Prior Contribution Share (%)</text>
 <text x="652" y="672.5" text-anchor="middle" font-size="10.5" fill="#334155" transform="rotate(-90 652 672.5)">E1-t Full-Text Verified Share (%)</text>
 </svg>

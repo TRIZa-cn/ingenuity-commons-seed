@@ -198,12 +198,19 @@ def render():
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
-<title>倕思薪火 · TRIZa Ingenuity Commons (TIC) — 人类思想谱系交互全图</title>
+<title>倕思薪火 · TRIZᵃ Ingenuity Commons (TIC) — 人类思想谱系交互全图</title>
+<link rel="icon" type="image/svg+xml" href="tic-logo.svg" />
 <style>
   * {{ box-sizing: border-box; margin: 0; padding: 0; }}
   body {{ background: #0a0f1c; color: #e2e8f0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", sans-serif; overflow: hidden; height: 100vh; display: flex; flex-direction: column; }}
-  header {{ padding: 10px 18px; background: #111827; border-bottom: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }}
-  header h1 {{ font-size: 16px; color: #38bdf8; letter-spacing: 0.3px; }}
+  header {{ padding: 9px 18px; background: #111827; border-bottom: 1px solid #1e293b; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }}
+  .brand-wrap {{ display: flex; align-items: center; gap: 11px; }}
+  .brand-logo {{ width: 36px; height: 36px; flex-shrink: 0; border-radius: 8px; box-shadow: 0 2px 10px rgba(20,184,166,0.28); }}
+  header h1 {{ font-size: 15.5px; color: #38bdf8; letter-spacing: 0.3px; }}
+  header h1 sup {{ font-size: 10.5px; color: #fbbf24; margin-left: 1px; }}
+  .lang-switch {{ display: flex; gap: 6px; margin-bottom: 12px; }}
+  .lang-btn {{ padding: 4px 12px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #94a3b8; font-size: 12px; font-weight: 600; cursor: pointer; }}
+  .lang-btn.active {{ background: #0284c7; color: #fff; border-color: #38bdf8; }}
   .stats {{ font-size: 12px; color: #94a3b8; margin-top: 2px; }}
   .controls {{ display: flex; gap: 6px; align-items: center; flex-wrap: wrap; }}
   .controls select, .controls button, .controls input {{ background: #1e293b; color: #e2e8f0; border: 1px solid #334155; border-radius: 6px; padding: 5px 8px; font-size: 12px; cursor: pointer; }}
@@ -277,9 +284,12 @@ def render():
 </head>
 <body>
 <header>
-  <div>
-    <h1>🔥 倕思薪火 · TRIZa Ingenuity Commons (TIC) — 人类思想谱系交互全图</h1>
-    <div class="stats" id="statsBar"></div>
+  <div class="brand-wrap">
+    <img src="tic-logo.svg" alt="TIC Logo" class="brand-logo" />
+    <div>
+      <h1>倕思薪火 · TRIZ<sup>a</sup> Ingenuity Commons (TIC) — 人类思想谱系交互全图</h1>
+      <div class="stats" id="statsBar"></div>
+    </div>
   </div>
   <div class="controls">
     <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>
@@ -355,24 +365,50 @@ def render():
 <div id="aboutModal" class="modal-backdrop" onclick="if(event.target===this)closeModal('aboutModal')">
   <div class="modal-card">
     <div class="modal-head">
-      <h2>🔥 倕思薪火 · TRIZa Ingenuity Commons (TIC) 志愿者招募倡议书</h2>
-      <button class="modal-close" onclick="closeModal('aboutModal')">✕ 关闭</button>
+      <div style="display:flex;align-items:center;gap:10px">
+        <img src="tic-logo.svg" alt="TIC Logo" style="width:28px;height:28px;border-radius:6px" />
+        <h2>倕思薪火 · TRIZ<sup>a</sup> Ingenuity Commons (TIC)</h2>
+      </div>
+      <button class="modal-close" onclick="closeModal('aboutModal')">✕ 关闭 / Close</button>
     </div>
-    <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 倕思 = TRIZa，薪火 = Ingenuity Commons（简称 TIC）</p>
-    <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（<a href="https://triza.cn" target="_blank">TRIZa.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。</p>
-    <p>为此，我们依托倕思平台搭建了开放协作网络 <b>倕思网（TRIZaNet）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TRIZa Ingenuity Commons，简称 TIC）</b>，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
-    <h3>你可以这样参与 TIC 共建</h3>
-    <ol>
-      <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系及准确双时间戳（首公开年 + 正式发表年）。</li>
-      <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（全图“只增不删”，每份修订永久署名留痕）。</li>
-      <li><b>零隐私顾虑地贡献本人工作</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未发表或申请专利的成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
-    </ol>
-    <h3>开源许可与研究进展</h3>
-    <ul>
-      <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
-      <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科 1,453 篇论文实证四联主图</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH 论文英文手稿草稿</a>。</li>
-      <li><b>联系与加入</b>：欢迎通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
-    </ul>
+    <div class="lang-switch">
+      <button id="btnAboutZh" class="lang-btn active" onclick="setAboutLang('zh')">中文倡议书</button>
+      <button id="btnAboutEn" class="lang-btn" onclick="setAboutLang('en')">English Manifesto</button>
+    </div>
+    <div id="aboutZh">
+      <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 倕思 = TRIZ<sup>a</sup>，薪火 = Ingenuity Commons（简称 TIC）</p>
+      <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（TRIZ<sup>a</sup>，<a href="https://triza.cn" target="_blank">triza.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。</p>
+      <p>为此，我们依托 TRIZ<sup>a</sup> 平台搭建了开放协作网络 <b>倕思网（TRIZ<sup>a</sup>Net）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TRIZ<sup>a</sup> Ingenuity Commons，简称 TIC）</b>，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
+      <h3>你可以这样参与 TIC 共建</h3>
+      <ol>
+        <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系及准确双时间戳（首公开年 + 正式发表年）。</li>
+        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（全图“只增不删”，每份修订永久署名留痕）。</li>
+        <li><b>零隐私顾虑地贡献本人工作</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未发表或申请专利的成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
+      </ol>
+      <h3>开源许可与开放研究进展</h3>
+      <ul>
+        <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
+        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科 1,453 篇论文实证四联主图</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH 论文英文手稿</a>。</li>
+        <li><b>联系与加入</b>：通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
+      </ul>
+    </div>
+    <div id="aboutEn" style="display:none">
+      <p style="color:#5eead4;font-weight:600">Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup> · TRIZ<sup>a</sup> Ingenuity Commons (TIC)</p>
+      <p>Over the past several years, Wenyin Liu and collaborators built <b>TRIZ<sup>a</sup> (<a href="https://triza.cn" target="_blank">triza.cn</a>)</b>, an end-to-end ideation and development platform grounded in TRIZ methodology. Across real scientific and engineering projects, these principles and tools proved effective in practice. We now open our experience and tooling to researchers and builders worldwide to explore how AI can genuinely accelerate rigorous innovation rather than amplify citation noise.</p>
+      <p>Built atop the open collaboration network <b>TRIZ<sup>a</sup>Net</b>, we launch <b>TRIZ<sup>a</sup> Ingenuity Commons (TIC)</b> and invite volunteers across all disciplines to co-build an open, auditable, interactive <b>Atlas of Human Thought Lineage</b>.</p>
+      <h3>How You Can Contribute</h3>
+      <ol>
+        <li><b>Curate Domain Lineage</b>: Add landmark papers, inventions, predecessor–successor links, and verified dual timestamps (first-public priority year + formal print year) in your field.</li>
+        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC, institutional repositories) and submit Append-Only Pull Requests—history is never erased, and every verified amendment carries permanent attribution.</li>
+        <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts or pending patents can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
+      </ol>
+      <h3>Open Licenses &amp; Companion Research</h3>
+      <ul>
+        <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data.</li>
+        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 4-Panel Empirical Figure</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.0_Draft_NHB_PNAS.md" target="_blank">CISH Preprint Manuscript</a>.</li>
+        <li><b>Join Us</b>: Open a GitHub Issue or PR at <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a> or contact <code>liuwy@zgclab.edu.cn</code>.</li>
+      </ul>
+    </div>
   </div>
 </div>
 
@@ -975,6 +1011,12 @@ window.selectNode = function(id) {{
 
 window.openModal = function(id) {{ document.getElementById(id)?.classList.add("open"); }};
 window.closeModal = function(id) {{ document.getElementById(id)?.classList.remove("open"); }};
+window.setAboutLang = function(lang) {{
+  document.getElementById("aboutZh").style.display = lang === "zh" ? "block" : "none";
+  document.getElementById("aboutEn").style.display = lang === "en" ? "block" : "none";
+  document.getElementById("btnAboutZh").classList.toggle("active", lang === "zh");
+  document.getElementById("btnAboutEn").classList.toggle("active", lang === "en");
+}};
 window.addEventListener("keydown", e => {{ if (e.key === "Escape") {{ closeModal("aboutModal"); closeModal("toolsModal"); }} }});
 
 function onFilterChange() {{
@@ -1000,7 +1042,7 @@ renderResultsPanel();
 
     with open(OUT_HTML, "w", encoding="utf-8") as f:
         f.write(html)
-    print(f"Rendered interactive Explorer v0.6 (TIC) -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
+    print(f"Rendered interactive Explorer v0.7 (TIC Logo + Bilingual) -> {OUT_HTML} ({os.path.getsize(OUT_HTML):,} B, micro_graphs={len(micro)})")
 
 
 if __name__ == "__main__":

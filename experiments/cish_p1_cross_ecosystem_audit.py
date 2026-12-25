@@ -506,8 +506,8 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
 
 
 def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_paper=8):
-    """OpenAlex-free ar5iv expansion using local atlas/shards/*.jsonl (127+ unaudited arXiv papers on disk!)
-    + ar5iv HTML bibliography DOIs resolved via Europe PMC / Crossref fallback."""
+    """100% OpenAlex-API-free ar5iv expansion using local atlas/shards/*.jsonl + p0_longitudinal_works.json
+    (~2,800 local OpenAlex works with real cited_by_count & year on disk -> 0ms reference matching!)."""
     import glob
     if target_n <= 0:
         return [], []
@@ -519,7 +519,6 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
                 if ln.strip():
                     n = json.loads(ln)
                     nodes[n["id"]] = n
-    # Apply domain reclassification amendments so domains are accurate
     if os.path.isdir(AMEND_DIR):
         for fn in sorted(os.listdir(AMEND_DIR)):
             if fn.endswith(".jsonl"):
@@ -531,6 +530,38 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
                         if am.get("action") == "domain_reclassification" and am.get("target_id") in nodes:
                             nodes[am["target_id"]]["domain"] = am.get("new_domain", nodes[am["target_id"]].get("domain"))
 
+    # Also load all 1,784 works from p0_longitudinal_works.json into local reference pool!
+    p0_path = os.path.join(OUT_DIR, "p0_longitudinal_works.json")
+    if os.path.exists(p0_path):
+        p0_raw = json.load(open(p0_path, "r", encoding="utf-8"))
+        for w in p0_raw.get("works", []):
+            wid = "OA_" + str(w.get("id", "")).split("/")[-1]
+            if wid not in nodes and w.get("title"):
+                bkt = w.get("_bucket") or w.get("domain") or "Physics"
+                nodes[wid] = {
+                    "id": wid,
+                    "title": w.get("title") or "",
+                    "year": w.get("publication_year"),
+                    "cited_by_count": w.get("cited_by_count") or 0,
+                    "doi": (w.get("doi") or "").replace("https://doi.org/", ""),
+                    "domain": bkt,
+                }
+
+    # Pre-tokenize local reference pool for fast inverted-index matching against ar5iv bib entries
+    stop_w = {"the", "and", "for", "with", "from", "that", "this", "using", "via", "towards", "based", "neural", "model", "models", "learning", "deep", "network", "networks", "analysis", "system", "systems", "study", "method", "approach", "data", "large", "high"}
+    inv_idx = defaultdict(list)
+    node_tokens = {}
+    for nid, n in nodes.items():
+        t_clean = re.sub(r"[^a-z0-9\s]", " ", (n.get("title") or "").lower())
+        toks = [w for w in t_clean.split() if len(w) >= 4]
+        if len(toks) < 2:
+            continue
+        tset = set(toks)
+        node_tokens[nid] = (tset, int(n.get("year") or 0), int(n.get("cited_by_count") or 0))
+        rare = [w for w in tset if w not in stop_w][:5] or list(tset)[:3]
+        for w in rare:
+            inv_idx[w].append(nid)
+
     incoming = defaultdict(list)
     epath = os.path.join(shard_dir, "edges_all.jsonl")
     if os.path.exists(epath):
@@ -540,7 +571,6 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
                     e = json.loads(ln)
                     incoming[e["target"]].append(e)
 
-    # Collect unaudited local arXiv nodes
     cands = []
     for nid, n in nodes.items():
         if nid in seen_ids:
@@ -553,11 +583,10 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
         if aid in seen_ids:
             continue
         cands.append((n, aid, len(incoming.get(nid, []))))
-    # Prioritize papers with more incoming Atlas edges, then newer/higher-cited
     cands.sort(key=lambda x: (x[2], 1 if (x[0].get("year") or 0) >= 2023 else 0, x[0].get("cited_by_count") or 0), reverse=True)
+    print(f"  Local ar5iv candidate pool: {len(cands)} unaudited arXiv papers | ref index: {len(node_tokens)} OpenAlex works", flush=True)
 
     new_papers, new_edges = [], []
-    doi_re = re.compile(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+")
 
     def process_one(item):
         n, aid, _ = item
@@ -572,54 +601,64 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
 
         pub_year = int(n.get("year") or (2000 + int(aid[:2])))
         dom = n.get("domain") or "Computing & AI"
+        if dom in ("Biology & Medicine", "Biology & Med") and ("arxiv" in str(n.get("doi") or "").lower()):
+            dom = "Computing & AI"
         regime = "burst" if (pub_year >= 2023 and dom in ("World Models", "Computing & AI")) else "steady"
 
         chosen_pairs = []
-        # Step 1: Match any local Atlas incoming edges first (0 API calls!)
+        used_bids = set()
+        used_nids = {n["id"]}
+
+        # Step 1: Match explicit Atlas incoming edges first
         for e in incoming.get(n["id"], []):
             pn = nodes.get(e["source"])
-            if not pn:
+            if not pn or pn["id"] in used_nids:
                 continue
             bid = match_predecessor_to_bib(pn, bib_map)
-            if bid and cite_counts.get(bid, {}).get("total", 0) > 0:
+            if bid and bid not in used_bids and cite_counts.get(bid, {}).get("total", 0) > 0:
                 chosen_pairs.append((pn, bid))
+                used_bids.add(bid)
+                used_nids.add(pn["id"])
 
-        # Step 2: If < 4 matched, extract DOIs directly from ar5iv bibliography & resolve via EPMC/Crossref
-        if len(chosen_pairs) < 4:
-            bib_dois = []
-            bib_by_doi = {}
-            for bid, btxt in bib_map.items():
-                if cite_counts.get(bid, {}).get("total", 0) <= 0:
+        # Step 2: Match remaining cited bib entries against our 2,800-paper local OpenAlex landmark index (0 API calls!)
+        extra_matches = []
+        for bid, btxt in bib_map.items():
+            if bid in used_bids or cite_counts.get(bid, {}).get("total", 0) <= 0:
+                continue
+            b_clean = re.sub(r"[^a-z0-9\s]", " ", btxt.lower())
+            btoks = set(w for w in b_clean.split() if len(w) >= 4)
+            if len(btoks) < 3:
+                continue
+            cand_hits = defaultdict(int)
+            for w in btoks:
+                if w in inv_idx:
+                    for cid in inv_idx[w]:
+                        if cid not in used_nids:
+                            cand_hits[cid] += 1
+            best_cid, best_sc = None, 0.0
+            for cid, hcnt in cand_hits.items():
+                if hcnt < 2:
                     continue
-                md = doi_re.search(btxt)
-                if md:
-                    dclean = md.group(0).rstrip(".,;)").lower()
-                    if dclean not in bib_by_doi:
-                        bib_by_doi[dclean] = (bid, btxt)
-                        bib_dois.append(dclean)
-            if len(bib_dois) >= 4:
-                dmap = resolve_dois_openalex(bib_dois[:35])
-                resolved = []
-                for dclean, meta in dmap.items():
-                    if dclean in bib_by_doi:
-                        bid, btxt = bib_by_doi[dclean]
-                        resolved.append((
-                            {
-                                "id": meta["id"] or f"doi:{dclean}",
-                                "title": meta["title"] or btxt[:100],
-                                "year": meta["year"] or (pub_year - 3),
-                                "cited_by_count": meta["cited_by_count"] or 0,
-                            },
-                            bid,
-                        ))
-                resolved.sort(key=lambda x: x[0]["cited_by_count"], reverse=True)
-                used_bids = {b for _, b in chosen_pairs}
-                for pn, bid in resolved:
-                    if bid not in used_bids and len(chosen_pairs) < max_refs_per_paper:
-                        chosen_pairs.append((pn, bid))
-                        used_bids.add(bid)
+                tset, cyr, ccites = node_tokens[cid]
+                if cyr and cyr > pub_year + 1:
+                    continue
+                ov = len(tset & btoks) / max(1, len(tset))
+                if ov >= 0.65 and (not cyr or str(cyr) in btxt):
+                    if ov > best_sc:
+                        best_sc = ov
+                        best_cid = cid
+            if best_cid:
+                extra_matches.append((nodes[best_cid], bid))
 
-        if len(chosen_pairs) < 4:
+        # Sort extra matches by cited_by_count desc (matching top-cited predecessor protocol)
+        extra_matches.sort(key=lambda pair: int(pair[0].get("cited_by_count") or 0), reverse=True)
+        for pn, bid in extra_matches:
+            if pn["id"] not in used_nids and bid not in used_bids and len(chosen_pairs) < max_refs_per_paper:
+                chosen_pairs.append((pn, bid))
+                used_bids.add(bid)
+                used_nids.add(pn["id"])
+
+        if len(chosen_pairs) < 3:
             return None
         chosen_pairs = chosen_pairs[:max_refs_per_paper]
         e0_shares = compute_e0_shares(pub_year, [p for p, _ in chosen_pairs])
@@ -680,7 +719,7 @@ def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_p
     idx = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         while idx < len(cands) and len(new_papers) < target_n:
-            wave = cands[idx : idx + max(6, target_n - len(new_papers) + 4)]
+            wave = cands[idx : idx + max(8, target_n - len(new_papers) + 4)]
             idx += len(wave)
             futs = [pool.submit(process_one, it) for it in wave]
             for fut in concurrent.futures.as_completed(futs):

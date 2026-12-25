@@ -81,6 +81,10 @@ PMC_BURST_QUERIES = [
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"organoid" OR TITLE:"cell atlas") AND (PUB_YEAR:[2021 TO 2026])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"foundation model" OR TITLE:"deep learning") AND (TITLE:"clinical" OR TITLE:"pathology") AND (PUB_YEAR:[2022 TO 2026])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"circulating tumor DNA" OR TITLE:"liquid biopsy") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"cryo-EM" OR TITLE:"cryo-electron microscopy") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"GLP-1" OR TITLE:"semaglutide" OR TITLE:"tirzepatide") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"multi-omics" OR TITLE:"spatial proteomics") AND (PUB_YEAR:[2021 TO 2026])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"siRNA" OR TITLE:"antisense oligonucleotide" OR TITLE:"gene therapy") AND (PUB_YEAR:[2021 TO 2026])',
 ]
 
 PMC_STEADY_QUERIES = [
@@ -92,6 +96,10 @@ PMC_STEADY_QUERIES = [
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"functional MRI" OR TITLE:"neuroimaging") AND (PUB_YEAR:[2014 TO 2020])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"heart failure" OR TITLE:"myocardial") AND (PUB_YEAR:[2014 TO 2020])',
     '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"metagenomics" OR TITLE:"gut microbiota") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"insulin resistance" OR TITLE:"type 2 diabetes") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"Alzheimer" OR TITLE:"Parkinson") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"proteomics" AND TITLE:"mass spectrometry") AND (PUB_YEAR:[2014 TO 2020])',
+    '(OPEN_ACCESS:Y) AND (PUB_TYPE:"Journal Article") NOT (PUB_TYPE:review) AND (TITLE:"antimicrobial resistance" OR TITLE:"antibiotic resistance") AND (PUB_YEAR:[2014 TO 2020])',
 ]
 
 ARXIV_OPENALEX_COHORTS = [
@@ -270,22 +278,25 @@ def parse_pmc_jats(xml_text):
     return refs, cite_stats, has_method_sec
 
 
+_OPENALEX_RATE_LIMITED = False
+
+
 def resolve_dois_epmc(dois):
     """Batch resolve biomedical DOIs via official Europe PMC searchPOST -> {doi_lower: {id, title, year, cited_by_count}}.
-    Immune to OpenAlex 429 rate-limits and resolves up to 35 DOIs in a single POST!"""
+    Immune to OpenAlex 429 rate-limits and resolves up to 25 DOIs in a single POST!"""
     out = {}
-    clean = [d.strip().lower() for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90 and '"' not in d][:35]
+    clean = [d.strip().lower() for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90 and '"' not in d][:25]
     if not clean:
         return out
     q = " OR ".join(f'DOI:"{d}"' for d in clean)
-    body = urllib.parse.urlencode({"query": q, "resultType": "lite", "pageSize": 50, "format": "json"}).encode("utf-8")
+    body = urllib.parse.urlencode({"query": q, "resultType": "lite", "pageSize": 35, "format": "json"}).encode("utf-8")
     try:
         req = urllib.request.Request(
             "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST",
             data=body,
             headers={"User-Agent": f"TRIZa-TIC-CISH/1.1 (mailto:{MAILTO})", "Content-Type": "application/x-www-form-urlencoded"},
         )
-        with urllib.request.urlopen(req, timeout=20) as resp:
+        with urllib.request.urlopen(req, timeout=10) as resp:
             res = json.loads(resp.read().decode("utf-8", errors="replace")).get("resultList", {}).get("result", [])
         for r in res:
             d = (r.get("doi") or "").strip().lower()
@@ -303,8 +314,9 @@ def resolve_dois_epmc(dois):
 
 def resolve_dois_openalex(dois):
     """Primary: Europe PMC searchPOST (fast, zero 429); fallback: OpenAlex batch DOI lookup."""
+    global _OPENALEX_RATE_LIMITED
     out = resolve_dois_epmc(dois)
-    if len(out) >= 5:
+    if len(out) >= 5 or _OPENALEX_RATE_LIMITED:
         return out
     clean = [d for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90 and d not in out][:20]
     if not clean:
@@ -316,7 +328,7 @@ def resolve_dois_openalex(dois):
         + f"&per-page=25&select=id,doi,title,publication_year,cited_by_count&mailto={MAILTO}"
     )
     try:
-        res = json.loads(http_get_text(url, timeout=15, retries=0)).get("results", [])
+        res = json.loads(http_get_text(url, timeout=8, retries=0)).get("results", [])
         for w in res:
             d = (w.get("doi") or "").lower().replace("https://doi.org/", "").replace("http://dx.doi.org/", "")
             if d:
@@ -326,8 +338,9 @@ def resolve_dois_openalex(dois):
                     "year": w.get("publication_year"),
                     "cited_by_count": w.get("cited_by_count") or 0,
                 }
-    except Exception:
-        pass
+    except Exception as e:
+        if "429" in str(e):
+            _OPENALEX_RATE_LIMITED = True
     return out
 
 
@@ -475,16 +488,17 @@ def audit_single_pmc_paper(r, domain_label, regime_label, max_refs_per_paper=8):
     return paper_obj, paper_edges
 
 
-def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, state=None, max_refs_per_paper=8):
+def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, state=None, max_refs_per_paper=8, max_seconds=135):
     new_papers = []
     new_edges = []
     if target_n <= 0:
         return new_papers, new_edges
-    per_q = max(1, math.ceil(target_n / max(1, len(queries))))
+    deadline = time.time() + max_seconds
+    per_q = max(2, math.ceil(target_n / max(1, min(len(queries), 4))))
     lock = threading.Lock()
 
     for qi, q in reversed(list(enumerate(queries))):
-        if len(new_papers) >= target_n:
+        if len(new_papers) >= target_n or time.time() >= deadline:
             break
         results = get_pmc_candidates_cached(q, f"{domain_label}_q{qi}")
         # Filter unseen candidates in deterministic order; take small waves of 4 concurrently
@@ -499,7 +513,7 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
         max_try_q = max(12, per_q * 4)
         empty_waves = 0
         with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-            while idx < min(len(unseen), max_try_q) and added_this_q < per_q and len(new_papers) < target_n and empty_waves < 2:
+            while idx < min(len(unseen), max_try_q) and added_this_q < per_q and len(new_papers) < target_n and empty_waves < 2 and time.time() < deadline:
                 wave_added = 0
                 need = min(per_q - added_this_q, target_n - len(new_papers))
                 wave = unseen[idx : idx + max(4, need + 2)]

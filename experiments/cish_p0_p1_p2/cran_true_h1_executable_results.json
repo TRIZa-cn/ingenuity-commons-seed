@@ -3,7 +3,7 @@
     "schema": "triza.cish.cran_true_h1_executable.v1",
     "r_version": "R version 4.5.1 (2025-06-13)",
     "webr_version": "0.5.3",
-    "total_wall_ms": 5869,
+    "total_wall_ms": 12715,
     "strict_s0_survivors_total": 13,
     "webr_executed_packages": 10,
     "exact_numeric_pass_on_tested_scope": 13,
@@ -62,7 +62,7 @@
         "cluster_mismatches": 0,
         "fit_before": 0.622219816255,
         "fit_after": 0.622219816255,
-        "runtime_ms": 270
+        "runtime_ms": 422
       }
     },
     {
@@ -116,7 +116,7 @@
         "ks_after": 0.307587574837,
         "diff_ks": 0,
         "vendored_gather_verified": true,
-        "runtime_ms": 684
+        "runtime_ms": 1102
       }
     },
     {
@@ -198,7 +198,7 @@
         "diff_exposure_count": 0,
         "ci_low": -6.219,
         "ci_high": -2.163,
-        "runtime_ms": 865
+        "runtime_ms": 1413
       }
     },
     {
@@ -240,7 +240,7 @@
         "BinICC_identical": true,
         "ContICC_identical": true,
         "note": "R/BinICC.R diff is strictly @import spatstat.core -> spatstat.random; native C/Fortran swdpower() out of WASM scope",
-        "runtime_ms": 25
+        "runtime_ms": 53
       }
     },
     {
@@ -327,7 +327,7 @@
         "diff_limit_II": 0,
         "outlier_idx_mismatches": 0,
         "gui_boundary": "evGui Tcl/Tk interactive window untestable in headless WebR",
-        "runtime_ms": 143
+        "runtime_ms": 344
       }
     },
     {
@@ -368,7 +368,7 @@
         "circMean_after_narm_error": "unused argument (na.rm = TRUE)",
         "circMean_after_naRm_ok": true,
         "optimizer_boundary": "optimr::optimr -> optimx::optimr nonlinear optimizer call not installed in WASM",
-        "runtime_ms": 216
+        "runtime_ms": 698
       }
     },
     {
@@ -427,7 +427,7 @@
         "factor_old_ok": true,
         "factor_after_error": "unused arguments (type = \"factor\", lev = c(\"a\", \"b\", \"c\", \"d\"))",
         "r392_corroborated": true,
-        "runtime_ms": 31
+        "runtime_ms": 233
       }
     },
     {
@@ -481,7 +481,7 @@
         "exported_DER_loaded": true,
         "exported_SINENVAP_loaded": true,
         "boundary": "Full DER/SINENVAP ecological pipelines require external compiled CRAN packages (vegan, picante, splancs, FD)",
-        "runtime_ms": 191
+        "runtime_ms": 435
       }
     },
     {
@@ -522,7 +522,7 @@
         "status": "PASS_CNV_CORRECTION_ALGORITHM_SHIFT_UPSTREAM",
         "diff_CNV_correction": 0,
         "algorithm_shift": "segmented_signal() changed from multivariate cghseg::multiseg to per-signal univariate jointseg::Fpsn",
-        "runtime_ms": 211
+        "runtime_ms": 546
       }
     },
     {
@@ -580,7 +580,7 @@
         "status": "PASS_CARSIMU_EXACT_METRIC_MIGRATED",
         "diff_CARsimu": 0,
         "boundary": "Landscape metric call migrated SDMTools::ClassStat -> landscapemetrics::calculate_lsm (compiled C++ out of WASM scope)",
-        "runtime_ms": 508
+        "runtime_ms": 768
       }
     },
     {

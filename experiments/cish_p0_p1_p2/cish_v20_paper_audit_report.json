@@ -1,0 +1,18 @@
+﻿{
+  "schema": "triza.paper_audit.integrity_report.v1.0.1",
+  "version": "1.0.1",
+  "status": "PASS",
+  "creditStatus": "eligible_for_attribution",
+  "summary": {
+    "hardContradictions": 0,
+    "statisticalAnomalies": 0,
+    "warnings": 0,
+    "ideaOverlapAlerts": 0
+  },
+  "hardContradictions": [],
+  "statisticalAnomalies": [],
+  "warnings": [],
+  "ideaOverlapAlerts": [],
+  "requiredE1tEvidence": [],
+  "auditDigest": "cd426e772dfd23df980e72f24254c45bc1f18ee2a7d1416d0e56afa83e30d926"
+}

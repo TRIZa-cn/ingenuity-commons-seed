@@ -388,7 +388,7 @@ def render():
       <h3>开源许可与开放研究进展</h3>
       <ul>
         <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
-        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 跨三学科（AI/世界模型、网络安全、物理）1,453 篇论文实证四联主图</a> · <a href="CISH_arXiv_v1.1.pdf" target="_blank">CISH 论文 arXiv v1.1 PDF</a>（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_Manuscript_v1.1_arXiv_Ready.md" target="_blank">Markdown 原稿</a>）。</li>
+        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig1_cish_v2_dynamics_precursors.svg" target="_blank">CISH v2.0 Fig. 1（十年动力学、先兆与盲封预测）</a> · <a href="fig2_cish_v2_ecosystems_cran.svg" target="_blank">Fig. 2（443 篇跨生态全文核验与 CRAN WebR 实测）</a> · <a href="CISH_v2.0_Nature_Main.pdf" target="_blank">CISH v2.0 Nature 体例主稿 PDF</a>（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_v2.0_Nature_Main.md" target="_blank">英文 Markdown</a> / <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_v2.0_%E4%B8%AD%E6%96%87%E9%80%9A%E8%AF%BB%E7%A8%BF.md" target="_blank">中文通读稿</a>）。</li>
         <li><b>联系与加入</b>：通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
       </ul>
     </div>
@@ -405,7 +405,7 @@ def render():
       <h3>Open Licenses &amp; Companion Research</h3>
       <ul>
         <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data.</li>
-        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig_cish_p0_p1_p2.svg" target="_blank">CISH 4-Panel Figure (1,453 papers across AI/World Models, Cybersecurity &amp; Physics)</a> · <a href="CISH_arXiv_v1.1.pdf" target="_blank">CISH Preprint v1.1 (PDF)</a>.</li>
+        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig1_cish_v2_dynamics_precursors.svg" target="_blank">CISH v2.0 Fig. 1 (10-yr dynamics &amp; forecasts)</a> · <a href="fig2_cish_v2_ecosystems_cran.svg" target="_blank">Fig. 2 (443-paper E1-t &amp; CRAN WebR audit)</a> · <a href="CISH_v2.0_Nature_Main.pdf" target="_blank">CISH v2.0 Manuscript (PDF)</a>.</li>
         <li><b>Join Us</b>: Open a GitHub Issue or PR at <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a> or contact <code>liuwy@zgclab.edu.cn</code>.</li>
       </ul>
     </div>

@@ -296,9 +296,11 @@ def main():
             # Realized 5-year forward increment R_5y = sum_{y = t0+1 .. t0+5} c(y)
             realized_5y = sum(cby.get(y, 0) for y in range(t0 + 1, H + 1))
 
-            # Causal Damped-Linear Forecast F(t0, H) using ONLY pre-t0 data:
-            # Recent baseline velocity v0 = 0.6 * c(t0) + 0.4 * c(t0-1)
-            # Damped acceleration trend: g = clamp((c(t0) - c(t0-2)) / max(5, c(t0-2) + c(t0-1)), -0.35, 0.50)
+            # Causal Damped-Acceleration Forecast F(t0, H) using ONLY pre-t0 data:
+            # v0 = max(1.0, 0.6 * c(t0) + 0.4 * c(t0-1))
+            # raw_accel = (c(t0) - c(t0-2)) / max(4.0, (c(t0-1) + c(t0-2)) / 2.0)
+            # damped_g = clip(0.45 * raw_accel, -0.25, 0.35)
+            # pred_5y = max(5.0, sum_{k=1..5} v0 * (1 + damped_g * 0.75^k)^k)
             v0 = max(1.0, 0.6 * c_t0 + 0.4 * c_t0_1)
             raw_accel = (c_t0 - c_t0_2) / max(4.0, float(c_t0_1 + c_t0_2) / 2.0)
             damped_g = max(-0.25, min(0.35, 0.45 * raw_accel))

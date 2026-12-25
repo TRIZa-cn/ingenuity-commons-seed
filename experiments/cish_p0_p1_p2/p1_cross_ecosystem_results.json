@@ -12,9 +12,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 10,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 8,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W2992977009",
@@ -27,9 +28,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 10,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 3,
+      "core_method_edges": 7,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2516574342",
@@ -42,9 +44,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 9,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 5,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2989847975",
@@ -57,9 +60,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 9,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 7,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W2781723315",
@@ -72,9 +76,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 4,
+      "core_method_edges": 3,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2963163009",
@@ -87,9 +92,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 6,
+      "core_method_edges": 1,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2612445135",
@@ -102,9 +108,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 4,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3098425262",
@@ -117,9 +124,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 6,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2981852735",
@@ -132,9 +140,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 5,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2174868984",
@@ -147,9 +156,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 4,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4409147637",
@@ -162,9 +172,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2900152462",
@@ -177,9 +188,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 2,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 2
     },
     {
       "paper_id": "OA_W3091507139",
@@ -192,9 +204,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2890208753",
@@ -207,9 +220,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 6,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2963341956",
@@ -222,9 +236,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 2,
+      "core_method_edges": 4,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2295598076",
@@ -237,9 +252,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 5,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3094502228",
@@ -252,9 +268,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
+      "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1483870316",
@@ -268,8 +285,9 @@
       "audited_edges": 0,
       "located_edges": 6,
       "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "core_method_edges": 6,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2963446712",
@@ -282,9 +300,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3138516171",
@@ -297,9 +316,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1959608418",
@@ -312,9 +332,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2519887557",
@@ -327,9 +348,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7133224126",
@@ -342,9 +364,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 4,
+      "core_method_edges": 1,
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W1821462560",
@@ -357,9 +380,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2552465644",
@@ -372,9 +396,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 1,
+      "core_method_edges": 5,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2925148167",
@@ -387,9 +412,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 3
     },
     {
       "paper_id": "OA_W4386076428",
@@ -402,9 +428,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4224315052",
@@ -417,9 +444,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 1,
+      "core_method_edges": 3,
+      "top1_match": true,
+      "zero_anchor_edges": 2
     },
     {
       "paper_id": "OA_W2757528734",
@@ -432,9 +460,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 5,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4387560742",
@@ -447,9 +476,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
+      "hollow_edges": 5,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4283721947",
@@ -462,9 +492,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 5,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4402704721",
@@ -477,9 +508,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 3,
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4294435908",
@@ -492,9 +524,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W3024782801",
@@ -507,9 +540,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 2,
+      "core_method_edges": 4,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4396754486",
@@ -522,9 +556,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
+      "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2786019934",
@@ -537,9 +572,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 2,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W3195577433",
@@ -552,9 +588,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 5,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 3,
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4392182423",
@@ -567,9 +604,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 5,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4389520747",
@@ -584,7 +622,8 @@
       "located_edges": 5,
       "hollow_edges": 0,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 5
     },
     {
       "paper_id": "OA_W3030163527",
@@ -597,9 +636,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 4,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2946948417",
@@ -612,9 +652,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 4,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3018757597",
@@ -628,8 +669,9 @@
       "audited_edges": 0,
       "located_edges": 4,
       "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "core_method_edges": 4,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4417261359",
@@ -642,9 +684,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 18,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 14,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4406191642",
@@ -657,9 +700,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 16,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 12,
+      "core_method_edges": 4,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7130552073",
@@ -672,9 +716,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 12,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 11,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414674749",
@@ -687,9 +732,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 11,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 9,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414079054",
@@ -702,9 +748,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 9,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 5,
+      "core_method_edges": 3,
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W3038822267",
@@ -717,9 +764,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 8,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 3,
+      "core_method_edges": 5,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4399695759",
@@ -732,9 +780,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 3,
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 2
     },
     {
       "paper_id": "OA_W4402353985",
@@ -747,9 +796,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 8,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 5,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414051084",
@@ -762,9 +812,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 8,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 2,
+      "core_method_edges": 5,
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4402354047",
@@ -777,9 +828,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 2,
+      "core_method_edges": 3,
+      "top1_match": true,
+      "zero_anchor_edges": 2
     },
     {
       "paper_id": "OA_W4401109681",
@@ -792,9 +844,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 6,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4411735734",
@@ -807,9 +860,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 5,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 2,
+      "core_method_edges": 3,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4387964172",
@@ -822,9 +876,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 3,
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 1
     },
     {
       "paper_id": "OA_W4403771534",
@@ -837,9 +892,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415797250",
@@ -852,9 +908,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 5,
+      "core_method_edges": 1,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7133196033",
@@ -867,9 +924,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 3
     },
     {
       "paper_id": "OA_W7160143585",
@@ -882,9 +940,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4399758271",
@@ -897,9 +956,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 5,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4391047144",
@@ -912,9 +972,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 6,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 4,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4404360744",
@@ -927,9 +988,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 5,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 2,
+      "core_method_edges": 3,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7126180855",
@@ -942,9 +1004,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 4,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 2,
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414898213",
@@ -958,8 +1021,9 @@
       "audited_edges": 0,
       "located_edges": 2,
       "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4387294122",
@@ -973,8 +1037,9 @@
       "audited_edges": 0,
       "located_edges": 2,
       "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "core_method_edges": 2,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7138923929",
@@ -987,9 +1052,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415798424",
@@ -1002,9 +1068,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
+      "hollow_edges": 2,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7140141371",
@@ -1017,9 +1084,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
+      "hollow_edges": 2,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415183980",
@@ -1032,9 +1100,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
+      "hollow_edges": 2,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4413147084",
@@ -1047,9 +1116,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7163380451",
@@ -1063,8 +1133,9 @@
       "audited_edges": 0,
       "located_edges": 2,
       "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "core_method_edges": 2,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414050443",
@@ -1077,9 +1148,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
+      "hollow_edges": 2,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7128357184",
@@ -1092,9 +1164,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
+      "hollow_edges": 2,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4396788112",
@@ -1107,9 +1180,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 2,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 1,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2953303875",
@@ -1122,9 +1196,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 12,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": false
+      "hollow_edges": 11,
+      "core_method_edges": 1,
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1481356306",
@@ -1137,9 +1212,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 8,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 4,
+      "core_method_edges": 4,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2343568200",
@@ -1152,9 +1228,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 8,
-      "hollow_edges": 0,
-      "core_method_edges": 0,
-      "top1_match": true
+      "hollow_edges": 2,
+      "core_method_edges": 6,
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3035172746",
@@ -1167,9 +1244,10 @@
       "total_refs_in_paper": 0,
       "audited_edges": 0,
       "located_edges": 7,
-      "hollow_edges": 0,
+      "hollow_edges": 7,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8584034",
@@ -1185,7 +1263,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": true,
-      "xml_sha256_prefix": "ddfaa6a458eaaf03"
+      "xml_sha256_prefix": "ddfaa6a458eaaf03",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8930418",
@@ -1201,7 +1280,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "3d8cc92f3a3afd2b"
+      "xml_sha256_prefix": "3d8cc92f3a3afd2b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9117393",
@@ -1217,7 +1297,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "e07b3a6b70764a63"
+      "xml_sha256_prefix": "e07b3a6b70764a63",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8192433",
@@ -1233,7 +1314,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "516d862d8e1e0f84"
+      "xml_sha256_prefix": "516d862d8e1e0f84",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8188687",
@@ -1249,7 +1331,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "c36931c48ff79bca"
+      "xml_sha256_prefix": "c36931c48ff79bca",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7872200",
@@ -1265,7 +1348,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "6ff32231706da7a2"
+      "xml_sha256_prefix": "6ff32231706da7a2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8352781",
@@ -1281,7 +1365,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "1c4ba7e72c0d1a8a"
+      "xml_sha256_prefix": "1c4ba7e72c0d1a8a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8654819",
@@ -1297,7 +1382,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "227be0274c93e766"
+      "xml_sha256_prefix": "227be0274c93e766",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8346217",
@@ -1313,7 +1399,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "94eaef05f661f8bd"
+      "xml_sha256_prefix": "94eaef05f661f8bd",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8907077",
@@ -1329,7 +1416,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "89baf10dca020b45"
+      "xml_sha256_prefix": "89baf10dca020b45",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5367557",
@@ -1345,7 +1433,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "596e5bcfdf15b2c1"
+      "xml_sha256_prefix": "596e5bcfdf15b2c1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7243167",
@@ -1361,7 +1450,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "e17c6229fba11c2b"
+      "xml_sha256_prefix": "e17c6229fba11c2b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5367551",
@@ -1377,7 +1467,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "570c09ac6ac6b3ac"
+      "xml_sha256_prefix": "570c09ac6ac6b3ac",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7460150",
@@ -1393,7 +1484,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "4b1d8067ecef1b6d"
+      "xml_sha256_prefix": "4b1d8067ecef1b6d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7643046",
@@ -1409,7 +1501,8 @@
       "hollow_edges": 1,
       "core_method_edges": 7,
       "top1_match": false,
-      "xml_sha256_prefix": "cd1e1e095383c7ab"
+      "xml_sha256_prefix": "cd1e1e095383c7ab",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6145832",
@@ -1425,7 +1518,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "6394c265e0a97696"
+      "xml_sha256_prefix": "6394c265e0a97696",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6777264",
@@ -1441,7 +1535,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "e0d0c3ea2c45895a"
+      "xml_sha256_prefix": "e0d0c3ea2c45895a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8053280",
@@ -1457,7 +1552,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "36a8c721ed1fd97e"
+      "xml_sha256_prefix": "36a8c721ed1fd97e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC12124691",
@@ -1473,7 +1569,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "de59dedea88b1887"
+      "xml_sha256_prefix": "de59dedea88b1887",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8087404",
@@ -1489,7 +1586,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "2f910f03c4f7f284"
+      "xml_sha256_prefix": "2f910f03c4f7f284",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9117129",
@@ -1505,7 +1603,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "afa42d30a5564c74"
+      "xml_sha256_prefix": "afa42d30a5564c74",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10664023",
@@ -1521,7 +1620,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "f293d16745488f5b"
+      "xml_sha256_prefix": "f293d16745488f5b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8064668",
@@ -1537,7 +1637,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "3003d69101f4f2de"
+      "xml_sha256_prefix": "3003d69101f4f2de",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7616976",
@@ -1553,7 +1654,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "f4939d63aab5d15c"
+      "xml_sha256_prefix": "f4939d63aab5d15c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9407666",
@@ -1569,7 +1671,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "35d272e029427792"
+      "xml_sha256_prefix": "35d272e029427792",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8387240",
@@ -1585,7 +1688,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "1f9b4646dd64a20e"
+      "xml_sha256_prefix": "1f9b4646dd64a20e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9299164",
@@ -1601,7 +1705,8 @@
       "hollow_edges": 2,
       "core_method_edges": 6,
       "top1_match": true,
-      "xml_sha256_prefix": "38149ee9b54e376a"
+      "xml_sha256_prefix": "38149ee9b54e376a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC12178128",
@@ -1617,7 +1722,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "1bc99737228224dc"
+      "xml_sha256_prefix": "1bc99737228224dc",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9046084",
@@ -1633,7 +1739,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "f74034bea512b2ed"
+      "xml_sha256_prefix": "f74034bea512b2ed",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7895824",
@@ -1649,7 +1756,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "998a03c6e9d23d52"
+      "xml_sha256_prefix": "998a03c6e9d23d52",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7994447",
@@ -1665,7 +1773,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "6f675dc04f874719"
+      "xml_sha256_prefix": "6f675dc04f874719",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5105117",
@@ -1681,7 +1790,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "e98fd68334236b7f"
+      "xml_sha256_prefix": "e98fd68334236b7f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4359051",
@@ -1697,7 +1807,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "e70f6a837fc05657"
+      "xml_sha256_prefix": "e70f6a837fc05657",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5560102",
@@ -1713,7 +1824,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "cb74ec8c94ea47a5"
+      "xml_sha256_prefix": "cb74ec8c94ea47a5",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7270627",
@@ -1729,7 +1841,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": true,
-      "xml_sha256_prefix": "0270ee6d7d8c1e81"
+      "xml_sha256_prefix": "0270ee6d7d8c1e81",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7255715",
@@ -1745,7 +1858,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "3c9c4c51ba97e61c"
+      "xml_sha256_prefix": "3c9c4c51ba97e61c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4856854",
@@ -1761,7 +1875,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "b0fb243fdf280768"
+      "xml_sha256_prefix": "b0fb243fdf280768",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6031026",
@@ -1777,7 +1892,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "0a76bf711eca51b5"
+      "xml_sha256_prefix": "0a76bf711eca51b5",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5677536",
@@ -1793,7 +1909,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "2ff309f9a39888f9"
+      "xml_sha256_prefix": "2ff309f9a39888f9",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4542304",
@@ -1809,7 +1926,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "da8c1623b9086281"
+      "xml_sha256_prefix": "da8c1623b9086281",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7038898",
@@ -1825,7 +1943,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "29899d5e66891c40"
+      "xml_sha256_prefix": "29899d5e66891c40",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6327967",
@@ -1841,7 +1960,8 @@
       "hollow_edges": 2,
       "core_method_edges": 6,
       "top1_match": false,
-      "xml_sha256_prefix": "419ce75d6a174b49"
+      "xml_sha256_prefix": "419ce75d6a174b49",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5002394",
@@ -1857,7 +1977,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "5a7b6713d916dfc8"
+      "xml_sha256_prefix": "5a7b6713d916dfc8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7840123",
@@ -1873,7 +1994,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "c56dff2c8ff069dd"
+      "xml_sha256_prefix": "c56dff2c8ff069dd",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10480431",
@@ -1889,7 +2011,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "39f801061e7f2d7c"
+      "xml_sha256_prefix": "39f801061e7f2d7c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10869272",
@@ -1905,7 +2028,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "231d6112b3f3f95b"
+      "xml_sha256_prefix": "231d6112b3f3f95b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8604720",
@@ -1921,7 +2045,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "6cc046e04764f008"
+      "xml_sha256_prefix": "6cc046e04764f008",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8426185",
@@ -1937,7 +2062,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "38fcd5db49225662"
+      "xml_sha256_prefix": "38fcd5db49225662",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8929389",
@@ -1953,7 +2079,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "7d47219feb3b80a7"
+      "xml_sha256_prefix": "7d47219feb3b80a7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9446081",
@@ -1969,7 +2096,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": true,
-      "xml_sha256_prefix": "bab05e8418132260"
+      "xml_sha256_prefix": "bab05e8418132260",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10534052",
@@ -1985,7 +2113,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "057d190c6d11e9ed"
+      "xml_sha256_prefix": "057d190c6d11e9ed",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC11452995",
@@ -2001,7 +2130,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "a1d58ec121a84406"
+      "xml_sha256_prefix": "a1d58ec121a84406",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9684472",
@@ -2017,7 +2147,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "d3785629a81890d0"
+      "xml_sha256_prefix": "d3785629a81890d0",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5408999",
@@ -2033,7 +2164,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "eb9214a0982296b2"
+      "xml_sha256_prefix": "eb9214a0982296b2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5306122",
@@ -2049,7 +2181,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "91af1b575c48b8c2"
+      "xml_sha256_prefix": "91af1b575c48b8c2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5359787",
@@ -2065,7 +2198,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "769d47081d801cb6"
+      "xml_sha256_prefix": "769d47081d801cb6",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5939721",
@@ -2081,7 +2215,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "2930bebfcb405639"
+      "xml_sha256_prefix": "2930bebfcb405639",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4891876",
@@ -2097,7 +2232,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "12991191291fcc28"
+      "xml_sha256_prefix": "12991191291fcc28",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4629747",
@@ -2113,7 +2249,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "8fc751a9c86da608"
+      "xml_sha256_prefix": "8fc751a9c86da608",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7241398",
@@ -2129,7 +2266,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "3275d9e49920601b"
+      "xml_sha256_prefix": "3275d9e49920601b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7194921",
@@ -2145,7 +2283,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "fc835190f051fd15"
+      "xml_sha256_prefix": "fc835190f051fd15",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4813677",
@@ -2161,7 +2300,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "ae45ede2c2bdfb8e"
+      "xml_sha256_prefix": "ae45ede2c2bdfb8e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4634641",
@@ -2177,7 +2317,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "7e72b622dd17dd9b"
+      "xml_sha256_prefix": "7e72b622dd17dd9b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8236216",
@@ -2193,7 +2334,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "b3b30dc8a3e4f7d5"
+      "xml_sha256_prefix": "b3b30dc8a3e4f7d5",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8163771",
@@ -2209,7 +2351,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "eed8b27a1b7a4398"
+      "xml_sha256_prefix": "eed8b27a1b7a4398",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC11754103",
@@ -2225,7 +2368,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "5695ab419960c5b8"
+      "xml_sha256_prefix": "5695ab419960c5b8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9931497",
@@ -2241,7 +2385,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "ac2e2520b27226aa"
+      "xml_sha256_prefix": "ac2e2520b27226aa",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7613940",
@@ -2257,7 +2402,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "ec67b935f236337d"
+      "xml_sha256_prefix": "ec67b935f236337d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8253543",
@@ -2273,7 +2419,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "b240da50647ba488"
+      "xml_sha256_prefix": "b240da50647ba488",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8209952",
@@ -2289,7 +2436,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "dec23b9ea23c53a8"
+      "xml_sha256_prefix": "dec23b9ea23c53a8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10318962",
@@ -2305,7 +2453,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "f9ecc2837ca4e82b"
+      "xml_sha256_prefix": "f9ecc2837ca4e82b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8299183",
@@ -2321,7 +2470,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "910a4239e27a5858"
+      "xml_sha256_prefix": "910a4239e27a5858",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC12000389",
@@ -2337,7 +2487,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "cbe5ee7fd1eedb03"
+      "xml_sha256_prefix": "cbe5ee7fd1eedb03",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9852548",
@@ -2353,7 +2504,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "4107dc4d3b273ce1"
+      "xml_sha256_prefix": "4107dc4d3b273ce1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7617537",
@@ -2369,7 +2521,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "8b11b9b93f0d63fd"
+      "xml_sha256_prefix": "8b11b9b93f0d63fd",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10570031",
@@ -2385,7 +2538,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "d8cfa66aeea2d341"
+      "xml_sha256_prefix": "d8cfa66aeea2d341",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9992841",
@@ -2401,7 +2555,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "a24f761d021a6b67"
+      "xml_sha256_prefix": "a24f761d021a6b67",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9592556",
@@ -2417,7 +2572,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "4bba82ee6817d575"
+      "xml_sha256_prefix": "4bba82ee6817d575",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7610403",
@@ -2433,7 +2589,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "944f59e5864fb20a"
+      "xml_sha256_prefix": "944f59e5864fb20a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9662915",
@@ -2449,7 +2606,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "0a1756692b9123dc"
+      "xml_sha256_prefix": "0a1756692b9123dc",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7873416",
@@ -2465,7 +2623,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "c44b68e7371d86e4"
+      "xml_sha256_prefix": "c44b68e7371d86e4",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9174057",
@@ -2481,7 +2640,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "666cdc60da492609"
+      "xml_sha256_prefix": "666cdc60da492609",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8752663",
@@ -2497,7 +2657,8 @@
       "hollow_edges": 1,
       "core_method_edges": 7,
       "top1_match": false,
-      "xml_sha256_prefix": "0c2ff93e04d52f32"
+      "xml_sha256_prefix": "0c2ff93e04d52f32",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4776075",
@@ -2513,7 +2674,8 @@
       "hollow_edges": 2,
       "core_method_edges": 6,
       "top1_match": false,
-      "xml_sha256_prefix": "2375ff938b26e2b8"
+      "xml_sha256_prefix": "2375ff938b26e2b8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6554874",
@@ -2529,7 +2691,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "5bdf1b12c73aab8c"
+      "xml_sha256_prefix": "5bdf1b12c73aab8c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4823823",
@@ -2545,7 +2708,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "e40b7686ed09e650"
+      "xml_sha256_prefix": "e40b7686ed09e650",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6372053",
@@ -2561,7 +2725,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "4798343a066ea21d"
+      "xml_sha256_prefix": "4798343a066ea21d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4114488",
@@ -2577,7 +2742,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "8bca007285c4d63f"
+      "xml_sha256_prefix": "8bca007285c4d63f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7217641",
@@ -2593,7 +2759,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "56b34bfdb3a6e1bf"
+      "xml_sha256_prefix": "56b34bfdb3a6e1bf",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4914379",
@@ -2609,7 +2776,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "c50f3f3aea44e06f"
+      "xml_sha256_prefix": "c50f3f3aea44e06f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5463031",
@@ -2625,7 +2793,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": true,
-      "xml_sha256_prefix": "ce5e7b0cb392c821"
+      "xml_sha256_prefix": "ce5e7b0cb392c821",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5579328",
@@ -2641,7 +2810,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "0016a279ba16a96e"
+      "xml_sha256_prefix": "0016a279ba16a96e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7508372",
@@ -2657,7 +2827,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "552a33db0745064d"
+      "xml_sha256_prefix": "552a33db0745064d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7269413",
@@ -2673,7 +2844,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "4ddedce8aa10ae74"
+      "xml_sha256_prefix": "4ddedce8aa10ae74",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7705712",
@@ -2689,7 +2861,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "aca84089a5dc45ff"
+      "xml_sha256_prefix": "aca84089a5dc45ff",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7091848",
@@ -2705,7 +2878,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "fcaf5a726ad5e800"
+      "xml_sha256_prefix": "fcaf5a726ad5e800",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8752031",
@@ -2721,7 +2895,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "6de4f23748a6a5a3"
+      "xml_sha256_prefix": "6de4f23748a6a5a3",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7167496",
@@ -2737,7 +2912,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "192facc8e7ff9af8"
+      "xml_sha256_prefix": "192facc8e7ff9af8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6837873",
@@ -2753,7 +2929,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "688a0a515dcf2d50"
+      "xml_sha256_prefix": "688a0a515dcf2d50",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5658669",
@@ -2769,7 +2946,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "8442b025d5f75242"
+      "xml_sha256_prefix": "8442b025d5f75242",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6220708",
@@ -2785,7 +2963,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "abbe1d93dd433875"
+      "xml_sha256_prefix": "abbe1d93dd433875",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6449365",
@@ -2801,7 +2980,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "54cae4b66f1e607b"
+      "xml_sha256_prefix": "54cae4b66f1e607b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5437271",
@@ -2817,7 +2997,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "1881fb2ae09864d5"
+      "xml_sha256_prefix": "1881fb2ae09864d5",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10635827",
@@ -2833,7 +3014,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "6bc794016200ad55"
+      "xml_sha256_prefix": "6bc794016200ad55",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9385456",
@@ -2849,7 +3031,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "586c637f67b0edb0"
+      "xml_sha256_prefix": "586c637f67b0edb0",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9020780",
@@ -2865,7 +3048,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "fe1da20f8c3bee39"
+      "xml_sha256_prefix": "fe1da20f8c3bee39",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9463067",
@@ -2881,7 +3065,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "e23e31439128db70"
+      "xml_sha256_prefix": "e23e31439128db70",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8553808",
@@ -2897,7 +3082,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "169c9a8da777abf7"
+      "xml_sha256_prefix": "169c9a8da777abf7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10723131",
@@ -2913,7 +3099,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "cbe7bce342c54d15"
+      "xml_sha256_prefix": "cbe7bce342c54d15",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7917175",
@@ -2929,7 +3116,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "e98031096c076573"
+      "xml_sha256_prefix": "e98031096c076573",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10156150",
@@ -2945,7 +3133,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "3807fc259d28f72f"
+      "xml_sha256_prefix": "3807fc259d28f72f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10824725",
@@ -2961,7 +3150,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "b80b20869e6c2b57"
+      "xml_sha256_prefix": "b80b20869e6c2b57",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10349854",
@@ -2977,7 +3167,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "cc6cc56f09092e89"
+      "xml_sha256_prefix": "cc6cc56f09092e89",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC11536093",
@@ -2993,7 +3184,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "416783b01e7f3cba"
+      "xml_sha256_prefix": "416783b01e7f3cba",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC13090124",
@@ -3009,7 +3201,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "eaf981acf9b01c5b"
+      "xml_sha256_prefix": "eaf981acf9b01c5b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9629492",
@@ -3025,7 +3218,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "b5b1e2f161a4dee4"
+      "xml_sha256_prefix": "b5b1e2f161a4dee4",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9312937",
@@ -3041,7 +3235,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "7a7c89d1b97e5152"
+      "xml_sha256_prefix": "7a7c89d1b97e5152",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9772387",
@@ -3057,7 +3252,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "f61ce6bda9a19e21"
+      "xml_sha256_prefix": "f61ce6bda9a19e21",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10027878",
@@ -3073,7 +3269,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "39de70b8250f24ce"
+      "xml_sha256_prefix": "39de70b8250f24ce",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8677623",
@@ -3089,7 +3286,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "f3dd33d17fbf57e1"
+      "xml_sha256_prefix": "f3dd33d17fbf57e1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC11310073",
@@ -3105,7 +3303,8 @@
       "hollow_edges": 0,
       "core_method_edges": 8,
       "top1_match": true,
-      "xml_sha256_prefix": "9e826881d370dea8"
+      "xml_sha256_prefix": "9e826881d370dea8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8126782",
@@ -3121,7 +3320,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "3f0bd0f1bc337515"
+      "xml_sha256_prefix": "3f0bd0f1bc337515",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9411197",
@@ -3137,7 +3337,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "83d9bf6bd46d4a2a"
+      "xml_sha256_prefix": "83d9bf6bd46d4a2a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6223703",
@@ -3153,7 +3354,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "04d634c99bc8dbd6"
+      "xml_sha256_prefix": "04d634c99bc8dbd6",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7462457",
@@ -3169,7 +3371,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": true,
-      "xml_sha256_prefix": "1b91960067fd66db"
+      "xml_sha256_prefix": "1b91960067fd66db",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5322633",
@@ -3185,7 +3388,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "ecbaddaa374692ff"
+      "xml_sha256_prefix": "ecbaddaa374692ff",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5966023",
@@ -3201,7 +3405,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "afee5cd772451ab7"
+      "xml_sha256_prefix": "afee5cd772451ab7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5890607",
@@ -3217,7 +3422,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "865784a284c858ff"
+      "xml_sha256_prefix": "865784a284c858ff",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5437143",
@@ -3233,7 +3439,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "984e421d4abe027d"
+      "xml_sha256_prefix": "984e421d4abe027d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4061380",
@@ -3249,7 +3456,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "3c89b09c21b3afed"
+      "xml_sha256_prefix": "3c89b09c21b3afed",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4869794",
@@ -3265,7 +3473,8 @@
       "hollow_edges": 1,
       "core_method_edges": 7,
       "top1_match": false,
-      "xml_sha256_prefix": "7b6c832d863de561"
+      "xml_sha256_prefix": "7b6c832d863de561",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7328465",
@@ -3281,7 +3490,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "7244e718100ccc7f"
+      "xml_sha256_prefix": "7244e718100ccc7f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4455590",
@@ -3297,7 +3507,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "2290582a0539f3fa"
+      "xml_sha256_prefix": "2290582a0539f3fa",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5502308",
@@ -3313,7 +3524,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "7da3c4db22c38f8c"
+      "xml_sha256_prefix": "7da3c4db22c38f8c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4215650",
@@ -3329,7 +3541,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "aefbe928f0b659d2"
+      "xml_sha256_prefix": "aefbe928f0b659d2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4829839",
@@ -3345,7 +3558,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "1a221c93444a3335"
+      "xml_sha256_prefix": "1a221c93444a3335",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4413801",
@@ -3361,7 +3575,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "b1a48bd61402eb26"
+      "xml_sha256_prefix": "b1a48bd61402eb26",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4118620",
@@ -3377,7 +3592,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "f7559c2715910c25"
+      "xml_sha256_prefix": "f7559c2715910c25",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4427868",
@@ -3393,7 +3609,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "af311e79a9cf3561"
+      "xml_sha256_prefix": "af311e79a9cf3561",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5818535",
@@ -3409,7 +3626,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "ef5738923114581d"
+      "xml_sha256_prefix": "ef5738923114581d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6875777",
@@ -3425,7 +3643,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "e5188898f170a0d5"
+      "xml_sha256_prefix": "e5188898f170a0d5",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5105169",
@@ -3441,7 +3660,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "06155252b7caee34"
+      "xml_sha256_prefix": "06155252b7caee34",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4729191",
@@ -3457,7 +3677,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "d3f32a5d157a1725"
+      "xml_sha256_prefix": "d3f32a5d157a1725",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8055673",
@@ -3473,7 +3694,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "ba2d40359d559540"
+      "xml_sha256_prefix": "ba2d40359d559540",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7946375",
@@ -3489,7 +3711,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "34c11c6a4e99903c"
+      "xml_sha256_prefix": "34c11c6a4e99903c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7884779",
@@ -3505,7 +3728,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "e94fd14beca99295"
+      "xml_sha256_prefix": "e94fd14beca99295",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7925527",
@@ -3521,7 +3745,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "b977961267e69aa3"
+      "xml_sha256_prefix": "b977961267e69aa3",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7938044",
@@ -3537,7 +3762,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "13cccb7b8b8a75d2"
+      "xml_sha256_prefix": "13cccb7b8b8a75d2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9257064",
@@ -3553,7 +3779,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "b62af7af7db911d1"
+      "xml_sha256_prefix": "b62af7af7db911d1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10438381",
@@ -3569,7 +3796,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "f21f6ab8fc096899"
+      "xml_sha256_prefix": "f21f6ab8fc096899",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9708520",
@@ -3585,7 +3813,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "d99ff0d7e6c73898"
+      "xml_sha256_prefix": "d99ff0d7e6c73898",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9710616",
@@ -3601,7 +3830,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": true,
-      "xml_sha256_prefix": "5ab273e058c9eb62"
+      "xml_sha256_prefix": "5ab273e058c9eb62",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9234698",
@@ -3617,7 +3847,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": true,
-      "xml_sha256_prefix": "7cdee75024b76557"
+      "xml_sha256_prefix": "7cdee75024b76557",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC12405559",
@@ -3633,7 +3864,8 @@
       "hollow_edges": 0,
       "core_method_edges": 8,
       "top1_match": false,
-      "xml_sha256_prefix": "4ddac9924d0b5d21"
+      "xml_sha256_prefix": "4ddac9924d0b5d21",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8983703",
@@ -3649,7 +3881,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "54541c9d0320bc51"
+      "xml_sha256_prefix": "54541c9d0320bc51",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8494226",
@@ -3665,7 +3898,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "7cfcee24f7eb8e9d"
+      "xml_sha256_prefix": "7cfcee24f7eb8e9d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9756396",
@@ -3681,7 +3915,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "4f4ff76c4f3f50bf"
+      "xml_sha256_prefix": "4f4ff76c4f3f50bf",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8047497",
@@ -3697,7 +3932,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "9decb2503673dd44"
+      "xml_sha256_prefix": "9decb2503673dd44",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9722784",
@@ -3713,7 +3949,8 @@
       "hollow_edges": 0,
       "core_method_edges": 8,
       "top1_match": false,
-      "xml_sha256_prefix": "c2d5db9aa0ad4a95"
+      "xml_sha256_prefix": "c2d5db9aa0ad4a95",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4243194",
@@ -3729,7 +3966,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "6702257c5e8fab49"
+      "xml_sha256_prefix": "6702257c5e8fab49",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4486345",
@@ -3745,7 +3983,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "8d78e44503ae5284"
+      "xml_sha256_prefix": "8d78e44503ae5284",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5991220",
@@ -3761,7 +4000,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "5c643aff33d47c5a"
+      "xml_sha256_prefix": "5c643aff33d47c5a",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7271424",
@@ -3777,7 +4017,8 @@
       "hollow_edges": 2,
       "core_method_edges": 6,
       "top1_match": false,
-      "xml_sha256_prefix": "9c656a115bc825ee"
+      "xml_sha256_prefix": "9c656a115bc825ee",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4264255",
@@ -3793,7 +4034,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "355818a01d8bc7ed"
+      "xml_sha256_prefix": "355818a01d8bc7ed",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7674020",
@@ -3809,7 +4051,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "d61757713016ecf1"
+      "xml_sha256_prefix": "d61757713016ecf1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4212225",
@@ -3825,7 +4068,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "8beb43318c25d0dc"
+      "xml_sha256_prefix": "8beb43318c25d0dc",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5947939",
@@ -3841,7 +4085,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "0b86d6f62be7a3c0"
+      "xml_sha256_prefix": "0b86d6f62be7a3c0",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5344296",
@@ -3857,7 +4102,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "e12c33b13cf4d757"
+      "xml_sha256_prefix": "e12c33b13cf4d757",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5516644",
@@ -3873,7 +4119,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "844bc2ab5e658d89"
+      "xml_sha256_prefix": "844bc2ab5e658d89",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5753290",
@@ -3889,7 +4136,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "11f9cc1162d2e3eb"
+      "xml_sha256_prefix": "11f9cc1162d2e3eb",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5441381",
@@ -3905,7 +4153,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "64889f423e20cbc1"
+      "xml_sha256_prefix": "64889f423e20cbc1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4411307",
@@ -3921,7 +4170,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "93364edc955a1492"
+      "xml_sha256_prefix": "93364edc955a1492",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5907415",
@@ -3937,7 +4187,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "ac039198336c2c17"
+      "xml_sha256_prefix": "ac039198336c2c17",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5928393",
@@ -3953,7 +4204,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "153b5165dd6b2be2"
+      "xml_sha256_prefix": "153b5165dd6b2be2",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5031799",
@@ -3969,7 +4221,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "5f2bf33b0196165e"
+      "xml_sha256_prefix": "5f2bf33b0196165e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8081357",
@@ -3985,7 +4238,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "f2f651ab04dc88a9"
+      "xml_sha256_prefix": "f2f651ab04dc88a9",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC8828784",
@@ -4001,7 +4255,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "d16f87974ca67058"
+      "xml_sha256_prefix": "d16f87974ca67058",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10567561",
@@ -4017,7 +4272,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "b4c4df5054e9c72e"
+      "xml_sha256_prefix": "b4c4df5054e9c72e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10755037",
@@ -4033,7 +4289,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "04065ed3396a9021"
+      "xml_sha256_prefix": "04065ed3396a9021",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10144886",
@@ -4049,7 +4306,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "b6f5c59d643d9f4c"
+      "xml_sha256_prefix": "b6f5c59d643d9f4c",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10861598",
@@ -4065,7 +4323,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "4f62dab67eb47868"
+      "xml_sha256_prefix": "4f62dab67eb47868",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC11302914",
@@ -4081,7 +4340,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "789e24fd364e5c84"
+      "xml_sha256_prefix": "789e24fd364e5c84",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9930118",
@@ -4097,7 +4357,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "4a0a2e484d2382cd"
+      "xml_sha256_prefix": "4a0a2e484d2382cd",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC12113263",
@@ -4113,7 +4374,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "ddef836373302f1d"
+      "xml_sha256_prefix": "ddef836373302f1d",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7808940",
@@ -4129,7 +4391,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "91ecf204f91db666"
+      "xml_sha256_prefix": "91ecf204f91db666",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4430683",
@@ -4145,7 +4408,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "0e60d988b91c03d9"
+      "xml_sha256_prefix": "0e60d988b91c03d9",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4952147",
@@ -4161,7 +4425,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": true,
-      "xml_sha256_prefix": "2cebdb2d1bd01d5f"
+      "xml_sha256_prefix": "2cebdb2d1bd01d5f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6524985",
@@ -4177,7 +4442,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": true,
-      "xml_sha256_prefix": "504c2bb5510d5dff"
+      "xml_sha256_prefix": "504c2bb5510d5dff",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5641980",
@@ -4193,7 +4459,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": true,
-      "xml_sha256_prefix": "16a4ede4a2e4d276"
+      "xml_sha256_prefix": "16a4ede4a2e4d276",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5962054",
@@ -4209,7 +4476,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "53c21fb4d1c50d2e"
+      "xml_sha256_prefix": "53c21fb4d1c50d2e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4672919",
@@ -4225,7 +4493,8 @@
       "hollow_edges": 4,
       "core_method_edges": 4,
       "top1_match": false,
-      "xml_sha256_prefix": "15f984e443ed2d4b"
+      "xml_sha256_prefix": "15f984e443ed2d4b",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4919205",
@@ -4241,7 +4510,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "0e7eeaf0056118e8"
+      "xml_sha256_prefix": "0e7eeaf0056118e8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6030869",
@@ -4257,7 +4527,8 @@
       "hollow_edges": 3,
       "core_method_edges": 5,
       "top1_match": false,
-      "xml_sha256_prefix": "888dab1ae596992e"
+      "xml_sha256_prefix": "888dab1ae596992e",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4361662",
@@ -4273,7 +4544,8 @@
       "hollow_edges": 1,
       "core_method_edges": 7,
       "top1_match": false,
-      "xml_sha256_prefix": "bc5b7a820f0a0784"
+      "xml_sha256_prefix": "bc5b7a820f0a0784",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4915032",
@@ -4289,7 +4561,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "c89f125dfd2f5011"
+      "xml_sha256_prefix": "c89f125dfd2f5011",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC7611045",
@@ -4305,7 +4578,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": true,
-      "xml_sha256_prefix": "a7f2cd5b2318e6d8"
+      "xml_sha256_prefix": "a7f2cd5b2318e6d8",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9355872",
@@ -4321,7 +4595,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "346ded0445a63c39"
+      "xml_sha256_prefix": "346ded0445a63c39",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10325984",
@@ -4337,7 +4612,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "5450adfd26842aca"
+      "xml_sha256_prefix": "5450adfd26842aca",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC9562072",
@@ -4353,7 +4629,8 @@
       "hollow_edges": 8,
       "core_method_edges": 0,
       "top1_match": false,
-      "xml_sha256_prefix": "42a87be0cd2ba24f"
+      "xml_sha256_prefix": "42a87be0cd2ba24f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC10692239",
@@ -4369,7 +4646,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "5465234b4a1293c7"
+      "xml_sha256_prefix": "5465234b4a1293c7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4619249",
@@ -4385,7 +4663,8 @@
       "hollow_edges": 6,
       "core_method_edges": 2,
       "top1_match": false,
-      "xml_sha256_prefix": "799c1c51a5f0c181"
+      "xml_sha256_prefix": "799c1c51a5f0c181",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC6315222",
@@ -4401,7 +4680,8 @@
       "hollow_edges": 2,
       "core_method_edges": 6,
       "top1_match": true,
-      "xml_sha256_prefix": "7b51e3948831955f"
+      "xml_sha256_prefix": "7b51e3948831955f",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4552254",
@@ -4417,7 +4697,8 @@
       "hollow_edges": 5,
       "core_method_edges": 3,
       "top1_match": false,
-      "xml_sha256_prefix": "82f160d9368b03d7"
+      "xml_sha256_prefix": "82f160d9368b03d7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC5143460",
@@ -4433,7 +4714,8 @@
       "hollow_edges": 0,
       "core_method_edges": 8,
       "top1_match": false,
-      "xml_sha256_prefix": "a018ed7072e0e8a1"
+      "xml_sha256_prefix": "a018ed7072e0e8a1",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "PMC4728398",
@@ -4449,7 +4731,8 @@
       "hollow_edges": 7,
       "core_method_edges": 1,
       "top1_match": false,
-      "xml_sha256_prefix": "093ce947b0b0c7a7"
+      "xml_sha256_prefix": "093ce947b0b0c7a7",
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414901575",
@@ -4464,7 +4747,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4224912544",
@@ -4479,7 +4763,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2580641941",
@@ -4494,7 +4779,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4401306886",
@@ -4509,7 +4795,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4327810158",
@@ -4524,7 +4811,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4366208220",
@@ -4539,7 +4827,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4304195432",
@@ -4554,7 +4843,8 @@
       "located_edges": 6,
       "hollow_edges": 5,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2626778328",
@@ -4569,7 +4859,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1686810756",
@@ -4584,7 +4875,8 @@
       "located_edges": 6,
       "hollow_edges": 2,
       "core_method_edges": 4,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1614298861",
@@ -4599,7 +4891,8 @@
       "located_edges": 7,
       "hollow_edges": 3,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1836465849",
@@ -4614,7 +4907,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2271840356",
@@ -4629,7 +4923,8 @@
       "located_edges": 7,
       "hollow_edges": 7,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4385374425",
@@ -4644,7 +4939,8 @@
       "located_edges": 6,
       "hollow_edges": 3,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3022566517",
@@ -4659,7 +4955,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4417100212",
@@ -4674,7 +4971,8 @@
       "located_edges": 8,
       "hollow_edges": 2,
       "core_method_edges": 6,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2624431344",
@@ -4689,7 +4987,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2640329709",
@@ -4704,7 +5003,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3197485521",
@@ -4719,7 +5019,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4384918448",
@@ -4734,7 +5035,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4389326242",
@@ -4749,7 +5051,8 @@
       "located_edges": 8,
       "hollow_edges": 1,
       "core_method_edges": 7,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4389984066",
@@ -4764,7 +5067,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4392679398",
@@ -4779,7 +5083,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4385963839",
@@ -4794,7 +5099,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4403370767",
@@ -4809,7 +5115,8 @@
       "located_edges": 6,
       "hollow_edges": 2,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4221159672",
@@ -4824,7 +5131,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4417095222",
@@ -4839,7 +5147,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4394861491",
@@ -4854,7 +5163,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4390722773",
@@ -4869,7 +5179,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4403575186",
@@ -4884,7 +5195,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4403344241",
@@ -4899,7 +5211,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7125496427",
@@ -4914,7 +5227,8 @@
       "located_edges": 7,
       "hollow_edges": 3,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4407590542",
@@ -4929,7 +5243,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415332750",
@@ -4944,7 +5259,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415935378",
@@ -4959,7 +5275,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415273528",
@@ -4974,7 +5291,8 @@
       "located_edges": 8,
       "hollow_edges": 2,
       "core_method_edges": 6,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7167635130",
@@ -4989,7 +5307,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7151757339",
@@ -5004,7 +5323,8 @@
       "located_edges": 8,
       "hollow_edges": 2,
       "core_method_edges": 6,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7155019052",
@@ -5019,7 +5339,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4399657820",
@@ -5034,7 +5355,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415336982",
@@ -5049,7 +5371,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W7167900256",
@@ -5064,7 +5387,8 @@
       "located_edges": 8,
       "hollow_edges": 0,
       "core_method_edges": 8,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415272271",
@@ -5079,7 +5403,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4390833320",
@@ -5094,7 +5419,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4416288893",
@@ -5109,7 +5435,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4414877175",
@@ -5124,7 +5451,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4406734973",
@@ -5139,7 +5467,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1945616565",
@@ -5154,7 +5483,8 @@
       "located_edges": 7,
       "hollow_edges": 1,
       "core_method_edges": 6,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4415958550",
@@ -5169,7 +5499,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2963981733",
@@ -5184,7 +5515,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2626967530",
@@ -5199,7 +5531,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2965373594",
@@ -5214,7 +5547,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3036167779",
@@ -5229,7 +5563,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3177813494",
@@ -5244,7 +5579,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2606780347",
@@ -5259,7 +5595,8 @@
       "located_edges": 7,
       "hollow_edges": 6,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2798476254",
@@ -5274,7 +5611,8 @@
       "located_edges": 4,
       "hollow_edges": 2,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2592691248",
@@ -5289,7 +5627,8 @@
       "located_edges": 7,
       "hollow_edges": 7,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3112689365",
@@ -5304,7 +5643,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2913266441",
@@ -5319,7 +5659,8 @@
       "located_edges": 5,
       "hollow_edges": 3,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3157286395",
@@ -5334,7 +5675,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3212637808",
@@ -5349,7 +5691,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3014541599",
@@ -5364,7 +5707,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3016525976",
@@ -5379,7 +5723,8 @@
       "located_edges": 6,
       "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3126325318",
@@ -5394,7 +5739,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2990614164",
@@ -5409,7 +5755,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2946930197",
@@ -5424,7 +5771,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2889987506",
@@ -5439,7 +5787,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2930508541",
@@ -5454,7 +5803,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2911710347",
@@ -5469,7 +5819,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3025660841",
@@ -5484,7 +5835,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2474699623",
@@ -5499,7 +5851,8 @@
       "located_edges": 5,
       "hollow_edges": 5,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2738669288",
@@ -5514,7 +5867,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3091965511",
@@ -5529,7 +5883,8 @@
       "located_edges": 8,
       "hollow_edges": 1,
       "core_method_edges": 7,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "C_TRANSFORMER_2017",
@@ -5544,7 +5899,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4322718191",
@@ -5559,7 +5915,8 @@
       "located_edges": 8,
       "hollow_edges": 2,
       "core_method_edges": 6,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4318718936",
@@ -5574,7 +5931,8 @@
       "located_edges": 7,
       "hollow_edges": 0,
       "core_method_edges": 7,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4390041933",
@@ -5589,7 +5947,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4221161695",
@@ -5604,7 +5963,8 @@
       "located_edges": 7,
       "hollow_edges": 2,
       "core_method_edges": 5,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4303647933",
@@ -5619,7 +5979,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3168867926",
@@ -5634,7 +5995,8 @@
       "located_edges": 7,
       "hollow_edges": 5,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2908510526",
@@ -5649,7 +6011,8 @@
       "located_edges": 6,
       "hollow_edges": 3,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2133564696",
@@ -5664,7 +6027,8 @@
       "located_edges": 4,
       "hollow_edges": 1,
       "core_method_edges": 3,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2541884796",
@@ -5679,7 +6043,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2173248099",
@@ -5694,7 +6059,8 @@
       "located_edges": 6,
       "hollow_edges": 4,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1924770834",
@@ -5709,7 +6075,8 @@
       "located_edges": 7,
       "hollow_edges": 5,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2949650786",
@@ -5724,7 +6091,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2130942839",
@@ -5739,7 +6107,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1673923490",
@@ -5754,7 +6123,8 @@
       "located_edges": 4,
       "hollow_edges": 2,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1757796397",
@@ -5769,7 +6139,8 @@
       "located_edges": 6,
       "hollow_edges": 2,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3005680577",
@@ -5784,7 +6155,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2173520492",
@@ -5799,7 +6171,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2604763608",
@@ -5814,7 +6187,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3092442149",
@@ -5829,7 +6203,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3037932933",
@@ -5844,7 +6219,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2781726626",
@@ -5859,7 +6235,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2978017171",
@@ -5874,7 +6251,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2518108298",
@@ -5889,7 +6267,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3210904070",
@@ -5904,7 +6283,8 @@
       "located_edges": 5,
       "hollow_edges": 2,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3001279689",
@@ -5919,7 +6299,8 @@
       "located_edges": 7,
       "hollow_edges": 5,
       "core_method_edges": 2,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2950635152",
@@ -5934,7 +6315,8 @@
       "located_edges": 5,
       "hollow_edges": 4,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1485009520",
@@ -5949,7 +6331,8 @@
       "located_edges": 5,
       "hollow_edges": 2,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2523246573",
@@ -5964,7 +6347,8 @@
       "located_edges": 7,
       "hollow_edges": 6,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2260756217",
@@ -5979,7 +6363,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2594475271",
@@ -5994,7 +6379,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2792764867",
@@ -6009,7 +6395,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2594633041",
@@ -6024,7 +6411,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2899663614",
@@ -6039,7 +6427,8 @@
       "located_edges": 6,
       "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2119144962",
@@ -6054,7 +6443,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W582134693",
@@ -6069,7 +6459,8 @@
       "located_edges": 5,
       "hollow_edges": 2,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2962736171",
@@ -6084,7 +6475,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2432717477",
@@ -6099,7 +6491,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4288099666",
@@ -6114,7 +6507,8 @@
       "located_edges": 5,
       "hollow_edges": 4,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4226182655",
@@ -6129,7 +6523,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2525778437",
@@ -6144,7 +6539,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2149933564",
@@ -6159,7 +6555,8 @@
       "located_edges": 3,
       "hollow_edges": 2,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2787938642",
@@ -6174,7 +6571,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3035060554",
@@ -6189,7 +6587,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4224308101",
@@ -6204,7 +6603,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2950813464",
@@ -6219,7 +6619,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2766527293",
@@ -6234,7 +6635,8 @@
       "located_edges": 8,
       "hollow_edges": 8,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2808746463",
@@ -6249,7 +6651,8 @@
       "located_edges": 4,
       "hollow_edges": 2,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2601450892",
@@ -6264,7 +6667,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2913946806",
@@ -6279,7 +6683,8 @@
       "located_edges": 8,
       "hollow_edges": 7,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2131744502",
@@ -6294,7 +6699,8 @@
       "located_edges": 7,
       "hollow_edges": 5,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1771410628",
@@ -6309,7 +6715,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3134642945",
@@ -6324,7 +6731,8 @@
       "located_edges": 6,
       "hollow_edges": 4,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2980282514",
@@ -6339,7 +6747,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2626804490",
@@ -6354,7 +6763,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2581624817",
@@ -6369,7 +6779,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2560321925",
@@ -6384,7 +6795,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2623431351",
@@ -6399,7 +6811,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2547875792",
@@ -6414,7 +6827,8 @@
       "located_edges": 3,
       "hollow_edges": 2,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2918342466",
@@ -6429,7 +6843,8 @@
       "located_edges": 6,
       "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W3129576130",
@@ -6444,7 +6859,8 @@
       "located_edges": 8,
       "hollow_edges": 4,
       "core_method_edges": 4,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2535838896",
@@ -6459,7 +6875,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1882958252",
@@ -6474,7 +6891,8 @@
       "located_edges": 4,
       "hollow_edges": 0,
       "core_method_edges": 4,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2971193649",
@@ -6489,7 +6907,8 @@
       "located_edges": 7,
       "hollow_edges": 4,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2407521645",
@@ -6504,7 +6923,8 @@
       "located_edges": 8,
       "hollow_edges": 1,
       "core_method_edges": 7,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1191599655",
@@ -6519,7 +6939,8 @@
       "located_edges": 5,
       "hollow_edges": 4,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W1815076433",
@@ -6534,7 +6955,8 @@
       "located_edges": 5,
       "hollow_edges": 4,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2170240176",
@@ -6549,7 +6971,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2792643794",
@@ -6564,7 +6987,8 @@
       "located_edges": 4,
       "hollow_edges": 3,
       "core_method_edges": 1,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2525332836",
@@ -6579,7 +7003,8 @@
       "located_edges": 3,
       "hollow_edges": 2,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2914328083",
@@ -6594,7 +7019,8 @@
       "located_edges": 3,
       "hollow_edges": 1,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2970608575",
@@ -6609,7 +7035,8 @@
       "located_edges": 5,
       "hollow_edges": 4,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2173564293",
@@ -6624,7 +7051,8 @@
       "located_edges": 6,
       "hollow_edges": 5,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2950179405",
@@ -6639,7 +7067,8 @@
       "located_edges": 7,
       "hollow_edges": 6,
       "core_method_edges": 1,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2973727699",
@@ -6654,7 +7083,8 @@
       "located_edges": 8,
       "hollow_edges": 1,
       "core_method_edges": 7,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2787708942",
@@ -6669,7 +7099,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W4319988532",
@@ -6684,7 +7115,8 @@
       "located_edges": 7,
       "hollow_edges": 7,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2968124245",
@@ -6699,7 +7131,8 @@
       "located_edges": 8,
       "hollow_edges": 6,
       "core_method_edges": 2,
-      "top1_match": true
+      "top1_match": true,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2777638777",
@@ -6714,7 +7147,8 @@
       "located_edges": 8,
       "hollow_edges": 3,
       "core_method_edges": 5,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2902208421",
@@ -6729,7 +7163,8 @@
       "located_edges": 3,
       "hollow_edges": 3,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2739473244",
@@ -6744,7 +7179,8 @@
       "located_edges": 7,
       "hollow_edges": 4,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2804010078",
@@ -6759,7 +7195,8 @@
       "located_edges": 6,
       "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2298037295",
@@ -6774,7 +7211,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2583695460",
@@ -6789,7 +7227,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2765617518",
@@ -6804,7 +7243,8 @@
       "located_edges": 3,
       "hollow_edges": 1,
       "core_method_edges": 2,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2810264997",
@@ -6819,7 +7259,8 @@
       "located_edges": 4,
       "hollow_edges": 4,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2883510303",
@@ -6834,7 +7275,8 @@
       "located_edges": 6,
       "hollow_edges": 6,
       "core_method_edges": 0,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     },
     {
       "paper_id": "OA_W2963036352",
@@ -6849,7 +7291,8 @@
       "located_edges": 8,
       "hollow_edges": 5,
       "core_method_edges": 3,
-      "top1_match": false
+      "top1_match": false,
+      "zero_anchor_edges": 0
     }
   ],
   "edges": [
@@ -70594,7 +71037,9 @@
       "pearson_e0_vs_e1t": 0.3947,
       "mae_pp": 7.85,
       "top1_match_frac": "127/443",
-      "top1_match_pct": 28.7
+      "top1_match_pct": 28.7,
+      "zero_anchor_edges": 31,
+      "zero_anchor_pct": 0.96
     },
     "by_ecosystem": {
       "ar5iv": {
@@ -70748,6 +71193,132 @@
         "z": -0.02,
         "two_sided_p": 0.9843801,
         "mh_odds_ratio": 0.998
+      }
+    },
+    "papers_table_closed_with_edges": true,
+    "paper_cluster_audit": {
+      "replicates_B": 10000,
+      "fixed_paper_summary_rows": 77,
+      "closure_check": {
+        "papers_total": 443,
+        "edges_total": 3233,
+        "hollow_edges": 2209,
+        "core_method_edges": 993,
+        "zero_anchor_edges": 31,
+        "sum_matches_total": true,
+        "papers_hollow_sum_matches_edges": true
+      },
+      "cluster_tests": {
+        "pmc_vs_ar5iv": {
+          "diff_pp": 12.8,
+          "cluster_95ci_pp": [
+            7.9,
+            17.68
+          ],
+          "z_cluster": 5.126,
+          "p_cluster_normal": 2.958188015558545e-07,
+          "p_cluster_boot_ge_res": 0.0001,
+          "n_papers_a": 205,
+          "n_papers_b": 238,
+          "paper_mean_a_pct": 74.63,
+          "paper_mean_b_pct": 61.72
+        },
+        "pmc_burst_vs_steady": {
+          "diff_pp": 4.64,
+          "cluster_95ci_pp": [
+            -1.99,
+            11.36
+          ],
+          "z_cluster": 1.364,
+          "p_cluster_normal": 0.1724240796329034,
+          "p_cluster_boot_ge_res": 0.168883,
+          "n_papers_a": 103,
+          "n_papers_b": 102,
+          "paper_mean_a_pct": 76.94,
+          "paper_mean_b_pct": 72.3
+        },
+        "ar5iv_burst_vs_steady": {
+          "diff_pp": -5.31,
+          "cluster_95ci_pp": [
+            -12.76,
+            1.86
+          ],
+          "z_cluster": -1.402,
+          "p_cluster_normal": 0.16077295823160717,
+          "p_cluster_boot_ge_res": 0.157884,
+          "n_papers_a": 82,
+          "n_papers_b": 156,
+          "paper_mean_a_pct": 57.87,
+          "paper_mean_b_pct": 63.74
+        }
+      },
+      "top1_wilson_95ci": {
+        "overall": {
+          "k": 127,
+          "n": 443,
+          "pct": 28.67,
+          "ci95": [
+            24.65,
+            33.05
+          ]
+        },
+        "ar5iv": {
+          "k": 68,
+          "n": 238,
+          "pct": 28.57,
+          "ci95": [
+            23.21,
+            34.62
+          ]
+        },
+        "pmc_biomed": {
+          "k": 59,
+          "n": 205,
+          "pct": 28.78,
+          "ci95": [
+            23.02,
+            35.32
+          ]
+        },
+        "biomed_steady": {
+          "k": 18,
+          "n": 102,
+          "pct": 17.65,
+          "ci95": [
+            11.46,
+            26.18
+          ]
+        }
+      },
+      "spearman_cluster_ci": {
+        "overall": {
+          "spearman_rho": 0.2513,
+          "cluster_95ci": [
+            0.2091,
+            0.294
+          ]
+        },
+        "ar5iv": {
+          "spearman_rho": 0.371,
+          "cluster_95ci": [
+            0.3175,
+            0.4222
+          ]
+        },
+        "pmc_biomed": {
+          "spearman_rho": 0.1064,
+          "cluster_95ci": [
+            0.0503,
+            0.1638
+          ]
+        },
+        "biomed_steady": {
+          "spearman_rho": 0.0149,
+          "cluster_95ci": [
+            -0.0726,
+            0.1027
+          ]
+        }
       }
     }
   }

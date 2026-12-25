@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T01:29:39Z",
+  "generatedAt": "2026-12-25T01:37:05Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 970,
-    "totalEdges": 1330,
+    "totalNodes": 986,
+    "totalEdges": 1354,
     "curatedPillars": 24,
-    "autoCrawledNodes": 946,
-    "completedRounds": 53,
-    "lastUpdatedAt": "2026-12-25T01:29:39Z"
+    "autoCrawledNodes": 962,
+    "completedRounds": 54,
+    "lastUpdatedAt": "2026-12-25T01:37:05Z"
   },
   "nodes": [
     {
@@ -424,6 +424,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=14,123); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1985940938",
+      "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
+      "authors": "Alan Lloyd Hodgkin; Andrew Fielding Huxley",
+      "year": 1952,
+      "domain": "Biology & Med",
+      "tier": "L54_TopAncestor",
+      "doi": "10.1113/jphysiol.1952.sp004764",
+      "openalex_id": "https://openalex.org/W1985940938",
+      "cited_by_count": 27512,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=27,512); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2052864234",
@@ -2882,6 +2898,22 @@
       "summary": "Round-40 HighImpactSeed (World Models; OpenAlex cited_by=1,498); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1984186949",
+      "title": "Emotion And Adaptation",
+      "authors": "Richard S. Lazarus",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "tier": "L54_TopAncestor",
+      "doi": "10.1093/oso/9780195069945.001.0001",
+      "openalex_id": "https://openalex.org/W1984186949",
+      "cited_by_count": 17795,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=17,795); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1995706466",
       "title": "Motivation: Reopening the Research Agenda",
       "authors": "Graham V. Crookes; Richard Schmidt",
@@ -2992,6 +3024,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,302); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1804524409",
+      "title": "The Rediscovery of the Mind",
+      "authors": "John Rogers Searle",
+      "year": 1992,
+      "domain": "Biology & Med",
+      "tier": "L54_TopAncestor",
+      "doi": "10.7551/mitpress/5834.001.0001",
+      "openalex_id": "https://openalex.org/W1804524409",
+      "cited_by_count": 4316,
+      "ref_count": 65,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2087347434",
@@ -8384,6 +8432,22 @@
       "summary": "Round-19 TopAncestor (Computing & AI; OpenAlex cited_by=11,111); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W379488513",
+      "title": "The Predictive Mind",
+      "authors": "Jakob Hohwy",
+      "year": 2013,
+      "domain": "Biology & Med",
+      "tier": "L54_TopAncestor",
+      "doi": "10.1093/acprof:oso/9780199682737.001.0001",
+      "openalex_id": "https://openalex.org/W379488513",
+      "cited_by_count": 3386,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=3,386); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1522301498",
       "title": "Adam: A Method for Stochastic Optimization",
       "authors": "Diederik P. Kingma; Jimmy Lei Ba",
@@ -9134,6 +9198,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopDescendant (Cybersecurity; OpenAlex cited_by=590); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2003220763",
+      "title": "Emotion Regulation: Current Status and Future Prospects",
+      "authors": "James J. Gross",
+      "year": 2015,
+      "domain": "Biology & Med",
+      "tier": "L54_TopAncestor",
+      "doi": "10.1080/1047840x.2014.940781",
+      "openalex_id": "https://openalex.org/W2003220763",
+      "cited_by_count": 8917,
+      "ref_count": 230,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=8,917); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2051267297",
@@ -10879,6 +10959,22 @@
       "summary": "Round-45 TopAncestor (Computing & AI; OpenAlex cited_by=36,389); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2949653992",
+      "title": "Evidence for a large-scale brain system supporting allostasis and interoception in humans",
+      "authors": "Ian R. Kleckner; Jiahe Zhang; Alexandra Touroutoglou et al.",
+      "year": 2017,
+      "domain": "Biology & Med",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1038/s41562-017-0069",
+      "openalex_id": "https://openalex.org/W2949653992",
+      "cited_by_count": 805,
+      "ref_count": 233,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Biology & Med; OpenAlex cited_by=805); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2952481429",
       "title": "QuPath: Open source software for digital pathology image analysis",
       "authors": "Peter Bankhead; Maurice Bernard Loughrey; José Antonio Díez Fernández et al.",
@@ -10973,6 +11069,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopDescendant (Cybersecurity; OpenAlex cited_by=15,619); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2963799213",
+      "title": "Neural Discrete Representation Learning",
+      "authors": "Aäron van den Oord; Oriol Vinyals; Koray Kavukcuoglu",
+      "year": 2017,
+      "domain": "Computing & AI",
+      "tier": "L54_TopAncestor",
+      "doi": "10.48550/arxiv.1711.00937",
+      "openalex_id": "https://openalex.org/W2963799213",
+      "cited_by_count": 8327,
+      "ref_count": 39,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Computing & AI; OpenAlex cited_by=8,327); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2963981733",
@@ -11662,6 +11774,22 @@
       "summary": "Round-28 TopDescendant (Cybersecurity; OpenAlex cited_by=1,381); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2890480785",
+      "title": "Neuroscience of Virtual Reality: From Virtual Exposure to Embodied Medicine",
+      "authors": "Giuseppe Riva; Brenda K. Wiederhold; Fabrizia Mantovani",
+      "year": 2019,
+      "domain": "Computing & AI",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1089/cyber.2017.29099.gri",
+      "openalex_id": "https://openalex.org/W2890480785",
+      "cited_by_count": 766,
+      "ref_count": 160,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Computing & AI; OpenAlex cited_by=766); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2897312833",
       "title": "Gorilla in our midst: An online behavioral experiment builder",
       "authors": "Alexander Leslie Anwyl-Irvine; Jessica Massonnié; Adam Flitton et al.",
@@ -11756,6 +11884,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 27,
       "summary": "Round-27 TopDescendant (Cybersecurity; OpenAlex cited_by=128); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2912483755",
+      "title": "Emotional Expressions Reconsidered: Challenges to Inferring Emotion From Human Facial Movements",
+      "authors": "Lisa Feldman Barrett; Ralph Adolphs; Stacy C. Marsella et al.",
+      "year": 2019,
+      "domain": "Biology & Med",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1177/1529100619832930",
+      "openalex_id": "https://openalex.org/W2912483755",
+      "cited_by_count": 2514,
+      "ref_count": 529,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Biology & Med; OpenAlex cited_by=2,514); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2912924812",
@@ -12110,6 +12254,22 @@
       "summary": "Round-19 TopDescendant (Computing & AI; OpenAlex cited_by=44,656); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2970552953",
+      "title": "Emotion words, emotion concepts, and emotional development in children: A constructionist hypothesis.",
+      "authors": "Katie Hoemann; Fei Xu; Lisa Feldman Barrett",
+      "year": 2019,
+      "domain": "Biology & Med",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1037/dev0000686",
+      "openalex_id": "https://openalex.org/W2970552953",
+      "cited_by_count": 469,
+      "ref_count": 149,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Biology & Med; OpenAlex cited_by=469); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2970971581",
       "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
       "authors": "Adam Paszke; Sam Gross; Francisco Massa et al.",
@@ -12124,6 +12284,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=70,574); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2973727699",
+      "title": "Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism",
+      "authors": "Mohammad Shoeybi; Mostofa Patwary; Raul Puri et al.",
+      "year": 2019,
+      "domain": "Computing & AI",
+      "tier": "L54_TopAncestor",
+      "doi": "10.48550/arxiv.1909.08053",
+      "openalex_id": "https://openalex.org/W2973727699",
+      "cited_by_count": 4319,
+      "ref_count": 45,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Computing & AI; OpenAlex cited_by=4,319); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2978017171",
@@ -13038,6 +13214,22 @@
       "summary": "Round-15 HighImpactSeed (Computing & AI; OpenAlex cited_by=23,319); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3097790734",
+      "title": "Mindfulness and Behavior Change",
+      "authors": "Zev Schuman‐Olivier; Marcelo Trombka; David Adam Lovas et al.",
+      "year": 2020,
+      "domain": "Biology & Med",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1097/hrp.0000000000000277",
+      "openalex_id": "https://openalex.org/W3097790734",
+      "cited_by_count": 665,
+      "ref_count": 434,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Biology & Med; OpenAlex cited_by=665); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3098425262",
       "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
       "authors": "Patrick Lewis; Ethan Perez; Aleksandra Piktus et al.",
@@ -13358,6 +13550,22 @@
       "summary": "Round-40 TopDescendant (Computing & AI; OpenAlex cited_by=1,809); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3129576130",
+      "title": "Zero-Shot Text-to-Image Generation",
+      "authors": "Ramesh, Aditya; Mikhail Pavlov; Gabriel Goh et al.",
+      "year": 2021,
+      "domain": "Computing & AI",
+      "tier": "L54_TopAncestor",
+      "doi": "10.48550/arxiv.2102.12092",
+      "openalex_id": "https://openalex.org/W3129576130",
+      "cited_by_count": 7121,
+      "ref_count": 54,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopAncestor (Computing & AI; OpenAlex cited_by=7,121); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3130423852",
       "title": "Deep learning for object detection and scene perception in self-driving cars: Survey, challenges, and open issues",
       "authors": "Abhishek Gupta; Alagan Anpalagan; Ling Guan et al.",
@@ -13516,6 +13724,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopDescendant (Cybersecurity; OpenAlex cited_by=171); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3165015881",
+      "title": "Understanding Emotions: Origins and Roles of the Amygdala",
+      "authors": "Goran Šimić; Mladenka Tkalčić; Vana Vukić et al.",
+      "year": 2021,
+      "domain": "Biology & Med",
+      "tier": "L54_TopDescendant",
+      "doi": "10.3390/biom11060823",
+      "openalex_id": "https://openalex.org/W3165015881",
+      "cited_by_count": 791,
+      "ref_count": 315,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Biology & Med; OpenAlex cited_by=791); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3167095230",
@@ -14894,6 +15118,22 @@
       "summary": "Round-42 TopDescendant (Computing & AI; OpenAlex cited_by=1,335); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4404724811",
+      "title": "InternVideo2: Scaling Foundation Models for Multimodal Video Understanding",
+      "authors": "Yi Wang; Kunchang Li; Xinhao Li et al.",
+      "year": 2024,
+      "domain": "Computing & AI",
+      "tier": "L54_TopDescendant",
+      "doi": "10.1007/978-3-031-73013-9_23",
+      "openalex_id": "https://openalex.org/W4404724811",
+      "cited_by_count": 940,
+      "ref_count": 125,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Computing & AI; OpenAlex cited_by=940); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4405183428",
       "title": "Detecting Tunneled Flooding Traffic via Deep Semantic Analysis of Packet Length Patterns",
       "authors": "Chuanpu Fu; Qi Lecky Li; Meng Shen et al.",
@@ -15100,6 +15340,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopDescendant (World Models; OpenAlex cited_by=425); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4412505633",
+      "title": "Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents",
+      "authors": "Jenny Zhang; Shengran Hu; Cong Lu et al.",
+      "year": 2025,
+      "domain": "Computing & AI",
+      "tier": "L54_TopDescendant",
+      "doi": "10.70777/si.v2i3.15063",
+      "openalex_id": "https://openalex.org/W4412505633",
+      "cited_by_count": 789,
+      "ref_count": 129,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54,
+      "summary": "Round-54 TopDescendant (Computing & AI; OpenAlex cited_by=789); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4413144436",
@@ -24812,6 +25068,174 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 53
+    },
+    {
+      "source": "OA_W1985940938",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W1984186949",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2003220763",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W1804524409",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W1983485726",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W379488513",
+      "target": "OA_W2538626945",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W2912483755",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W2949653992",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W3165015881",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W2890480785",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W3097790734",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2538626945",
+      "target": "OA_W2970552953",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "C_RESNET_2016",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W3030163527",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W3119786062",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2963799213",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W3129576130",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W2973727699",
+      "target": "OA_W4392182423",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4417261359",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4406191642",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4417136857",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4404724811",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4404360744",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
+    },
+    {
+      "source": "OA_W4392182423",
+      "target": "OA_W4412505633",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 54
     }
   ]
 }

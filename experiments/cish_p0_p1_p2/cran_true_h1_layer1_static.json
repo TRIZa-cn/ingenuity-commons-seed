@@ -1,0 +1,559 @@
+{
+  "schema": "triza.cish.cran_true_h1_layer1.v1",
+  "source_r391_ledger": "D:\\doc\\ZGCLab\\triza\\paper\\cish_knowledge_dynamics\\CRAN历史版本核验_R391_Codex-GPT-6.2-sol_20261224.json",
+  "strict_s0_survivors_audited": 13,
+  "mean_api_preservation_pct": 100.0,
+  "packages_with_100pct_api_preserved": 13,
+  "packages_with_api_removed": 0,
+  "packages": [
+    {
+      "package": "SegCorr",
+      "before_version": "1.1",
+      "after_version": "1.2",
+      "lost_deps": [
+        "cghseg"
+      ],
+      "added_deps": [
+        "jointseg"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 4,
+      "after_exports_n": 4,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/CNV_correction.R",
+        "R/SegCorr.R",
+        "R/segmentation.R",
+        "R/segmented_signal.R"
+      ],
+      "after_r_files": [
+        "R/CNV_correction.R",
+        "R/SegCorr.R",
+        "R/segmentation.R",
+        "R/segmented_signal.R"
+      ]
+    },
+    {
+      "package": "PCA4you",
+      "before_version": "1.2.4",
+      "after_version": "1.2.4",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/Filler.R",
+        "R/Plotter.R"
+      ],
+      "after_r_files": [
+        "R/Filler.R",
+        "R/Plotter.R"
+      ]
+    },
+    {
+      "package": "YuGene",
+      "before_version": "1.1.6",
+      "after_version": "1.1.6",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/YuGene.R",
+        "R/pca.YuGene.R",
+        "R/study_split.R"
+      ],
+      "after_r_files": [
+        "R/YuGene.R",
+        "R/pca.YuGene.R",
+        "R/study_split.R"
+      ]
+    },
+    {
+      "package": "bootsPLS",
+      "before_version": "1.1.2",
+      "after_version": "1.1.2",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/CI.prediction.R",
+        "R/bootsPLS.R",
+        "R/compile.bootsPLS.object.R",
+        "R/fit.model.R",
+        "R/helpers.R",
+        "R/plot.CI.R",
+        "R/plot.bootsPLS.R",
+        "R/plot.selection.comp.variable.R",
+        "R/prediction.R",
+        "R/routine.R",
+        "R/selection.R",
+        "R/spls.hybrid.R",
+        "R/zzz.R"
+      ],
+      "after_r_files": [
+        "R/CI.prediction.R",
+        "R/bootsPLS.R",
+        "R/compile.bootsPLS.object.R",
+        "R/fit.model.R",
+        "R/helpers.R",
+        "R/plot.CI.R",
+        "R/plot.bootsPLS.R",
+        "R/plot.selection.comp.variable.R",
+        "R/prediction.R",
+        "R/routine.R",
+        "R/selection.R",
+        "R/spls.hybrid.R",
+        "R/zzz.R"
+      ]
+    },
+    {
+      "package": "pstest",
+      "before_version": "0.1.1",
+      "after_version": "0.1.3.900",
+      "lost_deps": [
+        "harvestr"
+      ],
+      "added_deps": [
+        "MASS",
+        "glmx",
+        "utils"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 1,
+      "after_exports_n": 1,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "gather.ps",
+        "get.seed.ps",
+        "print.matrix1",
+        "print.pstest",
+        "summary.pstest"
+      ],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 2,
+      "before_r_files": [
+        "R/pstest.R",
+        "R/pstest.package.R"
+      ],
+      "after_r_files": [
+        "R/gather.R",
+        "R/print.matrix1.R",
+        "R/print.pstest.R",
+        "R/pstest.R",
+        "R/pstest.package.R",
+        "R/summary.pstest.R"
+      ]
+    },
+    {
+      "package": "PatternClass",
+      "before_version": "1.7.1",
+      "after_version": "2.0.1",
+      "lost_deps": [
+        "SDMTools"
+      ],
+      "added_deps": [
+        "landscapemetrics",
+        "raster"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 5,
+      "after_lost_dep_code_mentions": 1,
+      "before_r_files": [
+        "R/CARsimu.R",
+        "R/build.lut.R",
+        "R/buildsurfs.R",
+        "R/doubleplotter.R",
+        "R/findcol.R",
+        "R/findrow.R",
+        "R/imaks.R",
+        "R/singlemap.R",
+        "R/singleplotter.R",
+        "R/surfplot.R",
+        "R/wi.R",
+        "R/wtest.run.R"
+      ],
+      "after_r_files": [
+        "R/CARsimu.R",
+        "R/build.lut.R",
+        "R/buildsurfs.R",
+        "R/doubleplotter.R",
+        "R/findcol.R",
+        "R/findrow.R",
+        "R/imaks.R",
+        "R/singlemap.R",
+        "R/singleplotter.R",
+        "R/surfplot.R",
+        "R/wi.R",
+        "R/wtest.run.R"
+      ]
+    },
+    {
+      "package": "extremevalues",
+      "before_version": "2.3.2",
+      "after_version": "2.3.3",
+      "lost_deps": [
+        "gWidgets",
+        "gWidgetstcltk"
+      ],
+      "added_deps": [
+        "gWidgets2",
+        "gWidgets2tcltk"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 26,
+      "after_exports_n": 26,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 2,
+      "before_r_files": [
+        "R/evGui.r",
+        "R/fitExponential.r",
+        "R/fitLognormal.r",
+        "R/fitNormal.r",
+        "R/fitPareto.r",
+        "R/fitWeibull.r",
+        "R/getExponentialLimit.r",
+        "R/getLognormalLimit.r",
+        "R/getLplusLmin.r",
+        "R/getNormalLimit.r",
+        "R/getOutliers.r",
+        "R/getOutliersI.r",
+        "R/getOutliersII.r",
+        "R/getParetoLimit.r",
+        "R/getWeibullLimit.r",
+        "R/invErf.r",
+        "R/outlierPlot.r",
+        "R/pareto.r",
+        "R/plotMethodII.r",
+        "R/qqExponentialLimit.r",
+        "R/qqFitPlot.r",
+        "R/qqLognormalLimit.r",
+        "R/qqNormalLimit.r",
+        "R/qqParetoLimit.r",
+        "R/qqWeibullLimit.r"
+      ],
+      "after_r_files": [
+        "R/evGui.r",
+        "R/fitExponential.r",
+        "R/fitLognormal.r",
+        "R/fitNormal.r",
+        "R/fitPareto.r",
+        "R/fitWeibull.r",
+        "R/getExponentialLimit.r",
+        "R/getLognormalLimit.r",
+        "R/getLplusLmin.r",
+        "R/getNormalLimit.r",
+        "R/getOutliers.r",
+        "R/getOutliersI.r",
+        "R/getOutliersII.r",
+        "R/getParetoLimit.r",
+        "R/getWeibullLimit.r",
+        "R/invErf.r",
+        "R/outlierPlot.r",
+        "R/pareto.r",
+        "R/plotMethodII.r",
+        "R/qqExponentialLimit.r",
+        "R/qqFitPlot.r",
+        "R/qqLognormalLimit.r",
+        "R/qqNormalLimit.r",
+        "R/qqParetoLimit.r",
+        "R/qqWeibullLimit.r"
+      ]
+    },
+    {
+      "package": "kpodclustr",
+      "before_version": "1.0",
+      "after_version": "1.1",
+      "lost_deps": [
+        "clues"
+      ],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 6,
+      "after_exports_n": 6,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/kpodclustr-package.r"
+      ],
+      "after_r_files": [
+        "R/kpodclustr-package.r"
+      ]
+    },
+    {
+      "package": "raincpc",
+      "before_version": "0.4",
+      "after_version": "1.1.0",
+      "lost_deps": [
+        "SDMTools"
+      ],
+      "added_deps": [
+        "raster"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 7,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [
+        "sdm_as_asc",
+        "sdm_asc_from_raster",
+        "sdm_extract_data",
+        "sdm_getXYcoords",
+        "sdm_raster_from_asc"
+      ],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "sdm_as_asc",
+        "sdm_asc_from_raster",
+        "sdm_extract_data",
+        "sdm_getXYcoords",
+        "sdm_raster_from_asc"
+      ],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 6,
+      "before_r_files": [
+        "R/cpc_get_rawdata.r",
+        "R/cpc_read_rawdata.r",
+        "R/raincpc-package.r"
+      ],
+      "after_r_files": [
+        "R/cpc_get_rawdata.R",
+        "R/cpc_read_rawdata.R",
+        "R/raincpc-package.R",
+        "R/sdm_as_asc.R",
+        "R/sdm_asc_from_raster.R",
+        "R/sdm_extract_data.R",
+        "R/sdm_getXYcoords.R",
+        "R/sdm_raster_from_asc.R"
+      ]
+    },
+    {
+      "package": "SimVitD",
+      "before_version": "1.0",
+      "after_version": "1.0.2",
+      "lost_deps": [
+        "wBoot"
+      ],
+      "added_deps": [
+        "simpleboot"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "boot.two.bca.wBoot"
+      ],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 3,
+      "before_r_files": [
+        "R/exposure.levels.R",
+        "R/infection.count.R",
+        "R/infection.count.plot.R",
+        "R/intensity.function.R",
+        "R/plot.exposure.levels.R",
+        "R/plot.power.calc.R",
+        "R/plot.vitd.curve.R",
+        "R/power.calc.0.R",
+        "R/power.calc.R",
+        "R/print.exposure.levels.R",
+        "R/print.infection.count.R",
+        "R/print.power.calc.R",
+        "R/print.vitd.curve.R",
+        "R/rr.curve.plot.R",
+        "R/rr.profile.plot.R",
+        "R/simvitd.util.functions.R",
+        "R/summary.exposure.levels.R",
+        "R/summary.infection.count.R",
+        "R/summary.power.calc.R",
+        "R/summary.vitd.curve.R",
+        "R/vitd.curve.R"
+      ],
+      "after_r_files": [
+        "R/boot.two.bca.wBoot.R",
+        "R/exposure.levels.R",
+        "R/infection.count.R",
+        "R/infection.count.plot.R",
+        "R/intensity.function.R",
+        "R/plot.exposure.levels.R",
+        "R/plot.power.calc.R",
+        "R/plot.vitd.curve.R",
+        "R/power.calc.0.R",
+        "R/power.calc.R",
+        "R/print.exposure.levels.R",
+        "R/print.infection.count.R",
+        "R/print.power.calc.R",
+        "R/print.vitd.curve.R",
+        "R/rr.curve.plot.R",
+        "R/rr.profile.plot.R",
+        "R/simvitd.util.functions.R",
+        "R/summary.exposure.levels.R",
+        "R/summary.infection.count.R",
+        "R/summary.power.calc.R",
+        "R/summary.vitd.curve.R",
+        "R/vitd.curve.R"
+      ]
+    },
+    {
+      "package": "swdpwr",
+      "before_version": "1.6",
+      "after_version": "1.7",
+      "lost_deps": [
+        "spatstat.core"
+      ],
+      "added_deps": [
+        "spatstat.random"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 3,
+      "after_exports_n": 3,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/BinICC.R",
+        "R/ContICC.R",
+        "R/print.swdpower.R",
+        "R/swdpower.R"
+      ],
+      "after_r_files": [
+        "R/BinICC.R",
+        "R/ContICC.R",
+        "R/print.swdpower.R",
+        "R/swdpower.R"
+      ]
+    },
+    {
+      "package": "EcoIndR",
+      "before_version": "1.8",
+      "after_version": "2.0",
+      "lost_deps": [
+        "rgeos"
+      ],
+      "added_deps": [
+        "FD",
+        "Rarity",
+        "picante",
+        "splancs",
+        "vegan"
+      ],
+      "api_basis": "R_defined_functions_exportPattern",
+      "before_exports_n": 12,
+      "after_exports_n": 22,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "Arrowhead",
+        "Arrows",
+        "color.gradient",
+        "color.legend",
+        "color.scale",
+        "getellipse",
+        "gradient.rect",
+        "plotellipse",
+        "rescale",
+        "rotatexy"
+      ],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/DER.R",
+        "R/SINENVAP.R"
+      ],
+      "after_r_files": [
+        "R/DER.R",
+        "R/SINENVAP.R"
+      ]
+    },
+    {
+      "package": "tipa",
+      "before_version": "1.0.5",
+      "after_version": "1.0.8",
+      "lost_deps": [
+        "optimr"
+      ],
+      "added_deps": [
+        "optimx"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100.0,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [
+        "fn"
+      ],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 1,
+      "before_r_files": [
+        "R/tipa.R"
+      ],
+      "after_r_files": [
+        "R/tipa.R"
+      ]
+    }
+  ]
+}

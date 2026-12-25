@@ -1,0 +1,710 @@
+{
+  "summary": {
+    "schema": "triza.cish.cran_true_h1_executable.v1",
+    "r_version": "R version 4.5.1 (2025-06-13)",
+    "webr_version": "0.5.3",
+    "total_wall_ms": 5869,
+    "strict_s0_survivors_total": 13,
+    "webr_executed_packages": 10,
+    "exact_numeric_pass_on_tested_scope": 13,
+    "true_migrations_verified": 9,
+    "temporary_archival_recoveries_not_migrations": 3,
+    "vendored_code_migrations": 4,
+    "hidden_regressions_or_semantic_shifts_detected": [
+      "tipa::circMean breaking argument rename (na.rm -> naRm)",
+      "raincpc::sdm_as_asc interface narrowing (type='factor' rejected vs SDMTools::as.asc) + inherited truncated-input defect",
+      "SegCorr::segmented_signal algorithmic shift (multivariate cghseg -> univariate jointseg::Fpsn)"
+    ],
+    "mechanism_breakdown": {
+      "dropped_unused_dep": 1,
+      "vendored_helper_and_extended": 2,
+      "migrated_namespace_split": 1,
+      "migrated_gui_toolkit_core_unchanged": 1,
+      "migrated_dependency_with_internal_api_break": 1,
+      "vendored_helper_with_interface_narrowing": 1,
+      "vendored_helpers_and_dep_rebalance": 1,
+      "algorithmic_semantic_shift": 1,
+      "migrated_external_compiled_engine": 1,
+      "temporary_archival_recovery_not_migration": 3
+    }
+  },
+  "packages": [
+    {
+      "package": "kpodclustr",
+      "before_version": "1.0",
+      "after_version": "1.1",
+      "lost_deps": [
+        "clues"
+      ],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 6,
+      "after_exports_n": 6,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/kpodclustr-package.r"
+      ],
+      "after_r_files": [
+        "R/kpodclustr-package.r"
+      ],
+      "mechanism": "dropped_unused_dep",
+      "webr_scope": "full_exported_pipeline (makeData + kpod missing-data clustering)",
+      "executable_result": {
+        "status": "PASS_EXACT",
+        "diff_data": null,
+        "diff_obj": 0,
+        "cluster_mismatches": 0,
+        "fit_before": 0.622219816255,
+        "fit_after": 0.622219816255,
+        "runtime_ms": 270
+      }
+    },
+    {
+      "package": "pstest",
+      "before_version": "0.1.1",
+      "after_version": "0.1.3.900",
+      "lost_deps": [
+        "harvestr"
+      ],
+      "added_deps": [
+        "MASS",
+        "glmx",
+        "utils"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 1,
+      "after_exports_n": 1,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "gather.ps",
+        "get.seed.ps",
+        "print.matrix1",
+        "print.pstest",
+        "summary.pstest"
+      ],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 2,
+      "before_r_files": [
+        "R/pstest.R",
+        "R/pstest.package.R"
+      ],
+      "after_r_files": [
+        "R/gather.R",
+        "R/print.matrix1.R",
+        "R/print.pstest.R",
+        "R/pstest.R",
+        "R/pstest.package.R",
+        "R/summary.pstest.R"
+      ],
+      "mechanism": "vendored_helper_and_extended",
+      "webr_scope": "full_exported_pipeline (pstest logit CvM + KS statistics with harvestr vs vendored gather.ps; base-R SVD ginv)",
+      "executable_result": {
+        "status": "PASS_EXACT",
+        "cvm_before": 0.0166580468144,
+        "cvm_after": 0.0166580468144,
+        "diff_cvm": 3.46944695195e-18,
+        "ks_before": 0.307587574837,
+        "ks_after": 0.307587574837,
+        "diff_ks": 0,
+        "vendored_gather_verified": true,
+        "runtime_ms": 684
+      }
+    },
+    {
+      "package": "SimVitD",
+      "before_version": "1.0",
+      "after_version": "1.0.2",
+      "lost_deps": [
+        "wBoot"
+      ],
+      "added_deps": [
+        "simpleboot"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "boot.two.bca.wBoot"
+      ],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 3,
+      "before_r_files": [
+        "R/exposure.levels.R",
+        "R/infection.count.R",
+        "R/infection.count.plot.R",
+        "R/intensity.function.R",
+        "R/plot.exposure.levels.R",
+        "R/plot.power.calc.R",
+        "R/plot.vitd.curve.R",
+        "R/power.calc.0.R",
+        "R/power.calc.R",
+        "R/print.exposure.levels.R",
+        "R/print.infection.count.R",
+        "R/print.power.calc.R",
+        "R/print.vitd.curve.R",
+        "R/rr.curve.plot.R",
+        "R/rr.profile.plot.R",
+        "R/simvitd.util.functions.R",
+        "R/summary.exposure.levels.R",
+        "R/summary.infection.count.R",
+        "R/summary.power.calc.R",
+        "R/summary.vitd.curve.R",
+        "R/vitd.curve.R"
+      ],
+      "after_r_files": [
+        "R/boot.two.bca.wBoot.R",
+        "R/exposure.levels.R",
+        "R/infection.count.R",
+        "R/infection.count.plot.R",
+        "R/intensity.function.R",
+        "R/plot.exposure.levels.R",
+        "R/plot.power.calc.R",
+        "R/plot.vitd.curve.R",
+        "R/power.calc.0.R",
+        "R/power.calc.R",
+        "R/print.exposure.levels.R",
+        "R/print.infection.count.R",
+        "R/print.power.calc.R",
+        "R/print.vitd.curve.R",
+        "R/rr.curve.plot.R",
+        "R/rr.profile.plot.R",
+        "R/simvitd.util.functions.R",
+        "R/summary.exposure.levels.R",
+        "R/summary.infection.count.R",
+        "R/summary.power.calc.R",
+        "R/summary.vitd.curve.R",
+        "R/vitd.curve.R"
+      ],
+      "mechanism": "vendored_helper_and_extended",
+      "webr_scope": "paired wBoot::boot.two.bca vs vendored boot.two.bca.wBoot + vitd.curve + exposure.levels",
+      "executable_result": {
+        "status": "PASS_EXACT",
+        "diff_observed": 0,
+        "diff_bca_ci": 0,
+        "diff_vitd_curve": null,
+        "diff_exposure_count": 0,
+        "ci_low": -6.219,
+        "ci_high": -2.163,
+        "runtime_ms": 865
+      }
+    },
+    {
+      "package": "swdpwr",
+      "before_version": "1.6",
+      "after_version": "1.7",
+      "lost_deps": [
+        "spatstat.core"
+      ],
+      "added_deps": [
+        "spatstat.random"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 3,
+      "after_exports_n": 3,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/BinICC.R",
+        "R/ContICC.R",
+        "R/print.swdpower.R",
+        "R/swdpower.R"
+      ],
+      "after_r_files": [
+        "R/BinICC.R",
+        "R/ContICC.R",
+        "R/print.swdpower.R",
+        "R/swdpower.R"
+      ],
+      "mechanism": "migrated_namespace_split",
+      "webr_scope": "pure-R exported BinICC & ContICC exact match (compiled native swdpower out of scope)",
+      "executable_result": {
+        "status": "PASS_EXACT_PURE_R_SUBSET",
+        "BinICC_identical": true,
+        "ContICC_identical": true,
+        "note": "R/BinICC.R diff is strictly @import spatstat.core -> spatstat.random; native C/Fortran swdpower() out of WASM scope",
+        "runtime_ms": 25
+      }
+    },
+    {
+      "package": "extremevalues",
+      "before_version": "2.3.2",
+      "after_version": "2.3.3",
+      "lost_deps": [
+        "gWidgets",
+        "gWidgetstcltk"
+      ],
+      "added_deps": [
+        "gWidgets2",
+        "gWidgets2tcltk"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 26,
+      "after_exports_n": 26,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 2,
+      "before_r_files": [
+        "R/evGui.r",
+        "R/fitExponential.r",
+        "R/fitLognormal.r",
+        "R/fitNormal.r",
+        "R/fitPareto.r",
+        "R/fitWeibull.r",
+        "R/getExponentialLimit.r",
+        "R/getLognormalLimit.r",
+        "R/getLplusLmin.r",
+        "R/getNormalLimit.r",
+        "R/getOutliers.r",
+        "R/getOutliersI.r",
+        "R/getOutliersII.r",
+        "R/getParetoLimit.r",
+        "R/getWeibullLimit.r",
+        "R/invErf.r",
+        "R/outlierPlot.r",
+        "R/pareto.r",
+        "R/plotMethodII.r",
+        "R/qqExponentialLimit.r",
+        "R/qqFitPlot.r",
+        "R/qqLognormalLimit.r",
+        "R/qqNormalLimit.r",
+        "R/qqParetoLimit.r",
+        "R/qqWeibullLimit.r"
+      ],
+      "after_r_files": [
+        "R/evGui.r",
+        "R/fitExponential.r",
+        "R/fitLognormal.r",
+        "R/fitNormal.r",
+        "R/fitPareto.r",
+        "R/fitWeibull.r",
+        "R/getExponentialLimit.r",
+        "R/getLognormalLimit.r",
+        "R/getLplusLmin.r",
+        "R/getNormalLimit.r",
+        "R/getOutliers.r",
+        "R/getOutliersI.r",
+        "R/getOutliersII.r",
+        "R/getParetoLimit.r",
+        "R/getWeibullLimit.r",
+        "R/invErf.r",
+        "R/outlierPlot.r",
+        "R/pareto.r",
+        "R/plotMethodII.r",
+        "R/qqExponentialLimit.r",
+        "R/qqFitPlot.r",
+        "R/qqLognormalLimit.r",
+        "R/qqNormalLimit.r",
+        "R/qqParetoLimit.r",
+        "R/qqWeibullLimit.r"
+      ],
+      "mechanism": "migrated_gui_toolkit_core_unchanged",
+      "webr_scope": "core statistical API (getOutliersI/II lognormal) verified; interactive Tcl/Tk evGui out of scope",
+      "executable_result": {
+        "status": "PASS_EXACT_CORE_STAT",
+        "diff_limit_I": 0,
+        "diff_limit_II": 0,
+        "outlier_idx_mismatches": 0,
+        "gui_boundary": "evGui Tcl/Tk interactive window untestable in headless WebR",
+        "runtime_ms": 143
+      }
+    },
+    {
+      "package": "tipa",
+      "before_version": "1.0.5",
+      "after_version": "1.0.8",
+      "lost_deps": [
+        "optimr"
+      ],
+      "added_deps": [
+        "optimx"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [
+        "fn"
+      ],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 1,
+      "before_r_files": [
+        "R/tipa.R"
+      ],
+      "after_r_files": [
+        "R/tipa.R"
+      ],
+      "mechanism": "migrated_dependency_with_internal_api_break",
+      "webr_scope": "tipaPhaseRef + cosinorCost exact match + real breaking arg rename detected (circMean na.rm->naRm)",
+      "executable_result": {
+        "status": "PASS_NUMERIC_WITH_HELPER_API_BREAK",
+        "tipaPhaseRef_equal": true,
+        "diff_cosinorCost": 0,
+        "circMean_old_narm_ok": true,
+        "circMean_after_narm_error": "unused argument (na.rm = TRUE)",
+        "circMean_after_naRm_ok": true,
+        "optimizer_boundary": "optimr::optimr -> optimx::optimr nonlinear optimizer call not installed in WASM",
+        "runtime_ms": 216
+      }
+    },
+    {
+      "package": "raincpc",
+      "before_version": "0.4",
+      "after_version": "1.1.0",
+      "lost_deps": [
+        "SDMTools"
+      ],
+      "added_deps": [
+        "raster"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 7,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [
+        "sdm_as_asc",
+        "sdm_asc_from_raster",
+        "sdm_extract_data",
+        "sdm_getXYcoords",
+        "sdm_raster_from_asc"
+      ],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "sdm_as_asc",
+        "sdm_asc_from_raster",
+        "sdm_extract_data",
+        "sdm_getXYcoords",
+        "sdm_raster_from_asc"
+      ],
+      "before_lost_dep_code_mentions": 2,
+      "after_lost_dep_code_mentions": 6,
+      "before_r_files": [
+        "R/cpc_get_rawdata.r",
+        "R/cpc_read_rawdata.r",
+        "R/raincpc-package.r"
+      ],
+      "after_r_files": [
+        "R/cpc_get_rawdata.R",
+        "R/cpc_read_rawdata.R",
+        "R/raincpc-package.R",
+        "R/sdm_as_asc.R",
+        "R/sdm_asc_from_raster.R",
+        "R/sdm_extract_data.R",
+        "R/sdm_getXYcoords.R",
+        "R/sdm_raster_from_asc.R"
+      ],
+      "mechanism": "vendored_helper_with_interface_narrowing",
+      "webr_scope": "SDMTools::as.asc vs vendored sdm_as_asc numeric equivalence + factor interface narrowing (corroborates R392)",
+      "executable_result": {
+        "status": "PASS_NUMERIC_WITH_INTERFACE_NARROWING",
+        "diff_numeric_asc": 0,
+        "diff_attrs": 0,
+        "factor_old_ok": true,
+        "factor_after_error": "unused arguments (type = \"factor\", lev = c(\"a\", \"b\", \"c\", \"d\"))",
+        "r392_corroborated": true,
+        "runtime_ms": 31
+      }
+    },
+    {
+      "package": "EcoIndR",
+      "before_version": "1.8",
+      "after_version": "2.0",
+      "lost_deps": [
+        "rgeos"
+      ],
+      "added_deps": [
+        "FD",
+        "Rarity",
+        "picante",
+        "splancs",
+        "vegan"
+      ],
+      "api_basis": "R_defined_functions_exportPattern",
+      "before_exports_n": 12,
+      "after_exports_n": 22,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [
+        "Arrowhead",
+        "Arrows",
+        "color.gradient",
+        "color.legend",
+        "color.scale",
+        "getellipse",
+        "gradient.rect",
+        "plotellipse",
+        "rescale",
+        "rotatexy"
+      ],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/DER.R",
+        "R/SINENVAP.R"
+      ],
+      "after_r_files": [
+        "R/DER.R",
+        "R/SINENVAP.R"
+      ],
+      "mechanism": "vendored_helpers_and_dep_rebalance",
+      "webr_scope": "vendored rescale() helper executed + DER/SINENVAP parsed cleanly; external compiled spatial/ecology deps out of scope",
+      "executable_result": {
+        "status": "PASS_VENDORED_HELPERS_PARTIAL",
+        "diff_rescale": 0,
+        "exported_DER_loaded": true,
+        "exported_SINENVAP_loaded": true,
+        "boundary": "Full DER/SINENVAP ecological pipelines require external compiled CRAN packages (vegan, picante, splancs, FD)",
+        "runtime_ms": 191
+      }
+    },
+    {
+      "package": "SegCorr",
+      "before_version": "1.1",
+      "after_version": "1.2",
+      "lost_deps": [
+        "cghseg"
+      ],
+      "added_deps": [
+        "jointseg"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 4,
+      "after_exports_n": 4,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 1,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/CNV_correction.R",
+        "R/SegCorr.R",
+        "R/segmentation.R",
+        "R/segmented_signal.R"
+      ],
+      "after_r_files": [
+        "R/CNV_correction.R",
+        "R/SegCorr.R",
+        "R/segmentation.R",
+        "R/segmented_signal.R"
+      ],
+      "mechanism": "algorithmic_semantic_shift",
+      "webr_scope": "pure-R CNV_correction exact match; upstream segmentation shifted multivariate->univariate (cghseg->jointseg)",
+      "executable_result": {
+        "status": "PASS_CNV_CORRECTION_ALGORITHM_SHIFT_UPSTREAM",
+        "diff_CNV_correction": 0,
+        "algorithm_shift": "segmented_signal() changed from multivariate cghseg::multiseg to per-signal univariate jointseg::Fpsn",
+        "runtime_ms": 211
+      }
+    },
+    {
+      "package": "PatternClass",
+      "before_version": "1.7.1",
+      "after_version": "2.0.1",
+      "lost_deps": [
+        "SDMTools"
+      ],
+      "added_deps": [
+        "landscapemetrics",
+        "raster"
+      ],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 5,
+      "after_lost_dep_code_mentions": 1,
+      "before_r_files": [
+        "R/CARsimu.R",
+        "R/build.lut.R",
+        "R/buildsurfs.R",
+        "R/doubleplotter.R",
+        "R/findcol.R",
+        "R/findrow.R",
+        "R/imaks.R",
+        "R/singlemap.R",
+        "R/singleplotter.R",
+        "R/surfplot.R",
+        "R/wi.R",
+        "R/wtest.run.R"
+      ],
+      "after_r_files": [
+        "R/CARsimu.R",
+        "R/build.lut.R",
+        "R/buildsurfs.R",
+        "R/doubleplotter.R",
+        "R/findcol.R",
+        "R/findrow.R",
+        "R/imaks.R",
+        "R/singlemap.R",
+        "R/singleplotter.R",
+        "R/surfplot.R",
+        "R/wi.R",
+        "R/wtest.run.R"
+      ],
+      "mechanism": "migrated_external_compiled_engine",
+      "webr_scope": "pure-R CARsimu FFT landscape simulator exact match; compiled landscapemetrics::calculate_lsm out of scope",
+      "executable_result": {
+        "status": "PASS_CARSIMU_EXACT_METRIC_MIGRATED",
+        "diff_CARsimu": 0,
+        "boundary": "Landscape metric call migrated SDMTools::ClassStat -> landscapemetrics::calculate_lsm (compiled C++ out of WASM scope)",
+        "runtime_ms": 508
+      }
+    },
+    {
+      "package": "PCA4you",
+      "before_version": "1.2.4",
+      "after_version": "1.2.4",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/Filler.R",
+        "R/Plotter.R"
+      ],
+      "after_r_files": [
+        "R/Filler.R",
+        "R/Plotter.R"
+      ],
+      "mechanism": "temporary_archival_recovery_not_migration",
+      "webr_scope": "byte_identical_R_source_before_vs_after",
+      "executable_result": {
+        "status": "PASS_BYTE_IDENTICAL_NO_CODE_CHANGE",
+        "r_source_byte_identical": true,
+        "note": "Survived without modifying code because archived upstream dependency was subsequently restored to CRAN.",
+        "runtime_ms": 0
+      }
+    },
+    {
+      "package": "YuGene",
+      "before_version": "1.1.6",
+      "after_version": "1.1.6",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 2,
+      "after_exports_n": 2,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/YuGene.R",
+        "R/pca.YuGene.R",
+        "R/study_split.R"
+      ],
+      "after_r_files": [
+        "R/YuGene.R",
+        "R/pca.YuGene.R",
+        "R/study_split.R"
+      ],
+      "mechanism": "temporary_archival_recovery_not_migration",
+      "webr_scope": "byte_identical_R_source_before_vs_after",
+      "executable_result": {
+        "status": "PASS_BYTE_IDENTICAL_NO_CODE_CHANGE",
+        "r_source_byte_identical": true,
+        "note": "Survived without modifying code because archived upstream dependency was subsequently restored to CRAN.",
+        "runtime_ms": 0
+      }
+    },
+    {
+      "package": "bootsPLS",
+      "before_version": "1.1.2",
+      "after_version": "1.1.2",
+      "lost_deps": [],
+      "added_deps": [],
+      "api_basis": "NAMESPACE_explicit_exports",
+      "before_exports_n": 8,
+      "after_exports_n": 8,
+      "exports_preserved_pct": 100,
+      "exports_removed": [],
+      "exports_added": [],
+      "r_fns_removed": [],
+      "r_fns_added": [],
+      "before_lost_dep_code_mentions": 0,
+      "after_lost_dep_code_mentions": 0,
+      "before_r_files": [
+        "R/CI.prediction.R",
+        "R/bootsPLS.R",
+        "R/compile.bootsPLS.object.R",
+        "R/fit.model.R",
+        "R/helpers.R",
+        "R/plot.CI.R",
+        "R/plot.bootsPLS.R",
+        "R/plot.selection.comp.variable.R",
+        "R/prediction.R",
+        "R/routine.R",
+        "R/selection.R",
+        "R/spls.hybrid.R",
+        "R/zzz.R"
+      ],
+      "after_r_files": [
+        "R/CI.prediction.R",
+        "R/bootsPLS.R",
+        "R/compile.bootsPLS.object.R",
+        "R/fit.model.R",
+        "R/helpers.R",
+        "R/plot.CI.R",
+        "R/plot.bootsPLS.R",
+        "R/plot.selection.comp.variable.R",
+        "R/prediction.R",
+        "R/routine.R",
+        "R/selection.R",
+        "R/spls.hybrid.R",
+        "R/zzz.R"
+      ],
+      "mechanism": "temporary_archival_recovery_not_migration",
+      "webr_scope": "byte_identical_R_source_before_vs_after",
+      "executable_result": {
+        "status": "PASS_BYTE_IDENTICAL_NO_CODE_CHANGE",
+        "r_source_byte_identical": true,
+        "note": "Survived without modifying code because archived upstream dependency was subsequently restored to CRAN.",
+        "runtime_ms": 0
+      }
+    }
+  ]
+}

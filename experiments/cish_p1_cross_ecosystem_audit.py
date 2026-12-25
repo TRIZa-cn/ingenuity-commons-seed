@@ -505,11 +505,216 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, st
     return new_papers, new_edges
 
 
-def audit_ar5iv_extra(target_n, seen_ids, max_refs_per_paper=8):
-    """Expand ar5iv beyond Atlas across World Models (burst), Physics (steady), and Cybersecurity (steady)."""
-    new_papers = []
-    new_edges = []
-    per_cohort = max(3, math.ceil(target_n / len(ARXIV_OPENALEX_COHORTS)))
+def audit_ar5iv_from_local_shards(target_n, seen_ids, state=None, max_refs_per_paper=8):
+    """OpenAlex-free ar5iv expansion using local atlas/shards/*.jsonl (127+ unaudited arXiv papers on disk!)
+    + ar5iv HTML bibliography DOIs resolved via Europe PMC / Crossref fallback."""
+    import glob
+    if target_n <= 0:
+        return [], []
+    shard_dir = os.path.join(REPO_ROOT, "atlas", "shards")
+    nodes = {}
+    for fp in sorted(glob.glob(os.path.join(shard_dir, "nodes_*.jsonl"))):
+        with open(fp, "r", encoding="utf-8") as f:
+            for ln in f:
+                if ln.strip():
+                    n = json.loads(ln)
+                    nodes[n["id"]] = n
+    # Apply domain reclassification amendments so domains are accurate
+    if os.path.isdir(AMEND_DIR):
+        for fn in sorted(os.listdir(AMEND_DIR)):
+            if fn.endswith(".jsonl"):
+                with open(os.path.join(AMEND_DIR, fn), "r", encoding="utf-8") as f:
+                    for ln in f:
+                        if not ln.strip():
+                            continue
+                        am = json.loads(ln)
+                        if am.get("action") == "domain_reclassification" and am.get("target_id") in nodes:
+                            nodes[am["target_id"]]["domain"] = am.get("new_domain", nodes[am["target_id"]].get("domain"))
+
+    incoming = defaultdict(list)
+    epath = os.path.join(shard_dir, "edges_all.jsonl")
+    if os.path.exists(epath):
+        with open(epath, "r", encoding="utf-8") as f:
+            for ln in f:
+                if ln.strip():
+                    e = json.loads(ln)
+                    incoming[e["target"]].append(e)
+
+    # Collect unaudited local arXiv nodes
+    cands = []
+    for nid, n in nodes.items():
+        if nid in seen_ids:
+            continue
+        blob = f"{n.get('doi') or ''} {n.get('url') or ''}"
+        m = re.search(r"(?:arxiv[.:/]|10\.48550/arxiv\.)(\d{4}\.\d{4,5})", blob, re.I)
+        if not m:
+            continue
+        aid = m.group(1)
+        if aid in seen_ids:
+            continue
+        cands.append((n, aid, len(incoming.get(nid, []))))
+    # Prioritize papers with more incoming Atlas edges, then newer/higher-cited
+    cands.sort(key=lambda x: (x[2], 1 if (x[0].get("year") or 0) >= 2023 else 0, x[0].get("cited_by_count") or 0), reverse=True)
+
+    new_papers, new_edges = [], []
+    doi_re = re.compile(r"10\.\d{4,9}/[-._;()/:A-Za-z0-9]+")
+
+    def process_one(item):
+        n, aid, _ = item
+        html = fetch_ar5iv_html(aid)
+        if not html or len(html) < 5000:
+            return None
+        bib_map, cite_counts = parse_ar5iv(html)
+        if len(bib_map) < 8:
+            return None
+        if sum(v.get("core", 0) for v in cite_counts.values()) == 0:
+            return None
+
+        pub_year = int(n.get("year") or (2000 + int(aid[:2])))
+        dom = n.get("domain") or "Computing & AI"
+        regime = "burst" if (pub_year >= 2023 and dom in ("World Models", "Computing & AI")) else "steady"
+
+        chosen_pairs = []
+        # Step 1: Match any local Atlas incoming edges first (0 API calls!)
+        for e in incoming.get(n["id"], []):
+            pn = nodes.get(e["source"])
+            if not pn:
+                continue
+            bid = match_predecessor_to_bib(pn, bib_map)
+            if bid and cite_counts.get(bid, {}).get("total", 0) > 0:
+                chosen_pairs.append((pn, bid))
+
+        # Step 2: If < 4 matched, extract DOIs directly from ar5iv bibliography & resolve via EPMC/Crossref
+        if len(chosen_pairs) < 4:
+            bib_dois = []
+            bib_by_doi = {}
+            for bid, btxt in bib_map.items():
+                if cite_counts.get(bid, {}).get("total", 0) <= 0:
+                    continue
+                md = doi_re.search(btxt)
+                if md:
+                    dclean = md.group(0).rstrip(".,;)").lower()
+                    if dclean not in bib_by_doi:
+                        bib_by_doi[dclean] = (bid, btxt)
+                        bib_dois.append(dclean)
+            if len(bib_dois) >= 4:
+                dmap = resolve_dois_openalex(bib_dois[:35])
+                resolved = []
+                for dclean, meta in dmap.items():
+                    if dclean in bib_by_doi:
+                        bid, btxt = bib_by_doi[dclean]
+                        resolved.append((
+                            {
+                                "id": meta["id"] or f"doi:{dclean}",
+                                "title": meta["title"] or btxt[:100],
+                                "year": meta["year"] or (pub_year - 3),
+                                "cited_by_count": meta["cited_by_count"] or 0,
+                            },
+                            bid,
+                        ))
+                resolved.sort(key=lambda x: x[0]["cited_by_count"], reverse=True)
+                used_bids = {b for _, b in chosen_pairs}
+                for pn, bid in resolved:
+                    if bid not in used_bids and len(chosen_pairs) < max_refs_per_paper:
+                        chosen_pairs.append((pn, bid))
+                        used_bids.add(bid)
+
+        if len(chosen_pairs) < 4:
+            return None
+        chosen_pairs = chosen_pairs[:max_refs_per_paper]
+        e0_shares = compute_e0_shares(pub_year, [p for p, _ in chosen_pairs])
+        raw_e1, recs = [], []
+        for (pn, bid), e0_pct in zip(chosen_pairs, e0_shares):
+            st = cite_counts.get(bid, {"total": 0, "core": 0, "substantive": 0})
+            tot = st.get("total", 0)
+            meth = st.get("core", 0)
+            sub = st.get("substantive", 0)
+            sc = 1.0 * tot + 3.0 * meth + 1.5 * sub
+            raw_e1.append(sc)
+            recs.append((pn, tot, meth, sub, e0_pct, sc))
+        e1_sum = sum(raw_e1) or 1.0
+        paper_edges, e0_vec, e1_vec = [], [], []
+        for pn, tot, meth, sub, e0_pct, sc in recs:
+            e1_pct = round(100.0 * sc / e1_sum, 2)
+            e0_vec.append(e0_pct)
+            e1_vec.append(e1_pct)
+            paper_edges.append({
+                "ecosystem": "ar5iv",
+                "domain": dom,
+                "regime": regime,
+                "target_id": n["id"],
+                "target_arxiv_id": aid,
+                "target_year": pub_year,
+                "source_id": pn["id"],
+                "source_title": (pn.get("title") or "")[:110],
+                "source_cited_by": pn.get("cited_by_count") or 0,
+                "located_in_bib": True,
+                "total_mentions": tot,
+                "method_mentions": meth,
+                "substantive_mentions": sub,
+                "e0_share_pct": e0_pct,
+                "e1t_share_pct": e1_pct,
+                "hollow_citation": (meth == 0 and tot > 0),
+                "core_method_dependency": (meth >= 1),
+            })
+        e0_top = max(range(len(e0_vec)), key=lambda idx: e0_vec[idx])
+        e1_top = max(range(len(e1_vec)), key=lambda idx: e1_vec[idx])
+        paper_obj = {
+            "paper_id": n["id"],
+            "arxiv_id": aid,
+            "ecosystem": "ar5iv",
+            "domain": dom,
+            "regime": regime,
+            "title": (n.get("title") or "")[:140],
+            "year": pub_year,
+            "total_refs_in_paper": len(bib_map),
+            "audited_edges": len(paper_edges),
+            "located_edges": len(paper_edges),
+            "hollow_edges": sum(1 for e in paper_edges if e["hollow_citation"]),
+            "core_method_edges": sum(1 for e in paper_edges if e["core_method_dependency"]),
+            "top1_match": (e0_top == e1_top),
+        }
+        return paper_obj, paper_edges
+
+    lock = threading.Lock()
+    idx = 0
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        while idx < len(cands) and len(new_papers) < target_n:
+            wave = cands[idx : idx + max(6, target_n - len(new_papers) + 4)]
+            idx += len(wave)
+            futs = [pool.submit(process_one, it) for it in wave]
+            for fut in concurrent.futures.as_completed(futs):
+                res = fut.result()
+                if not res:
+                    continue
+                paper_obj, paper_edges = res
+                with lock:
+                    if paper_obj["paper_id"] in seen_ids or len(new_papers) >= target_n:
+                        continue
+                    seen_ids.update([paper_obj["paper_id"], paper_obj["arxiv_id"]])
+                    new_papers.append(paper_obj)
+                    new_edges.extend(paper_edges)
+                    if state is not None:
+                        state["papers"].append(paper_obj)
+                        state["edges"].extend(paper_edges)
+                        if len(new_papers) % 4 == 0:
+                            save_state(state)
+                    print(
+                        f"  +AR5IV-LOCAL [{len(new_papers):02d}] ({paper_obj['year']}, {paper_obj['domain']}) arXiv:{paper_obj['arxiv_id']} | "
+                        f"edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)} | {paper_obj['title'][:45]}",
+                        flush=True,
+                    )
+    return new_papers, new_edges
+
+
+def audit_ar5iv_extra(target_n, seen_ids, state=None, max_refs_per_paper=8):
+    """Expand ar5iv using local unaudited Atlas shards first (zero OpenAlex search!), then OpenAlex fallback."""
+    if target_n <= 0:
+        return [], []
+    new_papers, new_edges = audit_ar5iv_from_local_shards(target_n, seen_ids, state=state, max_refs_per_paper=max_refs_per_paper)
+    if len(new_papers) >= target_n:
+        return new_papers, new_edges
+    per_cohort = max(3, math.ceil((target_n - len(new_papers)) / len(ARXIV_OPENALEX_COHORTS)))
 
     for domain_label, regime_label, oa_filter in ARXIV_OPENALEX_COHORTS:
         if len(new_papers) >= target_n:
@@ -843,9 +1048,7 @@ def main():
         save_state(state)
         audit_pmc_cohort(PMC_STEADY_QUERIES, "Biomed_Steady", "steady", args.pmc_steady, seen_ids, state=state)
         save_state(state)
-        ax_p, ax_e = audit_ar5iv_extra(args.ar5iv_extra, seen_ids)
-        state["papers"].extend(ax_p)
-        state["edges"].extend(ax_e)
+        audit_ar5iv_extra(args.ar5iv_extra, seen_ids, state=state)
 
     save_state(state)
     summary = state["summary"]

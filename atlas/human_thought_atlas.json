@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T07:50:15Z",
+  "generatedAt": "2026-12-25T09:19:08Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1152,
-    "totalEdges": 1666,
+    "totalNodes": 1158,
+    "totalEdges": 1676,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1128,
-    "completedRounds": 65,
-    "lastUpdatedAt": "2026-12-25T07:50:15Z"
+    "autoCrawledNodes": 1134,
+    "completedRounds": 68,
+    "lastUpdatedAt": "2026-12-25T09:19:08Z"
   },
   "nodes": [
     {
@@ -3378,6 +3378,22 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=26,717); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2122538988",
+      "title": "Nonlinear principal component analysis using autoassociative neural networks",
+      "authors": "Mark A. Kramer",
+      "year": 1991,
+      "domain": "Computing & AI",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1002/aic.690370209",
+      "openalex_id": "https://openalex.org/W2122538988",
+      "cited_by_count": 3715,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (Computing & AI; OpenAlex cited_by=3,715); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2146560209",
       "title": "Paradigms and puzzles in the theory of dynamical systems",
       "authors": "Jan C. Willems",
@@ -3570,6 +3586,22 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=2,860); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2019207321",
+      "title": "ANFIS: adaptive-network-based fuzzy inference system",
+      "authors": "Jyh‐Shing Roger Jang",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1109/21.256541",
+      "openalex_id": "https://openalex.org/W2019207321",
+      "cited_by_count": 17099,
+      "ref_count": 60,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (Cybersecurity; OpenAlex cited_by=17,099); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2052267638",
       "title": "Random oracles are practical: a paradigm for designing efficient protocols",
       "authors": "Mihir Bellare; Phillip Rogaway",
@@ -3680,6 +3712,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=12,064); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2130212796",
+      "title": "N4SID: Subspace algorithms for the identification of combined deterministic-stochastic systems",
+      "authors": "Peter Van Overschee; Bart De Moor",
+      "year": 1994,
+      "domain": "World Models",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1016/0005-1098(94)90230-5",
+      "openalex_id": "https://openalex.org/W2130212796",
+      "cited_by_count": 2342,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (World Models; OpenAlex cited_by=2,342); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2167557160",
@@ -3824,6 +3872,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=1,333); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2133321814",
+      "title": "Neuro-fuzzy modeling and control",
+      "authors": "Jyh‐Shing Roger Jang; Chuen–Tsai Sun",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1109/5.364486",
+      "openalex_id": "https://openalex.org/W2133321814",
+      "cited_by_count": 2638,
+      "ref_count": 66,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (Cybersecurity; OpenAlex cited_by=2,638); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2164446969",
@@ -4544,6 +4608,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 43,
       "summary": "Round-43 TopDescendant (Computing & AI; OpenAlex cited_by=6,581); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2186128498",
+      "title": "System Identification",
+      "authors": "Lennart Ljung",
+      "year": 1998,
+      "domain": "World Models",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1002/047134608x.w1046.pub2",
+      "openalex_id": "https://openalex.org/W2186128498",
+      "cited_by_count": 3715,
+      "ref_count": 64,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (World Models; OpenAlex cited_by=3,715); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2427881153",
@@ -6606,6 +6686,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=22); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2536620281",
+      "title": "YALMIP : a toolbox for modeling and optimization in MATLAB",
+      "authors": "Johan Löfberg",
+      "year": 2005,
+      "domain": "Math & GameTheory",
+      "tier": "L66_TopDescendant",
+      "doi": "10.1109/cacsd.2004.1393890",
+      "openalex_id": "https://openalex.org/W2536620281",
+      "cited_by_count": 10394,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66,
+      "summary": "Round-66 TopDescendant (Math & GameTheory; OpenAlex cited_by=10,394); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4237492309",
@@ -30076,6 +30172,76 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 65
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2019207321",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2186128498",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2122538988",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2133321814",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2130212796",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W2536620281",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W4211147054",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W2161768424",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W2749680651",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W3189223768",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 66
     }
   ]
 }

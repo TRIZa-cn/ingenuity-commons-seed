@@ -24,6 +24,7 @@ import json
 import math
 import os
 import re
+import socket
 import statistics
 import sys
 import time
@@ -31,6 +32,8 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from collections import defaultdict
+
+socket.setdefaulttimeout(18)
 
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(REPO_ROOT, "experiments"))
@@ -88,16 +91,16 @@ ARXIV_OPENALEX_COHORTS = [
 ]
 
 
-def http_get_text(url, timeout=22, retries=2):
+def http_get_text(url, timeout=18, retries=1):
     for attempt in range(retries + 1):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": f"TRIZa-TIC-CISH/1.1 (mailto:{MAILTO})"})
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return resp.read().decode("utf-8", errors="replace")
-        except Exception as e:
+        except Exception:
             if attempt == retries:
                 raise
-            time.sleep(1.2 * (attempt + 1))
+            time.sleep(0.8 * (attempt + 1))
 
 
 def norm_cdf(z):
@@ -254,34 +257,64 @@ def parse_pmc_jats(xml_text):
     return refs, cite_stats, has_method_sec
 
 
-def resolve_dois_openalex(dois):
-    """Batch resolve DOIs -> {doi_lower: {id, title, year, cited_by_count}}."""
+def resolve_dois_epmc(dois):
+    """Batch resolve biomedical DOIs via official Europe PMC searchPOST -> {doi_lower: {id, title, year, cited_by_count}}.
+    Immune to OpenAlex 429 rate-limits and resolves up to 35 DOIs in a single POST!"""
     out = {}
-    clean = [d for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90][:35]
+    clean = [d.strip().lower() for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90 and '"' not in d][:35]
     if not clean:
         return out
-    for i in range(0, len(clean), 20):
-        chunk = clean[i : i + 20]
-        flt = "|".join(f"https://doi.org/{d}" for d in chunk)
-        url = (
-            "https://api.openalex.org/works?filter=doi:"
-            + urllib.parse.quote(flt, safe=":|/.")
-            + f"&per-page=25&select=id,doi,title,publication_year,cited_by_count&mailto={MAILTO}"
+    q = " OR ".join(f'DOI:"{d}"' for d in clean)
+    body = urllib.parse.urlencode({"query": q, "resultType": "lite", "pageSize": 50, "format": "json"}).encode("utf-8")
+    try:
+        req = urllib.request.Request(
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/searchPOST",
+            data=body,
+            headers={"User-Agent": f"TRIZa-TIC-CISH/1.1 (mailto:{MAILTO})", "Content-Type": "application/x-www-form-urlencoded"},
         )
-        try:
-            res = json.loads(http_get_text(url, timeout=18)).get("results", [])
-            for w in res:
-                d = (w.get("doi") or "").lower().replace("https://doi.org/", "").replace("http://dx.doi.org/", "")
-                if d:
-                    out[d] = {
-                        "id": w.get("id", ""),
-                        "title": w.get("title") or "",
-                        "year": w.get("publication_year"),
-                        "cited_by_count": w.get("cited_by_count") or 0,
-                    }
-        except Exception:
-            pass
-        time.sleep(0.15)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            res = json.loads(resp.read().decode("utf-8", errors="replace")).get("resultList", {}).get("result", [])
+        for r in res:
+            d = (r.get("doi") or "").strip().lower()
+            if d:
+                out[d] = {
+                    "id": r.get("pmcid") or (f"PMID:{r.get('pmid')}" if r.get("pmid") else f"doi:{d}"),
+                    "title": r.get("title") or "",
+                    "year": int(r["pubYear"]) if str(r.get("pubYear") or "").isdigit() else None,
+                    "cited_by_count": int(r.get("citedByCount") or 0),
+                }
+    except Exception as e:
+        print(f"  WARN EPMC searchPOST failed: {e}", flush=True)
+    return out
+
+
+def resolve_dois_openalex(dois):
+    """Primary: Europe PMC searchPOST (fast, zero 429); fallback: OpenAlex batch DOI lookup."""
+    out = resolve_dois_epmc(dois)
+    if len(out) >= 5:
+        return out
+    clean = [d for d in dict.fromkeys(dois) if d and "/" in d and len(d) < 90 and d not in out][:20]
+    if not clean:
+        return out
+    flt = "|".join(f"https://doi.org/{d}" for d in clean)
+    url = (
+        "https://api.openalex.org/works?filter=doi:"
+        + urllib.parse.quote(flt, safe=":|/.")
+        + f"&per-page=25&select=id,doi,title,publication_year,cited_by_count&mailto={MAILTO}"
+    )
+    try:
+        res = json.loads(http_get_text(url, timeout=15, retries=0)).get("results", [])
+        for w in res:
+            d = (w.get("doi") or "").lower().replace("https://doi.org/", "").replace("http://dx.doi.org/", "")
+            if d:
+                out[d] = {
+                    "id": w.get("id", ""),
+                    "title": w.get("title") or "",
+                    "year": w.get("publication_year"),
+                    "cited_by_count": w.get("cited_by_count") or 0,
+                }
+    except Exception:
+        pass
     return out
 
 
@@ -318,7 +351,16 @@ def get_pmc_candidates_cached(q, cache_key):
         return pool.get(cache_key, [])
 
 
-def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, max_refs_per_paper=8):
+def save_state(state):
+    state["summary"] = compute_summary(state["papers"], state["edges"])
+    os.makedirs(OUT_DIR, exist_ok=True)
+    tmp = CROSS_OUT + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        json.dump(state, f, ensure_ascii=False, indent=2)
+    os.replace(tmp, CROSS_OUT)
+
+
+def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, state=None, max_refs_per_paper=8):
     new_papers = []
     new_edges = []
     if target_n <= 0:
@@ -335,7 +377,7 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, ma
                 break
             pmcid = r.get("pmcid")
             title_raw = r.get("title") or ""
-            if not pmcid or pmcid in seen_ids or "RETRACTED" in title_raw.upper():
+            if not pmcid or pmcid in seen_ids or "RETRACTED" in title_raw.upper() or "LITERATURE REVIEW" in title_raw.upper():
                 continue
             pub_year = int(r.get("pubYear") or 0)
             if pub_year < 2012 or pub_year > 2026:
@@ -430,6 +472,11 @@ def audit_pmc_cohort(queries, domain_label, regime_label, target_n, seen_ids, ma
             new_papers.append(paper_obj)
             new_edges.extend(paper_edges)
             added_this_q += 1
+            if state is not None:
+                state["papers"].append(paper_obj)
+                state["edges"].extend(paper_edges)
+                if len(new_papers) % 3 == 0:
+                    save_state(state)
             print(
                 f"  +PMC [{len(new_papers):02d}] ({pub_year}, {domain_label}) {pmcid} | "
                 f"edges={len(paper_edges)} hollow={paper_obj['hollow_edges']}/{len(paper_edges)} | {paper_obj['title'][:48]}",
@@ -774,20 +821,16 @@ def main():
     print(f"Loaded baseline: {len(papers)} papers, {len(edges)} located E1-t edges.", flush=True)
 
     if not args.recompute_only:
-        pb_p, pb_e = audit_pmc_cohort(PMC_BURST_QUERIES, "Biomed_Burst", "burst", args.pmc_burst, seen_ids)
-        ps_p, ps_e = audit_pmc_cohort(PMC_STEADY_QUERIES, "Biomed_Steady", "steady", args.pmc_steady, seen_ids)
+        audit_pmc_cohort(PMC_BURST_QUERIES, "Biomed_Burst", "burst", args.pmc_burst, seen_ids, state=state)
+        save_state(state)
+        audit_pmc_cohort(PMC_STEADY_QUERIES, "Biomed_Steady", "steady", args.pmc_steady, seen_ids, state=state)
+        save_state(state)
         ax_p, ax_e = audit_ar5iv_extra(args.ar5iv_extra, seen_ids)
-        papers.extend(pb_p + ps_p + ax_p)
-        edges.extend(pb_e + ps_e + ax_e)
+        state["papers"].extend(ax_p)
+        state["edges"].extend(ax_e)
 
-    summary = compute_summary(papers, edges)
-    state["papers"] = papers
-    state["edges"] = edges
-    state["summary"] = summary
-
-    os.makedirs(OUT_DIR, exist_ok=True)
-    with open(CROSS_OUT, "w", encoding="utf-8") as f:
-        json.dump(state, f, ensure_ascii=False, indent=2)
+    save_state(state)
+    summary = state["summary"]
 
     print("\n=== CROSS-ECOSYSTEM P1 E1-t SUMMARY (ar5iv + PubMed Central JATS XML) ===")
     print(json.dumps(summary, ensure_ascii=False, indent=2))

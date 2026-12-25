@@ -1664,3 +1664,13 @@
 {"source": "OA_W1544016679", "target": "OA_W2341848647", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 65}
 {"source": "OA_W1544016679", "target": "OA_W1592601589", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 65}
 {"source": "OA_W1544016679", "target": "OA_W4415798424", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 65}
+{"source": "OA_W1965324089", "target": "OA_W2019207321", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1965324089", "target": "OA_W2186128498", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1965324089", "target": "OA_W2122538988", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1965324089", "target": "OA_W2133321814", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1965324089", "target": "OA_W2130212796", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1561941139", "target": "OA_W2536620281", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1561941139", "target": "OA_W4211147054", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1561941139", "target": "OA_W2161768424", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1561941139", "target": "OA_W2749680651", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}
+{"source": "OA_W1561941139", "target": "OA_W3189223768", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 66}

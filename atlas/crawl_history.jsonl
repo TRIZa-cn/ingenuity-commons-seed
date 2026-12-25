@@ -60,3 +60,6 @@
 {"round": 63, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T07:10:41Z", "frontier_expanded": 3, "new_nodes": 20, "new_edges": 25, "total_nodes": 1116, "total_edges": 1607}
 {"round": 64, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T07:30:12Z", "frontier_expanded": 3, "new_nodes": 22, "new_edges": 33, "total_nodes": 1138, "total_edges": 1640}
 {"round": 65, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T07:50:15Z", "frontier_expanded": 3, "new_nodes": 14, "new_edges": 26, "total_nodes": 1152, "total_edges": 1666}
+{"round": 66, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T08:39:06Z", "frontier_expanded": 2, "new_nodes": 6, "new_edges": 10, "total_nodes": 1158, "total_edges": 1676}
+{"round": 67, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T08:58:57Z", "frontier_expanded": 0, "new_nodes": 0, "new_edges": 0, "total_nodes": 1158, "total_edges": 1676}
+{"round": 68, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-25T09:19:08Z", "frontier_expanded": 0, "new_nodes": 0, "new_edges": 0, "total_nodes": 1158, "total_edges": 1676}

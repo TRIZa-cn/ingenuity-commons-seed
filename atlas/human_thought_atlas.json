@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T00:36:55Z",
+  "generatedAt": "2026-12-25T00:47:03Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 886,
-    "totalEdges": 1217,
+    "totalNodes": 902,
+    "totalEdges": 1234,
     "curatedPillars": 24,
-    "autoCrawledNodes": 862,
-    "completedRounds": 48,
-    "lastUpdatedAt": "2026-12-25T00:36:55Z"
+    "autoCrawledNodes": 878,
+    "completedRounds": 49,
+    "lastUpdatedAt": "2026-12-25T00:47:03Z"
   },
   "nodes": [
     {
@@ -454,6 +454,22 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W1991139021",
+      "title": "Some Experiments on the Recognition of Speech, with One and with Two Ears",
+      "authors": "E. Colin Cherry",
+      "year": 1953,
+      "domain": "World Models",
+      "tier": "L49_TopAncestor",
+      "doi": "10.1121/1.1907229",
+      "openalex_id": "https://openalex.org/W1991139021",
+      "cited_by_count": 6022,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopAncestor (World Models; OpenAlex cited_by=6,022); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2056760934",
       "title": "Equation of State Calculations by Fast Computing Machines",
       "authors": "N. Metropolis; Arianna W. Rosenbluth; M. N. Rosenbluth et al.",
@@ -868,6 +884,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=9,303); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1990451873",
+      "title": "Levels of processing: A framework for memory research",
+      "authors": "Fergus I. M. Craik; Robert S. Lockhart",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "tier": "L49_TopAncestor",
+      "doi": "10.1016/s0022-5371(72)80001-x",
+      "openalex_id": "https://openalex.org/W1990451873",
+      "cited_by_count": 12650,
+      "ref_count": 87,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopAncestor (Biology & Med; OpenAlex cited_by=12,650); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2016377072",
@@ -1492,6 +1524,22 @@
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,554); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2149628368",
+      "title": "A circumplex model of affect.",
+      "authors": "James A. Russell",
+      "year": 1980,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1037/h0077714",
+      "openalex_id": "https://openalex.org/W2149628368",
+      "cited_by_count": 21354,
+      "ref_count": 57,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=21,354); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2040598998",
       "title": "Toward a modern theory of adaptive networks: Expectation and prediction.",
       "authors": "Richard S. Sutton; Andrew G. Barto",
@@ -1746,6 +1794,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=43,323); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1511223926",
+      "title": "Attention to Action: Willed and Automatic Control of Behavior",
+      "authors": "Donald A. Norman; Tim Shallice",
+      "year": 1986,
+      "domain": "Computing & AI",
+      "tier": "L49_TopAncestor",
+      "doi": "10.1007/978-1-4757-0629-1_1",
+      "openalex_id": "https://openalex.org/W1511223926",
+      "cited_by_count": 4136,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopAncestor (Computing & AI; OpenAlex cited_by=4,136); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2010526455",
       "title": "Computing with Neural Circuits: A Model",
       "authors": "John J. Hopfield; David W. Tank",
@@ -1824,6 +1888,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=285); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1985454926",
+      "title": "Attentional requirements of learning: Evidence from performance measures",
+      "authors": "Mary Jo Nissen; Peter T. Bullemer",
+      "year": 1987,
+      "domain": "Computing & AI",
+      "tier": "L49_TopAncestor",
+      "doi": "10.1016/0010-0285(87)90002-8",
+      "openalex_id": "https://openalex.org/W1985454926",
+      "cited_by_count": 3432,
+      "ref_count": 35,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopAncestor (Computing & AI; OpenAlex cited_by=3,432); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2007431958",
@@ -1984,6 +2064,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 35,
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=782); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2054347393",
+      "title": "Possessions and the Extended Self",
+      "authors": "Russell William Belk",
+      "year": 1988,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1086/209154",
+      "openalex_id": "https://openalex.org/W2054347393",
+      "cited_by_count": 13086,
+      "ref_count": 192,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=13,086); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2100677568",
@@ -2194,6 +2290,22 @@
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=5,614); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4248161867",
+      "title": "Conservation of resources: A new attempt at conceptualizing stress.",
+      "authors": "Stevan E. Hobfoll",
+      "year": 1989,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1037/0003-066x.44.3.513",
+      "openalex_id": "https://openalex.org/W4248161867",
+      "cited_by_count": 26913,
+      "ref_count": 111,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=26,913); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2002934700",
       "title": "An empirical study of the reliability of UNIX utilities",
       "authors": "Barton P. Miller; Lars Fredriksen; Bryan So",
@@ -2320,6 +2432,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 HighImpactSeed (World Models; OpenAlex cited_by=1,498); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1995706466",
+      "title": "Motivation: Reopening the Research Agenda",
+      "authors": "Graham V. Crookes; Richard Schmidt",
+      "year": 1991,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1111/j.1467-1770.1991.tb00690.x",
+      "openalex_id": "https://openalex.org/W1995706466",
+      "cited_by_count": 2130,
+      "ref_count": 91,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,130); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2052117683",
@@ -2626,6 +2754,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=3,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1965514675",
+      "title": "Implicit social cognition: Attitudes, self-esteem, and stereotypes.",
+      "authors": "Anthony G. Greenwald; Mahzarin R. Banaji",
+      "year": 1995,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1037/0033-295x.102.1.4",
+      "openalex_id": "https://openalex.org/W1965514675",
+      "cited_by_count": 8528,
+      "ref_count": 320,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,528); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1993845689",
       "title": "The \"Wake-Sleep\" Algorithm for Unsupervised Neural Networks",
       "authors": "Geoffrey E. Hinton; Peter Dayan; Brendan J. Frey et al.",
@@ -2706,6 +2850,22 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=5,590); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1975978582",
+      "title": "A Framework for the Implementation of Task-based Instruction",
+      "authors": "Peter Skehan",
+      "year": 1996,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1093/applin/17.1.38",
+      "openalex_id": "https://openalex.org/W1975978582",
+      "cited_by_count": 2180,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,180); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2107726111",
       "title": "Reinforcement Learning: A Survey",
       "authors": "Leslie Pack Kaelbling; Michael L. Littman; Andrew Moore",
@@ -2784,6 +2944,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 10,
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=34,380); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W34578900",
+      "title": "The Role of the Linguistic Environment in Second Language Acquisition",
+      "authors": "Michael H. Long",
+      "year": 1996,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1163/9789004653450_017",
+      "openalex_id": "https://openalex.org/W34578900",
+      "cited_by_count": 6467,
+      "ref_count": 139,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=6,467); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1660562555",
@@ -2944,6 +3120,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=12,037); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4233188495",
+      "title": "A threat in the air: How stereotypes shape intellectual identity and performance.",
+      "authors": "Claude M. Steele",
+      "year": 1997,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1037/0003-066x.52.6.613",
+      "openalex_id": "https://openalex.org/W4233188495",
+      "cited_by_count": 8690,
+      "ref_count": 84,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,690); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1512098439",
@@ -3870,6 +4062,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=2,654); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2120409145",
+      "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING: A Review with Implications for Theories of Implicit and Explicit Language Acquisition",
+      "authors": "Nick C. Ellis",
+      "year": 2002,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1017/s0272263102002024",
+      "openalex_id": "https://openalex.org/W2120409145",
+      "cited_by_count": 3164,
+      "ref_count": 201,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=3,164); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2125101937",
@@ -5134,6 +5342,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=2,054); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2100729338",
+      "title": "Authentic materials and authenticity in foreign language learning",
+      "authors": "Alexander Gilmore",
+      "year": 2007,
+      "domain": "World Models",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1017/s0261444807004144",
+      "openalex_id": "https://openalex.org/W2100729338",
+      "cited_by_count": 2224,
+      "ref_count": 170,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,224); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2102881299",
@@ -6558,6 +6782,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=16); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4295750005",
+      "title": "The organization of the human cerebral cortex estimated by intrinsic functional connectivity",
+      "authors": "B.T. Thomas Yeo; Fenna M. Krienen; Jorge Sepulcre et al.",
+      "year": 2011,
+      "domain": "Biology & Med",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1152/jn.00338.2011",
+      "openalex_id": "https://openalex.org/W4295750005",
+      "cited_by_count": 10739,
+      "ref_count": 221,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (Biology & Med; OpenAlex cited_by=10,739); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "B_CRISPR_2012",
@@ -12892,6 +13132,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 19,
       "summary": "Round-19 TopDescendant (Computing & AI; OpenAlex cited_by=59,807); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4362584541",
+      "title": "ChatGPT for Language Teaching and Learning",
+      "authors": "Lucas Kohnke; Benjamin Luke Moorhouse; Di Zou",
+      "year": 2023,
+      "domain": "Computing & AI",
+      "tier": "L49_TopDescendant",
+      "doi": "10.1177/00336882231162868",
+      "openalex_id": "https://openalex.org/W4362584541",
+      "cited_by_count": 3200,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49,
+      "summary": "Round-49 TopDescendant (Computing & AI; OpenAlex cited_by=3,200); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4367047070",
@@ -22677,6 +22933,125 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W4248161867",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W2149628368",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W2054347393",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W4295750005",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W4233188495",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2751379301",
+      "target": "OA_W1965514675",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W1990451873",
+      "target": "OA_W2075509776",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W1878893887",
+      "target": "OA_W2075509776",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W1991139021",
+      "target": "OA_W2075509776",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W1511223926",
+      "target": "OA_W2075509776",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W1985454926",
+      "target": "OA_W2075509776",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W34578900",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W4362584541",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W2120409145",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W2100729338",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W1975978582",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
+    },
+    {
+      "source": "OA_W2075509776",
+      "target": "OA_W1995706466",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 49
     }
   ]
 }

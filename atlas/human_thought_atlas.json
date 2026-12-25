@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T07:30:12Z",
+  "generatedAt": "2026-12-25T07:50:15Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1138,
-    "totalEdges": 1640,
+    "totalNodes": 1152,
+    "totalEdges": 1666,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1114,
-    "completedRounds": 64,
-    "lastUpdatedAt": "2026-12-25T07:30:12Z"
+    "autoCrawledNodes": 1128,
+    "completedRounds": 65,
+    "lastUpdatedAt": "2026-12-25T07:50:15Z"
   },
   "nodes": [
     {
@@ -1270,6 +1270,38 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=1,817); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2154831602",
+      "title": "On self tuning regulators",
+      "authors": "Karl Johan Åström; Björn Wittenmark",
+      "year": 1973,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": "10.1016/0005-1098(73)90073-3",
+      "openalex_id": "https://openalex.org/W2154831602",
+      "cited_by_count": 1720,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,720); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W578614108",
+      "title": "Uncertain dynamic systems",
+      "authors": "Fred C. Schweppe",
+      "year": 1973,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W578614108",
+      "cited_by_count": 1358,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,358); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1573503290",
       "title": "Beyond Regression : \"New Tools for Prediction and Analysis in the Behavioral Sciences",
       "authors": "Paul J. Werbos",
@@ -1362,6 +1394,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2006868529",
+      "title": "Self-tuning controller",
+      "authors": "David W. Clarke; Peter J. Gawthrop",
+      "year": 1975,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": "10.1049/piee.1975.0252",
+      "openalex_id": "https://openalex.org/W2006868529",
+      "cited_by_count": 1009,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,009); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2019709661",
@@ -1810,6 +1858,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,279); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2071264748",
+      "title": "Self-tuning control",
+      "authors": "David W. Clarke; Peter J. Gawthrop",
+      "year": 1979,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": "10.1049/piee.1979.0145",
+      "openalex_id": "https://openalex.org/W2071264748",
+      "cited_by_count": 722,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=722); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2141420453",
@@ -2418,6 +2482,22 @@
       "summary": "Round-40 TopAncestor (World Models; OpenAlex cited_by=1,374); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1965324089",
+      "title": "System Identification: Theory for the User",
+      "authors": "Lennart Ljung",
+      "year": 1987,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1965324089",
+      "cited_by_count": 9300,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=9,300); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1969166509",
       "title": "Building and Understanding Adaptive Systems: A Statistical/Numerical Approach to Factory Automation and Brain Research",
       "authors": "Paul J. Werbos",
@@ -2880,6 +2960,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,577); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2073787051",
+      "title": "Model predictive control: Theory and practice—A survey",
+      "authors": "Carlos E. García; David M. Prett; Manfred Morari",
+      "year": 1989,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": "10.1016/0005-1098(89)90002-2",
+      "openalex_id": "https://openalex.org/W2073787051",
+      "cited_by_count": 4738,
+      "ref_count": 53,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=4,738); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2090270852",
@@ -5070,6 +5166,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=3,949); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1561941139",
+      "title": "Predictive Control With Constraints",
+      "authors": "J.M. Maciejowski",
+      "year": 2001,
+      "domain": "World Models",
+      "tier": "L65_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1561941139",
+      "cited_by_count": 6138,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=6,138); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1603307924",
@@ -10016,6 +10128,22 @@
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=719); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1592601589",
+      "title": "Kinematic and dynamic vehicle models for autonomous driving control design",
+      "authors": "Jason Kong; Mark Pfeiffer; Georg Schildbach et al.",
+      "year": 2015,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1109/ivs.2015.7225830",
+      "openalex_id": "https://openalex.org/W1592601589",
+      "cited_by_count": 1120,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=1,120); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1597576211",
       "title": "A Survey of Fault Diagnosis and Fault-Tolerant Techniques—Part I: Fault Diagnosis With Model-Based and Signal-Based Approaches",
       "authors": "Zhiwei Gao; Carlo Cecati; Steven X. Ding",
@@ -10816,6 +10944,22 @@
       "summary": "Round-19 TopDescendant (Computing & AI; OpenAlex cited_by=16,122); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2341848647",
+      "title": "Path Planning and Tracking for Vehicle Collision Avoidance Based on Model Predictive Control With Multiconstraints",
+      "authors": "Jie Ji; Amir Khajepour; Wael William Melek et al.",
+      "year": 2016,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1109/tvt.2016.2555853",
+      "openalex_id": "https://openalex.org/W2341848647",
+      "cited_by_count": 1148,
+      "ref_count": 36,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=1,148); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2343568200",
       "title": "A Survey of Motion Planning and Control Techniques for Self-Driving Urban Vehicles",
       "authors": "Brian A. Paden; Michal Čáp; Sze Zheng Yong et al.",
@@ -11102,6 +11246,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=3,053); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2548618581",
+      "title": "Model Predictive Control for Power Converters and Drives: Advances and Trends",
+      "authors": "Sergio Vázquez; José Rodríguez; Marco E. Rivera et al.",
+      "year": 2016,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1109/tie.2016.2625238",
+      "openalex_id": "https://openalex.org/W2548618581",
+      "cited_by_count": 2049,
+      "ref_count": 131,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=2,049); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2559490865",
@@ -11869,6 +12029,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopDescendant (Cybersecurity; OpenAlex cited_by=2,708); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2749680651",
+      "title": "Predictive Control for Linear and Hybrid Systems",
+      "authors": "Francesco Borrelli; Alberto Bemporad; Manfred Morari",
+      "year": 2017,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1017/9781139061759",
+      "openalex_id": "https://openalex.org/W2749680651",
+      "cited_by_count": 1800,
+      "ref_count": 247,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=1,800); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2755914852",
@@ -13582,6 +13758,22 @@
       "summary": "Round-30 TopDescendant (Cybersecurity; OpenAlex cited_by=1,647); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4210968171",
+      "title": "Data-Driven Science and Engineering: Machine Learning, Dynamical Systems, and Control",
+      "authors": "Steven L. Brunton; Jose Nathan Kutz",
+      "year": 2019,
+      "domain": "Computing & AI",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1017/9781108380690",
+      "openalex_id": "https://openalex.org/W4210968171",
+      "cited_by_count": 2247,
+      "ref_count": 488,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (Computing & AI; OpenAlex cited_by=2,247); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2907492528",
       "title": "A Comprehensive Survey on Graph Neural Networks",
       "authors": "Zonghan Wu; Shirui Pan; Fengwen Chen et al.",
@@ -13868,6 +14060,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 6,
       "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=6,724); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3012041784",
+      "title": "Characterising the Digital Twin: A systematic literature review",
+      "authors": "David Jones; Chris M. Snider; Aydin Nassehi et al.",
+      "year": 2020,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1016/j.cirpj.2020.02.002",
+      "openalex_id": "https://openalex.org/W3012041784",
+      "cited_by_count": 3667,
+      "ref_count": 96,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=3,667); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3014541599",
@@ -15100,6 +15308,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopDescendant (Cybersecurity; OpenAlex cited_by=356); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3189223768",
+      "title": "Review on model predictive control: an engineering perspective",
+      "authors": "Max Schwenzer; Muzaffer Ay; Thomas Bergs et al.",
+      "year": 2021,
+      "domain": "World Models",
+      "tier": "L65_TopDescendant",
+      "doi": "10.1007/s00170-021-07682-3",
+      "openalex_id": "https://openalex.org/W3189223768",
+      "cited_by_count": 1659,
+      "ref_count": 145,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65,
+      "summary": "Round-65 TopDescendant (World Models; OpenAlex cited_by=1,659); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3195577433",
@@ -29670,6 +29894,188 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64
+    },
+    {
+      "source": "OA_W2105934661",
+      "target": "OA_W2134673975",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1965324089",
+      "target": "OA_W2134673975",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1561941139",
+      "target": "OA_W2134673975",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2073787051",
+      "target": "OA_W2134673975",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1986922155",
+      "target": "OA_W2134673975",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W3012041784",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W4211147054",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W4210968171",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W2161768424",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W2749680651",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2134673975",
+      "target": "OA_W3189223768",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2798813531",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1492106702",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2154831602",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W578614108",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2006868529",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W2071264748",
+      "target": "OA_W1986922155",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1986922155",
+      "target": "OA_W2073787051",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1986922155",
+      "target": "OA_W2016211524",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1986922155",
+      "target": "OA_W2548618581",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1986922155",
+      "target": "OA_W2749680651",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1544016679",
+      "target": "OA_W4401109681",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1544016679",
+      "target": "OA_W2783963507",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1544016679",
+      "target": "OA_W2341848647",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1544016679",
+      "target": "OA_W1592601589",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
+    },
+    {
+      "source": "OA_W1544016679",
+      "target": "OA_W4415798424",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 65
     }
   ]
 }

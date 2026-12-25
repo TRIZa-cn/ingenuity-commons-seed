@@ -21,6 +21,7 @@ import os
 import subprocess
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 from collections import defaultdict
@@ -59,6 +60,17 @@ DOMAIN_ROTATION = [
             ("10.1109/tiv.2024.3398357", "World Models for Autonomous Driving: An Initial Survey (2024)"),
             ("10.48550/arxiv.1511.09249", "On Learning to Think: Algorithmic Information Theory for Novel Combinations (Schmidhuber 2015)"),
             ("10.48550/arxiv.1802.03006", "Learning and Querying Fast Generative Models for Reinforcement Learning (Buesing et al. 2018)"),
+            ("10.48550/arxiv.2411.04983", "DINO-WM: World Models on Pre-trained Visual Features enable Zero-shot Planning (Zhou et al. 2024/2025)"),
+            ("10.48550/arxiv.2405.12399", "DIAMOND: Diffusion for World Modeling — Visual Details Matter in Atari (Alonso et al. 2024)"),
+            ("10.48550/arxiv.2310.16828", "TD-MPC2: Scalable, Robust World Models for Continuous Control (Hansen et al. 2024)"),
+            ("10.48550/arxiv.2309.09777", "DriveDreamer: Towards Real-world-driven World Models for Autonomous Driving (Wang et al. 2023)"),
+            ("10.48550/arxiv.2311.16038", "OccWorld: Learning a 3D Occupancy World Model for Autonomous Driving (Zheng et al. 2024)"),
+            ("10.48550/arxiv.2310.09615", "STORM: Efficient Stochastic Transformer based World Models for RL (Zhang et al. 2023)"),
+            ("10.48550/arxiv.2405.15223", "iVideoGPT: Interactive VideoGPTs are Scalable World Models (Wu et al. 2024)"),
+            ("10.48550/arxiv.2401.09985", "WorldDreamer: Towards General World Models for Video Generation (Wang et al. 2024)"),
+            ("10.48550/arxiv.2405.17398", "Vista: A Generalizable Driving World Model with High Fidelity and Versatile Controllability (Gao et al. 2024)"),
+            ("10.48550/arxiv.2406.09455", "Pandora: Towards General World Model with Natural Language Actions and Video States (Xiang et al. 2024)"),
+            ("10.1109/iccv51701.2025.00799", "AETHER: Geometric-Aware Unified World Modeling (ICCV 2025)"),
         ],
     ),
     (
@@ -136,9 +148,19 @@ def domain_slug(domain):
 
 
 def openalex_get(url):
-    req = urllib.request.Request(url, headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=15) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    sep = "&" if "?" in url else "?"
+    if "mailto=" not in url:
+        url = f"{url}{sep}mailto=liuwy@zgclab.edu.cn"
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=18) as resp:
+                return json.loads(resp.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            raise
 
 
 SELECT_FIELDS = "id,doi,title,publication_year,cited_by_count,authorships,referenced_works,primary_topic,topics"
@@ -447,7 +469,7 @@ def main():
             n for n in nodes.values()
             if n.get("domain") == domain
             and n.get("openalex_id")
-            and (out_counts[n["id"]] < 2 or in_counts[n["id"]] < 2)
+            and (out_counts[n["id"]] < 2 or (in_counts[n["id"]] < 2 and (n.get("ref_count") or 0) >= 2))
             and n["id"] not in {fw[0] for fw in frontier}
         ]
         cands.sort(key=lambda x: x.get("cited_by_count") or 0, reverse=True)

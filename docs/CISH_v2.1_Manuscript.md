@@ -102,6 +102,10 @@ Finally, scaling full-text provenance verification requires open, append-only in
 
 **Fig. 2 | Five-year rolling citation dynamics over 2016-2025, three-way causal baseline comparison and prospective benchmark.** **a**, Realized 5-year citation increments (`R`) versus strictly causal damped-acceleration forecasts (`F`) for `N = 3,484` paper-origin observations (`1,453` unique papers at `2016`, `2018` and `2020` origins; Spearman `rho = 0.9571`, paper-clustered CI `[0.9515, 0.9615]`), colored by four mutually exclusive outcomes: strict `[0.5F, 2F]` (`79.4%`, `n = 2,767`), decay `< 0.5F` (`10.0%`, `n = 348`), small-scale `R > 2F, R < 100` (`2.8%`, `n = 98`) and structural breakout jumps `R > 2F, R >= 100` (`7.8%`, `n = 271`). **b**, Disciplinary breakout rates under all three strictly causal baselines: damped acceleration (`rho = 0.957`), naive persistence `5 × c(t0)` (`rho = 0.953`) and causal Wang-Song-Barabasi (WSB, *Science* 2013; `rho = 0.853`). **c**, Strict temporal out-of-sample breakout discrimination on the unseen `2020 -> 2025` cohort (`1,453` unique papers, `10,000` paired bootstrap replicates) under all three jump definitions (`P <= 0.0001` for damped and naive; `P <= 0.0028` for WSB), alongside univariate momentum freshness in mature papers aged at least seven years (`n = 1,763`, `AUC = 0.851`). **d**, Eight sealed `2027-2030` World Models propositions (`WM-P01` to `WM-P08`, captured `2026-12-24`; partial-year 2026 lag noted; SHA-256 archived in Data Availability).
 
+![Extended Data Fig. 1](fig_triza_tic_reflexive_lineage_20261227.png)
+
+**Extended Data Fig. 1 | Reflexive ideational lineage DAG of TRIZᵃNet, Byline and TRIZᵃ Ingenuity Commons (Nov 26 – Dec 27, 2026).** Append-only self-audit ("eating our own dog food") tracing `34` verified milestone nodes and `41` typed edges across seven development phases—from root provenance axioms and falsification audit gates (`Paper-Audit v1.0.1`, `8`-model baseline rigor and the completed `150`-edge dual-blind gold standard achieving `E1-t ROC-AUC = 0.876` overall and `0.934` in PubMed Central versus `0.470` for static `E0`, paired `Delta-AUC = +0.406`, `P = 0.00040`) through **Ideational Dynamics** (`IMRaD+L` and `9`-domain `LOD-00` first principles) to open machine-first Parquet/Iceberg/CSR infrastructure (`1,563` nodes / `2,205` edges).
+
 ---
 
 ## Methods
@@ -136,7 +140,7 @@ All experimental datasets are publicly archived under CC BY-SA 4.0 at `https://g
 All reproducible analysis, WSB baseline, cluster-bootstrap, WebR verification, figure-generation and CI scripts (`experiments/cish_p0_rolling_backtest.py`, `experiments/cish_p0_wsb_and_cluster_audit.py`, `experiments/cish_cran_true_h1_webr.mjs`, `experiments/plot_cish_v21_figures.py`, `scripts/verify_pr.py`) are open source under Apache-2.0 at `https://github.com/TRIZa-cn/ingenuity-commons-seed`, with companion offline integrity auditing tooling at `https://github.com/TRIZa-cn/triza-paper-audit` and packaged distributions at `https://triza.cn/app/#downloads`.
 
 ## Acknowledgements
-This work was supported by the National Key Research and Development Program of China (Grant No. 2026YFE0234700). We thank the maintainers of OpenAlex, ar5iv, Europe PMC, CRAN, WebR and the IETF RFC Editor for maintaining publicly auditable scholarly and software archives.
+This work was supported by Zhongguancun Laboratory and the National Key R&D Program of China (Grant No. 2026YFE0234700). We thank the maintainers of OpenAlex, ar5iv, Europe PMC, CRAN, WebR and the IETF RFC Editor for maintaining publicly auditable scholarly and software archives.
 
 ## Author contributions
 W.L. conceived the study, formulated the `E0` versus `E1-t` verification design, supervised all experiments and revised the manuscript. K.W. led open-infrastructure architecture and edited the manuscript. Y.H. and A.N. contributed to empirical verification, data curation and manuscript auditing. All authors approved the final manuscript.

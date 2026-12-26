@@ -136,3 +136,4 @@
 {"round": 139, "domain": "Systems & Standards", "mode": "bidirectional_top6", "timestamp": "2026-12-26T17:59:37Z", "frontier_expanded": 2, "new_nodes": 10, "new_edges": 8, "total_nodes": 1538, "total_edges": 2181}
 {"round": 140, "domain": "Systems & Standards", "mode": "bidirectional_top6", "timestamp": "2026-12-26T18:09:48Z", "frontier_expanded": 2, "new_nodes": 12, "new_edges": 12, "total_nodes": 1550, "total_edges": 2193}
 {"round": 141, "domain": "Physics", "mode": "bidirectional_top6", "timestamp": "2026-12-26T18:19:50Z", "frontier_expanded": 2, "new_nodes": 13, "new_edges": 12, "total_nodes": 1563, "total_edges": 2205}
+{"round": 142, "domain": "Biology & Med", "mode": "bidirectional_top6", "timestamp": "2026-12-26T18:31:19Z", "frontier_expanded": 2, "new_nodes": 14, "new_edges": 12, "total_nodes": 1577, "total_edges": 2217}

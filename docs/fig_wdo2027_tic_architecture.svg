@@ -164,7 +164,7 @@
     <rect x="988" y="348" width="258" height="118" rx="7" fill="#FFFBEB" stroke="#FDE68A"/>
     <text x="1000" y="368" class="f card-t">高校研究生院课程与学分试点联盟</text>
     <text x="1000" y="388" class="f card-b">• 北京邮电大学率先启动 1 号示范试点</text>
-    <text x="1000" y="406" class="f card-b">• 首批 8 所重点高校跨学科联合推进</text>
+    <text x="1000" y="406" class="f card-b">• 首批 14 所重点高校/学院联合推进</text>
     <text x="1000" y="424" class="f card-b">• 嵌入文献精读课程 + 防 AI 代写机试</text>
     <text x="1000" y="442" class="f card-b">• 加密电子证书折算成绩 / 置换学分</text>
     <text x="1000" y="458" class="f card-m">Byline+ORCID 沉淀终身可验真学术服务信用</text>
@@ -188,15 +188,15 @@
   <text x="152" y="701" text-anchor="middle" class="f kpi-l">arXiv &amp; PMC 全文 E1-t 审计闭环</text>
 
   <rect x="280" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
-  <text x="392" y="683" text-anchor="middle" class="f kpi-v">2.49× 方法分离度</text>
-  <text x="392" y="701" text-anchor="middle" class="f kpi-l">双盲金标准实测（E0 仅 +0.1 pp）</text>
+  <text x="392" y="683" text-anchor="middle" class="f kpi-v">AUC 0.876 vs 0.470</text>
+  <text x="392" y="701" text-anchor="middle" class="f kpi-l">150 题双盲金标准（ΔAUC +0.406）</text>
 
   <rect x="520" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
   <text x="632" y="683" text-anchor="middle" class="f kpi-v">54.4× 压缩 / 14ms</text>
   <text x="632" y="701" text-anchor="middle" class="f kpi-l">Parquet+CSR 机器优先湖仓实测</text>
 
   <rect x="760" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
-  <text x="872" y="683" text-anchor="middle" class="f kpi-v">1,360 节点 / 2,016 边</text>
+  <text x="872" y="683" text-anchor="middle" class="f kpi-v">1,563 节点 / 2,205 边</text>
   <text x="872" y="701" text-anchor="middle" class="f kpi-l">含 9 大领域 LOD-00 第一性原理</text>
 
   <rect x="1000" y="660" width="240" height="50" rx="6" fill="#EBF5FF" stroke="#93C5FD"/>

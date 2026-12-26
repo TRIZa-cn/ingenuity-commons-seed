@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T18:19:50Z",
+  "generatedAt": "2026-12-26T18:31:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1563,
-    "totalEdges": 2205,
+    "totalNodes": 1577,
+    "totalEdges": 2217,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1539,
-    "completedRounds": 141,
-    "lastUpdatedAt": "2026-12-26T18:19:50Z"
+    "autoCrawledNodes": 1553,
+    "completedRounds": 142,
+    "lastUpdatedAt": "2026-12-26T18:31:20Z"
   },
   "nodes": [
     {
@@ -1398,6 +1398,22 @@
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2319356747",
+      "title": "Conversion of Mono- and Oligodeoxyribonucleotides to 5'-Triphosphates",
+      "authors": "Donald E. Hoard; Donald G. Ott",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1021/ja01086a031",
+      "openalex_id": "https://openalex.org/W2319356747",
+      "cited_by_count": 475,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=475); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1542915664",
       "title": "WEIGHT DISTRIBUTION FORMULA FOR SOME CLASS OF CYCLIC CODES",
       "authors": "Tadao Kasami",
@@ -1654,6 +1670,22 @@
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=10,611); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2052679757",
+      "title": "Enzymic synthesis of deoxyribonucleic acid. XXXIV. Termination of chain growth by a 2',3'-dideoxyribonucleotide",
+      "authors": "Maurice R. Atkinson; Murray P. Deutscher; Arthur Kornberg et al.",
+      "year": 1969,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1021/bi00840a037",
+      "openalex_id": "https://openalex.org/W2052679757",
+      "cited_by_count": 180,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=180); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2074231493",
       "title": "A general method applicable to the search for similarities in the amino acid sequence of two proteins",
       "authors": "Saul B. Needleman; Christian D. Wunsch",
@@ -1844,6 +1876,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=16,253); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3021697678",
+      "title": "CV. Total synthesis of the structural gene for an alanine transfer ribonucleic acid from yeast. Chemical synthesis of an icosadeoxyribonucle",
+      "authors": "H. Büchi; H. G. Khorana",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1016/0022-2836(72)90148-9",
+      "openalex_id": "https://openalex.org/W3021697678",
+      "cited_by_count": 103,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=103); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4012559",
@@ -2228,6 +2276,22 @@
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=2,982); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2092784580",
+      "title": "A rapid method for determining sequences in DNA by primed synthesis with DNA polymerase",
+      "authors": "Frederick Sanger; Alan R. Coulson",
+      "year": 1975,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1016/0022-2836(75)90213-2",
+      "openalex_id": "https://openalex.org/W2092784580",
+      "cited_by_count": 3828,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=3,828); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2165612380",
       "title": "A vector space model for automatic indexing",
       "authors": "Gerard Salton; A. Wong; Chul‐Su Yang",
@@ -2436,6 +2500,22 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=738); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1992595091",
+      "title": "A new method for sequencing DNA.",
+      "authors": "Allan M. Maxam; Walter Gilbert",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1073/pnas.74.2.560",
+      "openalex_id": "https://openalex.org/W1992595091",
+      "cited_by_count": 9939,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=9,939); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2003653478",
       "title": "Evidence for a three-factor theory of emotions",
       "authors": "James A. Russell; Albert Mehrabian",
@@ -2500,6 +2580,22 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=8,907); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2138270253",
+      "title": "DNA sequencing with chain-terminating inhibitors",
+      "authors": "Frederick Sanger; S. Nicklen; Alan R. Coulson",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "tier": "L142_HighImpactSeed",
+      "doi": "10.1073/pnas.74.12.5463",
+      "openalex_id": "https://openalex.org/W2138270253",
+      "cited_by_count": 80156,
+      "ref_count": 12,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 HighImpactSeed (Biology & Med; cited_by=80,156); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2156046656",
       "title": "Controlled and automatic human information processing: II. Perceptual learning, automatic attending and a general theory.",
       "authors": "Richard M. Shiffrin; Walter Schneider",
@@ -2514,6 +2610,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=8,812); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4293088719",
+      "title": "Nucleotide sequence of bacteriophage φX174 DNA",
+      "authors": "Frederick Sanger; Gillian M. Air; Barclay G. Barrell et al.",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1038/265687a0",
+      "openalex_id": "https://openalex.org/W4293088719",
+      "cited_by_count": 2764,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=2,764); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1492106702",
@@ -6626,6 +6738,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=18,441); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1992525863",
+      "title": "Viable offspring derived from fetal and adult mammalian cells",
+      "authors": "Ian Wilmut; Angelika Schnieke; Jim McWhir et al.",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1038/385810a0",
+      "openalex_id": "https://openalex.org/W1992525863",
+      "cited_by_count": 5935,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=5,935); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2005126631",
       "title": "Algorithm 778: L-BFGS-B",
       "authors": "Ciyou Zhu; Richard H. Byrd; Peihuang Lu et al.",
@@ -6946,6 +7074,22 @@
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=2,694); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1981088384",
+      "title": "Formation of Pluripotent Stem Cells in the Mammalian Embryo Depends on the POU Transcription Factor Oct4",
+      "authors": "Jennifer Nichols; Branko Zevnik; Konstantinos Anastassiadis et al.",
+      "year": 1998,
+      "domain": "Cybersecurity",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1016/s0092-8674(00)81769-9",
+      "openalex_id": "https://openalex.org/W1981088384",
+      "cited_by_count": 4066,
+      "ref_count": 57,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Cybersecurity; cited_by=4,066); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1986931325",
       "title": "Atomic Decomposition by Basis Pursuit",
       "authors": "Scott Shaobing Chen; David L. Donoho; Michael A. Saunders",
@@ -6960,6 +7104,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Computing & AI; cited_by=7,272); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2013729196",
+      "title": "The Novel ATM-Related Protein TRRAP Is an Essential Cofactor for the c-Myc and E2F Oncoproteins",
+      "authors": "Steven B. McMahon; Heather A. Van Buskirk; Kerri A Dugan et al.",
+      "year": 1998,
+      "domain": "Cybersecurity",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1016/s0092-8674(00)81479-8",
+      "openalex_id": "https://openalex.org/W2013729196",
+      "cited_by_count": 858,
+      "ref_count": 52,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Cybersecurity; cited_by=858); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2020423193",
@@ -7662,6 +7822,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 124,
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,659); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1608762409",
+      "title": "Quantitative expression of Oct-3/4 defines differentiation, dedifferentiation or self-renewal of ES cells",
+      "authors": "Hitoshi Niwa; Jun‐ichi Miyazaki; Austin G Smith",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1038/74199",
+      "openalex_id": "https://openalex.org/W1608762409",
+      "cited_by_count": 4267,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=4,267); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1626854854",
@@ -8496,6 +8672,22 @@
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=535); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1964742508",
+      "title": "Myc suppression of the p21Cip1 Cdk inhibitor influences the outcome of the p53 response to DNA damage",
+      "authors": "Joan Seoane; H V Le; Joan Massagué",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1038/nature01119",
+      "openalex_id": "https://openalex.org/W1964742508",
+      "cited_by_count": 812,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Cybersecurity; cited_by=812); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1997397294",
       "title": "Social and Psychological Resources and Adaptation",
       "authors": "Stevan E. Hobfoll",
@@ -9326,6 +9518,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopDescendant (Cybersecurity; OpenAlex cited_by=14,860); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1976878409",
+      "title": "p53 induces differentiation of mouse embryonic stem cells by suppressing Nanog expression",
+      "authors": "Tongxiang Lin; Connie Chao; Shinichi Saito et al.",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "tier": "L142_TopAncestor",
+      "doi": "10.1038/ncb1211",
+      "openalex_id": "https://openalex.org/W1976878409",
+      "cited_by_count": 981,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 TopAncestor (Biology & Med; cited_by=981); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981723834",
@@ -10286,6 +10494,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=470); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2125987139",
+      "title": "Induction of Pluripotent Stem Cells from Mouse Embryonic and Adult Fibroblast Cultures by Defined Factors",
+      "authors": "Kazutoshi Takahashi; Shinya Yamanaka",
+      "year": 2006,
+      "domain": "Biology & Med",
+      "tier": "L142_HighImpactSeed",
+      "doi": "10.1016/j.cell.2006.07.024",
+      "openalex_id": "https://openalex.org/W2125987139",
+      "cited_by_count": 31288,
+      "ref_count": 50,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142,
+      "summary": "Round-142 HighImpactSeed (Biology & Med; cited_by=31,288); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2126050324",
@@ -40425,6 +40649,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141
+    },
+    {
+      "source": "OA_W1992595091",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W2092784580",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W4293088719",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W2319356747",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W2052679757",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W3021697678",
+      "target": "OA_W2138270253",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W1992525863",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W1608762409",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W1981088384",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W1976878409",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W2013729196",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
+    },
+    {
+      "source": "OA_W1964742508",
+      "target": "OA_W2125987139",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 142
     }
   ]
 }

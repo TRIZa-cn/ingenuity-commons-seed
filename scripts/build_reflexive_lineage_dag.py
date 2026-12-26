@@ -8,16 +8,21 @@ Enforces three hard mathematical invariants before emitting ANY artifact:
   2. Strict Chronological Causality (src.date_start <= dst.date_start AND
      src.date_start <= dst.date_end on EVERY edge; zero backward-in-time links).
   3. Conservation of Contribution Shares (every node's contributors sum to 100.0%,
-     and every non-root node's incoming edge Shapley shares sum to 100.0%).
+     and every non-root node's incoming ancestry shares sum to 100.0%).
 
 Outputs:
   - docs/fig_triza_tic_reflexive_lineage_20261227.svg  (publication vector)
   - docs/fig_triza_tic_reflexive_lineage_20261227.png  (high-DPI raster via Edge/rsvg/cairo)
-  - docs/TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html (interactive drill-down explorer v3.0)
+  - docs/TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html (interactive drill-down explorer v3.1)
   - Mirrors SVG/PNG/HTML into the TRIZa submission directory if present.
 """
 
 from __future__ import annotations
+
+if __package__:
+    from .lineage_flow import aggregate, require, fraction
+else:
+    from lineage_flow import aggregate, require, fraction
 
 import json
 import os
@@ -77,7 +82,7 @@ EDGE_STYLES = {
 
 def sub(sid: str, label: str, kind: str, ref: str, sub_weight: float, contribs: list[tuple[str, str, float]]):
     total = sum(c[2] for c in contribs)
-    assert abs(total - 100.0) < 0.11, f"Subnode {sid} contributor sum = {total}"
+    require(abs(total - 100.0) < 1e-9, f"Subnode {sid} contributor sum = {total}")
     c_list = [{"name": n, "role": r, "share_pct": round(p, 1)} for n, r, p in contribs]
     badge = " · ".join(f"{n.split(' ')[0]} {p:.0f}%" for n, _, p in contribs)
     return {
@@ -110,7 +115,7 @@ def make_node(
     highlight: bool = False,
 ):
     sw_sum = sum(s["sub_weight"] for s in subnodes)
-    assert abs(sw_sum - 1.0) < 0.02, f"Node {nid} sub_weight sum = {sw_sum}"
+    require(abs(sw_sum - 1.0) < 1e-9, f"Node {nid} sub_weight sum = {sw_sum}")
     # Aggregate node-level contributor shares strictly from weighted subnodes
     agg: dict[tuple[str, str], float] = defaultdict(float)
     for s in subnodes:
@@ -539,7 +544,7 @@ def build_dataset() -> dict:
     ]
 
     # Directed edges: (src, dst, edge_type, share_pct_of_dst, subst, note, routing_hint)
-    # EVERY target node's incoming share_pct MUST sum to exactly 100.0%!
+    # These archived macro priors do not participate in the new flow calculation.
     # EVERY edge MUST satisfy date_start(src) <= date_start(dst) AND date_start(src) <= date_end(dst)!
     raw_edges = [
         # --- Phase 1 internal (STRICTLY CHRONOLOGICAL: Nov 26 -> Nov 26 / Dec 08 / Dec 10) ---
@@ -604,45 +609,129 @@ def build_dataset() -> dict:
         ("N37", "N38", "empirical_verification", 45.0, 0.40, "LOD-00 与跨学科 FOS 发现接入 TIC × MartXData 开放 AI 复核算子蓝图", "straight"),
     ]
 
+    # Explicit landing ports, not positions in a filtered UI list. Each
+    # disconnected internal component must be reached by a parent.
+    targets = {
+        "N5": {
+            "N1": 1,
+            "N19": 2
+        },
+        "N11": {
+            "N5": 3,
+            "N19": 2
+        },
+        "N19": {
+            "N1": 1
+        },
+        "N2": {
+            "N1": 1,
+            "N6-7": 2
+        },
+        "N6-7": {
+            "N5": 1
+        },
+        "N12-13": {
+            "N11": 1,
+            "N6-7": 2
+        },
+        "N20-21": {
+            "N19": 1,
+            "N12-13": 2
+        },
+        "N3": {
+            "N2": 1
+        },
+        "N8-9": {
+            "N6-7": 1,
+            "N3": 2
+        },
+        "N14-17": {
+            "N12-13": 1,
+            "N8-9": 3
+        },
+        "N22-24": {
+            "N20-21": 1,
+            "N14-17": 2
+        },
+        "N4": {
+            "N3": 1
+        },
+        "N10": {
+            "N8-9": 1,
+            "N4": 2
+        },
+        "N18": {
+            "N14-17": 1,
+            "N10": 2
+        },
+        "N29": {
+            "N22-24": 1,
+            "N18": 2
+        },
+        "N26": {
+            "N4": 1
+        },
+        "N27": {
+            "N10": 1,
+            "N26": 2
+        },
+        "N28": {
+            "N18": 1,
+            "N27": 2
+        },
+        "N30": {
+            "N29": 1,
+            "N28": 2
+        },
+        "N31": {
+            "N26": 1,
+            "N32": 2
+        },
+        "N32": {
+            "N27": 1
+        },
+        "N33": {
+            "N28": 1,
+            "N32": 2
+        },
+        "N34": {
+            "N30": 1,
+            "N33": 2
+        },
+        "N36": {
+            "N32": 1
+        },
+        "N37": {
+            "N33": 1,
+            "N36": 2
+        },
+        "N35": {
+            "N31": 1,
+            "N36": 2
+        },
+        "N38": {
+            "N34": 1,
+            "N37": 3
+        }
+    }
     node_map = {n["id"]: n for n in nodes}
     edges = []
     for src, dst, etype, pct, subst, note, routing in raw_edges:
-        phi = round(pct / 100.0, 4)
-        lo = round(max(0.05, phi - 0.08), 2)
-        hi = round(min(1.0, phi + 0.08), 2)
-        un = node_map[src]
-        vn = node_map[dst]
-        # Attach subnode ports proportionally
-        src_ports = [{"sub": un["subnodes"][-1]["id"], "w": 1.0}]
-        dst_subs = vn["subnodes"]
-        tgt_ports = []
-        for idx, s in enumerate(dst_subs):
-            w = round(1.0 / len(dst_subs), 3) if idx < len(dst_subs) - 1 else round(1.0 - (len(dst_subs) - 1) * round(1.0 / len(dst_subs), 3), 3)
-            tgt_ports.append({"sub": s["id"], "w": w})
-            vn["subnode_inputs"][s["id"]].append({
-                "from": src,
-                "type": etype,
-                "share_pct": round(pct, 1),
-                "note": note,
-            })
         edges.append({
-            "from": src,
-            "to": dst,
-            "type": etype,
-            "share_pct": round(pct, 1),
-            "routing": routing,
-            "note": note,
-            "macro_shapley": {"phi": phi, "lo": lo, "hi": hi, "subst": subst},
-            "source_ports": src_ports,
-            "target_ports": tgt_ports,
+            "from": src, "to": dst, "type": etype, "routing": routing, "note": note,
+            "legacy_prior": {"pct": pct, "subst": subst},
+            "source_ports": [{"sub": s["id"], "w": s["sub_weight"]} for s in node_map[src]["subnodes"]],
+            "target_ports": [{"sub": f"{dst}.{targets[dst][src]}", "w": 1}],
         })
+    for node in nodes:
+        aggregate(node, [e for e in edges if e["to"] == node["id"]])
 
     dataset = {
-        "schema": "trizanet.reflexive_lineage_explorer.v3.0",
+        "schema": "trizanet.reflexive_lineage_explorer.v3.1",
         "title": "Reflexive Ideational Lineage DAG: TRIZᵃNet, Byline & TRIZᵃ Ingenuity Commons (Nov 26 – Dec 27, 2026)",
         "disclosure": (
-            "透明度声明：图中节点贡献者相对占比（Σ=100%）与上游边 Shapley 贡献率（Σφ=100%）均为基于 TRIZᵃNet 签名回执、"
-            "Git 提交记录与角色权重预计算的参考值，旨在量化人机协同演化脉络；论文法律署名权仍严格遵循学术伦理与期刊规范（仅人类作者承担法律与学术责任）。"
+            "内部边与外部边在每个子节点等权分配，按有向路径传播，再以子节点权重汇总。"
+            "缺少实测边权，当前值是结构估算。原宏观先验仅留档。人员份额单独列示，不决定论文署名。"
         ),
         "phases": PHASES,
         "tiers": TIERS,
@@ -660,11 +749,22 @@ def validate_dataset(ds: dict) -> None:
     edges = ds["edges"]
     nmap = {n["id"]: n for n in nodes}
 
+    require(len(nmap) == len(nodes), "Duplicate macro ID")
+    for node in nodes:
+        require(date.fromisoformat(node["date_start"]) <= date.fromisoformat(node["date_end"]), "Invalid date")
+        for entry in [node, *node["subnodes"]]:
+            shares = [fraction(c["share_pct"]) for c in entry["contributors"]]
+            require(sum(shares) == 100 and min(shares) >= 0, "Contributor sum mismatch")
+        aggregate(node, [e for e in edges if e["to"] == node["id"]], check=True)
+
     # 1. Acyclicity (Kahn topological sort)
     indeg = {n["id"]: 0 for n in nodes}
     adj = {n["id"]: [] for n in nodes}
     for e in edges:
-        assert e["from"] in nmap and e["to"] in nmap, f"Unknown endpoint in {e}"
+        require(e["from"] in nmap and e["to"] in nmap, f"Unknown endpoint in {e}")
+        require(e["source_ports"] == [{"sub": s["id"], "w": s["sub_weight"]}
+                                      for s in nmap[e["from"]]["subnodes"]], "Invalid macro outlet")
+        require(len(e["target_ports"]) == 1, "Expected one landing port")
         adj[e["from"]].append(e["to"])
         indeg[e["to"]] += 1
     q = deque(nid for nid, d in indeg.items() if d == 0)
@@ -676,7 +776,7 @@ def validate_dataset(ds: dict) -> None:
             indeg[v] -= 1
             if indeg[v] == 0:
                 q.append(v)
-    assert seen == len(nodes), f"CYCLE DETECTED! Visited {seen}/{len(nodes)}"
+    require(seen == len(nodes), "Macro cycle")
 
     # 2. Strict Chronological Causality (ZERO backward-in-time edges!)
     chrono_violations = []
@@ -690,19 +790,7 @@ def validate_dataset(ds: dict) -> None:
                 f"{e['from']} ({u['date_start']}..{u['date_end']}, col {u['col']}) -> "
                 f"{e['to']} ({v['date_start']}..{v['date_end']}, col {v['col']})"
             )
-    assert not chrono_violations, "CHRONOLOGICAL CAUSALITY VIOLATIONS:\n  " + "\n  ".join(chrono_violations)
-
-    # 3. Contributor & Incoming Edge Share Conservation (Σ = 100.0%)
-    inc_sum = defaultdict(float)
-    for e in edges:
-        inc_sum[e["to"]] += e["share_pct"]
-    for n in nodes:
-        csum = sum(c["share_pct"] for c in n["contributors"])
-        assert abs(csum - 100.0) < 0.2, f"Node {n['id']} contributor sum = {csum}"
-        if n["id"] in inc_sum:
-            assert abs(inc_sum[n["id"]] - 100.0) < 0.2, (
-                f"Node {n['id']} incoming edge share sum = {inc_sum[n['id']]}"
-            )
+    require(not chrono_violations, str(chrono_violations))
 
     total_subs = sum(len(n["subnodes"]) for n in nodes)
     print(
@@ -768,7 +856,7 @@ def render_static_svg(ds: dict) -> str:
         "  </defs>",
         f'  <rect width="{W}" height="{H}" fill="#FFFFFF"/>',
         f'  <text x="22" y="32" class="f main-t">{escape(ds["title"])}</text>',
-        f'  <text x="22" y="53" class="f main-s">{len(nodes)} verified milestone nodes ({total_subs} drill-down subnodes) &amp; {len(edges)} strictly chronological edges (src ≤ dst, 0 inversions; Σφ = 100% per target; Atlas: 1,629 nodes / 2,263 edges)</text>',
+        f'  <text x="22" y="53" class="f main-s">{len(nodes)} verified milestone nodes ({total_subs} drill-down subnodes) &amp; {len(edges)} strictly chronological edges (src ≤ dst, 0 inversions; equal local inputs; bottom-up shares per target = 100%)</text>',
     ]
 
     # Phase headers
@@ -837,7 +925,7 @@ def render_static_svg(ds: dict) -> str:
         )
         # Keep percentage badges on vertical & cross-tier links + key non-100% splits so SVG stays crisp
         if rt in ("straight", "straight_up", "left_gutter", "left_up_inner") or e["share_pct"] < 100.0:
-            pill_items.append((px, py, f'{e["share_pct"]:.0f}%', col))
+            pill_items.append((px, py, f'{e["share_pct"]:g}%', col))
 
     # Draw nodes
     tier_stroke = {1: "#0B2447", 2: "#991B1B", 3: "#15437A", 4: "#0E7C66"}
@@ -858,7 +946,7 @@ def render_static_svg(ds: dict) -> str:
 
     # Draw edge contribution % pills cleanly on top of lines (never overlapping boxes)
     for px, py, txt, col in pill_items:
-        pw = 26 if len(txt) <= 3 else 32
+        pw = max(26, len(txt) * 6 + 8)
         lines.append(f'  <rect x="{px - pw/2:.1f}" y="{py - 7:.1f}" width="{pw}" height="13.5" rx="4" fill="#FFFFFF" stroke="{col}" stroke-width="0.9"/>')
         lines.append(f'  <text x="{px:.1f}" y="{py + 2.8:.1f}" text-anchor="middle" class="f pill" fill="{col}">{txt}</text>')
 
@@ -874,8 +962,8 @@ def render_static_svg(ds: dict) -> str:
         '  <line x1="726" y1="848" x2="758" y2="848" stroke="#0E7C66" stroke-width="2" marker-end="url(#arrGrn)"/>',
         '  <text x="766" y="852" class="f leg">Empirical &amp; open-infra validation</text>',
         '  <rect x="975" y="841" width="28" height="14" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>',
-        '  <text x="989" y="851" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>',
-        '  <text x="1010" y="852" class="f leg">Upstream contribution share (Σ=100% per target; strictly src_date ≤ dst_date)</text>',
+        '  <text x="989" y="851" text-anchor="middle" class="f pill" fill="#1E293B">50%</text>',
+        '  <text x="1010" y="852" class="f leg">Estimated upstream share (Σ=100% per target, start dates ordered)</text>',
         f'  <text x="36" y="872" class="f leg" style="fill:#0B2447;font-weight:700;font-size:10.4px;">Interactive drill-down explorer ({total_subs} subnodes + contributor shares): https://triza-cn.github.io/ingenuity-commons-seed/TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html</text>',
         "</svg>",
     ]
@@ -889,7 +977,7 @@ def render_interactive_html(ds: dict) -> str:
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<title>倕思薪火 · TRIZᵃNet &amp; TIC 自指思想谱系交互图 v3.0（可下钻 &amp; 贡献率）</title>
+<title>倕思薪火 · TRIZᵃNet &amp; TIC 自指思想谱系交互图 v3.1（可下钻 &amp; 贡献率）</title>
 <style>
   :root {{ --bg:#f8fafc; --panel:#ffffff; --line:#cbd5e1; --ink:#0f172a; --muted:#475569; --up:#0284c7; --down:#d97706; }}
   * {{ box-sizing:border-box; }}
@@ -944,12 +1032,13 @@ def render_interactive_html(ds: dict) -> str:
 </head>
 <body>
 <header>
-  <h1>倕思薪火 · TRIZᵃNet &amp; TIC 自指思想谱系交互图 v3.0</h1>
+  <h1>倕思薪火 · TRIZᵃNet &amp; TIC 自指思想谱系交互图 v3.1</h1>
   <span class="pill-ok" id="badge-dag">DAG 校验中…</span>
   <span class="pill-ok" id="badge-chrono">时序校验中…</span>
   <span class="pill-ok" id="badge-sum">贡献守恒校验中…</span>
-  <span class="pill-info" id="badge-counts">28 宏观 / 78 子节点</span>
-  <a class="btn" href="index.html" style="text-decoration:none;margin-left:4px;">🌐 返回 TIC 人类思想全图 (1,629)</a>
+  <span class="pill-warn" id="badge-micro">微观入边校验中…</span>
+  <span class="pill-info" id="badge-counts">正在校验节点数</span>
+  <a class="btn" href="index.html" style="text-decoration:none;margin-left:4px;">🌐 返回 TIC 人类思想全图</a>
   <div class="crumb">
     <span id="crumb-text">视图：宏观全局（Nov 26 – Dec 27, 2026）</span>
     <button class="btn" id="btn-back" style="display:none;background:#d97706;border-color:#f59e0b;color:#fff" onclick="zoomOut()">← 返回全局</button>
@@ -1020,7 +1109,76 @@ function showTip(e, h) {{
 function hideTip() {{ tip.style.display = 'none'; }}
 function applyVB() {{ svg.setAttribute('viewBox', `${{vb.x}} ${{vb.y}} ${{vb.w}} ${{vb.h}}`); }}
 function zoomBy(f) {{ const nw=vb.w/f, nh=vb.h/f; vb.x+=(vb.w-nw)/2; vb.y+=(vb.h-nh)/2; vb.w=nw; vb.h=nh; applyVB(); }}
-function resetView() {{ vb = zoomedNodeId ? {{x:0,y:0,w:1360,h:790}} : {{x:0,y:0,w:1600,h:840}}; applyVB(); }}
+function resetView() {{ vb = zoomedNodeId ? {{x:0,y:-55,w:1360,h:880}} : {{x:0,y:0,w:1600,h:840}}; applyVB(); }}
+
+// Independently reconstruct each local denominator, then propagate along the DAG.
+function checkFlow(n) {{
+  const ensure = ok => {{ if (!ok) throw Error('贡献核验失败 · '+n.id); }};
+  const close = (a,b) => Number.isFinite(a) && Math.abs(a-b)<1e-10;
+  const frac = text => {{
+    const [a,b=1] = text.split('/').map(Number);
+    return a/b;
+  }};
+  const shares = (rows, scores) => {{
+    const ticks = scores.map(w => w*1000);
+    const units = ticks.map(t=>Math.floor(t+1e-9));
+    const rank = units.map((_,i)=>i).sort((i,j)=>
+      Math.round(1e9*((ticks[j]-units[j])-(ticks[i]-units[i]))) || i-j);
+    rank.slice(0,1000-units.reduce((a,b)=>a+b,0)).forEach(i=>units[i]++);
+    ensure(rows.every((e,i)=>e.share_pct===units[i]/10) &&
+           units.reduce((a,b)=>a+b,0)===1000);
+  }};
+  const parents = DS.edges.filter(e=>e.to===n.id);
+  const expected = new Map(n.subnodes.map(s=>[s.id,[]]));
+  ensure(expected.size===n.subnodes.length && expected.size>0);
+  for (const [u,v] of n.internal_edges) {{
+    ensure(expected.has(u) && !expected.get(v).some(x=>x.from===u));
+    expected.get(v).push({{kind:'internal',from:u}});
+  }}
+  parents.forEach((e,i)=>{{
+    const source=DS.nodes.find(m=>m.id===e.from);
+    ensure(e.source_ports.length===source.subnodes.length && source.subnodes.every((s,j)=>
+      e.source_ports[j].sub===s.id && e.source_ports[j].w===s.sub_weight));
+    ensure(e.target_ports.length===1 && e.target_ports[0].w===1);
+    expected.get(e.target_ports[0].sub).push({{kind:'external',from:e.from,edge_index:i}});
+  }});
+  ensure(new Set(parents.map(e=>e.from)).size===parents.length);
+  ensure(Object.keys(n.subnode_inputs).length===expected.size);
+  ensure(close(n.subnodes.reduce((a,s)=>a+s.sub_weight,0),1));
+  for(const x of [n,...n.subnodes]) {{
+    ensure(x.contributors.every(c=>c.share_pct>=0) &&
+           close(x.contributors.reduce((a,c)=>a+c.share_pct,0),100));
+  }}
+  const todo = new Set(expected.keys()), ancestry = new Map();
+  while(todo.size) {{
+    const size=todo.size;
+    for(const id of todo) {{
+      const inputs=expected.get(id), row=n.subnode_inputs[id];
+      if(inputs.some(e=>e.kind==='internal' && !ancestry.has(e.from))) continue;
+      ensure(row.length===inputs.length && (row.length || !parents.length));
+      const flow=new Map();
+      if (!row.length) flow.set('local',1);
+      else shares(row,row.map(()=>1/row.length));
+      row.forEach((e,i)=>{{
+        const w=frac(e.weight), ref=inputs[i];
+        ensure(e.from===ref.from && e.kind===ref.kind &&
+               e.edge_index===ref.edge_index && close(w,1/row.length));
+        const upstream=e.kind==='internal'?ancestry.get(e.from):[[e.from,1]];
+        for(const [u,f] of upstream) flow.set(u,(flow.get(u)||0)+w*f);
+      }});
+      ensure(Object.keys(n.ancestry[id]).length===flow.size);
+      for(const [u,f] of flow) ensure(close(f,frac(n.ancestry[id][u])));
+      ancestry.set(id,flow);
+      todo.delete(id);
+    }}
+    ensure(todo.size<size);
+  }}
+  if (parents.length) shares(parents,parents.map(e=>{{
+    const total=n.subnodes.reduce((a,s)=>a+s.sub_weight*(ancestry.get(s.id).get(e.from)||0),0);
+    ensure(n.subnodes.every(s=>s.sub_weight>0) && close(e.phi,total) && close(frac(e.fraction),total));
+    return total;
+  }}));
+}}
 
 function verifyIntegrity() {{
   const nmap = {{}};
@@ -1052,12 +1210,24 @@ function verifyIntegrity() {{
   DS.edges.forEach(e => {{ incSum[e.to] = (incSum[e.to] || 0) + e.share_pct; }});
   DS.nodes.forEach(n => {{
     const cs = n.contributors.reduce((a,c)=>a+c.share_pct, 0);
-    if (Math.abs(cs - 100) > 0.5) badSum++;
-    if (incSum[n.id] !== undefined && Math.abs(incSum[n.id] - 100) > 0.5) badSum++;
+    if (Math.abs(cs - 100) > 1e-9) badSum++;
+    if (incSum[n.id] !== undefined && Math.abs(incSum[n.id] - 100) > 1e-9) badSum++;
   }});
   const bs = document.getElementById('badge-sum');
   bs.textContent = badSum === 0 ? `贡献守恒 ✓ (Σ=100%)` : `占比异常 (${{badSum}})`;
   bs.className = badSum === 0 ? 'pill-ok' : 'pill-warn';
+
+  const bm = document.getElementById('badge-micro');
+  try {{
+    DS.nodes.forEach(checkFlow);
+    bm.textContent = '微观子节点入边守恒 ✓ (内部+外部 Σ=100%)';
+    bm.className = 'pill-ok';
+  }} catch(err) {{
+    bm.textContent = '微观入边或跨层汇总异常';
+    bm.className = 'pill-warn';
+    throw err;
+  }}
+  if (badSum || badChrono || seen!==DS.nodes.length) throw Error('谱系完整性异常');
 
   const totalSubs = DS.nodes.reduce((a,n)=>a+n.subnodes.length, 0);
   document.getElementById('badge-counts').textContent = `${{DS.nodes.length}} 宏观 / ${{totalSubs}} 微观子节点 · ${{DS.edges.length}} 边`;
@@ -1130,6 +1300,7 @@ svg.addEventListener('wheel', e => {{
 window.addEventListener('keydown', e => {{ if(e.key==='Escape'){{ if(zoomedNodeId) zoomOut(); else if(traceNodeId) clearTrace(); }} }});
 
 function clickNode(id) {{
+  hideTip();
   const n = DS.nodes.find(x => x.id === id);
   if (!n) return;
   selectedId = id;
@@ -1142,6 +1313,7 @@ function clickNode(id) {{
   inspectNode(n);
 }}
 function zoomOut() {{
+  hideTip();
   zoomedNodeId = null;
   document.getElementById('btn-back').style.display = 'none';
   document.getElementById('crumb-text').textContent = '视图：宏观全局（Nov 26 – Dec 27, 2026）';
@@ -1176,7 +1348,7 @@ function renderOverview() {{
   document.getElementById('inspector').innerHTML = `
     <div class="card">
       <div>
-        <span class="badge" style="background:#dbeafe;color:#1e3a8a">v3.0 自指谱系 (Dogfooding)</span>
+        <span class="badge" style="background:#dbeafe;color:#1e3a8a">v3.1 自指谱系 (Dogfooding)</span>
         <span class="badge" style="background:#dcfce7;color:#166534">0 时序倒置 ✓</span>
       </div>
       <h2>TRIZᵃNet → Byline → TIC 全周期演化</h2>
@@ -1195,6 +1367,7 @@ function renderOverview() {{
 }}
 
 function render() {{
+  hideTip();
   svg.replaceChildren();
   const defs = el('defs');
   for (const [ek, arr] of Object.entries(DS.edge_styles)) {{
@@ -1255,7 +1428,7 @@ function renderMacro() {{
     if (un.col > stageMax || vn.col > stageMax) return;
     const u = pos[e.from], v = pos[e.to];
     const st = DS.edge_styles[e.type];
-    const phi = e.macro_shapley.phi;
+    const phi = e.phi;
     let sw = 1.4 + 2.4 * phi, op = 0.85, col = st[0], mk = `m-${{e.type}}`;
     if (tr) {{
       const isUp = (e.to===tr.root || tr.up.has(e.to)) && tr.up.has(e.from);
@@ -1291,14 +1464,14 @@ function renderMacro() {{
     p.addEventListener('mousemove', ev => showTip(ev,
       `<b>${{e.from}} (${{un.date_start}}) → ${{e.to}} (${{vn.date_start}})</b> ✓<br>` +
       `类型：${{st[3]}}<br>` +
-      `对 ${{e.to}} 上游贡献率：<b>${{e.share_pct.toFixed(0)}}%</b>（φ=${{phi.toFixed(2)}} [${{e.macro_shapley.lo}}–${{e.macro_shapley.hi}}]）<br>` +
+      `对 ${{e.to}} 上游贡献率：<b>${{e.share_pct}}%</b>（自底向上估算）<br>` +
       `<span style="color:#cbd5e1">${{e.note}}</span>`
     ));
     p.addEventListener('mouseleave', hideTip);
     svg.appendChild(p);
 
     if (showEdgePct && op > 0.25 && (e.routing !== 'horiz' || e.share_pct < 100)) {{
-      pills.push({{x:px, y:py, txt:`${{e.share_pct.toFixed(0)}}%`, col, op}});
+      pills.push({{x:px, y:py, txt:`${{e.share_pct}}%`, col, op}});
     }}
   }});
 
@@ -1343,7 +1516,7 @@ function renderMacro() {{
   }});
 
   pills.forEach(pl => {{
-    const pw = pl.txt.length <= 3 ? 26 : 32;
+    const pw = Math.max(26, pl.txt.length * 6 + 8);
     svg.appendChild(el('rect', {{x:pl.x-pw/2, y:pl.y-7, width:pw, height:13.5, rx:4, fill:'#fff', stroke:pl.col, 'stroke-width':0.95, opacity:pl.op}}));
     svg.appendChild(el('text', {{x:pl.x, y:pl.y+2.6, 'text-anchor':'middle', 'font-size':8.6, 'font-weight':700, fill:pl.col, opacity:pl.op}}, pl.txt));
   }});
@@ -1355,50 +1528,58 @@ function renderMicro(node) {{
   const subs = node.subnodes;
 
   svg.appendChild(el('rect', {{x:295, y:44, width:760, height:700, rx:20, fill:fc, stroke:sc, 'stroke-width':3, opacity:0.35}}));
-  svg.appendChild(el('text', {{x:675, y:80, 'text-anchor':'middle', 'font-size':19, 'font-weight':800, fill:'#0f172a'}}, `🔍 ${{node.id}} · ${{node.title}}（内部子网 · ${{subs.length}} 子节点）`));
+  svg.appendChild(el('text', {{x:675, y:80, 'text-anchor':'middle', 'font-size':19, 'font-weight':800, fill:'#0f172a'}}, `${{node.id}} · ${{node.title}}（内部子网 · ${{subs.length}} 子节点）`));
   svg.appendChild(el('text', {{x:675, y:103, 'text-anchor':'middle', 'font-size':11.8, fill:'#334155'}}, `日期：${{node.date_start}} ~ ${{node.date_end}}  |  证据：${{node.msgId}}  |  贡献：${{node.contributor_badge}}`));
 
   const subPos = {{}};
-  const stepY = Math.min(142, 540 / Math.max(1, subs.length));
-  const startY = 415 - (subs.length - 1) * stepY / 2 - 42;
+  const stepY = 150;
+  const startY = 430 - (subs.length - 1) * stepY / 2 - 42;
   subs.forEach((s, i) => {{
     const x = 390, y = startY + i * stepY, w = 570, h = 84;
     subPos[s.id] = {{x, y, w, h, cx:x+w/2, cy:y+h/2}};
   }});
 
+  const pills = [];
   // Internal edges
   (node.internal_edges || []).forEach(([a, b]) => {{
     const pa = subPos[a], pb = subPos[b];
-    if (!pa || !pb) return;
-    svg.appendChild(el('path', {{d:`M${{pa.cx}} ${{pa.y+pa.h}} L${{pb.cx}} ${{pb.y-3}}`, fill:'none', stroke:sc, 'stroke-width':2.4, 'marker-end':'url(#m-actual_adoption)'}}));
+    const edge = node.subnode_inputs[b].find(x => x.kind==='internal' && x.from===a);
+    const adjacent = pb.y > pa.y && pb.y-pa.y <= stepY;
+    const lane = pa.x + pa.w + (pa.y > pb.y ? 70 : 32);
+    const d = adjacent ? `M${{pa.cx}} ${{pa.y+pa.h}} L${{pb.cx}} ${{pb.y-4}}`
+      : `M${{pa.x+pa.w}} ${{pa.cy}} H${{lane}} V${{pb.cy}} H${{pb.x+pb.w+4}}`;
+    svg.appendChild(el('path', {{d, fill:'none', stroke:sc, 'stroke-width':2.4, 'marker-end':'url(#m-actual_adoption)'}}));
+    pills.push({{x:adjacent ? pa.cx : lane, y:adjacent ? (pa.y+pa.h+pb.y)/2 : pa.cy+Math.sign(pb.cy-pa.cy)*29,
+                txt:`内部 ${{edge.share_pct}}%`,col:sc}});
   }});
 
-  // Upstream macro parents (Left)
-  const inc = DS.edges.filter(e => e.to === node.id && (edgeFilter==='all' || e.type===edgeFilter));
-  const out = DS.edges.filter(e => e.from === node.id && (edgeFilter==='all' || e.type===edgeFilter));
-  const pills = [];
+  // Keep all inputs visible, including when the global view has a type filter.
+  const inc = DS.edges.filter(e => e.to === node.id);
+  const out = DS.edges.filter(e => e.from === node.id);
 
   inc.forEach((e, i) => {{
     const un = DS.nodes.find(x => x.id === e.from);
     const upal = DS.palette[un.group] || ['#0b2447','#e2e8f0'];
     const st = DS.edge_styles[e.type];
     const y = 135 + i * (520 / Math.max(1, inc.length)), ux = 20, uw = 232, uh = 62, ucy = y + uh/2;
-    const sp = subPos[subs[Math.min(i, subs.length-1)].id];
+    const target = e.target_ports[0].sub;
+    const sp = subPos[target];
+    const local = node.subnode_inputs[target].find(x => x.kind==='external' && x.from===e.from);
     const sx1 = ux + uw, sy1 = ucy, sx2 = sp.x - 3, sy2 = sp.cy;
     const path = el('path', {{
       d:`M${{sx1}} ${{sy1}} C${{sx1+68}} ${{sy1}},${{sx2-68}} ${{sy2}},${{sx2}} ${{sy2}}`,
-      fill:'none', stroke:st[0], 'stroke-width':(1.8 + 4.2*e.macro_shapley.phi).toFixed(2),
+      fill:'none', stroke:st[0], 'stroke-width':(1.8 + 4.2*local.share_pct/100).toFixed(2),
       opacity:0.9, 'marker-end':`url(#m-${{e.type}})`, style:'cursor:pointer'
     }});
     if (st[1] !== 'none') path.setAttribute('stroke-dasharray', st[1]);
-    path.addEventListener('mousemove', ev => showTip(ev, `<b>${{e.from}} (${{un.date_start}}) → ${{node.id}}</b><br>上游贡献率：<b>${{e.share_pct.toFixed(0)}}%</b><br>${{e.note}}`));
+    path.addEventListener('mousemove', ev => showTip(ev, `<b>${{e.from}} (${{un.date_start}}) → ${{target}}</b><br>子节点外部入边：<b>${{local.share_pct}}%</b><br>${{e.note}}`));
     path.addEventListener('mouseleave', hideTip);
     svg.appendChild(path);
-    pills.push({{x:sx1+58, y:sy1+(sy2-sy1)*0.24, txt:`${{e.share_pct.toFixed(0)}}%`, col:st[0]}});
+    pills.push({{x:sx1+67, y:sy1+(sy2-sy1)*0.5, txt:`外部 ${{local.share_pct}}%`, col:st[0]}});
 
     const g = el('g', {{class:'node-g', style:'cursor:zoom-in'}});
     g.appendChild(el('rect', {{x:ux, y, width:uw, height:uh, rx:9, fill:'#fff', stroke:upal[0], 'stroke-width':2.1}}));
-    g.appendChild(el('text', {{x:ux+10, y:y+19, 'font-size':10, 'font-weight':700, fill:upal[0]}}, `↑ ${{un.id}} · ${{un.date}} · 贡献 ${{e.share_pct.toFixed(0)}}% ▸`));
+    g.appendChild(el('text', {{x:ux+10, y:y+19, 'font-size':10, 'font-weight':700, fill:upal[0]}}, `↑ ${{un.id}} · ${{un.date}} · 宏观 ${{e.share_pct}}% ▸`));
     g.appendChild(el('text', {{x:ux+10, y:y+39, 'font-size':11.8, 'font-weight':700, fill:'#0f172a'}}, un.title));
     g.appendChild(el('text', {{x:ux+10, y:y+54, 'font-size':9.3, fill:'#64748b'}}, un.actor_short));
     g.addEventListener('click', () => clickNode(un.id));
@@ -1411,22 +1592,21 @@ function renderMicro(node) {{
     const vpal = DS.palette[vn.group] || ['#0b2447','#e2e8f0'];
     const st = DS.edge_styles[e.type];
     const y = 135 + i * (520 / Math.max(1, out.length)), vx = 1106, vw = 232, vh = 62, vcy = y + vh/2;
-    const sp = subPos[subs[subs.length - 1].id];
-    const sx1 = sp.x + sp.w, sy1 = sp.cy, sx2 = vx - 3, sy2 = vcy;
+    // Each outgoing share is an aggregate, so anchor at the macro boundary.
+    const sx1 = 1055, sy1 = vcy, sx2 = vx - 3, sy2 = vcy;
     const path = el('path', {{
-      d:`M${{sx1}} ${{sy1}} C${{sx1+68}} ${{sy1}},${{sx2-68}} ${{sy2}},${{sx2}} ${{sy2}}`,
-      fill:'none', stroke:st[0], 'stroke-width':(1.8 + 4.0*e.macro_shapley.phi).toFixed(2),
+      d:`M${{sx1}} ${{sy1}} L${{sx2}} ${{sy2}}`,
+      fill:'none', stroke:st[0], 'stroke-width':(1.8 + 4.0*e.phi).toFixed(2),
       opacity:0.88, 'marker-end':`url(#m-${{e.type}})`, style:'cursor:pointer'
     }});
     if (st[1] !== 'none') path.setAttribute('stroke-dasharray', st[1]);
-    path.addEventListener('mousemove', ev => showTip(ev, `<b>${{node.id}} → ${{e.to}} (${{vn.date_start}})</b><br>占下游 ${{e.to}} 贡献率：<b>${{e.share_pct.toFixed(0)}}%</b><br>${{e.note}}`));
+    path.addEventListener('mousemove', ev => showTip(ev, `<b>${{node.id}} → ${{e.to}} (${{vn.date_start}})</b><br>占下游 ${{e.to}} 贡献率：<b>${{e.share_pct}}%</b><br>${{e.note}}`));
     path.addEventListener('mouseleave', hideTip);
     svg.appendChild(path);
-    pills.push({{x:sx2-54, y:sy2+(sy1-sy2)*0.24, txt:`${{e.share_pct.toFixed(0)}}%`, col:st[0]}});
 
     const g = el('g', {{class:'node-g', style:'cursor:zoom-in'}});
     g.appendChild(el('rect', {{x:vx, y, width:vw, height:vh, rx:9, fill:'#fff', stroke:vpal[0], 'stroke-width':2.1}}));
-    g.appendChild(el('text', {{x:vx+10, y:y+19, 'font-size':10, 'font-weight':700, fill:vpal[0]}}, `↓ ${{vn.id}} · ${{vn.date}} · 占下游 ${{e.share_pct.toFixed(0)}}% ▸`));
+    g.appendChild(el('text', {{x:vx+10, y:y+19, 'font-size':10, 'font-weight':700, fill:vpal[0]}}, `↓ ${{vn.id}} · ${{vn.date}} · 占下游 ${{e.share_pct}}% ▸`));
     g.appendChild(el('text', {{x:vx+10, y:y+39, 'font-size':11.8, 'font-weight':700, fill:'#0f172a'}}, vn.title));
     g.appendChild(el('text', {{x:vx+10, y:y+54, 'font-size':9.3, fill:'#64748b'}}, vn.actor_short));
     g.addEventListener('click', () => clickNode(vn.id));
@@ -1446,7 +1626,7 @@ function renderMicro(node) {{
   }});
 
   pills.forEach(pl => {{
-    svg.appendChild(el('rect', {{x:pl.x-20, y:pl.y-9, width:40, height:16, rx:4, fill:'#fff', stroke:pl.col, 'stroke-width':1.1}}));
+    svg.appendChild(el('rect', {{x:pl.x-34, y:pl.y-9, width:68, height:16, rx:4, fill:'#fff', stroke:pl.col, 'stroke-width':1.1}}));
     svg.appendChild(el('text', {{x:pl.x, y:pl.y+2.6, 'text-anchor':'middle', 'font-size':9.5, 'font-weight':700, fill:pl.col}}, pl.txt));
   }});
 }}
@@ -1460,6 +1640,7 @@ function inspectNode(n) {{
       <button class="btn btn-light" style="padding:1px 7px;font-size:10.5px;float:right" onclick="zoomOut();setTrace('${{n.id}}')">全局溯源高亮</button>
     </div>
     <h2>${{n.title}}</h2>
+    <p class="disclaimer">同一子节点的内外入边暂按等权估算。祖先流按子节点权重汇总，贡献者份额另计。</p>
     <p class="meta"><b>时间跨度：</b>${{n.date_start}} ~ ${{n.date_end}} ｜ <b>证据：</b><code>${{n.msgId}}</code></p>
     <p class="meta" style="color:#1e293b;margin-top:4px">${{n.detail}}</p>
   </div>`;
@@ -1476,12 +1657,12 @@ function inspectNode(n) {{
   // Upstream edges (Σ=100%)
   const inc = DS.edges.filter(e => e.to === n.id);
   if (inc.length) {{
-    html += `<div class="card"><h2>上游思想边贡献率（Shapley φ · Σ=100%）</h2>`;
+    html += `<div class="card"><h2>上游思想边贡献率（结构估算 · Σ=100%）</h2>`;
     inc.sort((a,b) => b.share_pct - a.share_pct).forEach(e => {{
       const un = DS.nodes.find(x => x.id === e.from);
       const st = DS.edge_styles[e.type];
       html += `<div class="bar-row">
-        <div><a href="javascript:void(0)" onclick="clickNode('${{e.from}}')" style="color:#0b2447;font-weight:700;text-decoration:none">${{e.from}} (${{un.title}})</a> · <b>${{e.share_pct.toFixed(0)}}%</b> <span style="color:${{st[0]}}">(${{st[3].split(' / ')[0]}})</span></div>
+        <div><a href="javascript:void(0)" onclick="clickNode('${{e.from}}')" style="color:#0b2447;font-weight:700;text-decoration:none">${{e.from}} (${{un.title}})</a> · <b>${{e.share_pct}}%</b> <span style="color:${{st[0]}}">(${{st[3].split(' / ')[0]}})</span></div>
         <div class="bar-bg"><div class="bar-fill" style="width:${{e.share_pct}}%;background:${{st[0]}}"></div></div>
         <div style="font-size:10px;color:#64748b;margin-top:2px">${{e.note}}</div>
       </div>`;
@@ -1493,6 +1674,7 @@ function inspectNode(n) {{
   html += `<div class="card"><h2>内部子节点分解（${{n.subnodes.length}}）</h2><ul class="sublist">` +
     n.subnodes.map(s => `<li><b>${{s.id}}</b> [${{s.kind}}] ${{s.label}}<br>
       <span style="color:#0b2447"><b>内部权重 ${{(s.sub_weight*100).toFixed(0)}}%</b> ｜ 贡献：${{s.contributor_badge}}</span><br>
+      <span>入边：${{n.subnode_inputs[s.id].map(e=> (e.kind==='internal'?'内部 ':'外部 ')+e.from+' '+e.share_pct+'%').join(' + ')||'源节点（无入边）'}}</span><br>
       <span style="color:#64748b">证据引用：<code>${{s.ref}}</code></span></li>`).join('') +
     `</ul><p class="disclaimer">${{DS.disclosure}}</p></div>`;
 
@@ -1518,6 +1700,7 @@ if (location.hash.startsWith('#zoom=')) {{
 
 def find_edge_exe() -> str | None:
     candidates = [
+        os.environ.get('TRIZA_CHROMIUM', ''),
         r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe",
         r"C:\Program Files\Microsoft\Edge\Application\msedge.exe",
     ]

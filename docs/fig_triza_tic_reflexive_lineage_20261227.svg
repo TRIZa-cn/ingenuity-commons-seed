@@ -22,7 +22,7 @@
   </defs>
   <rect width="1600" height="900" fill="#FFFFFF"/>
   <text x="22" y="32" class="f main-t">Reflexive Ideational Lineage DAG: TRIZᵃNet, Byline &amp; TRIZᵃ Ingenuity Commons (Nov 26 – Dec 27, 2026)</text>
-  <text x="22" y="53" class="f main-s">28 verified milestone nodes (81 drill-down subnodes) &amp; 47 strictly chronological edges (src ≤ dst, 0 inversions; Σφ = 100% per target; Atlas: 1,629 nodes / 2,263 edges)</text>
+  <text x="22" y="53" class="f main-s">28 verified milestone nodes (81 drill-down subnodes) &amp; 47 strictly chronological edges (src ≤ dst, 0 inversions; equal local inputs; bottom-up shares per target = 100%)</text>
   <rect x="178" y="68" width="192" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
   <text x="274.0" y="84" text-anchor="middle" class="f col-t" fill="#1E293B">Phase 1 · Nov 26–Dec 10</text>
   <text x="274.0" y="99" text-anchor="middle" class="f col-s">Foundation &amp; Relay</text>
@@ -65,52 +65,52 @@
   <text x="86" y="735.0" text-anchor="middle" class="f tier-s">Open Infra</text>
   <text x="86" y="751.0" text-anchor="middle" class="f tier-s">&amp; Validation</text>
   <path d="M188.0 199.0 L166.0 199.0 L166.0 737.0 L185.0 737.0" fill="none" stroke="#0E7C66" stroke-width="2.60" marker-end="url(#arrGrn)"/>
-  <path d="M274.0 246.0 L274.0 324.0" fill="none" stroke="#1E293B" stroke-width="2.20" marker-end="url(#arrBlk)"/>
-  <path d="M188.0 719.0 L177.0 719.0 L177.0 386.0 L185.0 386.0" fill="none" stroke="#0E7C66" stroke-width="1.85" marker-end="url(#arrGrn)"/>
-  <path d="M274.0 421.0 L274.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.08" marker-end="url(#arrRed)"/>
-  <path d="M274.0 682.0 L274.0 601.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
-  <path d="M360.0 199.0 L387.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.14" marker-end="url(#arrBlk)"/>
-  <path d="M476.0 327.0 L476.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.91" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M274.0 246.0 L274.0 324.0" fill="none" stroke="#1E293B" stroke-width="2.23" marker-end="url(#arrBlk)"/>
+  <path d="M188.0 719.0 L177.0 719.0 L177.0 386.0 L185.0 386.0" fill="none" stroke="#0E7C66" stroke-width="1.82" marker-end="url(#arrGrn)"/>
+  <path d="M274.0 421.0 L274.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.40" marker-end="url(#arrRed)"/>
+  <path d="M274.0 682.0 L274.0 601.0" fill="none" stroke="#0E7C66" stroke-width="1.65" marker-end="url(#arrGrn)"/>
+  <path d="M360.0 199.0 L387.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.25" marker-end="url(#arrBlk)"/>
+  <path d="M476.0 327.0 L476.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.79" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
   <path d="M360.0 374.0 L387.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.60" marker-end="url(#arrRed)"/>
-  <path d="M360.0 551.0 L387.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
-  <path d="M476.0 421.0 L476.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.97" marker-end="url(#arrRed)"/>
-  <path d="M360.0 729.0 L387.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
-  <path d="M476.0 598.0 L476.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M360.0 551.0 L387.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.02" marker-end="url(#arrBlk)"/>
+  <path d="M476.0 421.0 L476.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.02" marker-end="url(#arrRed)"/>
+  <path d="M360.0 729.0 L387.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.28" marker-end="url(#arrGrn)"/>
+  <path d="M476.0 598.0 L476.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.77" marker-end="url(#arrGrn)"/>
   <path d="M562.0 199.0 L589.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
-  <path d="M562.0 374.0 L589.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.08" marker-end="url(#arrRed)"/>
-  <path d="M678.0 246.0 L678.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.97" marker-end="url(#arrBlk)"/>
-  <path d="M562.0 551.0 L589.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.02" marker-end="url(#arrBlk)"/>
-  <path d="M678.0 421.0 L678.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.02" marker-end="url(#arrRed)"/>
-  <path d="M562.0 729.0 L589.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
-  <path d="M678.0 598.0 L678.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M562.0 374.0 L589.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.25" marker-end="url(#arrRed)"/>
+  <path d="M678.0 246.0 L678.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.79" marker-end="url(#arrBlk)"/>
+  <path d="M562.0 551.0 L589.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M678.0 421.0 L678.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.97" marker-end="url(#arrRed)"/>
+  <path d="M562.0 729.0 L589.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.28" marker-end="url(#arrGrn)"/>
+  <path d="M678.0 598.0 L678.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.77" marker-end="url(#arrGrn)"/>
   <path d="M764.0 199.0 L791.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
-  <path d="M764.0 374.0 L791.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.14" marker-end="url(#arrRed)"/>
-  <path d="M880.0 246.0 L880.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.91" marker-end="url(#arrBlk)"/>
-  <path d="M764.0 551.0 L791.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
-  <path d="M880.0 421.0 L880.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.97" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-  <path d="M764.0 729.0 L791.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
-  <path d="M880.0 598.0 L880.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M764.0 374.0 L791.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.25" marker-end="url(#arrRed)"/>
+  <path d="M880.0 246.0 L880.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.79" marker-end="url(#arrBlk)"/>
+  <path d="M764.0 551.0 L791.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.23" marker-end="url(#arrBlk)"/>
+  <path d="M880.0 421.0 L880.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.82" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M764.0 729.0 L791.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.43" marker-end="url(#arrGrn)"/>
+  <path d="M880.0 598.0 L880.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.62" marker-end="url(#arrGrn)"/>
   <path d="M966.0 199.0 L993.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
-  <path d="M966.0 374.0 L993.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.14" marker-end="url(#arrRed)"/>
-  <path d="M1082.0 246.0 L1082.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.91" marker-end="url(#arrBlk)"/>
-  <path d="M966.0 551.0 L993.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
-  <path d="M1082.0 421.0 L1082.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.97" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-  <path d="M966.0 729.0 L993.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
-  <path d="M1082.0 598.0 L1082.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
-  <path d="M1168.0 199.0 L1195.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.20" marker-end="url(#arrBlk)"/>
-  <path d="M1284.0 327.0 L1284.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.85" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M966.0 374.0 L993.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.28" marker-end="url(#arrRed)"/>
+  <path d="M1082.0 246.0 L1082.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.77" marker-end="url(#arrBlk)"/>
+  <path d="M966.0 551.0 L993.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.23" marker-end="url(#arrBlk)"/>
+  <path d="M1082.0 421.0 L1082.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.82" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M966.0 729.0 L993.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.23" marker-end="url(#arrGrn)"/>
+  <path d="M1082.0 598.0 L1082.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.82" marker-end="url(#arrGrn)"/>
+  <path d="M1168.0 199.0 L1195.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.40" marker-end="url(#arrBlk)"/>
+  <path d="M1284.0 327.0 L1284.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.65" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
   <path d="M1168.0 374.0 L1195.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.60" marker-end="url(#arrRed)"/>
-  <path d="M1168.0 551.0 L1195.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
-  <path d="M1284.0 421.0 L1284.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.97" marker-end="url(#arrRed)"/>
-  <path d="M1168.0 729.0 L1195.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.02" marker-end="url(#arrGrn)"/>
-  <path d="M1284.0 598.0 L1284.0 679.0" fill="none" stroke="#0E7C66" stroke-width="2.02" marker-end="url(#arrGrn)"/>
-  <path d="M1370.0 199.0 L1397.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.14" marker-end="url(#arrBlk)"/>
-  <path d="M1486.0 327.0 L1486.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.91" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M1168.0 551.0 L1195.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.25" marker-end="url(#arrBlk)"/>
+  <path d="M1284.0 421.0 L1284.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.79" marker-end="url(#arrRed)"/>
+  <path d="M1168.0 729.0 L1195.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.28" marker-end="url(#arrGrn)"/>
+  <path d="M1284.0 598.0 L1284.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.77" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 199.0 L1397.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.25" marker-end="url(#arrBlk)"/>
+  <path d="M1486.0 327.0 L1486.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.79" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
   <path d="M1370.0 374.0 L1397.0 374.0" fill="none" stroke="#0E7C66" stroke-width="2.60" marker-end="url(#arrGrn)"/>
-  <path d="M1370.0 551.0 L1397.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
-  <path d="M1486.0 421.0 L1486.0 501.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
-  <path d="M1370.0 729.0 L1397.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
-  <path d="M1486.0 598.0 L1486.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 551.0 L1397.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.25" marker-end="url(#arrBlk)"/>
+  <path d="M1486.0 421.0 L1486.0 501.0" fill="none" stroke="#0E7C66" stroke-width="1.79" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 729.0 L1397.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.43" marker-end="url(#arrGrn)"/>
+  <path d="M1486.0 598.0 L1486.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.62" marker-end="url(#arrGrn)"/>
   <rect x="188.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
   <text x="197.0" y="168.0" class="f n-id" fill="#0B2447">N1 · Nov 26</text>
   <rect x="332.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
@@ -337,86 +337,86 @@
   <text x="1409.0" y="762.0" class="f n-d">Mobile UX + AI sandbox</text>
   <rect x="150.0" y="419.0" width="32" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
   <text x="166.0" y="428.8" text-anchor="middle" class="f pill" fill="#0E7C66">100%</text>
-  <rect x="281.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="294.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">65%</text>
-  <rect x="165.0" y="585.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="178.0" y="595.3" text-anchor="middle" class="f pill" fill="#0E7C66">35%</text>
-  <rect x="281.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="294.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">55%</text>
-  <rect x="281.0" y="634.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="294.0" y="644.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="275.0" y="278.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="294.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">67.5%</text>
+  <rect x="159.0" y="585.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="178.0" y="595.3" text-anchor="middle" class="f pill" fill="#0E7C66">32.5%</text>
+  <rect x="275.0" y="454.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="294.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">82.5%</text>
+  <rect x="275.0" y="634.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="294.0" y="644.3" text-anchor="middle" class="f pill" fill="#0E7C66">17.5%</text>
   <rect x="360.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="373.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">60%</text>
+  <text x="373.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">70%</text>
   <rect x="483.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
-  <text x="496.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">40%</text>
+  <text x="496.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">30%</text>
   <rect x="360.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="373.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <text x="373.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">50%</text>
   <rect x="483.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="496.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">45%</text>
-  <rect x="360.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="373.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
-  <rect x="483.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="496.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <text x="496.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">50%</text>
+  <rect x="354.5" y="712.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="373.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">72.5%</text>
+  <rect x="477.0" y="631.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="496.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">27.5%</text>
   <rect x="562.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="575.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">55%</text>
+  <text x="575.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">70%</text>
   <rect x="685.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="698.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">45%</text>
+  <text x="698.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">30%</text>
   <rect x="562.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="575.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">50%</text>
+  <text x="575.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
   <rect x="685.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="698.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">50%</text>
-  <rect x="562.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="575.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
-  <rect x="685.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="698.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <text x="698.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">45%</text>
+  <rect x="556.5" y="712.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="575.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">72.5%</text>
+  <rect x="679.0" y="631.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="698.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">27.5%</text>
   <rect x="764.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="777.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">60%</text>
+  <text x="777.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">70%</text>
   <rect x="887.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="900.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">40%</text>
-  <rect x="764.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="777.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
-  <rect x="887.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
-  <text x="900.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">45%</text>
+  <text x="900.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">30%</text>
+  <rect x="758.5" y="534.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="777.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">67.5%</text>
+  <rect x="881.0" y="454.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="900.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">32.5%</text>
   <rect x="764.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="777.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <text x="777.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">85%</text>
   <rect x="887.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="900.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
-  <rect x="966.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="979.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">60%</text>
-  <rect x="1089.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="1102.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">40%</text>
-  <rect x="966.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="979.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
-  <rect x="1089.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
-  <text x="1102.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">45%</text>
-  <rect x="966.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="979.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
-  <rect x="1089.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1102.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
-  <rect x="1168.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="1181.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">65%</text>
-  <rect x="1291.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
-  <text x="1304.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">35%</text>
+  <text x="900.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">15%</text>
+  <rect x="960.5" y="357.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="979.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">72.5%</text>
+  <rect x="1083.0" y="278.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1102.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">27.5%</text>
+  <rect x="960.5" y="534.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="979.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">67.5%</text>
+  <rect x="1083.0" y="454.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="1102.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">32.5%</text>
+  <rect x="960.5" y="712.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="979.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">67.5%</text>
+  <rect x="1083.0" y="631.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1102.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">32.5%</text>
+  <rect x="1162.5" y="182.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1181.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">82.5%</text>
+  <rect x="1285.0" y="281.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="1304.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">17.5%</text>
   <rect x="1168.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="1181.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <text x="1181.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">70%</text>
   <rect x="1291.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
-  <text x="1304.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">45%</text>
-  <rect x="1168.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1181.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">50%</text>
-  <rect x="1291.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1304.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">50%</text>
+  <text x="1304.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">30%</text>
+  <rect x="1162.5" y="712.0" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1181.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">72.5%</text>
+  <rect x="1285.0" y="631.5" width="38" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1304.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">27.5%</text>
   <rect x="1370.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="1383.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">60%</text>
+  <text x="1383.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">70%</text>
   <rect x="1493.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
-  <text x="1506.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">40%</text>
+  <text x="1506.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">30%</text>
   <rect x="1370.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="1383.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <text x="1383.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">70%</text>
   <rect x="1493.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1506.0" y="463.8" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <text x="1506.0" y="463.8" text-anchor="middle" class="f pill" fill="#0E7C66">30%</text>
   <rect x="1370.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1383.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <text x="1383.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">85%</text>
   <rect x="1493.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
-  <text x="1506.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <text x="1506.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">15%</text>
   <rect x="20" y="826" width="1564" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
   <line x1="36" y1="848" x2="68" y2="848" stroke="#1E293B" stroke-width="2" marker-end="url(#arrBlk)"/>
   <text x="76" y="852" class="f leg">Actual adoption / build-on</text>
@@ -427,7 +427,7 @@
   <line x1="726" y1="848" x2="758" y2="848" stroke="#0E7C66" stroke-width="2" marker-end="url(#arrGrn)"/>
   <text x="766" y="852" class="f leg">Empirical &amp; open-infra validation</text>
   <rect x="975" y="841" width="28" height="14" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
-  <text x="989" y="851" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
-  <text x="1010" y="852" class="f leg">Upstream contribution share (Σ=100% per target; strictly src_date ≤ dst_date)</text>
+  <text x="989" y="851" text-anchor="middle" class="f pill" fill="#1E293B">50%</text>
+  <text x="1010" y="852" class="f leg">Estimated upstream share (Σ=100% per target, start dates ordered)</text>
   <text x="36" y="872" class="f leg" style="fill:#0B2447;font-weight:700;font-size:10.4px;">Interactive drill-down explorer (81 subnodes + contributor shares): https://triza-cn.github.io/ingenuity-commons-seed/TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html</text>
 </svg>

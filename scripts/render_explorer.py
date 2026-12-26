@@ -22,6 +22,11 @@ import math
 import os
 import re
 
+if __package__:
+    from .lineage_flow import allocate, historical_view, require
+else:
+    from lineage_flow import allocate, historical_view, require
+
 REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ATLAS_JSON = os.path.join(REPO_ROOT, "atlas", "human_thought_atlas.json")
 AMEND_DIR = os.path.join(REPO_ROOT, "atlas", "amendments")
@@ -86,7 +91,7 @@ def enrich_contribution_shares(atlas):
 
         total_score = sum(raw_scores) or 1.0
         for e, sc in zip(in_edges, raw_scores):
-            share_pct = round(100.0 * sc / total_score, 1)
+            share_pct = 100.0 * sc / total_score
             e["contrib_share_pct"] = share_pct
             e["contrib_basis"] = (
                 "curated_pillar_prior"
@@ -130,6 +135,8 @@ def enrich_contribution_shares(atlas):
                     if key in edge_lookup:
                         e = edge_lookup[key]
                         e["evidence_tier"] = am.get("evidence_tier", e["evidence_tier"])
+                        if am.get("contrib_share_pct") is not None:
+                            e["archived_share_pct"] = am["contrib_share_pct"]
                         e["contrib_share_pct"] = am.get("contrib_share_pct", e["contrib_share_pct"])
                         e["contrib_basis"] = f"{am.get('evidence_tier')} ({am.get('role_class', '')})"
                         e["mention_count"] = am.get("mention_count")
@@ -142,6 +149,22 @@ def enrich_contribution_shares(atlas):
                         applied += 1
         atlas.setdefault("stats", {})["e1tAuditedEdges"] = applied
         atlas.setdefault("stats", {})["domainReclassifiedNodes"] = reclassified
+
+
+    # Apply display rounding once per target, *after* the last amendment.
+    for target, edges in incoming.items():
+        dst = nodes_by_id[target]
+        for e in edges:
+            src = nodes_by_id[e["source"]]
+            year = src.get("first_public_year") or src.get("year")
+            require(not year or not dst.get("year") or int(year) <= int(dst["year"]),
+                    f"Reversed publication years {src['id']} -> {target}")
+        scores = [e["contrib_share_pct"] for e in edges]
+        if not any(scores):
+            # A set of excluded references is not evidence of attribution.
+            continue
+        for e, ticks in zip(edges, allocate(scores)):
+            e["contrib_share_pct"] = ticks / 10
 
 
 def load_micro_graphs():
@@ -157,9 +180,11 @@ def load_micro_graphs():
         if not os.path.exists(fp):
             continue
         raw = json.load(open(fp, "r", encoding="utf-8"))
+        details, m_edges, excluded = historical_view(raw)
         m_nodes = []
         for n in raw.get("nodes", []):
             m_nodes.append({
+                **details[n["id"]],
                 "id": n["id"],
                 "title": n.get("title", n["id"]),
                 "sub": n.get("sub", ""),
@@ -169,21 +194,8 @@ def load_micro_graphs():
                 "col": n.get("col", 0),
                 "slot": n.get("slot", 0),
             })
-        m_edges = []
-        for e in raw.get("edges", []):
-            phi = None
-            ms = e.get("macro_shapley") or e.get("shapley")
-            if isinstance(ms, dict) and isinstance(ms.get("phi"), (int, float)):
-                phi = round(ms["phi"] * 100.0, 1)
-            elif isinstance(ms, (int, float)):
-                phi = round(ms * 100.0, 1)
-            m_edges.append({
-                "source": e.get("from"),
-                "target": e.get("to"),
-                "relation": e.get("type", "lineage"),
-                "contrib_share_pct": phi,
-            })
-        res[nid] = {"label": label, "nodes": m_nodes, "edges": m_edges}
+        res[nid] = {"label": label.split(" (")[0] + f" ({len(m_nodes)} nodes, {len(m_edges)} edges)",
+                    "nodes": m_nodes, "edges": m_edges, "excluded": excluded}
     return res
 
 
@@ -808,7 +820,7 @@ function renderMacro() {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
     const isAuto = e.evidence_tier === "E0_auto_citation_crawl";
-    const pct = e.contrib_share_pct || 15;
+    const pct = e.contrib_share_pct ?? 15;
     const sw = Math.max(1.0, Math.min(4.2, 0.8 + pct / 18));
     const mx = (a.x + b.x) / 2;
     out += `<path d="M ${{a.x}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x}} ${{b.y}}" fill="none" stroke="${{isAuto ? '#475569' : '#38bdf8'}}" stroke-width="${{sw.toFixed(2)}}" stroke-dasharray="${{isAuto ? '5,4' : ''}}" opacity="${{isAuto ? 0.6 : 0.85}}" marker-end="url(#arr)"/>`;
@@ -848,9 +860,11 @@ function renderMicro(parentId) {{
     const a = pos.get(e.source), b = pos.get(e.target);
     if (!a || !b) return;
     const mx = (a.x + b.x) / 2;
-    const my = (a.y + b.y) / 2;
+    const parallel = mg.edges.filter(t => t.source===e.source && t.target===e.target);
+    const offset = (parallel.indexOf(e) - (parallel.length-1)/2)*36;
+    const my = (a.y + b.y) / 2 + offset;
     const sw = e.contrib_share_pct ? Math.max(1.4, Math.min(4.8, 1.0 + e.contrib_share_pct / 16)) : 1.8;
-    out += `<path d="M ${{a.x+100}} ${{a.y}} C ${{mx}} ${{a.y}}, ${{mx}} ${{b.y}}, ${{b.x-100}} ${{b.y}}" fill="none" stroke="#fbbf24" stroke-width="${{sw.toFixed(2)}}" opacity="0.82" marker-end="url(#arr)"/>`;
+    out += `<path d="M ${{a.x+100}} ${{a.y}} C ${{mx}} ${{a.y+offset*4/3}}, ${{mx}} ${{b.y+offset*4/3}}, ${{b.x-100}} ${{b.y}}" fill="none" stroke="#fbbf24" stroke-width="${{sw.toFixed(2)}}" opacity="0.82" marker-end="url(#arr)"/>`;
     if (e.contrib_share_pct != null) {{
       out += `<rect x="${{mx-24}}" y="${{my-10}}" width="48" height="18" rx="9" fill="#0f172a" stroke="#fbbf24" stroke-width="1"/>
               <text x="${{mx}}" y="${{my+3}}" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700">${{e.contrib_share_pct}}%</text>`;
@@ -979,12 +993,20 @@ window.selectMicroNode = function(parentId, mid) {{
   const n = mg?.nodes.find(x => x.id === mid);
   if (!n) return;
   const inc = (mg.edges || []).filter(e => e.target === mid);
-  const barHtml = inc.length ? `<div class="contrib-box"><div style="font-size:12px;color:#fbbf24;font-weight:700;margin-bottom:6px">★ 微图谱核验前序贡献率 (Shapley / Prior)</div>` +
+  if (n.local_pct) inc.push({{source:"本地起点",relation:"无外部来源",contrib_share_pct:n.local_pct}});
+  const inputHtml = Object.entries(n.inputs || {{}}).map(([id,rows]) =>
+    '<div class="kv"><b>'+id+'</b> · 汇总权重 '+n.child_weights[id]+'<br>'+
+    (rows.map(e => (e.kind==='internal'?'内部 ':'外部 ')+e.from+' '+e.share_pct+'%').join(' + ')||'起点，无入边')+'</div>').join('');
+  const refs = mg.excluded.filter(e=>e.target===mid).map(e=>e.source+(e.reason==='date'?' 日期倒置':' 原先验为零'));
+  const barHtml = inc.length ? `<div class="contrib-box"><div style="font-size:12px;color:#fbbf24;font-weight:700;margin-bottom:6px">上游贡献率 · 自底向上估算</div>` +
     inc.map(e => `<div class="contrib-row"><div class="contrib-head"><span>${{e.source}} (${{e.relation}})</span><span style="color:#fbbf24;font-weight:700">${{e.contrib_share_pct != null ? e.contrib_share_pct + '%' : '待标定'}}</span></div></div>`).join("") + `</div>` : "";
   document.getElementById("inspector").innerHTML = `
     <h2>${{n.title}}</h2>
     <div><span class="badge b-micro">微图谱节点 · ${{n.id}}</span><span class="badge b-domain">${{n.date || ''}}</span></div>
     ${{barHtml}}
+    ${{inputHtml}}
+    <div class="kv">档案先验按落点分配，外部合计与每条内部边等权。缺少子权重时等分。日期范围重叠时先后待核。</div>
+    ${{refs.length ? '<div class="kv">仅留档，无归因 · '+refs.join('，')+'</div>' : ''}}
     <div class="kv"><b>层级:</b> ${{n.tier || 'N/A'}}</div>
     <div class="kv"><b>摘要:</b> ${{n.sub || ''}}</div>
     <div class="kv"><b>详情:</b> ${{n.detail || '暂无补充'}}</div>
@@ -1016,7 +1038,7 @@ window.selectNode = function(id) {{
       : `综合语义重合 + 对数被引 + 时序衰减归一化；经志愿者 Byline 精读正文后可升级为 E1-t 实证份额。`;
     contribHtml = `<div class="contrib-box">
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px">
-        <span style="font-size:12px;font-weight:700;color:#f8fafc">前序工作贡献率排行 (${{inc.length}})</span>
+        <span style="font-size:12px;font-weight:700;color:#f8fafc">前序贡献率 · 归一化展示 (${{inc.length}})</span>
         ${{hdrBadge}}
       </div>
       <div style="font-size:11px;color:#94a3b8;margin-bottom:8px">${{subNote}}</div>` +

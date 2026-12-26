@@ -2297,3 +2297,15 @@
 {"source": "OA_W2011301426", "target": "S2_3f5e43a355e2110d", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 153}
 {"source": "OA_W2011301426", "target": "S2_c5d19699f59b9bdd", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 153}
 {"source": "OA_W2011301426", "target": "S2_6b7f04a42084b624", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 153}
+{"source": "OA_W1991148746", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1994688157", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1978416272", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1989175805", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1533335323", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1602344543", "target": "OA_W2094366129", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W2006206079", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W2037781104", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W2007095775", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W2040038329", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W2026920679", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}
+{"source": "OA_W1521656879", "target": "OA_W2167095271", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 154}

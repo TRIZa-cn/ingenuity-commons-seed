@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T20:19:40Z",
+  "generatedAt": "2026-12-26T20:29:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1668,
-    "totalEdges": 2299,
+    "totalNodes": 1682,
+    "totalEdges": 2311,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1644,
-    "completedRounds": 153,
-    "lastUpdatedAt": "2026-12-26T20:19:40Z"
+    "autoCrawledNodes": 1658,
+    "completedRounds": 154,
+    "lastUpdatedAt": "2026-12-26T20:29:53Z"
   },
   "nodes": [
     {
@@ -5522,6 +5522,22 @@
       "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=413); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2037781104",
+      "title": "Cortical microstimulation influences perceptual judgements of motion direction",
+      "authors": "C. Daniel Salzman; Kenneth H. Britten; William T. Newsome",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1038/346174a0",
+      "openalex_id": "https://openalex.org/W2037781104",
+      "cited_by_count": 1008,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=1,008); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2045271686",
       "title": "A Bridging Model for Parallel Computation",
       "authors": "Leslie Gabriel Valiant",
@@ -5696,6 +5712,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=6,960); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1533335323",
+      "title": "CTLA-4 and CD28 activated lymphocyte molecules are closely related in both mouse and human as to sequence, message expression, gene structur",
+      "authors": "K Harper; Christine Balzano; Éric Rouvier et al.",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.4049/jimmunol.147.3.1037",
+      "openalex_id": "https://openalex.org/W1533335323",
+      "cited_by_count": 484,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=484); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1967263393",
@@ -6002,6 +6034,22 @@
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,452); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1602344543",
+      "title": "Identification and distribution of the costimulatory receptor CD28 in the mouse",
+      "authors": "Jane A. Gross; Eleni Callas; James Patrick Allison",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "tier": "L154_TopAncestor",
+      "doi": "10.4049/jimmunol.149.2.380",
+      "openalex_id": "https://openalex.org/W1602344543",
+      "cited_by_count": 343,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=343); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1804524409",
       "title": "The Rediscovery of the Mind",
       "authors": "John Rogers Searle",
@@ -6016,6 +6064,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 54,
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1978416272",
+      "title": "Costimulation of antitumor immunity by the B7 counterreceptor for the T lymphocyte molecules CD28 and CTLA-4",
+      "authors": "Lieping Chen; Stephanie Ashe; William Brady et al.",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/s0092-8674(05)80059-5",
+      "openalex_id": "https://openalex.org/W1978416272",
+      "cited_by_count": 1104,
+      "ref_count": 50,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=1,104); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2020725861",
@@ -6274,6 +6338,22 @@
       "summary": "Round-128 TopAncestor (Physics; cited_by=1,124); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1991148746",
+      "title": "Vaccination with irradiated tumor cells engineered to secrete murine granulocyte-macrophage colony-stimulating factor stimulates potent, spe",
+      "authors": "Glenn Dranoff; Elizabeth M. Jaffee; Audrey J. Lazenby et al.",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1073/pnas.90.8.3539",
+      "openalex_id": "https://openalex.org/W1991148746",
+      "cited_by_count": 2922,
+      "ref_count": 28,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=2,922); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2006674865",
       "title": "Social loafing: A meta-analytic review and theoretical integration.",
       "authors": "Steven J. Karau; Kipling D. Williams",
@@ -6498,6 +6578,22 @@
       "summary": "Round-91 TopDescendant (Cybersecurity; OpenAlex cited_by=2,958); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1994688157",
+      "title": "The B7 and CD28 receptor families",
+      "authors": "Carl H. June; Jeffrey A. Bluestone; Lee Marshall Nadler et al.",
+      "year": 1994,
+      "domain": "Cybersecurity",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/0167-5699(94)90080-9",
+      "openalex_id": "https://openalex.org/W1994688157",
+      "cited_by_count": 1392,
+      "ref_count": 84,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=1,392); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2107878631",
       "title": "Learning long-term dependencies with gradient descent is difficult",
       "authors": "Yoshua Bengio; Patrice Y. Simard; Paolo Frasconi",
@@ -6672,6 +6768,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135,
       "summary": "Round-135 TopAncestor (Hardware; cited_by=754); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1989175805",
+      "title": "New perspectives of C1328-137-mediated T cell costimulation",
+      "authors": "Jeffrey A. Bluestone",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/1074-7613(95)90000-4",
+      "openalex_id": "https://openalex.org/W1989175805",
+      "cited_by_count": 540,
+      "ref_count": 42,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=540); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1993845689",
@@ -7120,6 +7232,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 102,
       "summary": "Round-102 TopAncestor (World Models; OpenAlex cited_by=779); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2094366129",
+      "title": "Enhancement of Antitumor Immunity by CTLA-4 Blockade",
+      "authors": "Dana R. Leach; Matthew F. Krummel; James Patrick Allison",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "tier": "L154_HighImpactSeed",
+      "doi": "10.1126/science.271.5256.1734",
+      "openalex_id": "https://openalex.org/W2094366129",
+      "cited_by_count": 4528,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 HighImpactSeed (Biology & Med; cited_by=4,528); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2107726111",
@@ -8512,6 +8640,22 @@
       "summary": "Round-144 TopAncestor (Cybersecurity; cited_by=7,462); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1521656879",
+      "title": "Laminar sources of synaptic input to cortical inhibitory interneurons and pyramidal neurons",
+      "authors": "Jami L. M. Dantzker; Edward M. Callaway",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1038/76656",
+      "openalex_id": "https://openalex.org/W1521656879",
+      "cited_by_count": 345,
+      "ref_count": 46,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=345); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1534477342",
       "title": "Ensemble Methods in Machine Learning",
       "authors": "Thomas G. Dietterich",
@@ -9552,6 +9696,22 @@
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=891); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2006206079",
+      "title": "Complex Movements Evoked by Microstimulation of Precentral Cortex",
+      "authors": "Michael S. A. Graziano; Charlotte S. R. Taylor; Tirin Moore",
+      "year": 2002,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/s0896-6273(02)00698-0",
+      "openalex_id": "https://openalex.org/W2006206079",
+      "cited_by_count": 1057,
+      "ref_count": 56,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=1,057); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2012365979",
       "title": "Near-optimal sparse fourier representations via sampling",
       "authors": "Anna C. Gilbert; Sudipto Guha; Piotr Indyk et al.",
@@ -9566,6 +9726,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Computing & AI; cited_by=304); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2026920679",
+      "title": "Selective Photostimulation of Genetically ChARGed Neurons",
+      "authors": "Boris V. Zemelman; Georgia A. Lee; Minna Ng et al.",
+      "year": 2002,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/s0896-6273(01)00574-8",
+      "openalex_id": "https://openalex.org/W2026920679",
+      "cited_by_count": 624,
+      "ref_count": 58,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=624); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2041688602",
@@ -10528,6 +10704,22 @@
       "summary": "Round-92 TopAncestor (Computing & AI; OpenAlex cited_by=7,501); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2007095775",
+      "title": "Excitation-Neurogenesis Coupling in Adult Neural Stem/Progenitor Cells",
+      "authors": "Karl A. Deisseroth; Sheela Singla; Hiroki Toda et al.",
+      "year": 2004,
+      "domain": "Cybersecurity",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1016/s0896-6273(04)00266-1",
+      "openalex_id": "https://openalex.org/W2007095775",
+      "cited_by_count": 759,
+      "ref_count": 80,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=759); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2033819227",
       "title": "Multiple View Geometry in Computer Vision",
       "authors": "Richard I. Hartley; Andrew Zisserman",
@@ -10992,6 +11184,22 @@
       "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=298); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2040038329",
+      "title": "Excitatory cortical neurons form fine-scale functional networks",
+      "authors": "Yumiko Yoshimura; Jami L. M. Dantzker; Edward M. Callaway",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L154_TopAncestor",
+      "doi": "10.1038/nature03252",
+      "openalex_id": "https://openalex.org/W2040038329",
+      "cited_by_count": 680,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 TopAncestor (Biology & Med; cited_by=680); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2072544276",
       "title": "Burnout and work engagement among teachers",
       "authors": "Jari Hakanen; Arnold B. Bakker; Wilmar B. Schaufeli",
@@ -11166,6 +11374,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=2,239); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2167095271",
+      "title": "Millisecond-timescale, genetically targeted optical control of neural activity",
+      "authors": "Edward Stuart Boyden; Feng Zhang; Ernst Bamberg et al.",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L154_HighImpactSeed",
+      "doi": "10.1038/nn1525",
+      "openalex_id": "https://openalex.org/W2167095271",
+      "cited_by_count": 5760,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154,
+      "summary": "Round-154 HighImpactSeed (Biology & Med; cited_by=5,760); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2170518204",
@@ -42763,6 +42987,90 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 153
+    },
+    {
+      "source": "OA_W1991148746",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1994688157",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1978416272",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1989175805",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1533335323",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1602344543",
+      "target": "OA_W2094366129",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W2006206079",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W2037781104",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W2007095775",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W2040038329",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W2026920679",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
+    },
+    {
+      "source": "OA_W1521656879",
+      "target": "OA_W2167095271",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 154
     }
   ]
 }

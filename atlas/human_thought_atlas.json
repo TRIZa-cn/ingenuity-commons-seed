@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T17:19:51Z",
+  "generatedAt": "2026-12-26T17:30:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1503,
-    "totalEdges": 2151,
+    "totalNodes": 1517,
+    "totalEdges": 2163,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1479,
-    "completedRounds": 135,
-    "lastUpdatedAt": "2026-12-26T17:19:51Z"
+    "autoCrawledNodes": 1493,
+    "completedRounds": 136,
+    "lastUpdatedAt": "2026-12-26T17:30:00Z"
   },
   "nodes": [
     {
@@ -1846,6 +1846,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,898); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1613559169",
+      "title": "Aperture Synthesis with a Non-Regular Distribution of Interferometer Baselines",
+      "authors": "J. A. Högbom",
+      "year": 1974,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1613559169",
+      "cited_by_count": 3255,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=3,255); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1655990431",
       "title": "The Design and Analysis of Computer Algorithms",
       "authors": "Alfred V. Aho; John E. Hopcroft",
@@ -2498,6 +2514,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 122,
       "summary": "Round-122 TopAncestor (Hardware; cited_by=271); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1665848147",
+      "title": "Image of a spherical black hole with thin accretion disk.",
+      "authors": "Jean‐Pierre Luminet",
+      "year": 1979,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1665848147",
+      "cited_by_count": 1335,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=1,335); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1728173818",
@@ -4898,6 +4930,22 @@
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2032490333",
+      "title": "STM investigation of single layer graphite structures produced on Pt(111) by hydrocarbon decomposition",
+      "authors": "T. A. Land; Thomas Michely; Rolf Jürgen Behm et al.",
+      "year": 1992,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1016/0039-6028(92)90183-7",
+      "openalex_id": "https://openalex.org/W2032490333",
+      "cited_by_count": 707,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=707); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2087347434",
       "title": "A training algorithm for optimal margin classifiers",
       "authors": "Bernhard E. Boser; Isabelle Guyon; Vladimir N. Vapnik",
@@ -6050,6 +6098,22 @@
       "summary": "Round-92 TopAncestor (Computing & AI; OpenAlex cited_by=33,568); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1598581722",
+      "title": "Graphitic cones and the nucleation of curved carbon surfaces",
+      "authors": "A. Krishnan; Erik Dujardin; Michael M. J. Treacy et al.",
+      "year": 1997,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1038/41284",
+      "openalex_id": "https://openalex.org/W1598581722",
+      "cited_by_count": 753,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=753); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1660562555",
       "title": "Handbook of applied cryptography",
       "authors": "Alfred Menezes; Paul C. van Oorschot; Scott A. Vanstone et al.",
@@ -6784,6 +6848,22 @@
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=2,895); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1551745221",
+      "title": "Formation of the radio jet in M87 at 100 Schwarzschild radii from the central black hole",
+      "authors": "William Junor; J. A. Biretta; Mario Livio",
+      "year": 1999,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1038/44780",
+      "openalex_id": "https://openalex.org/W1551745221",
+      "cited_by_count": 466,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=466); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1576520375",
       "title": "Making Large-Scale SVM Learning Practical",
       "authors": "Thorsten Joachims",
@@ -7216,6 +7296,22 @@
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=10,462); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1980516378",
+      "title": "Nanotube Molecular Wires as Chemical Sensors",
+      "authors": "Jing Kong; Nathan Franklin; Chongwu Zhou et al.",
+      "year": 2000,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1126/science.287.5453.622",
+      "openalex_id": "https://openalex.org/W1980516378",
+      "cited_by_count": 6714,
+      "ref_count": 25,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=6,714); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1984374364",
       "title": "Efficient identification of Web communities",
       "authors": "Gary William Flake; Steve Lawrence; Clyde Lee Giles",
@@ -7632,6 +7728,22 @@
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=23,661); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1999115975",
+      "title": "Organic thin-film transistors: A review of recent advances",
+      "authors": "Christos D. Dimitrakopoulos; Debra J. Mascaro",
+      "year": 2001,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1147/rd.451.0011",
+      "openalex_id": "https://openalex.org/W1999115975",
+      "cited_by_count": 1368,
+      "ref_count": 64,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=1,368); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1999602050",
       "title": "On the design and quantification of privacy preserving data mining algorithms",
       "authors": "Dakshi Agrawal; Charų C. Aggarwal",
@@ -7984,6 +8096,22 @@
       "summary": "Round-21 TopAncestor (Computing & AI; OpenAlex cited_by=8,511); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2070716620",
+      "title": "Intercalation compounds of graphite",
+      "authors": "Mildred S. Dresselhaus; G. Dresselhaus",
+      "year": 2002,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1080/00018730110113644",
+      "openalex_id": "https://openalex.org/W2070716620",
+      "cited_by_count": 1977,
+      "ref_count": 374,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=1,977); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2077190448",
       "title": "Identification of genes that are associated with DNA repeats in prokaryotes",
       "authors": "Ruud Jansen; Jan D. A. van Embden; Wim Gaastra et al.",
@@ -8014,6 +8142,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 TopAncestor (Hardware; cited_by=3,479); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2094963548",
+      "title": "Carbon Nanotubes--the Route Toward Applications",
+      "authors": "Ray H. Baughman; Anvar A. Zakhidov; Walt A. de Heer",
+      "year": 2002,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1126/science.1060928",
+      "openalex_id": "https://openalex.org/W2094963548",
+      "cited_by_count": 11563,
+      "ref_count": 60,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=11,563); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2120409145",
@@ -8270,6 +8414,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=1,424); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1665346145",
+      "title": "AIPS, the VLA, and the VLBA",
+      "authors": "Eric W. Greisen",
+      "year": 2003,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1007/0-306-48080-8_7",
+      "openalex_id": "https://openalex.org/W1665346145",
+      "cited_by_count": 765,
+      "ref_count": 35,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=765); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1673584506",
@@ -8766,6 +8926,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 55,
       "summary": "Round-55 TopAncestor (Computing & AI; OpenAlex cited_by=16,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2058122340",
+      "title": "Electric Field Effect in Atomically Thin Carbon Films",
+      "authors": "Kostya S. Novoselov; Andre K. Geim; Sergey V. Morozov et al.",
+      "year": 2004,
+      "domain": "Physics",
+      "tier": "L136_HighImpactSeed",
+      "doi": "10.1126/science.1102896",
+      "openalex_id": "https://openalex.org/W2058122340",
+      "cited_by_count": 75342,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 HighImpactSeed (Physics; cited_by=75,342); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2104692292",
@@ -12272,6 +12448,22 @@
       "summary": "Round-32 TopAncestor (Cybersecurity; OpenAlex cited_by=9,824); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1912595871",
+      "title": "GRMHD simulations of magnetized advection-dominated accretion on a non-spinning black hole: role of outflows",
+      "authors": "Ramesh Narayan; Aleksander Sądowski; Robert F. Penna et al.",
+      "year": 2012,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1111/j.1365-2966.2012.22002.x",
+      "openalex_id": "https://openalex.org/W1912595871",
+      "cited_by_count": 605,
+      "ref_count": 69,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=605); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1983485726",
       "title": "The economy of brain network organization",
       "authors": "Edward Thomas Bullmore; Olaf Sporns",
@@ -15631,6 +15823,22 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W1633529777",
+      "title": "Interferometry and Synthesis in Radio Astronomy",
+      "authors": "Alexander Thompson; James M. Moran; George W. Swenson",
+      "year": 2017,
+      "domain": "Physics",
+      "tier": "L136_TopAncestor",
+      "doi": "10.1007/978-3-319-44431-4",
+      "openalex_id": "https://openalex.org/W1633529777",
+      "cited_by_count": 1523,
+      "ref_count": 957,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 TopAncestor (Physics; cited_by=1,523); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2120575449",
       "title": "Julia: A Fresh Approach to Numerical Computing",
       "authors": "Jeff Bezanson; Alan S. Edelman; Stefan Karpinski et al.",
@@ -18252,6 +18460,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 39,
       "summary": "Round-39 TopDescendant (Cybersecurity; OpenAlex cited_by=2,431); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2936349953",
+      "title": "First M87 Event Horizon Telescope Results. I. The Shadow of the Supermassive Black Hole",
+      "authors": "Kazunori Akiyama; A. Alberdi; Walter Alef et al.",
+      "year": 2019,
+      "domain": "Physics",
+      "tier": "L136_HighImpactSeed",
+      "doi": "10.3847/2041-8213/ab0ec7",
+      "openalex_id": "https://openalex.org/W2936349953",
+      "cited_by_count": 7463,
+      "ref_count": 170,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136,
+      "summary": "Round-136 HighImpactSeed (Physics; cited_by=7,463); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2937049145",
@@ -39087,6 +39311,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135
+    },
+    {
+      "source": "OA_W2094963548",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1980516378",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W2070716620",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1999115975",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1598581722",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W2032490333",
+      "target": "OA_W2058122340",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1613559169",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1633529777",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1665848147",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1665346145",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1912595871",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
+    },
+    {
+      "source": "OA_W1551745221",
+      "target": "OA_W2936349953",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 136
     }
   ]
 }

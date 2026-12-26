@@ -22,7 +22,7 @@ def pack(manifest, output):
     return hashlib.sha256(output.read_bytes()).hexdigest()
 
 
-def receive(archive, expected, inbox=INBOX_ROOT):
+def receive(archive, expected, inbox=INBOX_ROOT, *, expected_worker=None):
     if archive.stat().st_size > 5_000_000 or hashlib.sha256(archive.read_bytes()).hexdigest()!=expected:
         raise ValueError("Wrong archive size or digest")
     with zipfile.ZipFile(archive) as bundle, tempfile.TemporaryDirectory() as tmp:
@@ -35,7 +35,10 @@ def receive(archive, expected, inbox=INBOX_ROOT):
         manifest=next(f for f in files if f.filename.endswith(".manifest.json"))
         if manifest.file_size>65536:
             raise ValueError("Oversized manifest")
-        worker=slugify(json.loads(bundle.read(manifest))["worker_id"])
+        declared=json.loads(bundle.read(manifest))["worker_id"]
+        if expected_worker is not None and declared!=expected_worker:
+            raise ValueError("sender does not match assigned worker")
+        worker=slugify(declared)
         if not re.fullmatch(r"[a-z0-9_]{1,48}",worker):
             raise ValueError("Invalid worker name")
         stage=Path(tmp)/worker

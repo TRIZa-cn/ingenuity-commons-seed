@@ -75,7 +75,7 @@ def read_batch(path):
                 row["authors"] = "; ".join(row["authors"])
             if set(row)-set("id title year domain authors doi cited_by_count lod evidence_tier submitted_by summary".split()):
                 raise ValueError("unexpected work fields")
-            if not row["title"].strip() or any(not isinstance(row[k],str) or "<" in row[k] for k in ("authors","title","summary")):
+            if type(row["lod"]) is not int or row["lod"] not in (2,3) or not row["title"].strip() or any(not isinstance(row[k],str) or "<" in row[k] for k in ("authors","title","summary")):
                 raise ValueError("invalid text fields")
             if row.get("doi") is not None and not re.fullmatch(r'10[.][0-9]{4,9}/[^"\s]+',row["doi"]):
                 raise ValueError("invalid DOI")
@@ -83,6 +83,8 @@ def read_batch(path):
         elif rec["record_type"] == "edge" and row["relation"]=="cites_landmark":
             if set(row)!=set("source target relation evidence_tier submitted_by".split()):
                 raise ValueError("unexpected edge fields")
+            if not all(isinstance(row[k],str) and 0<len(row[k])<=200 for k in ("source","target")):
+                raise ValueError("invalid edge endpoint")
             edges.append(row)
         else:
             raise ValueError("unknown record")
@@ -176,7 +178,7 @@ def main() -> None:
         ledger_entries.append({
             "timestamp_utc": datetime.now(timezone.utc).isoformat(),
             "worker_id": m["worker_id"],
-            "contributor": m.get("contributor", m["worker_id"]),
+            "contributor": m["worker_id"],
             "domain": m["domain"],
             "batch_sha256": actual_sha,
             "accepted_nodes": batch_nodes_ok,

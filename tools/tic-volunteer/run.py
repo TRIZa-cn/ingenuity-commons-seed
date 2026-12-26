@@ -19,6 +19,9 @@ def main():
     if "--check" in sys.argv:
         print("PASS offline package verification")
         return
+    if "--plan" in sys.argv:
+        print((ROOT/"PLAN.md").read_text("utf-8"))
+        return
     worker=input("Public worker ID (letters/digits, no personal details): ").strip().lower()
     if not re.fullmatch("[a-z0-9][a-z0-9_-]{0,47}",worker):
         raise SystemExit("Invalid ID")
@@ -28,6 +31,7 @@ def main():
     choice=input("Domain number [0]: ").strip() or "0"
     if choice not in map(str,range(len(options))):
         raise SystemExit("Invalid choice")
+    print("One round, no uploads. Ctrl+C stops.")
     folder=ROOT/"atlas"/"inbox"/slugify(worker)
     before=set(folder.glob("*.manifest.json"))
     subprocess.run([sys.executable,"-B",str(ROOT/"scripts"/"tic_worker.py"),"--worker-id",worker,
@@ -36,9 +40,11 @@ def main():
     if not manifests:
         print("No qualifying new records. Nothing to send.")
     for m in manifests:
-        out=ROOT/(slugify(worker)+"_"+m.name.split(".")[0]+".zip")
+        out=ROOT/("TIC-"+slugify(worker)+"_"+m.name.split(".")[0]+".zip")
         digest=pack(m,out)
-        print("Return only",out.name,"and SHA-256",digest)
+        out.with_suffix(".zip.sha256").write_text(digest+"  "+out.name+"\n","ascii")
+        print("Return only",out.name,"and the following line:")
+        print("TIC-SUBMIT",worker,digest)
 
 
 if __name__=="__main__":

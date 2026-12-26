@@ -8,7 +8,8 @@ root=Path(__file__).resolve().parents[1]
 
 
 def build(target):
-    files={f:(root/"tools"/"tic-volunteer"/f).read_bytes() for f in ["run.py","run.bat","run.sh","README.md"]}
+    files={f:(root/"tools"/"tic-volunteer"/f).read_bytes() for f in ["run.py","run.bat","run.sh","README.md","PLAN.md","skills/tic-volunteer/SKILL.md","check.bat"]}
+    files["check.bat"]=files["check.bat"].replace(b"\r\n",b"\n").replace(b"\n",b"\r\n")
     files["run.bat"]=files["run.bat"].replace(b"\r\n",b"\n").replace(b"\n",b"\r\n")
     for name in ["scripts/tic_worker.py","scripts/ecs_merge_coordinator.py","scripts/tic_return.py",
                  "atlas/human_thought_atlas.json"]:

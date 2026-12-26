@@ -57,3 +57,37 @@ class Handoff(unittest.TestCase):
         self.assertEqual(w.pick_domain("Engineering & Hardware",counts),"Hardware")
         with self.assertRaises(ValueError):
             w.pick_domain("unknown",counts)
+
+    def test_signed_seat_enforcement(self):
+        archive=self.root/"result.zip"
+        sha=pack(self.meta,archive)
+        with self.assertRaisesRegex(ValueError,"sender"):
+            receive(archive,sha,self.root/"incoming",expected_worker="other")
+        self.assertFalse((self.root/"incoming").exists())
+
+    def test_isolated_branch(self):
+        import subprocess
+        import os
+        bare=self.root/"test.git"
+        home=self.root/"working"
+        home.mkdir()
+        def git(*args):
+            return subprocess.check_output(["git",*args],cwd=home,stderr=subprocess.DEVNULL)
+        with patch.dict(os.environ,dict(GIT_AUTHOR_NAME="Example",GIT_AUTHOR_EMAIL="test@example.org",
+                                       GIT_COMMITTER_NAME="Example",GIT_COMMITTER_EMAIL="test@example.org")):
+            git("init","--bare","-b","main",str(bare))
+            git("init","-b","main")
+            git("remote","add","origin",str(bare))
+            git("commit","--allow-empty","-m","base")
+            git("push","origin","main")
+            (home/"note").write_text("keep staged")
+            git("add","note")
+            before=git("status","--porcelain","-b")
+            p=home/"atlas/inbox/test_worker"/self.path.name
+            p.parent.mkdir(parents=True)
+            p.write_bytes(self.path.read_bytes())
+            p.with_suffix(".manifest.json").write_bytes(self.meta.read_bytes())
+            with patch.object(w,"REPO_ROOT",home):
+                w.push_worker_branch("test-worker",p)
+            self.assertEqual(git("status","--porcelain","-b","--","note"),before)
+            self.assertEqual(len(git("--git-dir="+str(bare),"ls-tree","-r","--name-only","worker/test_worker").splitlines()),2)

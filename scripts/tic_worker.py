@@ -122,7 +122,11 @@ def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dic
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
             return json.loads(resp.read().decode("utf-8"))
-    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, json.JSONDecodeError):
+    except urllib.error.HTTPError as exc:
+        if exc.code in (401,403,429):
+            raise SystemExit(f"OpenAlex HTTP {exc.code}. Stop this round and check access/quota.")
+        return None
+    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
         return None
 
 
@@ -240,7 +244,8 @@ def run_one_batch(
                 break
             w = fetch_oa_work(cand["id"], mailto=mailto)
             time.sleep(0.35)
-            expanded_set.add(cand["id"])
+            if w:
+                expanded_set.add(cand["id"])
             if w and w.get("referenced_works"):
                 frontiers.append(w)
 
@@ -333,18 +338,39 @@ def run_one_batch(
 
 
 def push_worker_branch(worker_id: str, batch_path: Path) -> None:
+    # Never switch, stage or write state in the contributor's checkout.
+    import tempfile
+    from shutil import copyfile
+    if __package__:
+        from .tic_return import read_batch
+    else:
+        from tic_return import read_batch
+    manifest=batch_path.with_suffix(".manifest.json")
+    if read_batch(manifest)[0]["worker_id"] != worker_id:
+        raise ValueError("Wrong batch owner")
     branch = f"worker/{slugify(worker_id)}"
-    manifest_path = batch_path.with_suffix(".manifest.json")
-    current = subprocess.check_output(["git","branch","--show-current"],cwd=REPO_ROOT,text=True).strip()
-    if current != branch:
-        subprocess.run(["git", "switch", "-c", branch], cwd=REPO_ROOT, check=True)
-    subprocess.run(["git", "add", str(batch_path), str(manifest_path)], cwd=REPO_ROOT, check=True)
-    subprocess.run(
-        ["git", "commit", "--only", "-m", f"inbox({worker_id}): add {batch_path.stem}", "--", str(batch_path), str(manifest_path)],
-        cwd=REPO_ROOT,
-        check=True,
-    )
-    subprocess.run(["git", "push", "-u", "origin", branch], cwd=REPO_ROOT, check=True)
+    origin = subprocess.check_output(["git","remote","get-url","origin"],cwd=REPO_ROOT,text=True).strip()
+    with tempfile.TemporaryDirectory() as tmp:
+        def git(*args):
+            subprocess.run(["git",*args],cwd=tmp,check=True)
+        git("clone","--quiet","--no-checkout","--",origin,".")
+        has = subprocess.run(["git","show-ref","--verify","--quiet","refs/remotes/origin/"+branch],cwd=tmp)
+        base="origin/"+branch if has.returncode==0 else "origin/main"
+        git("read-tree",base)
+        paths=[]
+        for source in (batch_path,manifest):
+            rel=source.relative_to(REPO_ROOT)
+            dest=Path(tmp)/rel
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            if subprocess.run(["git","ls-files","--error-unmatch","--",str(rel)],cwd=tmp,capture_output=True).returncode==0:
+                raise ValueError("Already submitted path")
+            copyfile(source,dest)
+            paths.append(str(rel))
+        git("add","-f","--",*paths)
+        # Point HEAD at the parent without checking out any remote files.
+        git("update-ref","--no-deref","HEAD",base)
+        git("commit","-m",f"inbox({worker_id}): add {batch_path.stem}")
+        git("push","origin","HEAD:refs/heads/"+branch)
 
 
 def main() -> None:

@@ -66,5 +66,10 @@ if __name__ == "__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("archive",type=Path)
     parser.add_argument("sha256",help="Digest supplied separately by the submitting seat")
+    parser.add_argument("--expected-worker",required=True,
+                        help="Use the externally verified assignment, never a value copied from the manifest")
     args=parser.parse_args()
-    print(receive(args.archive,args.sha256.lower()))
+    try:
+        print(receive(args.archive,args.sha256.lower(),expected_worker=args.expected_worker))
+    except (ValueError,KeyError,TypeError,OSError,zipfile.BadZipFile,StopIteration) as error:
+        parser.error(f"Rejected archive: {error}")

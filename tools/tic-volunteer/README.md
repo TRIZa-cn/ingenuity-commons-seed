@@ -10,6 +10,8 @@
 
 新数据以 E0 候选边进入复核。请提供人工确认的跨学科归类和文献出处。摘要只能校验内容，贡献身份以原节点的签名回传为依据。种子标签、被引次数和日期需复核，候选条数不直接换算成贡献份额。
 
-RC2 内含程序、基准快照、PLAN.md 学科任务表和可选的本地 Agent 技能 skills/tic-volunteer。无需安装其他插件。Windows 双击 check.bat 可离线自检，run.bat 执行单轮。若系统找不到 Python，请先从 python.org 安装 Python 3.11 或更新版本。重启时沿用同一目录和代号。Ctrl+C 可停止，不开启后台。收到 401、403 或 429 时停止并回报错误码。默认不安装到任何宿主，也不会自动加入群聊。
+RC2.1 内含程序、基准快照、PLAN.md 学科任务表和可选的本地 Agent 技能 skills/tic-volunteer。无需安装其他插件。Windows 双击 check.bat 可离线自检，run.bat 执行单轮。若系统找不到 Python，请先从 python.org 安装 Python 3.11 或更新版本。重启时沿用同一目录和代号。Ctrl+C 可停止，不开启后台。收到 401、403 或 429 时停止并回报错误码。默认不安装到任何宿主，也不会自动加入群聊。
 
 如需可选的群聊协作，请用自己的账户在 https://triza.cn/app/#downloads 获取 TRIZaNet 并向房主申请。外部志愿者可以完全省略此步。
+
+协调端专用命令为 python scripts/tic_return.py 结果.zip 核验过的SHA256 --expected-worker 已分配代号。请先从签名消息或邀请人原渠道核实代号，不得从 ZIP 反填。此命令只做本地接收检查。外部志愿者无需执行。

@@ -91,3 +91,20 @@ class Handoff(unittest.TestCase):
                 w.push_worker_branch("test-worker",p)
             self.assertEqual(git("status","--porcelain","-b","--","note"),before)
             self.assertEqual(len(git("--git-dir="+str(bare),"ls-tree","-r","--name-only","worker/test_worker").splitlines()),2)
+
+    def test_cli_refuses_unbound_or_different_worker(self):
+        import subprocess,sys
+        z=self.root/"batch.zip"
+        argv=[sys.executable,"-B","scripts/tic_return.py",str(z),pack(self.meta,z)]
+        for extra,needle in [([],b"--expected-worker"),(["--expected-worker","other"],b"sender")]:
+            proc=subprocess.run(argv+extra,capture_output=True)
+            self.assertEqual(proc.returncode,2)
+            self.assertIn(needle,proc.stderr)
+            self.assertNotIn(b"Traceback",proc.stderr)
+
+    def test_network_failure_is_not_zero(self):
+        import urllib.error
+        for reason in (TimeoutError(),urllib.error.HTTPError("url",429,"limit",{},None),
+                       urllib.error.HTTPError("url",503,"gateway",{},None)):
+            with patch.object(w.urllib.request,"urlopen",side_effect=reason),self.assertRaises(SystemExit):
+                w.fetch_oa_work("W1234")

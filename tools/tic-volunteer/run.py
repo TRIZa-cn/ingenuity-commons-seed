@@ -48,4 +48,11 @@ def main():
 
 
 if __name__=="__main__":
-    main()
+    try:
+        main()
+    except (KeyboardInterrupt,EOFError):
+        sys.exit("Cancelled. No upload was attempted.")
+    except subprocess.CalledProcessError as error:
+        sys.exit(f"Round stopped ({error.returncode}). Nothing was uploaded.")
+    except (ValueError,OSError) as error:
+        sys.exit(f"Package or local data check failed: {error}")

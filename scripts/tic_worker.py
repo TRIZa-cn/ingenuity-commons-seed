@@ -121,13 +121,19 @@ def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dic
     req = urllib.request.Request(url, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=timeout) as resp:
-            return json.loads(resp.read().decode("utf-8"))
+            value=json.loads(resp.read().decode("utf-8"))
+            if not isinstance(value,dict) or not re.fullmatch(r"W[0-9]+",str(value.get("id","")).rsplit("/",1)[-1]):
+                raise SystemExit("OpenAlex returned an invalid work. No complete round.")
+            return value
     except urllib.error.HTTPError as exc:
         if exc.code in (401,403,429):
             raise SystemExit(f"OpenAlex HTTP {exc.code}. Stop this round and check access/quota.")
-        return None
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError):
-        return None
+        if exc.code in (404,410):
+            print(f"[SKIP] OpenAlex HTTP {exc.code}: record unavailable.")
+            return None
+        raise SystemExit(f"OpenAlex HTTP {exc.code}. No complete round.")
+    except (OSError,UnicodeError,json.JSONDecodeError) as exc:
+        raise SystemExit(f"OpenAlex query failed ({type(exc).__name__}). No complete round.")
 
 
 def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None:
@@ -412,4 +418,7 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        sys.exit("Cancelled. No further requests.")

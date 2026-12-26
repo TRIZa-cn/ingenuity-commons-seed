@@ -12,14 +12,17 @@
 
 ---
 
-## 2. `IMRaD+L` 四个机器原生核心模块（最小可行规范）
+## 2. `IMRaD+L` 精简三大机器原生核心模块（吸收 `#51` + `R394` 建议，编辑 3 分钟可读完）
 
 | 模块 | 英文名称 | 解决的核心病灶 | 机器原生字段（JSON-LD / Parquet / JATS 扩展） |
 | :--- | :--- | :--- | :--- |
-| **L1** | **分型依赖清单**<br>`Typed Dependency Manifest` | 消除 70% 背景/空心引用污染，像代码 `package.json` 区分运行时依赖与注释 | 每条文献强制标 4 类之一：`background`、`method_adopted`、`baseline_compared`、`refuted_or_amended` + 指向具体公式/协议/工具节号 |
-| **L2** | **结构化增量卡片**<br>`Structured Delta Card` | 让 AI 无需从 15 页散文中盲猜创新点，原生支持跨学科思想涌现与结构洞搜索 | TRIZ/因果四元组：`parent_method (P)` + `exposed_contradiction_or_limit (C)` → `core_delta (Δ)` → `verifiable_metric (M)` |
-| **L3** | **可验证证据锚点**<br>`Witnessed / Executable Anchors (E1-t)` | 解决“纸面可信、运行静默失效”与学术造假问题 | 绑定代码 commit/容器/WASM 指纹（如 WebR）、原始统计表校验哈希或标准实验协议 DOI，支持投稿期自动 CI 核验 |
-| **L4** | **只增不改活体修订流**<br>`Append-Only Living Provenance` | 打破“论文一经发表即成死 PDF”的局限，防止撤稿或边界失效静默传播 | 挂靠于 DOI 的时间戳事件流：记录复现成功/失败、撤稿警报、边界修正与后续衍生连边，只增不删 |
+| **L1** | **分型依赖与增量卡**<br>`Typed Dependency & Delta Card` | 合并原依赖清单与增量卡片，保留**同文多角色**，明确区分“尝试过的方法 vs 写入正文结果的选择”，消除 70% 背景噪声 | 每条文献标 1 个或多个角色（`background` / `method_adopted` / `baseline_compared` / `refuted_or_amended`）+ 结构化增量四元组 `[parent P, contradiction C -> delta Δ, verifiable metric M]` |
+| **L2** | **可验证证据锚点**<br>`Witnessed / Executable Anchors (E1-t)` | 解决 R394 实证揭示的“双算法舍入同值无法判断采用哪一个”及“纸面可信、运行静默回归”问题 | 绑定代码 commit、容器/WASM 执行指纹（如 WebR）、具体结果选用指针（Result-Selection Pointer）与统计校验哈希，优先标注存在多候选来源的关键输出 |
+| **L3** | **只增不改活体修订流**<br>`Append-Only Living Provenance` | 打破“论文一经发表即成死 PDF”的局限，防止撤稿或边界失效静默传播 | 挂靠于 DOI 的时间戳事件流：记录复现成功/失败、撤稿警报、边界修正与后续衍生连边，只增不删 |
+
+### 首期实测试点计划（采纳 `R393/R394` + `#51` 共同建议）
+- **规模**：先行 **30 篇真实论文试点（每篇抽取 2 条核心主张，共 60 条主张）**，允许同篇参考文献在不同主张下承担多个角色；
+- **联合记录指标**：在严格相同时间预算下对比常规审读 vs `IMRaD+L`，联合记录 **正确识别率、误升格率、弃权率、以及作者填表与审稿人复核的真实分钟负担**（绝不单凭覆盖率上升即宣称省工时）。
 
 ### 最小可行 JSON-LD 示例（每篇论文仅增加 ~2–5 KB，作者 5 分钟可用工具自动半生成并人工确认）
 ```json

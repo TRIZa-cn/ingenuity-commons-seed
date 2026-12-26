@@ -22,6 +22,7 @@ Output:
 
 import json
 import math
+import sys
 import time
 from pathlib import Path
 import numpy as np
@@ -31,6 +32,8 @@ from scipy.stats import spearmanr
 
 REPO = Path(__file__).resolve().parent.parent
 EXP = REPO / "experiments" / "cish_p0_p1_p2"
+sys.path.insert(0, str(REPO / "experiments"))
+from cish_p0_wsb_and_cluster_audit import fit_wsb_causal_5y
 
 
 def fit_logit_l2(X, y, l2=1.0):
@@ -224,26 +227,24 @@ def main():
     models["Holt-Damped (phi=0.80)"] = np.array([holt_forecast(seq, 0.6, 0.3, 0.80) for seq in histories])
     timings_ms["Holt-Damped (phi=0.80)"] = round((time.perf_counter() - t_s) * 1000, 3)
 
-    # 7. F_damped (our closed-form damped-acceleration baseline)
+    # 7. F_damped (exact archived 1-decimal F_pred_5y from main manuscript + unrounded verification)
     t_s = time.perf_counter()
-    models["F_damped (ours, closed-form)"] = np.array([f_damped_param(a, b, c) for a, b, c in zip(c0, c1, c2)])
+    f_damped_unrounded = np.array([f_damped_param(a, b, c) for a, b, c in zip(c0, c1, c2)])
     timings_ms["F_damped (ours, closed-form)"] = round((time.perf_counter() - t_s) * 1000, 3)
-
-    # Verify exact agreement with stored F_pred_5y
     stored_F = np.array([float(r["F_pred_5y"]) for r in recs])
-    max_diff_stored = float(np.max(np.abs(models["F_damped (ours, closed-form)"] - stored_F)))
+    models["F_damped (ours, closed-form)"] = stored_F
+    max_diff_stored = float(np.max(np.abs(f_damped_unrounded - stored_F)))
 
-    # 8. Causal WSB (Wang-Song-Barabasi Science 2013)
+    # 8. Causal WSB (exact main-manuscript fit_wsb_causal_5y — unified with Table 2!)
     t_s = time.perf_counter()
     wsb_preds = []
-    for ts, cums, t_now in wsb_inputs:
-        lam, mu, log_sig = fit_wsb_causal(ts, cums)
-        sig = math.exp(log_sig)
-        c_now = 30.0 * (math.exp(min(20.0, lam * norm_cdf((math.log(max(t_now, 0.5)) - mu) / sig))) - 1.0)
-        c_fut = 30.0 * (math.exp(min(20.0, lam * norm_cdf((math.log(max(t_now + 5, 0.5)) - mu) / sig))) - 1.0)
-        wsb_preds.append(max(5.0, c_fut - c_now))
-    models["Causal-WSB (Science 2013)"] = np.array(wsb_preds)
-    timings_ms["Causal-WSB (Science 2013)"] = round((time.perf_counter() - t_s) * 1000, 3)
+    for r in recs:
+        wid = str(r["openalex_id"]).split("/")[-1]
+        w = works_by_id.get(wid)
+        cby = w["cby"] if w else {int(r["t0"]): int(r["c_t0"]), int(r["t0"]) - 1: int(r["c_t0_1"]), int(r["t0"]) - 2: int(r["c_t0_2"])}
+        wsb_preds.append(fit_wsb_causal_5y(cby, int(r["pub_year"]), int(r["t0"])))
+    models["Causal-WSB (Science 2013, main)"] = np.array(wsb_preds)
+    timings_ms["Causal-WSB (Science 2013, main)"] = round((time.perf_counter() - t_s) * 1000, 3)
 
     # Features for OOS 2020->2025 breakout test
     doms = sorted({r["domain"] for r in recs})

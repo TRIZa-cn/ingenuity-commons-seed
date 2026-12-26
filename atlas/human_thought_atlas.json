@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T14:55:42Z",
+  "generatedAt": "2026-12-26T15:03:32Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1362,
+    "totalNodes": 1364,
     "totalEdges": 2016,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1338,
-    "completedRounds": 120,
-    "lastUpdatedAt": "2026-12-26T14:55:42Z"
+    "autoCrawledNodes": 1340,
+    "completedRounds": 121,
+    "lastUpdatedAt": "2026-12-26T15:03:32Z"
   },
   "nodes": [
     {
@@ -2258,6 +2258,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=11,237); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1976575875",
+      "title": "The case for the reduced instruction set computer",
+      "authors": "David A. Patterson; David R. Ditzel",
+      "year": 1980,
+      "domain": "Hardware",
+      "tier": "L121_HighImpactSeed",
+      "doi": "10.1145/641914.641917",
+      "openalex_id": "https://openalex.org/W1976575875",
+      "cited_by_count": 268,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 121,
+      "summary": "Round-121 HighImpactSeed (Hardware; cited_by=268); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2001340112",
@@ -5694,6 +5710,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=6,045); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2140646852",
+      "title": "Experimental evaluation of impact ionization coefficients in GaN",
+      "authors": "Kazuaki Kunihiro; K. Kasahara; Yuji Takahashi et al.",
+      "year": 1999,
+      "domain": "Hardware",
+      "tier": "L121_HighImpactSeed",
+      "doi": "10.1109/55.806100",
+      "openalex_id": "https://openalex.org/W2140646852",
+      "cited_by_count": 184,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 121,
+      "summary": "Round-121 HighImpactSeed (Hardware; cited_by=184); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2150375089",

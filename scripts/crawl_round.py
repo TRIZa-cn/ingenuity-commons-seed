@@ -247,23 +247,89 @@ def domain_slug(domain):
     return domain.lower().replace(" & ", "_").replace(" ", "_")
 
 
+OPENALEX_LIST_EXHAUSTED = False
+
+
 def openalex_get(url):
+    global OPENALEX_LIST_EXHAUSTED
+    if OPENALEX_LIST_EXHAUSTED and "filter=" in url:
+        raise RuntimeError("OpenAlex daily list budget exhausted (fast failover to Semantic Scholar)")
     sep = "&" if "?" in url else "?"
     if "mailto=" not in url:
         url = f"{url}{sep}mailto=liuwy@zgclab.edu.cn"
-    time.sleep(0.75)
-    for attempt in range(5):
+    time.sleep(0.35)
+    for attempt in range(3):
         req = urllib.request.Request(url, headers=HEADERS)
         try:
-            with urllib.request.urlopen(req, timeout=20) as resp:
+            with urllib.request.urlopen(req, timeout=18) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
-                ra = e.headers.get("Retry-After") if e.headers else None
-                wait_s = float(ra) if (ra and ra.isdigit()) else min(25.0, 2.5 * (2 ** attempt))
-                time.sleep(wait_s)
+            body = ""
+            try:
+                body = e.read().decode("utf-8", "ignore")
+            except Exception:
+                pass
+            if e.code == 429 and "Insufficient budget" in body:
+                if "filter=" in url:
+                    OPENALEX_LIST_EXHAUSTED = True
+                raise RuntimeError("OpenAlex 429 daily budget exhausted") from e
+            if e.code in (429, 500, 502, 503, 504) and attempt < 2:
+                time.sleep(2.0 * (attempt + 1))
                 continue
             raise
+
+
+def _s2_paper_to_work(p):
+    if not p or not p.get("title"):
+        return None
+    ext = p.get("externalIds") or {}
+    doi = ext.get("DOI")
+    pid = (p.get("paperId") or hashlib.sha1(p["title"].encode("utf-8")).hexdigest())[:16]
+    authors = [{"author": {"display_name": a.get("name")}} for a in (p.get("authors") or [])[:4] if a.get("name")]
+    return {
+        "id": f"https://semanticscholar.org/S2_{pid}",
+        "doi": f"https://doi.org/{doi}" if doi else None,
+        "title": p.get("title"),
+        "publication_year": p.get("year"),
+        "cited_by_count": p.get("citationCount") or 0,
+        "authorships": authors,
+        "referenced_works": [],
+        "primary_topic": {},
+        "topics": [],
+    }
+
+
+def fetch_s2_neighborhood(doi):
+    """Official Semantic Scholar Graph API fallback returning (ancestors, descendants) in one polite GET."""
+    if not doi:
+        return [], []
+    clean_doi = doi.replace("https://doi.org/", "").strip()
+    q = urllib.parse.quote(clean_doi, safe="")
+    fields = (
+        "paperId,title,year,citationCount,authors,"
+        "references.paperId,references.title,references.year,references.citationCount,references.authors,references.externalIds,"
+        "citations.paperId,citations.title,citations.year,citations.citationCount,citations.authors,citations.externalIds"
+    )
+    url = f"https://api.semanticscholar.org/graph/v1/paper/DOI:{q}?fields={fields}"
+    time.sleep(1.1)
+    for attempt in range(3):
+        req = urllib.request.Request(url, headers=HEADERS)
+        try:
+            with urllib.request.urlopen(req, timeout=22) as resp:
+                data = json.loads(resp.read().decode("utf-8"))
+            ancs = [w for w in (_s2_paper_to_work(x) for x in (data.get("references") or [])) if w]
+            descs = [w for w in (_s2_paper_to_work(x) for x in (data.get("citations") or [])) if w]
+            return ancs, descs
+        except urllib.error.HTTPError as e:
+            if e.code == 429 and attempt < 2:
+                time.sleep(3.0 * (attempt + 1))
+                continue
+            print(f"  [WARN] S2 neighborhood fetch failed ({clean_doi}): HTTP {e.code}")
+            return [], []
+        except Exception as e:
+            print(f"  [WARN] S2 neighborhood fetch failed ({clean_doi}): {e}")
+            return [], []
+    return [], []
 
 
 SELECT_FIELDS = "id,doi,title,publication_year,cited_by_count,authorships,referenced_works,primary_topic,topics"
@@ -504,8 +570,12 @@ def rebuild_index(nodes, edges, history_rows):
 
 def make_auto_node(w, domain, round_num, role_tag):
     oa_id = w["id"]
+    if "semanticscholar.org/S2_" in oa_id:
+        nid = f"S2_{oa_id.split('S2_')[-1]}"
+    else:
+        nid = f"OA_{oa_id.split('/')[-1]}"
     return {
-        "id": f"OA_{oa_id.split('/')[-1]}",
+        "id": nid,
         "title": (w.get("title") or "Untitled")[:140],
         "authors": fmt_authors(w.get("authorships")),
         "year": w.get("publication_year"),
@@ -518,7 +588,7 @@ def make_auto_node(w, domain, round_num, role_tag):
         "expandable": True,
         "evidence_tier": "E0_auto_citation_crawl",
         "crawler_round": round_num,
-        "summary": f"Round-{round_num} {role_tag} ({domain}; OpenAlex cited_by={w.get('cited_by_count', 0):,}); awaiting volunteer Byline E1-t audit.",
+        "summary": f"Round-{round_num} {role_tag} ({domain}; cited_by={w.get('cited_by_count', 0):,}); awaiting volunteer Byline E1-t audit.",
     }
 
 
@@ -586,11 +656,22 @@ def main():
     # 3. Bidirectional expansion: Top-K Backward (ancestors) + Top-K Forward (descendants)
     for center_nid, center_work in frontier:
         cy = center_work.get("publication_year") or 2020
+        center_doi = (center_work.get("doi") or "").replace("https://doi.org/", "") or nodes[center_nid].get("doi")
 
         # 3a. BACKWARD (referenced_works -> highest-cited ancestors)
         ref_ids = center_work.get("referenced_works") or []
-        if ref_ids:
-            anc_cands = fetch_batch(ref_ids[:40])
+        anc_cands = fetch_batch(ref_ids[:40]) if ref_ids else []
+        fwd_cands = fetch_forward_citing(center_work["id"], top_k=args.top_k)
+
+        # Automatic dual-engine failover to Semantic Scholar when OpenAlex list budget is exhausted
+        if (not anc_cands and not fwd_cands) and center_doi:
+            s2_anc, s2_fwd = fetch_s2_neighborhood(center_doi)
+            if not anc_cands:
+                anc_cands = s2_anc
+            if not fwd_cands:
+                fwd_cands = s2_fwd
+
+        if anc_cands:
             valid_anc = [
                 a for a in anc_cands
                 if a.get("title") and isinstance(a.get("publication_year"), int) and a["publication_year"] <= cy
@@ -598,8 +679,11 @@ def main():
             valid_anc.sort(key=lambda x: x.get("cited_by_count") or 0, reverse=True)
             for anc in valid_anc[: args.top_k]:
                 oa_id = anc["id"]
+                anc_doi = (anc.get("doi") or "").replace("https://doi.org/", "").lower()
                 if oa_id in oa_to_id:
                     anc_nid = oa_to_id[oa_id]
+                elif anc_doi and anc_doi in doi_to_id:
+                    anc_nid = doi_to_id[anc_doi]
                 else:
                     true_dom = classify_domain(anc, domain)
                     n_obj = make_auto_node(anc, true_dom, round_num, "TopAncestor")
@@ -619,39 +703,40 @@ def main():
                     }
                     edges[(anc_nid, center_nid)] = e_obj
                     new_edges.append(e_obj)
-            time.sleep(0.15)
 
         # 3b. FORWARD (cites:center -> highest-cited descendants)
-        fwd_cands = fetch_forward_citing(center_work["id"], top_k=args.top_k)
-        valid_fwd = [
-            f for f in fwd_cands
-            if f.get("title") and isinstance(f.get("publication_year"), int) and f["publication_year"] >= cy
-        ]
-        valid_fwd.sort(key=lambda x: x.get("cited_by_count") or 0, reverse=True)
-        for desc in valid_fwd[: args.top_k]:
-            oa_id = desc["id"]
-            if oa_id in oa_to_id:
-                desc_nid = oa_to_id[oa_id]
-            else:
-                true_dom = classify_domain(desc, domain)
-                n_obj = make_auto_node(desc, true_dom, round_num, "TopDescendant")
-                desc_nid = n_obj["id"]
-                nodes[desc_nid] = n_obj
-                oa_to_id[oa_id] = desc_nid
-                if n_obj["doi"]:
-                    doi_to_id[n_obj["doi"].lower()] = desc_nid
-                new_nodes_by_domain[true_dom].append(n_obj)
-            if center_nid != desc_nid and (center_nid, desc_nid) not in edges:
-                e_obj = {
-                    "source": center_nid,
-                    "target": desc_nid,
-                    "relation": "cited_by_descendant_candidate",
-                    "evidence_tier": "E0_auto_citation_crawl",
-                    "crawler_round": round_num,
-                }
-                edges[(center_nid, desc_nid)] = e_obj
-                new_edges.append(e_obj)
-        time.sleep(0.15)
+        if fwd_cands:
+            valid_fwd = [
+                f for f in fwd_cands
+                if f.get("title") and isinstance(f.get("publication_year"), int) and f["publication_year"] >= cy
+            ]
+            valid_fwd.sort(key=lambda x: x.get("cited_by_count") or 0, reverse=True)
+            for desc in valid_fwd[: args.top_k]:
+                oa_id = desc["id"]
+                desc_doi = (desc.get("doi") or "").replace("https://doi.org/", "").lower()
+                if oa_id in oa_to_id:
+                    desc_nid = oa_to_id[oa_id]
+                elif desc_doi and desc_doi in doi_to_id:
+                    desc_nid = doi_to_id[desc_doi]
+                else:
+                    true_dom = classify_domain(desc, domain)
+                    n_obj = make_auto_node(desc, true_dom, round_num, "TopDescendant")
+                    desc_nid = n_obj["id"]
+                    nodes[desc_nid] = n_obj
+                    oa_to_id[oa_id] = desc_nid
+                    if n_obj["doi"]:
+                        doi_to_id[n_obj["doi"].lower()] = desc_nid
+                    new_nodes_by_domain[true_dom].append(n_obj)
+                if center_nid != desc_nid and (center_nid, desc_nid) not in edges:
+                    e_obj = {
+                        "source": center_nid,
+                        "target": desc_nid,
+                        "relation": "cited_by_descendant_candidate",
+                        "evidence_tier": "E0_auto_citation_crawl",
+                        "crawler_round": round_num,
+                    }
+                    edges[(center_nid, desc_nid)] = e_obj
+                    new_edges.append(e_obj)
 
     # 4. Append strictly to shard JSONL files (Append-Only!)
     total_new_nodes = 0

@@ -1,6 +1,6 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T19:30:16Z",
+  "generated_utc": "2026-12-26T19:39:51Z",
   "counts": {
     "atlas_nodes": 1635,
     "atlas_edges": 2269,
@@ -17,9 +17,9 @@
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 38.63,
-    "duckdb_parquet_cross_domain_join_ms": 40.62,
-    "csr_full_graph_2hop_scan_ms": 21.76
+    "parse_raw_jsonl_shards_ms": 28.69,
+    "duckdb_parquet_cross_domain_join_ms": 55.27,
+    "csr_full_graph_2hop_scan_ms": 21.56
   },
   "top_cross_domain_bridges": [
     {
@@ -48,13 +48,13 @@
       "edges": 59
     },
     {
-      "src_domain": "Biology & Med",
-      "dst_domain": "World Models",
+      "src_domain": "World Models",
+      "dst_domain": "Biology & Med",
       "edges": 43
     },
     {
-      "src_domain": "World Models",
-      "dst_domain": "Biology & Med",
+      "src_domain": "Biology & Med",
+      "dst_domain": "World Models",
       "edges": 43
     },
     {

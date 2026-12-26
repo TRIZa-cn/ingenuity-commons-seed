@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T18:59:47Z",
+  "generatedAt": "2026-12-26T19:11:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1616,
-    "totalEdges": 2251,
+    "totalNodes": 1629,
+    "totalEdges": 2263,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1592,
-    "completedRounds": 145,
-    "lastUpdatedAt": "2026-12-26T18:59:47Z"
+    "autoCrawledNodes": 1605,
+    "completedRounds": 146,
+    "lastUpdatedAt": "2026-12-26T19:11:34Z"
   },
   "nodes": [
     {
@@ -586,6 +586,22 @@
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=14,123); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2079145130",
+      "title": "Prediction and Entropy of Printed English",
+      "authors": "Claude E. Shannon",
+      "year": 1951,
+      "domain": "Cybersecurity",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1002/j.1538-7305.1951.tb01366.x",
+      "openalex_id": "https://openalex.org/W2079145130",
+      "cited_by_count": 3501,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Cybersecurity; cited_by=3,501); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1985940938",
       "title": "A quantitative description of membrane current and its application to conduction and excitation in nerve",
       "authors": "Alan Lloyd Hodgkin; Andrew Fielding Huxley",
@@ -1094,6 +1110,22 @@
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=649); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2084312697",
+      "title": "Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, Aequorea",
+      "authors": "Osamu Shimomura; Frank H. Johnson; Yo Saiga",
+      "year": 1962,
+      "domain": "Cybersecurity",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1002/jcp.1030590302",
+      "openalex_id": "https://openalex.org/W2084312697",
+      "cited_by_count": 3606,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Cybersecurity; cited_by=3,606); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2116360511",
       "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
       "authors": "David Hunter Hubel; Torsten Nils Wiesel",
@@ -1590,6 +1622,22 @@
       "summary": "Round-48 TopDescendant (Cybersecurity; OpenAlex cited_by=11,264); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967134681",
+      "title": "Repeated Sequences in DNA",
+      "authors": "Roy J. Britten; David E. Kohne",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1126/science.161.3841.529",
+      "openalex_id": "https://openalex.org/W1967134681",
+      "cited_by_count": 3084,
+      "ref_count": 67,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=3,084); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1969483458",
       "title": "A Formal Basis for the Heuristic Determination of Minimum Cost Paths",
       "authors": "Peter E. Hart; Nils J. Nilsson; Bertram Raphael",
@@ -1620,6 +1668,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=855); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2016638271",
+      "title": "Kinetics of renaturation of DNA",
+      "authors": "James G. Wetmur; Norman Davidson",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1016/0022-2836(68)90414-2",
+      "openalex_id": "https://openalex.org/W2016638271",
+      "cited_by_count": 1519,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=1,519); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2024483577",
@@ -5138,6 +5202,22 @@
       "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=413); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2055043387",
+      "title": "Basic Local Alignment Search Tool",
+      "authors": "Stephen F. Altschul; Warren R. Gish; Webb Miller et al.",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1016/s0022-2836(05)80360-2",
+      "openalex_id": "https://openalex.org/W2055043387",
+      "cited_by_count": 109603,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=109,603); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2062706881",
       "title": "Fuzzy logic in control systems: fuzzy logic controller. I",
       "authors": "C.C. Lee",
@@ -7298,6 +7378,22 @@
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=1,559); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1893444436",
+      "title": "The Major Cell Populations of the Mouse Retina",
+      "authors": "Chang‐Jin Jeon; Enrica Strettoi; Richard H. Masland",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1523/jneurosci.18-21-08936.1998",
+      "openalex_id": "https://openalex.org/W1893444436",
+      "cited_by_count": 1603,
+      "ref_count": 35,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=1,603); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1975846642",
       "title": "Boosting the margin: a new explanation for the effectiveness of voting methods",
       "authors": "Peter L. Bartlett; Yoav Freund; Wee Sun Lee et al.",
@@ -8686,6 +8782,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 9,
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=23,661); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1981233250",
+      "title": "Dynamic Pattern Formation in a Vesicle-Generating Microfluidic Device",
+      "authors": "Todd A. Thorsen; Richard W. Roberts; Frances H. Arnold et al.",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1103/physrevlett.86.4163",
+      "openalex_id": "https://openalex.org/W1981233250",
+      "cited_by_count": 2424,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=2,424); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1999115975",
@@ -14096,6 +14208,22 @@
       "summary": "Round-102 TopAncestor (World Models; OpenAlex cited_by=1,078); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2101234009",
+      "title": "Scikit-learn: Machine Learning in Python",
+      "authors": "Fabián Pedregosa; Gael P. Varoquaux; Alexandre Gramfort et al.",
+      "year": 2012,
+      "domain": "Computing & AI",
+      "tier": "L146_TopAncestor",
+      "doi": "10.48550/arxiv.1201.0490",
+      "openalex_id": "https://openalex.org/W2101234009",
+      "cited_by_count": 54051,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Computing & AI; cited_by=54,051); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2102166818",
       "title": "Making a “Completely Blind” Image Quality Analyzer",
       "authors": "Anish Mittal; Rajiv Soundararajan; Alan Conrad Bovik",
@@ -14528,6 +14656,22 @@
       "summary": "Round-123 TopAncestor (Systems & Standards; cited_by=2,974); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1982729887",
+      "title": "viSNE enables visualization of high dimensional single-cell data and reveals phenotypic heterogeneity of leukemia",
+      "authors": "El-ad David Amir; Kara Lynn Davis; Michelle D. Tadmor et al.",
+      "year": 2013,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1038/nbt.2594",
+      "openalex_id": "https://openalex.org/W1982729887",
+      "cited_by_count": 1628,
+      "ref_count": 34,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=1,628); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1994341528",
       "title": "Structural and Functional Brain Networks: From Connections to Cognition",
       "authors": "Hae‐Jeong Park; Karl John Friston",
@@ -14574,6 +14718,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=1,308); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2019552331",
+      "title": "Smart-seq2 for sensitive full-length transcriptome profiling in single cells",
+      "authors": "Simone Picelli; Åsa K. Björklund; Omid R. Faridani et al.",
+      "year": 2013,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1038/nmeth.2639",
+      "openalex_id": "https://openalex.org/W2019552331",
+      "cited_by_count": 2480,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=2,480); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2028223155",
@@ -15310,6 +15470,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 22,
       "summary": "Round-22 TopDescendant (Cybersecurity; OpenAlex cited_by=6,626); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2102461176",
+      "title": "UniRef clusters: a comprehensive and scalable alternative for improving sequence similarity searches",
+      "authors": "Barış Ethem Süzek; Yuqi Wang; Hongzhan Huang et al.",
+      "year": 2014,
+      "domain": "Biology & Med",
+      "tier": "L146_TopAncestor",
+      "doi": "10.1093/bioinformatics/btu739",
+      "openalex_id": "https://openalex.org/W2102461176",
+      "cited_by_count": 2154,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 TopAncestor (Biology & Med; cited_by=2,154); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2102605133",
@@ -16158,6 +16334,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=56,634); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2102212449",
+      "title": "Highly Parallel Genome-wide Expression Profiling of Individual Cells Using Nanoliter Droplets",
+      "authors": "Evan Z. Macosko; Anindita Basu; Rahul Satija et al.",
+      "year": 2015,
+      "domain": "Biology & Med",
+      "tier": "L146_HighImpactSeed",
+      "doi": "10.1016/j.cell.2015.05.002",
+      "openalex_id": "https://openalex.org/W2102212449",
+      "cited_by_count": 7560,
+      "ref_count": 42,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 HighImpactSeed (Biology & Med; cited_by=7,560); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2117539524",
@@ -23372,6 +23564,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 45,
       "summary": "Round-45 TopAncestor (Computing & AI; OpenAlex cited_by=31,205); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4327550249",
+      "title": "Evolutionary-scale prediction of atomic-level protein structure with a language model",
+      "authors": "Zeming Lin; Halil Akin; Roshan Rao et al.",
+      "year": 2023,
+      "domain": "Biology & Med",
+      "tier": "L146_HighImpactSeed",
+      "doi": "10.1126/science.ade2574",
+      "openalex_id": "https://openalex.org/W4327550249",
+      "cited_by_count": 8283,
+      "ref_count": 77,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146,
+      "summary": "Round-146 HighImpactSeed (Biology & Med; cited_by=8,283); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4327810158",
@@ -41595,6 +41803,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 145
+    },
+    {
+      "source": "OA_W2055043387",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2101234009",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "B_CRISPR_2012",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2084312697",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2079145130",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2102461176",
+      "target": "OA_W4327550249",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W1967134681",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2019552331",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W1981233250",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W1982729887",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W1893444436",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
+    },
+    {
+      "source": "OA_W2016638271",
+      "target": "OA_W2102212449",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 146
     }
   ]
 }

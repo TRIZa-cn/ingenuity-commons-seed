@@ -198,6 +198,7 @@ def render():
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>倕思薪火 · TRIZᵃ Ingenuity Commons (TIC) — 人类思想谱系交互全图</title>
 <link rel="icon" type="image/svg+xml" href="tic-logo.svg" />
 <style>
@@ -280,6 +281,34 @@ def render():
   .legend {{ position: absolute; left: 14px; bottom: 14px; background: rgba(15,23,42,0.94); border: 1px solid #334155; border-radius: 8px; padding: 9px 13px; font-size: 11px; color: #cbd5e1; pointer-events: none; line-height: 1.7; }}
   .dot {{ display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 4px; vertical-align: middle; }}
   .shape-icon {{ display: inline-block; font-weight: 700; margin-right: 3px; }}
+
+  .mobile-tools {{ display:none }}
+  @media (max-width: 760px) {{
+    *, *::before, *::after {{ box-sizing:border-box }}
+    html, body {{ width:100%; max-width:100vw; height:100dvh; overflow-x:hidden; overflow-y:auto }}
+    header {{ padding:10px 12px 6px; gap:6px; flex:none; max-width:100% }}
+    header > div {{ min-width:0; max-width:100% }}
+    header h1 {{ font-size:14px; line-height:1.3; word-break:break-word }}
+    .stats {{ font-size:11px; white-space:normal }}
+    .controls,.quick-bar {{ width:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:thin }}
+    .controls > *, .quick-bar > *, #breadcrumbBar > * {{ flex:none; white-space:nowrap; min-height:40px; font-size:14px }}
+    .controls input[type=text] {{ order:-1; font-size:16px }}
+    .controls select {{ max-width:45vw }}
+    .quick-bar {{ flex:none; padding:5px 12px }}
+    .chip {{ border-radius:20px; padding:4px 14px }}
+    #breadcrumbBar {{ flex:none; overflow-x:auto; padding:0 12px }}
+    #crumbText {{ display:flex; gap:4px; align-items:center }}
+    main {{ flex-direction:column; min-height:440px }}
+    #canvasWrap {{ flex:1 1 48%; touch-action:pinch-zoom }}
+    aside {{ width:100%; flex:1 1 52%; min-height:0; padding:10px 12px; border-top:1px solid #334155; border-left:0; overflow-wrap:anywhere }}
+    .legend {{ display:none; inset:8px 62px auto 8px; max-height:calc(100% - 16px); overflow:auto; touch-action:pan-y; font-size:12px; pointer-events:auto }}
+    .legend.shown {{ display:block }}
+    .mobile-tools {{ position:absolute; display:flex; flex-direction:column; right:8px; top:8px; gap:5px; z-index:5 }}
+    .mobile-tools button {{ background:#111827; border:1px solid #475569; border-radius:8px; color:#e2e8f0; font-size:16px; width:44px; height:44px }}
+    .mini-btn,.tab-btn,.lang-btn {{ min-height:42px; padding:6px 12px; font-size:14px }}
+    .res-title {{ font-size:15px }}
+    .modal-card {{ padding:15px; overflow-wrap:anywhere }}
+  }}
 </style>
 </head>
 <body>
@@ -338,6 +367,11 @@ def render():
 </div>
 <main>
   <div id="canvasWrap"><svg id="svg"></svg>
+    <div class="mobile-tools">
+      <button type="button" aria-label="放大图谱" onclick="zoomCenter(1.3)">＋</button>
+      <button type="button" aria-label="缩小图谱" onclick="zoomCenter(1/1.3)">−</button>
+      <button type="button" aria-expanded="false" onclick="this.setAttribute('aria-expanded',this.parentElement.nextElementSibling.classList.toggle('shown'))">图例</button>
+    </div>
     <div class="legend">
       <div>
         <span class="shape-icon" style="color:#fbbf24">◎</span><b>金色双环圆</b> = 含已挂接微图谱（含 E1-t/Shapley 贡献率） &nbsp;
@@ -667,6 +701,28 @@ wrap.addEventListener("wheel", e => {{
   applyTf();
 }}, {{ passive: false }});
 
+function zoomCenter(by) {{
+  const next = Math.max(0.2, Math.min(2.8, scale * by));
+  const cx = wrap.clientWidth / 2, cy = wrap.clientHeight / 2;
+  tx = cx - (cx - tx) * next / scale;
+  ty = cy - (cy - ty) * next / scale;
+  scale = next;
+  applyTf();
+}}
+let dragTouch;
+svg.addEventListener('pointerdown', e => {{
+  if (e.pointerType !== 'touch' || !e.isPrimary) return;
+  dragTouch = {{ id:e.pointerId, x:e.clientX, y:e.clientY, tx, ty }};
+}});
+svg.addEventListener('pointermove', e => {{
+  if (e.pointerId !== dragTouch?.id) return;
+  tx = dragTouch.tx + e.clientX - dragTouch.x;
+  ty = dragTouch.ty + e.clientY - dragTouch.y;
+  applyTf();
+}});
+for (const type of ['pointerup','pointercancel']) svg.addEventListener(type, e => {{
+  if (e.pointerId === dragTouch?.id) dragTouch = null;
+}});
 function applyTf() {{ const g = document.getElementById("viewport"); if (g) g.setAttribute("transform", `translate(${{tx}},${{ty}}) scale(${{scale}})`); }}
 function resetView() {{
   const cur = viewStack[viewStack.length - 1];

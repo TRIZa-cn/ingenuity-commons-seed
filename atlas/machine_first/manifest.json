@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T11:21:54Z",
+  "generated_utc": "2026-12-26T14:55:49Z",
   "counts": {
-    "atlas_nodes": 1360,
+    "atlas_nodes": 1362,
     "atlas_edges": 2016,
     "p1_fulltext_edges": 6781,
     "two_hop_paths_in_atlas": 7690
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1078984,
-    "atlas_monolithic_json_bytes": 1323943,
-    "atlas_parquet_plus_csr_bytes": 109108,
+    "atlas_shards_jsonl_bytes": 1080073,
+    "atlas_monolithic_json_bytes": 1325252,
+    "atlas_parquet_plus_csr_bytes": 109267,
     "atlas_compression_ratio_vs_monolithic": 12.13,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 33.71,
-    "duckdb_parquet_cross_domain_join_ms": 31.81,
-    "csr_full_graph_2hop_scan_ms": 15.63
+    "parse_raw_jsonl_shards_ms": 25.07,
+    "duckdb_parquet_cross_domain_join_ms": 74.34,
+    "csr_full_graph_2hop_scan_ms": 14.61
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 71541,
-      "sha256": "7a2ffa89e3148aab538db5ced680cf9061c3ce5ed9e2e44b30ea96428732e6d5"
+      "bytes": 71687,
+      "sha256": "e05c72ecf0dab091f50e4c1f674d3d37485c49e2ed6ba3ebbe75c877d0ff79d2"
     },
     "edges.parquet": {
-      "bytes": 25226,
-      "sha256": "be0a0b5e524123cf3285dafdbd7942e860451dd1296ded1736a86e16225b6291"
+      "bytes": 25250,
+      "sha256": "0081857026e0b2b91821cc776ea777ac281c2590a235860133bece5f6f941c9e"
     },
     "graph_csr.npz": {
-      "bytes": 12341,
-      "sha256": "cfd8e5413354e151777a80e8e1cff270d99b80b78ba1f80449fea36e806d1620"
+      "bytes": 12330,
+      "sha256": "9694e20864d97db8b94f34e3c0be8e3ab53ddac4f496ba3dc59ab19fbc7cf1f4"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "664690efbefa91f2e29db1655266cceaa77fc2a2e2c84693bc58c22ddf1024e6"
     }
   },
-  "merkle_root_sha256": "c9aff5c5e2d735c0f88574584a840c20b33ef5e898567b0c908d7394f08e724c"
+  "merkle_root_sha256": "8285214ab44cf771d2d6f7f23ae67ce8c751ab6bbc29597fb339369d1de88572"
 }

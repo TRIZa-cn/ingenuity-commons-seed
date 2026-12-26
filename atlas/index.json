@@ -2,12 +2,12 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 1360,
+    "totalNodes": 1362,
     "totalEdges": 2016,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1336,
-    "completedRounds": 119,
-    "lastUpdatedAt": "2026-12-26T11:21:47Z"
+    "autoCrawledNodes": 1338,
+    "completedRounds": 120,
+    "lastUpdatedAt": "2026-12-26T14:55:42Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
@@ -41,9 +41,9 @@
       "sha256": "4ee15732347fa65a"
     },
     "shards/nodes_hardware.jsonl": {
-      "count": 4,
-      "bytes": 2259,
-      "sha256": "668ad2c7cf61c709"
+      "count": 6,
+      "bytes": 3348,
+      "sha256": "3d6fcfd9aaa32c9b"
     },
     "shards/nodes_math_gametheory.jsonl": {
       "count": 34,

@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 740" width="1280" height="740">
+  <defs>
+    <linearGradient id="hdrGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0B2447"/>
+      <stop offset="60%" stop-color="#15437A"/>
+      <stop offset="100%" stop-color="#0D6E6E"/>
+    </linearGradient>
+    <linearGradient id="missionGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7E6"/>
+      <stop offset="100%" stop-color="#EBF5FF"/>
+    </linearGradient>
+    <filter id="shadow" x="-3%" y="-3%" width="106%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0B2447" flood-opacity="0.09"/>
+    </filter>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#155799"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0E7C66"/>
+    </marker>
+    <style>
+      .f { font-family: "Microsoft YaHei", "PingFang SC", "Segoe UI", Arial, sans-serif; }
+      .title { font-size: 21px; font-weight: 700; fill: #FFFFFF; }
+      .subtitle { font-size: 12.5px; fill: #D6E8FF; }
+      .sec-hdr { font-size: 14px; font-weight: 700; fill: #FFFFFF; }
+      .card-t { font-size: 13.5px; font-weight: 700; fill: #0F294A; }
+      .card-b { font-size: 11.8px; fill: #2C3E50; }
+      .card-m { font-size: 11px; fill: #52677A; }
+      .badge { font-size: 11px; font-weight: 700; fill: #FFFFFF; }
+      .kpi-v { font-size: 17px; font-weight: 700; fill: #0B2447; }
+      .kpi-l { font-size: 11px; fill: #4A5F75; }
+    </style>
+  </defs>
+
+  <!-- Clean white background -->
+  <rect width="1280" height="740" fill="#F8FAFC"/>
+
+  <!-- Top Header Banner -->
+  <rect x="20" y="16" width="1240" height="68" rx="10" fill="url(#hdrGrad)" filter="url(#shadow)"/>
+  <text x="44" y="45" class="f title">倕思薪火（TRIZᵃ Ingenuity Commons, TIC）· 面向 AI 科学发现的机器优先知识谱系与可信流通总体架构</text>
+  <text x="44" y="68" class="f subtitle">2027 北京世界数据大会（WDO）专题分论坛核心技术蓝图 · 国家重点研发计划（2026YFE0234700）· CC BY-SA 4.0 数据 / Apache-2.0 代码</text>
+
+  <!-- Mission Strip: Anti-GEO Cleanroom Sanctuary -->
+  <rect x="20" y="96" width="1240" height="54" rx="8" fill="url(#missionGrad)" stroke="#C9A24D" stroke-width="1.2"/>
+  <rect x="34" y="108" width="150" height="30" rx="5" fill="#B45309"/>
+  <text x="109" y="128" text-anchor="middle" class="f badge">抵御 GEO 污染使命</text>
+  <text x="200" y="119" class="f" style="font-size:13px;font-weight:700;fill:#7C2D12;">全网 GEO 合成噪声与“模型坍塌”危机  →  AI 高效核验 + 人类专家严审 + 只增不改溯源</text>
+  <text x="200" y="139" class="f" style="font-size:12px;fill:#1E3A5F;">① 坚守纯净人类思想谱系与科学真理的圣土宝库   ② 后 AI 时代人机共创科学真理实验台   ③ 下一代基座大模型与世界模型高纯训练底座</text>
+
+  <!-- 4 Vertical Pillar Columns -->
+  <!-- Column 1: High-Quality Data Denoising -->
+  <g filter="url(#shadow)">
+    <rect x="20" y="166" width="292" height="444" rx="10" fill="#FFFFFF" stroke="#B6D0EC" stroke-width="1.3"/>
+    <path d="M 20 176 Q 20 166 30 166 L 302 166 Q 312 166 312 176 L 312 204 L 20 204 Z" fill="#15437A"/>
+    <text x="166" y="190" text-anchor="middle" class="f sec-hdr">① 高质量数据去噪（E0 → E1-t）</text>
+
+    <rect x="34" y="218" width="264" height="106" rx="7" fill="#F0F7FF" stroke="#BFD8F5"/>
+    <text x="46" y="238" class="f card-t">跨生态全文与可执行实证底座</text>
+    <text x="46" y="258" class="f card-b">• arXiv + PubMed Central：944 篇全文</text>
+    <text x="46" y="276" class="f card-b">• 6,781 条正文引用边（空心率 70.4%）</text>
+    <text x="46" y="294" class="f card-b">• CRAN WebR 可执行审计 + IETF 标准</text>
+    <text x="46" y="312" class="f card-m">揭露静态 E0 先验约 71% Top-1 归因失灵</text>
+
+    <rect x="34" y="336" width="264" height="118" rx="7" fill="#F0F7FF" stroke="#BFD8F5"/>
+    <text x="46" y="356" class="f card-t">reCAPTCHA 领域自筛选 + 专家双盲</text>
+    <text x="46" y="376" class="f card-b">• 跨学科双盲共识：E0 盲态，E1-t 2.49× 分离</text>
+    <text x="46" y="394" class="f card-b">• 隐藏金标准蜜罐 + 最小原文锚点强制绑定</text>
+    <text x="46" y="412" class="f card-b">• 2–7 人动态多数决，自然滤除低质敷衍</text>
+    <text x="46" y="430" class="f card-b">• 离线科研诚信核查：Paper-Audit v1.0.1</text>
+    <text x="46" y="446" class="f card-m">（GRIM/GRIMMER/SPRITE/Carlisle/图像取证）</text>
+
+    <rect x="34" y="466" width="264" height="130" rx="7" fill="#FFF8EB" stroke="#F0D08A"/>
+    <text x="46" y="486" class="f card-t">面向 AI 的出版新标准：IMRaD+L</text>
+    <text x="46" y="506" class="f card-b">• 分型依赖清单（Core vs Background）</text>
+    <text x="46" y="524" class="f card-b">• 结构化科学增量卡（Delta Card）</text>
+    <text x="46" y="542" class="f card-b">• 可验证证据锚点 + 只增不改活体修订</text>
+    <text x="46" y="560" class="f card-b">• 远期演进：节点即发表</text>
+    <text x="46" y="578" class="f card-m">（Node-as-Publication，突破 PDF 牢笼）</text>
+  </g>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="314" y1="388" x2="334" y2="388" stroke="#155799" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- Column 2: Machine-First Storage & First Principles -->
+  <g filter="url(#shadow)">
+    <rect x="338" y="166" width="292" height="444" rx="10" fill="#FFFFFF" stroke="#9ED5C5" stroke-width="1.3"/>
+    <path d="M 338 176 Q 338 166 348 166 L 620 166 Q 630 166 630 176 L 630 204 L 338 204 Z" fill="#0E7C66"/>
+    <text x="484" y="190" text-anchor="middle" class="f sec-hdr">② 机器优先湖仓底座（AI 自主涌现）</text>
+
+    <rect x="352" y="218" width="264" height="118" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="364" y="238" class="f card-t">列式湖仓 + 事务时间旅行</text>
+    <text x="364" y="258" class="f card-b">• Apache Parquet + Apache Iceberg 事务表</text>
+    <text x="364" y="276" class="f card-b">• ACID 原子提交 / 历史快照回溯 / 零破坏纠错</text>
+    <text x="364" y="294" class="f card-b">• DuckDB 零服务本地 SQL 秒级分析</text>
+    <text x="364" y="312" class="f card-b">• 实测压缩率 54.4×（4.96 MB → 91.1 KB）</text>
+    <text x="364" y="328" class="f card-m">单机 16GB 内存可承载亿级边全图推理</text>
+
+    <rect x="352" y="348" width="264" height="118" rx="7" fill="#ECFDF5" stroke="#A7F3D0"/>
+    <text x="364" y="368" class="f card-t">CSR 压缩拓扑 + LOD-00 第一性原理</text>
+    <text x="364" y="388" class="f card-b">• CSR 邻接表：2-hop 遍历仅 14–22 ms</text>
+    <text x="364" y="406" class="f card-b">• 9 大领域 LOD-00 第一性原理公理注册表</text>
+    <text x="364" y="424" class="f card-b">• LOD 四级分辨率 + TRIZ 受控签名缝合</text>
+    <text x="364" y="442" class="f card-b">• Append-Only Union-Find 商图防同义分裂</text>
+    <text x="364" y="458" class="f card-m">支持 AI Agent 从公理出发自主演绎与跨学科涌现</text>
+
+    <rect x="352" y="478" width="264" height="118" rx="7" fill="#F4F6FB" stroke="#C7D2FE"/>
+    <text x="364" y="498" class="f card-t">存储与视图解耦：人类按需渲染</text>
+    <text x="364" y="518" class="f card-b">• 机器态：Parquet / Iceberg / CSR / 向量</text>
+    <text x="364" y="536" class="f card-b">• 人类态：宏观全景、因果子图、贡献条、</text>
+    <text x="364" y="554" class="f card-b">  时间演化线、个性化阅读视图按需生成</text>
+    <text x="364" y="572" class="f card-m">现状种子：1,360 节点 / 2,016 边已开源上线</text>
+  </g>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="632" y1="388" x2="652" y2="388" stroke="#0E7C66" stroke-width="2.5" marker-end="url(#arrowTeal)"/>
+
+  <!-- Column 3: Trusted Circulation & Security -->
+  <g filter="url(#shadow)">
+    <rect x="656" y="166" width="292" height="444" rx="10" fill="#FFFFFF" stroke="#C4B5FD" stroke-width="1.3"/>
+    <path d="M 656 176 Q 656 166 666 166 L 938 166 Q 948 166 948 176 L 948 204 L 656 204 Z" fill="#4C2A85"/>
+    <text x="802" y="190" text-anchor="middle" class="f sec-hdr">③ 安全流通与防篡改治理（可信联邦）</text>
+
+    <rect x="670" y="218" width="264" height="122" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="682" y="238" class="f card-t">Lineage-DNS 分域分级防篡改架构</text>
+    <text x="682" y="258" class="f card-b">• 借鉴互联网 DNS 根-区多级授权模型</text>
+    <text x="682" y="276" class="f card-b">• 单根 tic. + 学科权威子区独立运维</text>
+    <text x="682" y="294" class="f card-b">• 3-of-5 门限多签（硬约束 ≥2 STSC 委员）</text>
+    <text x="682" y="312" class="f card-b">• Merkle 根 + 公共透明度日志防篡改</text>
+    <text x="682" y="330" class="f card-m">彻底阻断商业资本与单一机构单方面篡改图谱</text>
+
+    <rect x="670" y="352" width="264" height="122" rx="7" fill="#F5F3FF" stroke="#DDD6FE"/>
+    <text x="682" y="372" class="f card-t">TIC × MartXData 开放 AI 算子平台</text>
+    <text x="682" y="392" class="f card-b">• “数据不动程序动”：无外网盲测沙箱</text>
+    <text x="682" y="410" class="f card-b">• 面向高校/初创/大厂开放垂直验证打榜</text>
+    <text x="682" y="428" class="f card-b">• 按 κ / F1 / Brier 与单位成本自动路由</text>
+    <text x="682" y="446" class="f card-b">• 隐私零泄露：Commit-Now, Reveal-Later</text>
+    <text x="682" y="464" class="f card-m">未发表成果先加密占位，保护首发权与商业机密</text>
+
+    <rect x="670" y="486" width="264" height="110" rx="7" fill="#FFF1F2" stroke="#FECDD3"/>
+    <text x="682" y="506" class="f card-t">双院制基金会 + Byline 贡献计量</text>
+    <text x="682" y="526" class="f card-b">• 筹资理事会与科学指导委员会（STSC）分权</text>
+    <text x="682" y="544" class="f card-b">• Byline v1.0.2 记录全流程有效贡献率</text>
+    <text x="682" y="562" class="f card-b">• 兼职双聘按贡献取酬，奖励证实与纠偏</text>
+    <text x="682" y="580" class="f card-m">企业定向赞助不换写权限，严守学术独立红线</text>
+  </g>
+
+  <!-- Arrow 3 -> 4 -->
+  <line x1="950" y1="388" x2="970" y2="388" stroke="#155799" stroke-width="2.5" marker-end="url(#arrowBlue)"/>
+
+  <!-- Column 4: Global Open Ecosystem & WDO Impact -->
+  <g filter="url(#shadow)">
+    <rect x="974" y="166" width="286" height="444" rx="10" fill="#FFFFFF" stroke="#F5C07A" stroke-width="1.3"/>
+    <path d="M 974 176 Q 974 166 984 166 L 1250 166 Q 1260 166 1260 176 L 1260 204 L 974 204 Z" fill="#B45309"/>
+    <text x="1117" y="190" text-anchor="middle" class="f sec-hdr">④ WDO 2027 与全球开源应用出口</text>
+
+    <rect x="988" y="218" width="258" height="118" rx="7" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="1000" y="238" class="f card-t">2027 北京世界数据大会分论坛</text>
+    <text x="1000" y="258" class="f card-b">• 开源发布 TIC v2.0 机器优先基准包</text>
+    <text x="1000" y="276" class="f card-b">• 发布 IMRaD+L 国际试点规范 v1.0</text>
+    <text x="1000" y="294" class="f card-b">• 现场演示 MartXData 无外网算子打榜</text>
+    <text x="1000" y="312" class="f card-b">• 联合 WDO 开源/医疗/AI 专委会共治</text>
+    <text x="1000" y="328" class="f card-m">打造中国主导、全球共建的开放科学数据标杆</text>
+
+    <rect x="988" y="348" width="258" height="118" rx="7" fill="#FFFBEB" stroke="#FDE68A"/>
+    <text x="1000" y="368" class="f card-t">高校研究生院课程与学分试点联盟</text>
+    <text x="1000" y="388" class="f card-b">• 北京邮电大学率先启动 1 号示范试点</text>
+    <text x="1000" y="406" class="f card-b">• 首批 8 所重点高校跨学科联合推进</text>
+    <text x="1000" y="424" class="f card-b">• 嵌入文献精读课程 + 防 AI 代写机试</text>
+    <text x="1000" y="442" class="f card-b">• 加密电子证书折算成绩 / 置换学分</text>
+    <text x="1000" y="458" class="f card-m">Byline+ORCID 沉淀终身可验真学术服务信用</text>
+
+    <rect x="988" y="478" width="258" height="118" rx="7" fill="#F0F9FF" stroke="#BAE6FD"/>
+    <text x="1000" y="498" class="f card-t">产业生态与高纯大模型燃料</text>
+    <text x="1000" y="518" class="f card-b">• 基座大模型与世界模型因果对齐语料</text>
+    <text x="1000" y="536" class="f card-b">• 企业级私有合规版 / 专项子图服务</text>
+    <text x="1000" y="554" class="f card-b">• 期刊审稿插件联动，重塑志愿审稿激励</text>
+    <text x="1000" y="572" class="f card-b">• 永久公共底座：CC BY-SA 4.0 + Apache-2.0</text>
+    <text x="1000" y="588" class="f card-m">目标：冷启动 10 万节点 → 人类全知识纯净图谱</text>
+  </g>
+
+  <!-- Bottom KPI Verification Strip -->
+  <rect x="20" y="626" width="1240" height="96" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2" filter="url(#shadow)"/>
+  <text x="40" y="650" class="f" style="font-size:12.5px;font-weight:700;fill:#0F294A;">截至 2026 年 12 月已公开可复算先导实证与工程里程碑（托管于 github.com/TRIZa-cn/ingenuity-commons-seed）</text>
+
+  <!-- 5 KPI boxes -->
+  <rect x="40" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
+  <text x="152" y="683" text-anchor="middle" class="f kpi-v">944 篇 / 6,781 边</text>
+  <text x="152" y="701" text-anchor="middle" class="f kpi-l">arXiv &amp; PMC 全文 E1-t 审计闭环</text>
+
+  <rect x="280" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
+  <text x="392" y="683" text-anchor="middle" class="f kpi-v">2.49× 方法分离度</text>
+  <text x="392" y="701" text-anchor="middle" class="f kpi-l">双盲金标准实测（E0 仅 +0.1 pp）</text>
+
+  <rect x="520" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
+  <text x="632" y="683" text-anchor="middle" class="f kpi-v">54.4× 压缩 / 14ms</text>
+  <text x="632" y="701" text-anchor="middle" class="f kpi-l">Parquet+CSR 机器优先湖仓实测</text>
+
+  <rect x="760" y="660" width="224" height="50" rx="6" fill="#F1F5F9"/>
+  <text x="872" y="683" text-anchor="middle" class="f kpi-v">1,360 节点 / 2,016 边</text>
+  <text x="872" y="701" text-anchor="middle" class="f kpi-l">含 9 大领域 LOD-00 第一性原理</text>
+
+  <rect x="1000" y="660" width="240" height="50" rx="6" fill="#EBF5FF" stroke="#93C5FD"/>
+  <text x="1120" y="683" text-anchor="middle" class="f kpi-v" style="fill:#15437A;">Byline v1.0.2 + Audit</text>
+  <text x="1120" y="701" text-anchor="middle" class="f kpi-l" style="fill:#1E3A5F;">已发布开源工具链 + MartXData 联调</text>
+</svg>

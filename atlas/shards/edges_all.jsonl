@@ -2137,3 +2137,9 @@
 {"source": "OA_W2013679555", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
 {"source": "OA_W2032735854", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
 {"source": "OA_W68066231", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2015007620", "target": "OA_W4205974944", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}
+{"source": "OA_W2015007620", "target": "S2_9314f6e2f85336bf", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}
+{"source": "OA_W2015007620", "target": "S2_f632f9c2c2dda107", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}
+{"source": "OA_W2015007620", "target": "S2_ded32a1449ce908b", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}
+{"source": "OA_W2015007620", "target": "S2_e3141e8be7d7cfd2", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}
+{"source": "OA_W2015007620", "target": "S2_7ae622a82be67141", "relation": "cited_by_descendant_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 134}

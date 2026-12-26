@@ -2,18 +2,18 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 1490,
-    "totalEdges": 2139,
+    "totalNodes": 1497,
+    "totalEdges": 2145,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1466,
-    "completedRounds": 133,
-    "lastUpdatedAt": "2026-12-26T16:59:48Z"
+    "autoCrawledNodes": 1473,
+    "completedRounds": 134,
+    "lastUpdatedAt": "2026-12-26T17:09:44Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 2139,
-      "bytes": 350966,
-      "sha256": "eed582f9736f122c"
+      "count": 2145,
+      "bytes": 351999,
+      "sha256": "c082a79e5f368087"
     },
     "shards/nodes_biology_med.jsonl": {
       "count": 103,
@@ -26,14 +26,14 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_computing_ai.jsonl": {
-      "count": 430,
-      "bytes": 238117,
-      "sha256": "b03562cfae1e8cf8"
+      "count": 432,
+      "bytes": 239248,
+      "sha256": "3cee89f4b53c4b48"
     },
     "shards/nodes_cybersecurity.jsonl": {
-      "count": 466,
-      "bytes": 256752,
-      "sha256": "25d35bb13d32311f"
+      "count": 467,
+      "bytes": 257343,
+      "sha256": "690739995cd925cb"
     },
     "shards/nodes_engineering_hardware.jsonl": {
       "count": 6,
@@ -46,9 +46,9 @@
       "sha256": "3fe6f287876d48c8"
     },
     "shards/nodes_math_gametheory.jsonl": {
-      "count": 51,
-      "bytes": 26791,
-      "sha256": "79cfac2fc74d5d50"
+      "count": 55,
+      "bytes": 29013,
+      "sha256": "c7fb056d8dfef1ab"
     },
     "shards/nodes_physics.jsonl": {
       "count": 54,

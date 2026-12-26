@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:59:48Z",
+  "generatedAt": "2026-12-26T17:09:44Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1490,
-    "totalEdges": 2139,
+    "totalNodes": 1497,
+    "totalEdges": 2145,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1466,
-    "completedRounds": 133,
-    "lastUpdatedAt": "2026-12-26T16:59:48Z"
+    "autoCrawledNodes": 1473,
+    "completedRounds": 134,
+    "lastUpdatedAt": "2026-12-26T17:09:44Z"
   },
   "nodes": [
     {
@@ -538,6 +538,22 @@
       "summary": "Round-99 TopAncestor (Biology & Med; OpenAlex cited_by=20,358); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2043278166",
+      "title": "A Difficulty in the Concept of Social Welfare",
+      "authors": "Kenneth Joseph Arrow",
+      "year": 1950,
+      "domain": "Math & GameTheory",
+      "tier": "L134_HighImpactSeed",
+      "doi": "10.1086/256963",
+      "openalex_id": "https://openalex.org/W2043278166",
+      "cited_by_count": 2786,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 HighImpactSeed (Math & GameTheory; cited_by=2,786); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1994616650",
       "title": "A Stochastic Approximation Method",
       "authors": "Herbert E. Robbins; Sutton Monro",
@@ -964,6 +980,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=4,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2015007620",
+      "title": "COUNTERSPECULATION, AUCTIONS, AND COMPETITIVE SEALED TENDERS",
+      "authors": "William S. Vickrey",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "tier": "L134_HighImpactSeed",
+      "doi": "10.1111/j.1540-6261.1961.tb02789.x",
+      "openalex_id": "https://openalex.org/W2015007620",
+      "cited_by_count": 9303,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 HighImpactSeed (Math & GameTheory; cited_by=9,303); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2027047704",
@@ -20590,6 +20622,38 @@
       "summary": "Round-92 TopDescendant (Cybersecurity; OpenAlex cited_by=4,940); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "S2_7ae622a82be67141",
+      "title": "Foundations of Transaction Fee Mechanism Design",
+      "authors": "Hao Chung; Elaine Shi",
+      "year": 2021,
+      "domain": "Math & GameTheory",
+      "tier": "L134_TopDescendant",
+      "doi": "10.48550/arXiv.2111.03151",
+      "openalex_id": "https://semanticscholar.org/S2_7ae622a82be67141",
+      "cited_by_count": 113,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 TopDescendant (Math & GameTheory; cited_by=113); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_9314f6e2f85336bf",
+      "title": "Deep Reinforcement Learning for Internet of Things: A Comprehensive Survey",
+      "authors": "Wuhui Chen; Xiaoyu Qiu; Ting Cai et al.",
+      "year": 2021,
+      "domain": "Computing & AI",
+      "tier": "L134_TopDescendant",
+      "doi": "10.1109/COMST.2021.3073036",
+      "openalex_id": "https://semanticscholar.org/S2_9314f6e2f85336bf",
+      "cited_by_count": 288,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 TopDescendant (Computing & AI; cited_by=288); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3129637124",
       "title": "Modern Koopman Theory for Dynamical Systems",
       "authors": "Steven L. Brunton; Marko Budišić; Eurika Kaiser et al.",
@@ -21116,6 +21180,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopDescendant (Computing & AI; OpenAlex cited_by=10,897); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_ded32a1449ce908b",
+      "title": "From investment optimization to fair benefit distribution in renewable energy community modelling",
+      "authors": "V. Casalicchio; G. Manzolini; Matteo Giacomo Prina et al.",
+      "year": 2022,
+      "domain": "Math & GameTheory",
+      "tier": "L134_TopDescendant",
+      "doi": "10.1016/j.apenergy.2021.118447",
+      "openalex_id": "https://semanticscholar.org/S2_ded32a1449ce908b",
+      "cited_by_count": 130,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 TopDescendant (Math & GameTheory; cited_by=130); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3038822267",
@@ -22684,6 +22764,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 59,
       "summary": "Round-59 HighImpactSeed (World Models; OpenAlex cited_by=609); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_e3141e8be7d7cfd2",
+      "title": "Mechanism Design for Large Language Models",
+      "authors": "Paul Dütting; V. Mirrokni; R. Paes Leme et al.",
+      "year": 2024,
+      "domain": "Computing & AI",
+      "tier": "L134_TopDescendant",
+      "doi": "10.1145/3589334.3645511",
+      "openalex_id": "https://semanticscholar.org/S2_e3141e8be7d7cfd2",
+      "cited_by_count": 114,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 TopDescendant (Computing & AI; cited_by=114); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_f632f9c2c2dda107",
+      "title": "AI-enhanced blockchain technology: A review of advancements and opportunities",
+      "authors": "Dalila Ressi; Riccardo Romanello; C. Piazza et al.",
+      "year": 2024,
+      "domain": "Cybersecurity",
+      "tier": "L134_TopDescendant",
+      "doi": "10.1016/j.jnca.2024.103858",
+      "openalex_id": "https://semanticscholar.org/S2_f632f9c2c2dda107",
+      "cited_by_count": 239,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134,
+      "summary": "Round-134 TopDescendant (Cybersecurity; cited_by=239); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4390722773",
@@ -38795,6 +38907,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "OA_W4205974944",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "S2_9314f6e2f85336bf",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "S2_f632f9c2c2dda107",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "S2_ded32a1449ce908b",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "S2_e3141e8be7d7cfd2",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
+    },
+    {
+      "source": "OA_W2015007620",
+      "target": "S2_7ae622a82be67141",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 134
     }
   ]
 }

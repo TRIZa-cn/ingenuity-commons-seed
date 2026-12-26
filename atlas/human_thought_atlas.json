@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T18:49:51Z",
+  "generatedAt": "2026-12-26T18:59:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1603,
-    "totalEdges": 2239,
+    "totalNodes": 1616,
+    "totalEdges": 2251,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1579,
-    "completedRounds": 144,
-    "lastUpdatedAt": "2026-12-26T18:49:51Z"
+    "autoCrawledNodes": 1592,
+    "completedRounds": 145,
+    "lastUpdatedAt": "2026-12-26T18:59:47Z"
   },
   "nodes": [
     {
@@ -3204,6 +3204,22 @@
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=545); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1674145689",
+      "title": "User Datagram Protocol",
+      "authors": "Jonathan B. Postel",
+      "year": 1980,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.17487/rfc768",
+      "openalex_id": "https://openalex.org/W1674145689",
+      "cited_by_count": 2776,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=2,776); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1803375514",
       "title": "Construction of a genetic linkage map in man using restriction fragment length polymorphisms.",
       "authors": "David Botstein; Ray L. White; Mark H. Skolnick et al.",
@@ -4434,6 +4450,22 @@
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=4,649); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1600255172",
+      "title": "A Digital Signature Based on a Conventional Encryption Function",
+      "authors": "Ralph C. Merkle",
+      "year": 1988,
+      "domain": "Cybersecurity",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1007/3-540-48184-2_32",
+      "openalex_id": "https://openalex.org/W1600255172",
+      "cited_by_count": 3037,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=3,037); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1613359937",
       "title": "Capabilities of three-layered perceptrons",
       "authors": "Irie; Miyake",
@@ -4978,6 +5010,22 @@
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=698); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1661326830",
+      "title": "Why Aren't Operating Systems Getting Faster As Fast as Hardware?",
+      "authors": "John K. Ousterhout",
+      "year": 1990,
+      "domain": "Hardware",
+      "tier": "L145_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1661326830",
+      "cited_by_count": 413,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Hardware; cited_by=413); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1964373008",
       "title": "Nonlinear Dynamical Control Systems",
       "authors": "Henk Nijmeijer; Arjan J. van der Schaft",
@@ -5232,6 +5280,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=6,960); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1967263393",
+      "title": "How to withstand mobile virus attacks (extended abstract)",
+      "authors": "Rafail Ostrovsky; Moti M. Yung",
+      "year": 1991,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/112600.112605",
+      "openalex_id": "https://openalex.org/W1967263393",
+      "cited_by_count": 535,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=535); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1978301848",
@@ -6112,6 +6176,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 22,
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=532); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1552695147",
+      "title": "Optimal asymmetric encryption",
+      "authors": "Mihir Bellare; Phillip Rogaway",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1007/bfb0053428",
+      "openalex_id": "https://openalex.org/W1552695147",
+      "cited_by_count": 1113,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=1,113); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1676820704",
@@ -7330,6 +7410,22 @@
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=18,586); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2089118315",
+      "title": "Differentiated end-to-end Internet services using a weighted proportional fair sharing TCP",
+      "authors": "Jon Crowcroft; Philippe Oechslin",
+      "year": 1998,
+      "domain": "Cybersecurity",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/293927.293930",
+      "openalex_id": "https://openalex.org/W2089118315",
+      "cited_by_count": 297,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=297); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2109059823",
       "title": "Predictive Reward Signal of Dopamine Neurons",
       "authors": "Wolfram Schultz",
@@ -7648,6 +7744,22 @@
       "summary": "Round-103 TopAncestor (Computing & AI; OpenAlex cited_by=2,752); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1578627459",
+      "title": "UMAC: Fast and Secure Message Authentication",
+      "authors": "John Black; Shai Halevi; Hugo Krawczyk et al.",
+      "year": 1999,
+      "domain": "Cybersecurity",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1007/3-540-48405-1_14",
+      "openalex_id": "https://openalex.org/W1578627459",
+      "cited_by_count": 423,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=423); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1965574139",
       "title": "Whence Consumer Loyalty?",
       "authors": "Richard L. Oliver",
@@ -7678,6 +7790,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (World Models; OpenAlex cited_by=3,537); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1999497459",
+      "title": "An integrated congestion management architecture for Internet hosts",
+      "authors": "Hari Balakrishnan; Hariharan Shankar Rahul; Srinivasan Seshan",
+      "year": 1999,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/316188.316220",
+      "openalex_id": "https://openalex.org/W1999497459",
+      "cited_by_count": 298,
+      "ref_count": 28,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=298); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2008620264",
@@ -9086,6 +9214,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 136,
       "summary": "Round-136 TopAncestor (Physics; cited_by=11,563); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2114579022",
+      "title": "Practical byzantine fault tolerance and proactive recovery",
+      "authors": "Miguel Castro; Barbara H. Liskov",
+      "year": 2002,
+      "domain": "Systems & Standards",
+      "tier": "L145_HighImpactSeed",
+      "doi": "10.1145/571637.571640",
+      "openalex_id": "https://openalex.org/W2114579022",
+      "cited_by_count": 3057,
+      "ref_count": 55,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 HighImpactSeed (Systems & Standards; cited_by=3,057); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2120409145",
@@ -11632,6 +11776,22 @@
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=117); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2022844530",
+      "title": "CUBIC: a new TCP-friendly high-speed TCP variant",
+      "authors": "Sangtae Ha; Injong Rhee; Lisong Xu",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/1400097.1400105",
+      "openalex_id": "https://openalex.org/W2022844530",
+      "cited_by_count": 2619,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=2,619); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2040073285",
       "title": "Why do many psychiatric disorders emerge during adolescence?",
       "authors": "Tomáš Paus; Matcheri S. Keshavan; Jay N. Giedd",
@@ -13246,6 +13406,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105,
       "summary": "Round-105 TopAncestor (Systems & Standards; OpenAlex cited_by=1,988); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1981800388",
+      "title": "Is it still possible to extend TCP?",
+      "authors": "Michio Honda; Yoshifumi Nishida; Costin Raiciu et al.",
+      "year": 2011,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/2068816.2068834",
+      "openalex_id": "https://openalex.org/W1981800388",
+      "cited_by_count": 345,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=345); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1982624478",
@@ -15038,6 +15214,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 99,
       "summary": "Round-99 TopAncestor (Biology & Med; OpenAlex cited_by=5,509); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2032395777",
+      "title": "Impact of response latency on user behavior in web search",
+      "authors": "Ioannis Arapakis; Xiao Bai; Berkant Barla Cambazoglu",
+      "year": 2014,
+      "domain": "Systems & Standards",
+      "tier": "L145_TopAncestor",
+      "doi": "10.1145/2600428.2609627",
+      "openalex_id": "https://openalex.org/W2032395777",
+      "cited_by_count": 234,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=234); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2038194220",
@@ -18077,6 +18269,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopDescendant (Cybersecurity; OpenAlex cited_by=5,281); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2745034467",
+      "title": "The QUIC Transport Protocol: Design and Internet-Scale Deployment",
+      "authors": "Adam Langley; Alistair Riddoch; Alyssa Wilk et al.",
+      "year": 2017,
+      "domain": "Systems & Standards",
+      "tier": "L145_HighImpactSeed",
+      "doi": "10.1145/3098822.3098842",
+      "openalex_id": "https://openalex.org/W2745034467",
+      "cited_by_count": 1174,
+      "ref_count": 34,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145,
+      "summary": "Round-145 HighImpactSeed (Systems & Standards; cited_by=1,174); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2748868501",
@@ -41303,6 +41511,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 144
+    },
+    {
+      "source": "OA_W1600255172",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1674145689",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1552695147",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1967263393",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1578627459",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1661326830",
+      "target": "OA_W2114579022",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1982063824",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W2022844530",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1981800388",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W1999497459",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W2089118315",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
+    },
+    {
+      "source": "OA_W2032395777",
+      "target": "OA_W2745034467",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 145
     }
   ]
 }

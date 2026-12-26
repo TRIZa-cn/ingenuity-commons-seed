@@ -449,7 +449,7 @@ def fetch_opencitations_forward_oa(doi, top_k=6, sample_cap=14):
     if not doi:
         return []
     clean_doi = doi.replace("https://doi.org/", "").strip()
-    url = f"https://api.opencitations.net/index/api/v2/citations/doi:{urllib.parse.quote(clean_doi, safe='')}"
+    url = f"https://api.opencitations.net/index/api/v2/citations/doi:{urllib.parse.quote(clean_doi, safe='/')}"
     req = urllib.request.Request(url, headers=HEADERS)
     try:
         with urllib.request.urlopen(req, timeout=16) as resp:

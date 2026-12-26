@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:09:54Z",
+  "generatedAt": "2026-12-26T16:20:09Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1442,
-    "totalEdges": 2093,
+    "totalNodes": 1455,
+    "totalEdges": 2105,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1418,
-    "completedRounds": 128,
-    "lastUpdatedAt": "2026-12-26T16:09:54Z"
+    "autoCrawledNodes": 1431,
+    "completedRounds": 129,
+    "lastUpdatedAt": "2026-12-26T16:20:09Z"
   },
   "nodes": [
     {
@@ -2484,6 +2484,38 @@
       "summary": "Round-8 high-impact landmark seed (Math & GameTheory; cited_by=73,482); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W30853191",
+      "title": "Conditional Independence in Statistical Theory",
+      "authors": "A. P. Dawid",
+      "year": 1979,
+      "domain": "Computing & AI",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1111/j.2517-6161.1979.tb01052.x",
+      "openalex_id": "https://openalex.org/W30853191",
+      "cited_by_count": 1824,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Computing & AI; cited_by=1,824); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1583497601",
+      "title": "A general theory of optimal algorithms",
+      "authors": "Joseph Frederick Traub; Henryk Woźniakowski",
+      "year": 1980,
+      "domain": "Computing & AI",
+      "tier": "L129_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1583497601",
+      "cited_by_count": 545,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Computing & AI; cited_by=545); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1803375514",
       "title": "Construction of a genetic linkage map in man using restriction fragment length polymorphisms.",
       "authors": "David Botstein; Ray L. White; Mark H. Skolnick et al.",
@@ -3218,6 +3250,22 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=6,617); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1526777878",
+      "title": "Asymptotic Theory of Finite Dimensional Normed Spaces",
+      "authors": "Vitali Milman; Gideon Schechtman",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1007/978-3-540-38822-7",
+      "openalex_id": "https://openalex.org/W1526777878",
+      "cited_by_count": 949,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=949); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1996652948",
       "title": "Motivational processes affecting learning.",
       "authors": "Carol Sorich Dweck",
@@ -3570,6 +3618,22 @@
       "summary": "Round-61 TopAncestor (World Models; OpenAlex cited_by=1,445); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1593793857",
+      "title": "Local Computations with Probabilities on Graphical Structures and Their Application to Expert Systems",
+      "authors": "Steffen Lilholt Lauritzen; David J. Spiegelhalter",
+      "year": 1988,
+      "domain": "Computing & AI",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1111/j.2517-6161.1988.tb01721.x",
+      "openalex_id": "https://openalex.org/W1593793857",
+      "cited_by_count": 4649,
+      "ref_count": 70,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Computing & AI; cited_by=4,649); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1613359937",
       "title": "Capabilities of three-layered perceptrons",
       "authors": "Irie; Miyake",
@@ -3794,6 +3858,22 @@
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,938); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1537193711",
+      "title": "The Volume of Convex Bodies and Banach Space Geometry",
+      "authors": "Gilles Pisier",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1017/cbo9780511662454",
+      "openalex_id": "https://openalex.org/W1537193711",
+      "cited_by_count": 1032,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=1,032); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1542836032",
       "title": "Abundant class of human DNA polymorphisms which can be typed using the polymerase chain reaction.",
       "authors": "J L Weber; Paula E. May",
@@ -3808,6 +3888,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,164); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1605552950",
+      "title": "NONPARAMETRIC BOUNDS ON TREATMENT EFFECTS",
+      "authors": "Charles F. Manski",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1605552950",
+      "cited_by_count": 1323,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=1,323); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1887006513",
@@ -4034,6 +4130,22 @@
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=26,913); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W574370508",
+      "title": "Wavelets and Operators",
+      "authors": "Yves F. Meyer; D. H. Salinger",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1017/cbo9780511662294.012",
+      "openalex_id": "https://openalex.org/W574370508",
+      "cited_by_count": 674,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=674); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1491843047",
       "title": "Integrated Architectures for Learning, Planning, and Reacting Based on Approximating Dynamic Programming",
       "authors": "Richard S. Sutton",
@@ -4048,6 +4160,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=1,784); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1512762145",
+      "title": "[On the Application of Probability Theory to Agricultural Experiments. Essay on Principles. Section 9.] Comment: Neyman (1923) and Causal In",
+      "authors": "Donald B. Rubin",
+      "year": 1990,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1214/ss/1177012032",
+      "openalex_id": "https://openalex.org/W1512762145",
+      "cited_by_count": 698,
+      "ref_count": 50,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=698); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1964373008",
@@ -4658,6 +4786,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=19,701); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1524326598",
+      "title": "Causation, Prediction, and Search",
+      "authors": "Peter L. Spirtes; Clark N. Glymour; Richard Scheines",
+      "year": 1993,
+      "domain": "Computing & AI",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1007/978-1-4612-2748-9",
+      "openalex_id": "https://openalex.org/W1524326598",
+      "cited_by_count": 2614,
+      "ref_count": 153,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Computing & AI; cited_by=2,614); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1979723177",
       "title": "Coupled Oscillators and Biological Synchronization",
       "authors": "Steven H. Strogatz; Ian Stewart",
@@ -4832,6 +4976,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=1,897); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1542746106",
+      "title": "Counterfactual Probabilities: Computational Methods, Bounds and Applications",
+      "authors": "Alexander Balke; Judea Pearl",
+      "year": 1994,
+      "domain": "Computing & AI",
+      "tier": "L129_TopAncestor",
+      "doi": "10.1016/b978-1-55860-332-5.50011-0",
+      "openalex_id": "https://openalex.org/W1542746106",
+      "cited_by_count": 296,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Computing & AI; cited_by=296); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1564897360",
@@ -5072,6 +5232,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 98,
       "summary": "Round-98 TopAncestor (Math & GameTheory; OpenAlex cited_by=16,749); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2049910836",
+      "title": "Causal Diagrams for Empirical Research",
+      "authors": "Judea Pearl",
+      "year": 1995,
+      "domain": "Math & GameTheory",
+      "tier": "L129_HighImpactSeed",
+      "doi": "10.1093/biomet/82.4.669",
+      "openalex_id": "https://openalex.org/W2049910836",
+      "cited_by_count": 3170,
+      "ref_count": 36,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 HighImpactSeed (Math & GameTheory; cited_by=3,170); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2065297540",
@@ -6398,6 +6574,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 7,
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,714); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1485280399",
+      "title": "Curvelets: A Surprisingly Effective Nonadaptive Representation for Objects with Edges",
+      "authors": "Emmanuel J. Candès; David L. Donoho",
+      "year": 2000,
+      "domain": "Math & GameTheory",
+      "tier": "L129_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1485280399",
+      "cited_by_count": 1158,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=1,158); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1493217831",
@@ -9102,6 +9294,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 101,
       "summary": "Round-101 TopAncestor (Computing & AI; OpenAlex cited_by=55,186); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4250955649",
+      "title": "Compressed sensing",
+      "authors": "David L. Donoho",
+      "year": 2006,
+      "domain": "Math & GameTheory",
+      "tier": "L129_HighImpactSeed",
+      "doi": "10.1109/tit.2006.871582",
+      "openalex_id": "https://openalex.org/W4250955649",
+      "cited_by_count": 29522,
+      "ref_count": 40,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129,
+      "summary": "Round-129 HighImpactSeed (Math & GameTheory; cited_by=29,522); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1523532434",
@@ -37705,6 +37913,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128
+    },
+    {
+      "source": "OA_W1986931325",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1485280399",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1537193711",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1526777878",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W574370508",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1583497601",
+      "target": "OA_W4250955649",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1593793857",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1524326598",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W30853191",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1605552950",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1512762145",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
+    },
+    {
+      "source": "OA_W1542746106",
+      "target": "OA_W2049910836",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 129
     }
   ]
 }

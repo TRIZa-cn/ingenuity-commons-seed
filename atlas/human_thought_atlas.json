@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:00:11Z",
+  "generatedAt": "2026-12-26T16:09:54Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1428,
-    "totalEdges": 2081,
+    "totalNodes": 1442,
+    "totalEdges": 2093,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1404,
-    "completedRounds": 127,
-    "lastUpdatedAt": "2026-12-26T16:00:11Z"
+    "autoCrawledNodes": 1418,
+    "completedRounds": 128,
+    "lastUpdatedAt": "2026-12-26T16:09:54Z"
   },
   "nodes": [
     {
@@ -1300,6 +1300,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=1,130); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971224531",
+      "title": "Metabolic stability and epigenesis in randomly constructed genetic nets",
+      "authors": "Stuart Alan Kauffman",
+      "year": 1969,
+      "domain": "Biology & Med",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1016/0022-5193(69)90015-0",
+      "openalex_id": "https://openalex.org/W1971224531",
+      "cited_by_count": 5412,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Biology & Med; cited_by=5,412); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2022768097",
@@ -2852,6 +2868,22 @@
       "summary": "Round-98 TopAncestor (Systems & Standards; OpenAlex cited_by=8,077); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1983794113",
+      "title": "Recovery of the acoustic impedance from reflection seismograms",
+      "authors": "Douglas W. Oldenburg; Tim Ellis Scheuer; Shlomo Levy",
+      "year": 1983,
+      "domain": "Math & GameTheory",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1190/1.1441413",
+      "openalex_id": "https://openalex.org/W1983794113",
+      "cited_by_count": 562,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=562); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1993820377",
       "title": "Multi-dimensional fuzzy reasoning",
       "authors": "Michio Sugeno; Tomohiro Takagi",
@@ -2946,6 +2978,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,389); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W111157985",
+      "title": "Chemical Oscillations, Waves, and Turbulence",
+      "authors": "Yoshiki Kuramoto",
+      "year": 1984,
+      "domain": "Physics",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1007/978-3-642-69689-3",
+      "openalex_id": "https://openalex.org/W111157985",
+      "cited_by_count": 8068,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Physics; cited_by=8,068); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1967741051",
@@ -3200,6 +3248,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=2,375); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2075894130",
+      "title": "Linear Inversion of Band-Limited Reflection Seismograms",
+      "authors": "Fadil Santosa; William W. Symes",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1137/0907087",
+      "openalex_id": "https://openalex.org/W2075894130",
+      "cited_by_count": 929,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=929); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2149706766",
@@ -4594,6 +4658,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=19,701); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1979723177",
+      "title": "Coupled Oscillators and Biological Synchronization",
+      "authors": "Steven H. Strogatz; Ian Stewart",
+      "year": 1993,
+      "domain": "Physics",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1038/scientificamerican1293-102",
+      "openalex_id": "https://openalex.org/W1979723177",
+      "cited_by_count": 1124,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Physics; cited_by=1,124); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2006674865",
       "title": "Social loafing: A meta-analytic review and theoretical integration.",
       "authors": "Steven J. Karau; Kipling D. Williams",
@@ -4624,6 +4704,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 66,
       "summary": "Round-66 TopDescendant (Cybersecurity; OpenAlex cited_by=17,099); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2020173888",
+      "title": "Asynchronous states in networks of pulse-coupled oscillators",
+      "authors": "Larry F. Abbott; Carl van Vreeswijk",
+      "year": 1993,
+      "domain": "Physics",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1103/physreve.48.1483",
+      "openalex_id": "https://openalex.org/W2020173888",
+      "cited_by_count": 554,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Physics; cited_by=554); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2052267638",
@@ -4850,6 +4946,22 @@
       "summary": "Round-40 TopAncestor (World Models; OpenAlex cited_by=9,706); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W950821216",
+      "title": "Social Network Analysis: Methods and Applications",
+      "authors": "Stanley S. Wasserman; Katherine Faust",
+      "year": 1994,
+      "domain": "Physics",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1017/cbo9780511815478",
+      "openalex_id": "https://openalex.org/W950821216",
+      "cited_by_count": 27844,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Physics; cited_by=27,844); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1503432700",
       "title": "A novelty detection approach to classification",
       "authors": "Nathalie Japkowicz; Catherine E. Myers; Mark A. Gluck",
@@ -4928,6 +5040,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 92,
       "summary": "Round-92 TopAncestor (Math & GameTheory; OpenAlex cited_by=8,454); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2017444605",
+      "title": "Stochastic resonance without tuning",
+      "authors": "James J. Collins; Carson C. Chow; Thomas T. Imhoff",
+      "year": 1995,
+      "domain": "Physics",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1038/376236a0",
+      "openalex_id": "https://openalex.org/W2017444605",
+      "cited_by_count": 882,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Physics; cited_by=882); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2045656233",
@@ -5120,6 +5248,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (World Models; OpenAlex cited_by=2,778); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1978920825",
+      "title": "Chebotarëv and his density theorem",
+      "authors": "Peter Stevenhagen; Hendrik W. Lenstra Jr.",
+      "year": 1996,
+      "domain": "Math & GameTheory",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1007/bf03027290",
+      "openalex_id": "https://openalex.org/W1978920825",
+      "cited_by_count": 311,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=311); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1999250663",
@@ -5666,6 +5810,22 @@
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=2,694); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1986931325",
+      "title": "Atomic Decomposition by Basis Pursuit",
+      "authors": "Scott Shaobing Chen; David L. Donoho; Michael A. Saunders",
+      "year": 1998,
+      "domain": "Computing & AI",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1137/s1064827596304010",
+      "openalex_id": "https://openalex.org/W1986931325",
+      "cited_by_count": 7272,
+      "ref_count": 33,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Computing & AI; cited_by=7,272); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2020423193",
       "title": "Inferring Web communities from link topology",
       "authors": "David Gibson; Jon Michael Kleinberg; Prabhakar Raghavan",
@@ -5728,6 +5888,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopDescendant (Biology & Med; OpenAlex cited_by=5,549); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2112090702",
+      "title": "Collective dynamics of ‘small-world’ networks",
+      "authors": "Duncan J. Watts; Steven H. Strogatz",
+      "year": 1998,
+      "domain": "Math & GameTheory",
+      "tier": "L128_HighImpactSeed",
+      "doi": "10.1038/30918",
+      "openalex_id": "https://openalex.org/W2112090702",
+      "cited_by_count": 50823,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 HighImpactSeed (Math & GameTheory; cited_by=50,823); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2112796928",
@@ -7120,6 +7296,22 @@
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=891); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2012365979",
+      "title": "Near-optimal sparse fourier representations via sampling",
+      "authors": "Anna C. Gilbert; Sudipto Guha; Piotr Indyk et al.",
+      "year": 2002,
+      "domain": "Computing & AI",
+      "tier": "L128_TopAncestor",
+      "doi": "10.1145/509907.509933",
+      "openalex_id": "https://openalex.org/W2012365979",
+      "cited_by_count": 304,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Computing & AI; cited_by=304); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2041688602",
       "title": "Presentation of search results: the CL s technique",
       "authors": "Alexander Lincoln Read",
@@ -8256,6 +8448,22 @@
       "summary": "Round-51 TopDescendant (Biology & Med; OpenAlex cited_by=4,168); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2035816523",
+      "title": "An uncertainty principle for cyclic groups of prime order",
+      "authors": "Terence C. Tao",
+      "year": 2005,
+      "domain": "Math & GameTheory",
+      "tier": "L128_TopAncestor",
+      "doi": "10.4310/mrl.2005.v12.n1.a11",
+      "openalex_id": "https://openalex.org/W2035816523",
+      "cited_by_count": 298,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=298); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2072544276",
       "title": "Burnout and work engagement among teachers",
       "authors": "Jari Hakanen; Arnold B. Bakker; Wilmar B. Schaufeli",
@@ -8814,6 +9022,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 HighImpactSeed (Cybersecurity; OpenAlex cited_by=363); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2145096794",
+      "title": "Robust uncertainty principles: exact signal reconstruction from highly incomplete frequency information",
+      "authors": "Emmanuel J. Candès; Justin K. Romberg; Terence C. Tao",
+      "year": 2006,
+      "domain": "Math & GameTheory",
+      "tier": "L128_HighImpactSeed",
+      "doi": "10.1109/tit.2005.862083",
+      "openalex_id": "https://openalex.org/W2145096794",
+      "cited_by_count": 17247,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128,
+      "summary": "Round-128 HighImpactSeed (Math & GameTheory; cited_by=17,247); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2148885430",
@@ -37397,6 +37621,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 127
+    },
+    {
+      "source": "OA_W950821216",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W111157985",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W1971224531",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W1979723177",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W2017444605",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W2020173888",
+      "target": "OA_W2112090702",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W1986931325",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W2075894130",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W1983794113",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W1978920825",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W2012365979",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
+    },
+    {
+      "source": "OA_W2035816523",
+      "target": "OA_W2145096794",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 128
     }
   ]
 }

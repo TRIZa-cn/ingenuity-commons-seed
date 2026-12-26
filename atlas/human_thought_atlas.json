@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T15:39:49Z",
+  "generatedAt": "2026-12-26T15:49:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1412,
-    "totalEdges": 2061,
+    "totalNodes": 1417,
+    "totalEdges": 2070,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1388,
-    "completedRounds": 125,
-    "lastUpdatedAt": "2026-12-26T15:39:49Z"
+    "autoCrawledNodes": 1393,
+    "completedRounds": 126,
+    "lastUpdatedAt": "2026-12-26T15:49:56Z"
   },
   "nodes": [
     {
@@ -12176,6 +12176,22 @@
       "summary": "Round-23 TopAncestor (Computing & AI; OpenAlex cited_by=26,601); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1963489908",
+      "title": "Ubiquitous Data Accessing Method in IoT-Based Information System for Emergency Medical Services",
+      "authors": "Boyi Xu; Li Da Xu; Hongmin Cai et al.",
+      "year": 2014,
+      "domain": "Systems & Standards",
+      "tier": "L126_TopAncestor",
+      "doi": "10.1109/tii.2014.2306382",
+      "openalex_id": "https://openalex.org/W1963489908",
+      "cited_by_count": 708,
+      "ref_count": 46,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126,
+      "summary": "Round-126 TopAncestor (Systems & Standards; cited_by=708); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1964088283",
       "title": "An efficacious method for detecting phishing webpages through target domain identification",
       "authors": "R.M. Gowtham; Ilango Krishnamurthi; K. Sampath Kumar",
@@ -12222,6 +12238,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopDescendant (World Models; OpenAlex cited_by=1,739); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1977777780",
+      "title": "IoT-Based Smart Rehabilitation System",
+      "authors": "Yuan Jie Fan; Yue Hong Yin; Li Da Xu et al.",
+      "year": 2014,
+      "domain": "Biology & Med",
+      "tier": "L126_TopAncestor",
+      "doi": "10.1109/tii.2014.2302583",
+      "openalex_id": "https://openalex.org/W1977777780",
+      "cited_by_count": 494,
+      "ref_count": 45,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126,
+      "summary": "Round-126 TopAncestor (Biology & Med; cited_by=494); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1994870116",
@@ -13054,6 +13086,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 15,
       "summary": "Round-15 TopAncestor (Computing & AI; OpenAlex cited_by=45,933); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1911193768",
+      "title": "Industry 4.0 as a Cyber-Physical System study",
+      "authors": "Pieter J. Mosterman; Justyna Zander",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "tier": "L126_TopAncestor",
+      "doi": "10.1007/s10270-015-0493-x",
+      "openalex_id": "https://openalex.org/W1911193768",
+      "cited_by_count": 282,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126,
+      "summary": "Round-126 TopAncestor (Cybersecurity; cited_by=282); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1975398991",
@@ -14623,6 +14671,22 @@
       "summary": "Round-19 TopDescendant (Computing & AI; OpenAlex cited_by=19,998); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2581964379",
+      "title": "C2PS: A Digital Twin Architecture Reference Model for the Cloud-Based Cyber-Physical Systems",
+      "authors": "Kazi Masudul Alam; Abdulmotaleb El Saddik",
+      "year": 2017,
+      "domain": "Cybersecurity",
+      "tier": "L126_TopAncestor",
+      "doi": "10.1109/access.2017.2657006",
+      "openalex_id": "https://openalex.org/W2581964379",
+      "cited_by_count": 908,
+      "ref_count": 38,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126,
+      "summary": "Round-126 TopAncestor (Cybersecurity; cited_by=908); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2588003345",
       "title": "SoilGrids250m: Global gridded soil information based on machine learning",
       "authors": "Tomislav Hengl; J.S. Mendes de Jesus; G.B.M. Heuvelink et al.",
@@ -14765,6 +14829,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopDescendant (Cybersecurity; OpenAlex cited_by=4,602); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2604096638",
+      "title": "Managing IoT devices using blockchain platform",
+      "authors": "Seyoung Huh; Sangrae Cho; Soohyung Kim",
+      "year": 2017,
+      "domain": "Cybersecurity",
+      "tier": "L126_TopAncestor",
+      "doi": "10.23919/icact.2017.7890132",
+      "openalex_id": "https://openalex.org/W2604096638",
+      "cited_by_count": 1056,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126,
+      "summary": "Round-126 TopAncestor (Cybersecurity; cited_by=1,056); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2604763608",
@@ -37001,6 +37081,69 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125
+    },
+    {
+      "source": "OA_W2605428484",
+      "target": "OA_W2982936646",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W2604096638",
+      "target": "OA_W2982936646",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W2581964379",
+      "target": "OA_W2982936646",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1990911977",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1972012147",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1979519462",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1963489908",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1977777780",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
+    },
+    {
+      "source": "OA_W1911193768",
+      "target": "OA_W2789444712",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 126
     }
   ]
 }

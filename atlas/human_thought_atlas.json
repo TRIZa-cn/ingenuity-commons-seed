@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T15:03:32Z",
+  "generatedAt": "2026-12-26T15:09:52Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1364,
-    "totalEdges": 2016,
+    "totalNodes": 1378,
+    "totalEdges": 2028,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1340,
-    "completedRounds": 121,
-    "lastUpdatedAt": "2026-12-26T15:03:32Z"
+    "autoCrawledNodes": 1354,
+    "completedRounds": 122,
+    "lastUpdatedAt": "2026-12-26T15:09:52Z"
   },
   "nodes": [
     {
@@ -1844,6 +1844,22 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=736); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1984607710",
+      "title": "Microelectronics and Computer Science",
+      "authors": "Ivan Edward Sutherland; Carver Mead",
+      "year": 1977,
+      "domain": "Computing & AI",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1038/scientificamerican0977-210",
+      "openalex_id": "https://openalex.org/W1984607710",
+      "cited_by_count": 120,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Computing & AI; cited_by=120); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1985108724",
       "title": "Fast Pattern Matching in Strings",
       "authors": "Donald Ervin Knuth; James H. Morris; Vaughan R. Pratt",
@@ -1986,6 +2002,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=538); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1509443229",
+      "title": "Systolic Arrays for (VLSI).",
+      "authors": "H. T. Kung; Charles E. Leiserson",
+      "year": 1978,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1509443229",
+      "cited_by_count": 604,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=604); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1550621568",
@@ -2132,6 +2164,38 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,378); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1662114873",
+      "title": "Let's Design Algorithms for VLSI Systems",
+      "authors": "H. T. Kung",
+      "year": 1979,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1662114873",
+      "cited_by_count": 271,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=271); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1728173818",
+      "title": "Systolic Priority Queues",
+      "authors": "Charles E. Leiserson",
+      "year": 1979,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1728173818",
+      "cited_by_count": 133,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=133); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2011039300",
       "title": "Computers and Intractability: A Guide to the Theory of NP-Completeness",
       "authors": "Michael R. Garey; David S. Johnson",
@@ -2274,6 +2338,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 121,
       "summary": "Round-121 HighImpactSeed (Hardware; cited_by=268); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2001076178",
+      "title": "Special-Purpose Devices For Signal And Image Processing: An Opportunity In Very Large Scale Integration (VLSI)",
+      "authors": "H. T. Kung",
+      "year": 1980,
+      "domain": "Computing & AI",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1117/12.959230",
+      "openalex_id": "https://openalex.org/W2001076178",
+      "cited_by_count": 89,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Computing & AI; cited_by=89); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2001340112",
@@ -2484,6 +2564,22 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=2,041); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W67414564",
+      "title": "A Two-Level Pipelined Systolic Array for Convolutions",
+      "authors": "H. T. Kung; Lawrence M. Ruane; David W. L. Yen",
+      "year": 1981,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1007/978-3-642-68402-9_28",
+      "openalex_id": "https://openalex.org/W67414564",
+      "cited_by_count": 60,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=60); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1733248925",
       "title": "Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
       "authors": "Elie Bienenstock; Leon N. Cooper; PW Munro",
@@ -2514,6 +2610,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,762); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2017369466",
+      "title": "Why systolic architectures?",
+      "authors": "Kung",
+      "year": 1982,
+      "domain": "Hardware",
+      "tier": "L122_HighImpactSeed",
+      "doi": "10.1109/mc.1982.1653825",
+      "openalex_id": "https://openalex.org/W2017369466",
+      "cited_by_count": 2542,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 HighImpactSeed (Hardware; cited_by=2,542); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3137092842",
@@ -3986,6 +4098,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=365); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2059342964",
+      "title": "Impact of the vertical SOI 'DELTA' structure on planar device technology",
+      "authors": "Digh Hisamoto; T. Kaga; E. Takeda",
+      "year": 1991,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/16.81634",
+      "openalex_id": "https://openalex.org/W2059342964",
+      "cited_by_count": 176,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=176); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2085989895",
       "title": "Preface: Cerebral Cortex Has Come of Age",
       "authors": "Patricia S. Goldman; Pasko T. Rakic",
@@ -4226,6 +4354,22 @@
       "summary": "Round-95 TopDescendant (Math & GameTheory; OpenAlex cited_by=20,179); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2537621164",
+      "title": "Monte Carlo simulation of a 30 nm dual-gate MOSFET: how short can Si go?",
+      "authors": "Frank; Laux; Fischetti",
+      "year": 1992,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/iedm.1992.307422",
+      "openalex_id": "https://openalex.org/W2537621164",
+      "cited_by_count": 234,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=234); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W32403112",
       "title": "Q-learning",
       "authors": "Christopher J. C. H. Watkins; Peter Dayan",
@@ -4338,6 +4482,22 @@
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=752); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2102412728",
+      "title": "Scaling theory for double-gate SOI MOSFET's",
+      "authors": "Ken Suzuki; Tetsu Tanaka; Yoshiharu Tosaka et al.",
+      "year": 1993,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/16.249482",
+      "openalex_id": "https://openalex.org/W2102412728",
+      "cited_by_count": 616,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=616); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2133361850",
       "title": "Nonholonomic motion planning: steering using sinusoids",
       "authors": "Richard M. Murray; Shankar Sastry",
@@ -4432,6 +4592,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 66,
       "summary": "Round-66 TopDescendant (World Models; OpenAlex cited_by=2,342); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2159028069",
+      "title": "Electrical properties of heavily doped polycrystalline silicon-germanium films",
+      "authors": "Tsu‐Jae King; J.P. McVittie; Krishna C. Saraswat et al.",
+      "year": 1994,
+      "domain": "Cybersecurity",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/16.277374",
+      "openalex_id": "https://openalex.org/W2159028069",
+      "cited_by_count": 148,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Cybersecurity; cited_by=148); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2167557160",
@@ -5442,6 +5618,22 @@
       "summary": "Round-61 TopAncestor (Computing & AI; OpenAlex cited_by=5,612); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2155595876",
+      "title": "Semiconductor thickness effects in the double-gate SOI MOSFET",
+      "authors": "Bogdan Majkusiak; Tomasz Janik; Jakub Walczak",
+      "year": 1998,
+      "domain": "Cybersecurity",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/16.669563",
+      "openalex_id": "https://openalex.org/W2155595876",
+      "cited_by_count": 102,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Cybersecurity; cited_by=102); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2158275940",
       "title": "On combining classifiers",
       "authors": "Josef Kittler; M. Hatef; Robert P. W. Duin et al.",
@@ -5504,6 +5696,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61,
       "summary": "Round-61 TopAncestor (Computing & AI; OpenAlex cited_by=2,721); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2542028439",
+      "title": "A folded-channel MOSFET for deep-sub-tenth micron era",
+      "authors": "Digh Hisamoto; Wen-Chin Lee; Jakub T. Kedzierski et al.",
+      "year": 1998,
+      "domain": "Hardware",
+      "tier": "L122_TopAncestor",
+      "doi": "10.1109/iedm.1998.746531",
+      "openalex_id": "https://openalex.org/W2542028439",
+      "cited_by_count": 257,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 TopAncestor (Hardware; cited_by=257); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4254197176",
@@ -6110,6 +6318,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 29,
       "summary": "Round-29 TopAncestor (Cybersecurity; OpenAlex cited_by=1,049); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135818056",
+      "title": "FinFET-a self-aligned double-gate MOSFET scalable to 20 nm",
+      "authors": "Chenming Calvin Hu; Jeffrey Bokor; Tsu‐Jae King et al.",
+      "year": 2000,
+      "domain": "Hardware",
+      "tier": "L122_HighImpactSeed",
+      "doi": "10.1109/16.887014",
+      "openalex_id": "https://openalex.org/W2135818056",
+      "cited_by_count": 1939,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122,
+      "summary": "Round-122 HighImpactSeed (Hardware; cited_by=1,939); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2136848157",
@@ -35918,6 +36142,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105
+    },
+    {
+      "source": "OA_W2102412728",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2542028439",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2537621164",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2059342964",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2159028069",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2155595876",
+      "target": "OA_W2135818056",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W1509443229",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W1662114873",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W1728173818",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W1984607710",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W2001076178",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
+    },
+    {
+      "source": "OA_W67414564",
+      "target": "OA_W2017369466",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 122
     }
   ]
 }

@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T15:03:35Z",
+  "generated_utc": "2026-12-26T15:09:56Z",
   "counts": {
-    "atlas_nodes": 1364,
-    "atlas_edges": 2016,
+    "atlas_nodes": 1378,
+    "atlas_edges": 2028,
     "p1_fulltext_edges": 6781,
     "two_hop_paths_in_atlas": 7690
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1081132,
-    "atlas_monolithic_json_bytes": 1326531,
-    "atlas_parquet_plus_csr_bytes": 109345,
-    "atlas_compression_ratio_vs_monolithic": 12.13,
+    "atlas_shards_jsonl_bytes": 1090271,
+    "atlas_monolithic_json_bytes": 1337774,
+    "atlas_parquet_plus_csr_bytes": 110375,
+    "atlas_compression_ratio_vs_monolithic": 12.12,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 29.45,
-    "duckdb_parquet_cross_domain_join_ms": 49.19,
-    "csr_full_graph_2hop_scan_ms": 13.62
+    "parse_raw_jsonl_shards_ms": 51.31,
+    "duckdb_parquet_cross_domain_join_ms": 45.73,
+    "csr_full_graph_2hop_scan_ms": 20.57
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 71791,
-      "sha256": "4964c8bb931278857ed6d35c6646da017f0c0da00807b64e5dcbe287d475ef5a"
+      "bytes": 72490,
+      "sha256": "1e543df19113fec25affe95babac50c816e0cba1168c0c9424f8444a1b2681f8"
     },
     "edges.parquet": {
-      "bytes": 25221,
-      "sha256": "270b9a423eb4d2a6c46e5c0fde65c3f79b4a684666beddcef7234786d6e24801"
+      "bytes": 25433,
+      "sha256": "35981f762542455c305898ea33f80e2d17db8ab304ea5f49f35847874181454d"
     },
     "graph_csr.npz": {
-      "bytes": 12333,
-      "sha256": "817814c2ae0e822e926665c2624530821ad671f7059f2e66c1371973db450a25"
+      "bytes": 12452,
+      "sha256": "25ce6961b9c3bb5c9f57d4679a2483ce1e12136a463217bbc62ad4fca8259821"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "664690efbefa91f2e29db1655266cceaa77fc2a2e2c84693bc58c22ddf1024e6"
     }
   },
-  "merkle_root_sha256": "5138d447d4332f8d9250fe3351158f453ac64338c0fc293f8fc51c40efb8997f"
+  "merkle_root_sha256": "f2c492665c5e34918ad1aa6b8fb50e0454979c4ea8303c3699bbc88d46f633bd"
 }

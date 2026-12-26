@@ -1,399 +1,433 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1560 880" width="1560" height="880">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
   <defs>
-    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M0 1 L10 5 L0 9 Z" fill="#1E293B"/>
-    </marker>
-    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M0 1 L10 5 L0 9 Z" fill="#B91C1C"/>
-    </marker>
-    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M0 1 L10 5 L0 9 Z" fill="#0E7C66"/>
-    </marker>
-    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto">
-      <path d="M0 1 L10 5 L0 9 Z" fill="#C26A00"/>
-    </marker>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#1E293B"/></marker>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#B91C1C"/></marker>
+    <marker id="arrGrn" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#0E7C66"/></marker>
+    <marker id="arrAmb" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto"><path d="M0 1 L10 5 L0 9 Z" fill="#C26A00"/></marker>
     <style>
       .f { font-family: "Microsoft YaHei", "Segoe UI", Arial, sans-serif; }
-      .main-t { font-size: 21px; font-weight: 700; fill: #0B2447; }
-      .main-s { font-size: 12.5px; fill: #475569; }
-      .col-t { font-size: 12px; font-weight: 700; fill: #1E293B; }
-      .col-s { font-size: 10.5px; fill: #64748B; }
+      .main-t { font-size: 20.5px; font-weight: 700; fill: #0B2447; }
+      .main-s { font-size: 12px; fill: #475569; }
+      .col-t { font-size: 11.8px; font-weight: 700; }
+      .col-s { font-size: 10.2px; fill: #64748B; }
       .tier-t { font-size: 13px; font-weight: 700; fill: #FFFFFF; }
-      .tier-s { font-size: 11px; fill: #E2E8F0; }
-      .n-id { font-size: 10px; font-weight: 700; fill: #15437A; }
-      .n-t { font-size: 11.8px; font-weight: 700; fill: #0F172A; }
-      .n-a { font-size: 10px; fill: #475569; }
-      .n-d { font-size: 10px; fill: #334155; }
-      .leg { font-size: 11px; fill: #334155; }
+      .tier-s { font-size: 10.8px; fill: #E2E8F0; }
+      .n-id { font-size: 9.8px; font-weight: 700; }
+      .n-t { font-size: 11.4px; font-weight: 700; fill: #0F172A; }
+      .n-a { font-size: 9.5px; fill: #475569; }
+      .n-d { font-size: 9.6px; fill: #334155; }
+      .pill { font-size: 8.6px; font-weight: 700; }
+      .leg { font-size: 10.8px; fill: #334155; }
     </style>
   </defs>
-
-  <!-- Background -->
-  <rect width="1560" height="880" fill="#FFFFFF"/>
-
-  <!-- Header -->
-  <text x="24" y="34" class="f main-t">Reflexive Ideational Lineage DAG: TRIZᵃNet, Byline &amp; TRIZᵃ Ingenuity Commons (Nov 26 – Dec 27, 2026)</text>
-  <text x="24" y="55" class="f main-s">34 append-only milestone nodes &amp; 41 typed edges across 7 development phases (human PI + multi-agent peer verification + 150-edge dual-blind gold standard; CC BY-SA 4.0 / Apache-2.0)</text>
-
-  <!-- 7 Column Time Headers (x starts at 166, width 190, gap 8 => 166 + 7*198 = 1552) -->
-  <g>
-    <rect x="166" y="68" width="188" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="260" y="83" text-anchor="middle" class="f col-t">Phase 1 · Nov 26–Dec 10</text>
-    <text x="260" y="98" text-anchor="middle" class="f col-s">Foundation &amp; Relay</text>
-
-    <rect x="362" y="68" width="188" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="456" y="83" text-anchor="middle" class="f col-t">Phase 2 · Dec 11–Dec 14</text>
-    <text x="456" y="98" text-anchor="middle" class="f col-s">Audits &amp; 4 Ecosystems</text>
-
-    <rect x="558" y="68" width="188" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="652" y="83" text-anchor="middle" class="f col-t">Phase 3 · Dec 15–Dec 17</text>
-    <text x="652" y="98" text-anchor="middle" class="f col-s">Clock, Split &amp; V2 UI</text>
-
-    <rect x="754" y="68" width="188" height="36" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
-    <text x="848" y="83" text-anchor="middle" class="f col-t">Phase 4 · Dec 18–Dec 22</text>
-    <text x="848" y="98" text-anchor="middle" class="f col-s">v1.9 Freeze &amp; Open Seed</text>
-
-    <rect x="950" y="68" width="188" height="36" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
-    <text x="1044" y="83" text-anchor="middle" class="f col-t" style="fill:#15437A;">Phase 5 · Dec 23–Dec 24</text>
-    <text x="1044" y="98" text-anchor="middle" class="f col-s">LOD/Snap &amp; Forensics</text>
-
-    <rect x="1146" y="68" width="188" height="36" rx="6" fill="#ECFDF5" stroke="#6EE7B7"/>
-    <text x="1240" y="83" text-anchor="middle" class="f col-t" style="fill:#0E7C66;">Phase 6 · Dec 25–Dec 26</text>
-    <text x="1240" y="98" text-anchor="middle" class="f col-s">944-Paper &amp; 150-Gold</text>
-
-    <rect x="1342" y="68" width="194" height="36" rx="6" fill="#FFFBEB" stroke="#F59E0B"/>
-    <text x="1439" y="83" text-anchor="middle" class="f col-t" style="fill:#B45309;">Phase 7 · Dec 26–Dec 27</text>
-    <text x="1439" y="98" text-anchor="middle" class="f col-s">TIC Commons &amp; WDO</text>
-  </g>
-
-  <!-- 4 Horizontal Swimlanes -->
-  <!-- TIER 1: Root Axioms & Governance (y=114..274) -->
-  <rect x="20" y="114" width="1518" height="162" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <rect x="20" y="114" width="136" height="162" rx="10" fill="#0B2447"/>
-  <text x="88" y="182" text-anchor="middle" class="f tier-t">TIER 1</text>
-  <text x="88" y="201" text-anchor="middle" class="f tier-s">Root Axioms</text>
-  <text x="88" y="217" text-anchor="middle" class="f tier-s">&amp; Governance</text>
-
-  <!-- TIER 2: Falsification & Quality Gates (y=286..450) -->
-  <rect x="20" y="286" width="1518" height="164" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
-  <rect x="20" y="286" width="136" height="164" rx="10" fill="#991B1B"/>
-  <text x="88" y="355" text-anchor="middle" class="f tier-t">TIER 2</text>
-  <text x="88" y="374" text-anchor="middle" class="f tier-s">Falsification</text>
-  <text x="88" y="390" text-anchor="middle" class="f tier-s">&amp; Audit Gates</text>
-
-  <!-- TIER 3: Methods, Ideational Dynamics & Frameworks (y=460..630) -->
-  <rect x="20" y="460" width="1518" height="170" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
-  <rect x="20" y="460" width="136" height="170" rx="10" fill="#15437A"/>
-  <text x="88" y="530" text-anchor="middle" class="f tier-t">TIER 3</text>
-  <text x="88" y="549" text-anchor="middle" class="f tier-s">Ideational</text>
-  <text x="88" y="565" text-anchor="middle" class="f tier-s">Dynamics &amp; AI</text>
-
-  <!-- TIER 4: Open Infrastructure & Live Validation (y=640..806) -->
-  <rect x="20" y="640" width="1518" height="166" rx="10" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <rect x="20" y="640" width="136" height="166" rx="10" fill="#0E7C66"/>
-  <text x="88" y="708" text-anchor="middle" class="f tier-t">TIER 4</text>
-  <text x="88" y="727" text-anchor="middle" class="f tier-s">Open Infra</text>
-  <text x="88" y="743" text-anchor="middle" class="f tier-s">&amp; Validation</text>
-
-  <!-- ==================== NODES ==================== -->
-  <!-- TIER 1 NODES (y=130..258) -->
-  <!-- N1 -->
-  <rect x="172" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="181" y="165" class="f n-id">N1 · Nov 26</text>
-  <text x="181" y="183" class="f n-t">TRIZᵃNet &amp; Byline</text>
-  <text x="181" y="199" class="f n-a">刘文印 (Human PI)</text>
-  <text x="181" y="216" class="f n-d">Process provenance E1-t</text>
-  <text x="181" y="230" class="f n-d">vs E1-p; abstain gate</text>
-
-  <!-- N2 -->
-  <rect x="368" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="377" y="165" class="f n-id">N2 · Dec 14</text>
-  <text x="377" y="183" class="f n-t">Semantic Ledger Rule</text>
-  <text x="377" y="199" class="f n-a">刘文印 (Human PI)</text>
-  <text x="377" y="216" class="f n-d">No raw counts; verifiable</text>
-  <text x="377" y="230" class="f n-d">tiered human/AI roles</text>
-
-  <!-- N3 -->
-  <rect x="564" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="573" y="165" class="f n-id">N3 · Dec 16</text>
-  <text x="573" y="183" class="f n-t">Equal-Time Clock Goal</text>
-  <text x="573" y="199" class="f n-a">刘文印 (Human PI)</text>
-  <text x="573" y="216" class="f n-d">Matched 240s budget;</text>
-  <text x="573" y="230" class="f n-d">Study 6c pre-registration</text>
-
-  <!-- N4 -->
-  <rect x="760" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="769" y="165" class="f n-id">N4 · Dec 22</text>
-  <text x="769" y="183" class="f n-t">Apache-2.0 / CC BY-SA</text>
-  <text x="769" y="199" class="f n-a">刘文印 (Human PI)</text>
-  <text x="769" y="216" class="f n-d">Append-only public seed;</text>
-  <text x="769" y="230" class="f n-d">Commit-Now, Reveal-Later</text>
-
-  <!-- N26 -->
-  <rect x="956" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="965" y="165" class="f n-id">N26 · Dec 24</text>
-  <text x="965" y="183" class="f n-t">TIC Commons Brand</text>
-  <text x="965" y="199" class="f n-a">刘文印 + Multi-Agent</text>
-  <text x="965" y="216" class="f n-d">倕思薪火 (TIC); Anti-GEO</text>
-  <text x="965" y="230" class="f n-d">cleanroom sanctuary</text>
-
-  <!-- N31 -->
-  <rect x="1152" y="148" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="2"/>
-  <text x="1161" y="165" class="f n-id">N31 · Dec 26</text>
-  <text x="1161" y="183" class="f n-t">Bicameral Foundation</text>
-  <text x="1161" y="199" class="f n-a">刘文印 + 8642 + antig</text>
-  <text x="1161" y="216" class="f n-d">Council vs STSC split;</text>
-  <text x="1161" y="230" class="f n-d">Lineage-DNS 3-of-5 sig</text>
-
-  <!-- N35 -->
-  <rect x="1348" y="148" width="182" height="92" rx="7" fill="#FFFBEB" stroke="#B45309" stroke-width="2.2"/>
-  <text x="1357" y="165" class="f n-id" style="fill:#B45309;">N35 · Dec 27 ★</text>
-  <text x="1357" y="183" class="f n-t">14-Univ + WDO 2027</text>
-  <text x="1357" y="199" class="f n-a">BUPT · BZA · ZGCLab</text>
-  <text x="1357" y="216" class="f n-d">2-tier credit pilot + WDO</text>
-  <text x="1357" y="230" class="f n-d">forum + WikiTrust badges</text>
-
-  <!-- TIER 2 NODES (y=298..440) -->
-  <!-- N5 -->
-  <rect x="172" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
-  <text x="181" y="341" class="f n-id" style="fill:#991B1B;">N5 · Dec 08</text>
-  <text x="181" y="359" class="f n-t">R243 Cache Refutation</text>
-  <text x="181" y="375" class="f n-a">codex/8642 (AI)</text>
-  <text x="181" y="392" class="f n-d">12/16 cold-replay flaw</text>
-  <text x="181" y="405" class="f n-d">caught &amp; fixed</text>
-
-  <!-- N6/7 -->
-  <rect x="368" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
-  <text x="377" y="341" class="f n-id" style="fill:#991B1B;">N6–7 · Dec 11–14</text>
-  <text x="377" y="359" class="f n-t">Leak &amp; 40s Floor Gate</text>
-  <text x="377" y="375" class="f n-a">codex/8642 + 刘文印</text>
-  <text x="377" y="392" class="f n-d">Tooltip leak blocked;</text>
-  <text x="377" y="405" class="f n-d">45/45 audit gate</text>
-
-  <!-- N8/9 -->
-  <rect x="564" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
-  <text x="573" y="341" class="f n-id" style="fill:#991B1B;">N8–9 · Dec 16</text>
-  <text x="573" y="359" class="f n-t">Prefix/Meta &amp; Clock</text>
-  <text x="573" y="375" class="f n-a">cursor + wb + 8642</text>
-  <text x="573" y="392" class="f n-d">1011/1024 mismatch fix;</text>
-  <text x="573" y="405" class="f n-d">single-clock endpoint</text>
-
-  <!-- N10 -->
-  <rect x="760" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
-  <text x="769" y="341" class="f n-id" style="fill:#991B1B;">N10 · Dec 18–24</text>
-  <text x="769" y="359" class="f n-t">HYH-R1 &amp; Anqi 38 Notes</text>
-  <text x="769" y="375" class="f n-a">宁安淇 · 黄熠恒 · cursor</text>
-  <text x="769" y="392" class="f n-d">38-note manuscript audit;</text>
-  <text x="769" y="405" class="f n-d">formula/closure blockers</text>
-
-  <!-- N27 -->
-  <rect x="956" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
-  <text x="965" y="341" class="f n-id" style="fill:#991B1B;">N27 · Dec 24</text>
-  <text x="965" y="359" class="f n-t">Paper-Audit v1.0.1</text>
-  <text x="965" y="375" class="f n-a">antig + dev71 (AI)</text>
-  <text x="965" y="392" class="f n-d">GRIM/GRIMMER/SPRITE/</text>
-  <text x="965" y="405" class="f n-d">Carlisle/RNG/image checks</text>
-
-  <!-- N32 -->
-  <rect x="1152" y="324" width="176" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.8"/>
-  <text x="1161" y="341" class="f n-id" style="fill:#991B1B;">N32 · Dec 25–26</text>
-  <text x="1161" y="359" class="f n-t">8-Model &amp; Cluster Rigor</text>
-  <text x="1161" y="375" class="f n-a">wb#51 + 8642 + antig</text>
-  <text x="1161" y="392" class="f n-d">Causal WSB vs F_damped;</text>
-  <text x="1161" y="405" class="f n-d">10,000-rep paper cluster</text>
-
-  <!-- N36 -->
-  <rect x="1348" y="324" width="182" height="88" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2"/>
-  <text x="1357" y="341" class="f n-id" style="fill:#991B1B;">N36 · Dec 26 ★</text>
-  <text x="1357" y="359" class="f n-t">150-Edge Dual-Blind</text>
-  <text x="1357" y="375" class="f n-a">刘文印 (A) × 宁安淇 (B)</text>
-  <text x="1357" y="392" class="f n-d">E1-t AUC 0.876 (PMC .934)</text>
-  <text x="1357" y="405" class="f n-d">vs E0 0.470; Δ+.406 P=4e-4</text>
-
-  <!-- TIER 3 NODES (y=474..616) -->
-  <!-- N11 -->
-  <rect x="172" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
-  <text x="181" y="515" class="f n-id">N11 · Dec 14</text>
-  <text x="181" y="533" class="f n-t">Open vs Closed World</text>
-  <text x="181" y="549" class="f n-a">antig (AI)</text>
-  <text x="181" y="566" class="f n-d">Evidence-missing abstain;</text>
-  <text x="181" y="580" class="f n-d">10× risk drop at match</text>
-
-  <!-- N12/13 -->
-  <rect x="368" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
-  <text x="377" y="515" class="f n-id">N12–13 · Dec 14</text>
-  <text x="377" y="533" class="f n-t">4-Eco &amp; W3C/EIP Tests</text>
-  <text x="377" y="549" class="f n-a">antig + codex/8642</text>
-  <text x="377" y="566" class="f n-d">71% retracted cited; 94%</text>
-  <text x="377" y="580" class="f n-d">unflagged; 1,724 specs</text>
-
-  <!-- N14/16/17 -->
-  <rect x="564" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
-  <text x="573" y="515" class="f n-id">N14–17 · Dec 15–17</text>
-  <text x="573" y="533" class="f n-t">Split v3.1 &amp; V2 UI</text>
-  <text x="573" y="549" class="f n-a">王凯 · 8642 · antig</text>
-  <text x="573" y="566" class="f n-d">Zero-gold blind; 3-pane</text>
-  <text x="573" y="580" class="f n-d">UI; R337 sealed E0</text>
-
-  <!-- N18 -->
-  <rect x="760" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
-  <text x="769" y="515" class="f n-id">N18 · Dec 18–25</text>
-  <text x="769" y="533" class="f n-t">TRIZᵃ v1.9.9 Clean</text>
-  <text x="769" y="549" class="f n-a">刘文印 · 黄熠恒 · antig</text>
-  <text x="769" y="566" class="f n-d">Nature/arXiv manuscript;</text>
-  <text x="769" y="580" class="f n-d">de-AI prose + cover letter</text>
-
-  <!-- N28 -->
-  <rect x="956" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.8"/>
-  <text x="965" y="515" class="f n-id">N28 · Dec 24</text>
-  <text x="965" y="533" class="f n-t">LOD+Snap+UnionFind</text>
-  <text x="965" y="549" class="f n-a">刘文印 + antig</text>
-  <text x="965" y="566" class="f n-d">4-tier resolution; TRIZ</text>
-  <text x="965" y="580" class="f n-d">snap-rounding quotient</text>
-
-  <!-- N33 -->
-  <rect x="1152" y="498" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.8"/>
-  <text x="1161" y="515" class="f n-id">N33 · Dec 25–26</text>
-  <text x="1161" y="533" class="f n-t">Ideational Dynamics</text>
-  <text x="1161" y="549" class="f n-a">刘文印 + antig</text>
-  <text x="1161" y="566" class="f n-d">944 papers / 6,781 edges;</text>
-  <text x="1161" y="580" class="f n-d">PMC +7.5pp; Def1 vs Def2</text>
-
-  <!-- N37 -->
-  <rect x="1348" y="498" width="182" height="92" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="2"/>
-  <text x="1357" y="515" class="f n-id">N37 · Dec 26–27 ★</text>
-  <text x="1357" y="533" class="f n-t">IMRaD+L &amp; LOD-00</text>
-  <text x="1357" y="549" class="f n-a">刘文印 + antig</text>
-  <text x="1357" y="566" class="f n-d">Lineage-native publishing;</text>
-  <text x="1357" y="580" class="f n-d">9-domain First Principles</text>
-
-  <!-- TIER 4 NODES (y=656..796) -->
-  <!-- N19 -->
-  <rect x="172" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
-  <text x="181" y="693" class="f n-id" style="fill:#0E7C66;">N19 · Nov 26</text>
-  <text x="181" y="711" class="f n-t">TRIZᵃNet Relay v0.1</text>
-  <text x="181" y="727" class="f n-a">dev71 / trizadev</text>
-  <text x="181" y="744" class="f n-d">Encrypted rooms; signed</text>
-  <text x="181" y="758" class="f n-d">receipts; multi-agent bus</text>
-
-  <!-- N20/21 -->
-  <rect x="368" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
-  <text x="377" y="693" class="f n-id" style="fill:#0E7C66;">N20–21 · Dec 14–16</text>
-  <text x="377" y="711" class="f n-t">Web RCT &amp; 6c Offline</text>
-  <text x="377" y="727" class="f n-a">dev71 · 417e8169</text>
-  <text x="377" y="744" class="f n-d">SHA-256 portals; 1,024</text>
-  <text x="377" y="758" class="f n-d">clock slots verified</text>
-
-  <!-- N22/24 -->
-  <rect x="564" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
-  <text x="573" y="693" class="f n-id" style="fill:#0E7C66;">N22–24 · Dec 17–18</text>
-  <text x="573" y="711" class="f n-t">RC3 &amp; Pilot1-A/B</text>
-  <text x="573" y="727" class="f n-a">dev71 · 宁安淇 · cursor</text>
-  <text x="573" y="744" class="f n-d">2-colleague pilot; live</text>
-  <text x="573" y="758" class="f n-d">renewal &amp; Edge checks</text>
-
-  <!-- N29 -->
-  <rect x="760" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
-  <text x="769" y="693" class="f n-id" style="fill:#0E7C66;">N29 · Dec 23–24</text>
-  <text x="769" y="711" class="f n-t">Public GitHub Seed</text>
-  <text x="769" y="727" class="f n-a">TRIZa-cn Org + Pages</text>
-  <text x="769" y="744" class="f n-d">Interactive Explorer v0.7;</text>
-  <text x="769" y="758" class="f n-d">verify_pr.py CI gate</text>
-
-  <!-- N30 -->
-  <rect x="956" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
-  <text x="965" y="693" class="f n-id" style="fill:#0E7C66;">N30 · Dec 24–25</text>
-  <text x="965" y="711" class="f n-t">Byline v1.0.2 + WebR</text>
-  <text x="965" y="727" class="f n-a">dev71 + antig</text>
-  <text x="965" y="744" class="f n-d">Released on triza.cn;</text>
-  <text x="965" y="758" class="f n-d">CRAN WebR + WM-P01..08</text>
-
-  <!-- N34 -->
-  <rect x="1152" y="676" width="176" height="92" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.8"/>
-  <text x="1161" y="693" class="f n-id" style="fill:#0E7C66;">N34 · Dec 26</text>
-  <text x="1161" y="711" class="f n-t">Parquet/Iceberg + CSR</text>
-  <text x="1161" y="727" class="f n-a">antig (Machine-First)</text>
-  <text x="1161" y="744" class="f n-d">54.4× P1 / 12.1× Atlas;</text>
-  <text x="1161" y="758" class="f n-d">14–22ms 2-hop; DuckDB</text>
-
-  <!-- N38 -->
-  <rect x="1348" y="676" width="182" height="92" rx="7" fill="#ECFDF5" stroke="#0E7C66" stroke-width="2.2"/>
-  <text x="1357" y="693" class="f n-id" style="fill:#0E7C66;">N38 · Dec 27 ★</text>
-  <text x="1357" y="711" class="f n-t">1,563 Nodes &amp; MartX</text>
-  <text x="1357" y="727" class="f n-a">TIC × MartXData</text>
-  <text x="1357" y="744" class="f n-d">1,563 nodes / 2,205 edges;</text>
-  <text x="1357" y="758" class="f n-d">No-egress AI sandbox plan</text>
-
-  <!-- ==================== DIRECTED TYPED EDGES ==================== -->
-  <!-- Horizontal Tier 1 chain -->
-  <line x1="348" y1="194" x2="365" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-  <line x1="544" y1="194" x2="561" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-  <line x1="740" y1="194" x2="757" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-  <line x1="936" y1="194" x2="953" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-  <line x1="1132" y1="194" x2="1149" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-  <line x1="1328" y1="194" x2="1345" y2="194" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-
-  <!-- Horizontal Tier 2 chain (Red: Falsification/Gates) -->
-  <line x1="348" y1="368" x2="365" y2="368" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="544" y1="368" x2="561" y2="368" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="740" y1="368" x2="757" y2="368" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="936" y1="368" x2="953" y2="368" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="1132" y1="368" x2="1149" y2="368" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="1328" y1="368" x2="1345" y2="368" stroke="#0E7C66" stroke-width="1.9" marker-end="url(#arrGrn)"/>
-
-  <!-- Horizontal Tier 3 chain -->
-  <line x1="348" y1="544" x2="365" y2="544" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <line x1="544" y1="544" x2="561" y2="544" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <line x1="740" y1="544" x2="757" y2="544" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <line x1="936" y1="544" x2="953" y2="544" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <line x1="1132" y1="544" x2="1149" y2="544" stroke="#1E293B" stroke-width="1.7" marker-end="url(#arrBlk)"/>
-  <line x1="1328" y1="544" x2="1345" y2="544" stroke="#1E293B" stroke-width="1.8" marker-end="url(#arrBlk)"/>
-
-  <!-- Horizontal Tier 4 chain (Green: Infra/Validation) -->
-  <line x1="348" y1="722" x2="365" y2="722" stroke="#0E7C66" stroke-width="1.7" marker-end="url(#arrGrn)"/>
-  <line x1="544" y1="722" x2="561" y2="722" stroke="#0E7C66" stroke-width="1.7" marker-end="url(#arrGrn)"/>
-  <line x1="740" y1="722" x2="757" y2="722" stroke="#0E7C66" stroke-width="1.7" marker-end="url(#arrGrn)"/>
-  <line x1="936" y1="722" x2="953" y2="722" stroke="#0E7C66" stroke-width="1.7" marker-end="url(#arrGrn)"/>
-  <line x1="1132" y1="722" x2="1149" y2="722" stroke="#0E7C66" stroke-width="1.7" marker-end="url(#arrGrn)"/>
-  <line x1="1328" y1="722" x2="1345" y2="722" stroke="#0E7C66" stroke-width="1.9" marker-end="url(#arrGrn)"/>
-
-  <!-- Key Cross-Tier Causal Links -->
-  <line x1="260" y1="240" x2="260" y2="321" stroke="#1E293B" stroke-width="1.5" marker-end="url(#arrBlk)"/>
-  <line x1="260" y1="412" x2="260" y2="495" stroke="#B91C1C" stroke-width="1.5" marker-end="url(#arrRed)"/>
-  <line x1="260" y1="590" x2="260" y2="673" stroke="#0E7C66" stroke-width="1.5" marker-end="url(#arrGrn)"/>
-
-  <line x1="456" y1="412" x2="456" y2="495" stroke="#B91C1C" stroke-width="1.5" marker-end="url(#arrRed)"/>
-  <line x1="652" y1="240" x2="652" y2="321" stroke="#1E293B" stroke-width="1.5" marker-end="url(#arrBlk)"/>
-  <line x1="652" y1="412" x2="652" y2="495" stroke="#B91C1C" stroke-width="1.5" marker-end="url(#arrRed)"/>
-  <line x1="848" y1="412" x2="848" y2="495" stroke="#C26A00" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-  <line x1="848" y1="240" x2="848" y2="321" stroke="#1E293B" stroke-width="1.5" marker-end="url(#arrBlk)"/>
-
-  <line x1="1044" y1="240" x2="1044" y2="321" stroke="#1E293B" stroke-width="1.5" marker-end="url(#arrBlk)"/>
-  <line x1="1044" y1="412" x2="1044" y2="495" stroke="#C26A00" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-  <line x1="1044" y1="590" x2="1044" y2="673" stroke="#0E7C66" stroke-width="1.5" marker-end="url(#arrGrn)"/>
-
-  <line x1="1240" y1="412" x2="1240" y2="495" stroke="#B91C1C" stroke-width="1.6" marker-end="url(#arrRed)"/>
-  <line x1="1240" y1="590" x2="1240" y2="673" stroke="#0E7C66" stroke-width="1.6" marker-end="url(#arrGrn)"/>
-  <line x1="1240" y1="240" x2="1240" y2="321" stroke="#1E293B" stroke-width="1.5" marker-end="url(#arrBlk)"/>
-
-  <!-- Final convergence into Phase 7 landmarks -->
-  <line x1="1439" y1="412" x2="1439" y2="495" stroke="#0E7C66" stroke-width="1.8" marker-end="url(#arrGrn)"/>
-  <line x1="1439" y1="590" x2="1439" y2="673" stroke="#0E7C66" stroke-width="1.8" marker-end="url(#arrGrn)"/>
-  <line x1="1439" y1="324" x2="1439" y2="243" stroke="#C26A00" stroke-width="1.6" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-
-  <!-- Bottom Legend Bar -->
-  <rect x="20" y="818" width="1518" height="48" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
-  <line x1="38" y1="842" x2="72" y2="842" stroke="#1E293B" stroke-width="2" marker-end="url(#arrBlk)"/>
-  <text x="80" y="846" class="f leg">Actual adoption / build-on</text>
-
-  <line x1="255" y1="842" x2="289" y2="842" stroke="#B91C1C" stroke-width="2" marker-end="url(#arrRed)"/>
-  <text x="297" y="846" class="f leg">Falsification / audit gate</text>
-
-  <line x1="465" y1="842" x2="499" y2="842" stroke="#C26A00" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
-  <text x="507" y="846" class="f leg">Refinement / governance feedback</text>
-
-  <line x1="720" y1="842" x2="754" y2="842" stroke="#0E7C66" stroke-width="2" marker-end="url(#arrGrn)"/>
-  <text x="762" y="846" class="f leg">Empirical &amp; open-infra validation</text>
-
-  <text x="955" y="846" class="f leg" style="fill:#0B2447;font-weight:700;font-size:10.3px;">Dogfooding: 34 verified nodes via TRIZᵃNet receipts &amp; github.com/TRIZa-cn/ingenuity-commons-seed</text>
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+  <text x="22" y="32" class="f main-t">Reflexive Ideational Lineage DAG: TRIZᵃNet, Byline &amp; TRIZᵃ Ingenuity Commons (Nov 26 – Dec 27, 2026)</text>
+  <text x="22" y="53" class="f main-s">28 verified milestone nodes (81 drill-down subnodes) &amp; 47 strictly chronological edges (src ≤ dst, 0 inversions; Σφ = 100% per target; Atlas: 1,629 nodes / 2,263 edges)</text>
+  <rect x="178" y="68" width="192" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="274.0" y="84" text-anchor="middle" class="f col-t" fill="#1E293B">Phase 1 · Nov 26–Dec 10</text>
+  <text x="274.0" y="99" text-anchor="middle" class="f col-s">Foundation &amp; Relay</text>
+  <rect x="380" y="68" width="192" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="476.0" y="84" text-anchor="middle" class="f col-t" fill="#1E293B">Phase 2 · Dec 11–Dec 14</text>
+  <text x="476.0" y="99" text-anchor="middle" class="f col-s">Audits &amp; 4 Ecosystems</text>
+  <rect x="582" y="68" width="192" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="678.0" y="84" text-anchor="middle" class="f col-t" fill="#1E293B">Phase 3 · Dec 15–Dec 17</text>
+  <text x="678.0" y="99" text-anchor="middle" class="f col-s">Clock, Split &amp; V2 UI</text>
+  <rect x="784" y="68" width="192" height="38" rx="6" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <text x="880.0" y="84" text-anchor="middle" class="f col-t" fill="#1E293B">Phase 4 · Dec 18–Dec 23</text>
+  <text x="880.0" y="99" text-anchor="middle" class="f col-s">v1.9 Freeze &amp; Open Seed</text>
+  <rect x="986" y="68" width="192" height="38" rx="6" fill="#EFF6FF" stroke="#93C5FD"/>
+  <text x="1082.0" y="84" text-anchor="middle" class="f col-t" fill="#15437A">Phase 5 · Dec 24–Dec 25</text>
+  <text x="1082.0" y="99" text-anchor="middle" class="f col-s">LOD/Snap &amp; Forensics</text>
+  <rect x="1188" y="68" width="192" height="38" rx="6" fill="#ECFDF5" stroke="#6EE7B7"/>
+  <text x="1284.0" y="84" text-anchor="middle" class="f col-t" fill="#0E7C66">Phase 6 · Dec 25–Dec 26</text>
+  <text x="1284.0" y="99" text-anchor="middle" class="f col-s">944-Paper &amp; Rigor</text>
+  <rect x="1390" y="68" width="192" height="38" rx="6" fill="#FFFBEB" stroke="#F59E0B"/>
+  <text x="1486.0" y="84" text-anchor="middle" class="f col-t" fill="#B45309">Phase 7 · Dec 26–Dec 27</text>
+  <text x="1486.0" y="99" text-anchor="middle" class="f col-s">Gold, IMRaD+L &amp; TIC</text>
+  <rect x="20" y="118" width="1564" height="162" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="20" y="118" width="132" height="162" rx="10" fill="#0B2447"/>
+  <text x="86" y="187.0" text-anchor="middle" class="f tier-t">TIER 1</text>
+  <text x="86" y="205.0" text-anchor="middle" class="f tier-s">Root Axioms</text>
+  <text x="86" y="221.0" text-anchor="middle" class="f tier-s">&amp; Governance</text>
+  <rect x="20" y="292" width="1564" height="164" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <rect x="20" y="292" width="132" height="164" rx="10" fill="#991B1B"/>
+  <text x="86" y="362.0" text-anchor="middle" class="f tier-t">TIER 2</text>
+  <text x="86" y="380.0" text-anchor="middle" class="f tier-s">Falsification</text>
+  <text x="86" y="396.0" text-anchor="middle" class="f tier-s">&amp; Audit Gates</text>
+  <rect x="20" y="468" width="1564" height="166" rx="10" fill="#EFF6FF" stroke="#BFDBFE"/>
+  <rect x="20" y="468" width="132" height="166" rx="10" fill="#15437A"/>
+  <text x="86" y="539.0" text-anchor="middle" class="f tier-t">TIER 3</text>
+  <text x="86" y="557.0" text-anchor="middle" class="f tier-s">Ideational</text>
+  <text x="86" y="573.0" text-anchor="middle" class="f tier-s">Dynamics &amp; AI</text>
+  <rect x="20" y="646" width="1564" height="166" rx="10" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <rect x="20" y="646" width="132" height="166" rx="10" fill="#0E7C66"/>
+  <text x="86" y="717.0" text-anchor="middle" class="f tier-t">TIER 4</text>
+  <text x="86" y="735.0" text-anchor="middle" class="f tier-s">Open Infra</text>
+  <text x="86" y="751.0" text-anchor="middle" class="f tier-s">&amp; Validation</text>
+  <path d="M188.0 199.0 L166.0 199.0 L166.0 737.0 L185.0 737.0" fill="none" stroke="#0E7C66" stroke-width="2.60" marker-end="url(#arrGrn)"/>
+  <path d="M274.0 246.0 L274.0 324.0" fill="none" stroke="#1E293B" stroke-width="2.20" marker-end="url(#arrBlk)"/>
+  <path d="M188.0 719.0 L177.0 719.0 L177.0 386.0 L185.0 386.0" fill="none" stroke="#0E7C66" stroke-width="1.85" marker-end="url(#arrGrn)"/>
+  <path d="M274.0 421.0 L274.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.08" marker-end="url(#arrRed)"/>
+  <path d="M274.0 682.0 L274.0 601.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M360.0 199.0 L387.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.14" marker-end="url(#arrBlk)"/>
+  <path d="M476.0 327.0 L476.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.91" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M360.0 374.0 L387.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.60" marker-end="url(#arrRed)"/>
+  <path d="M360.0 551.0 L387.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M476.0 421.0 L476.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.97" marker-end="url(#arrRed)"/>
+  <path d="M360.0 729.0 L387.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
+  <path d="M476.0 598.0 L476.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M562.0 199.0 L589.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
+  <path d="M562.0 374.0 L589.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.08" marker-end="url(#arrRed)"/>
+  <path d="M678.0 246.0 L678.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.97" marker-end="url(#arrBlk)"/>
+  <path d="M562.0 551.0 L589.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.02" marker-end="url(#arrBlk)"/>
+  <path d="M678.0 421.0 L678.0 501.0" fill="none" stroke="#B91C1C" stroke-width="2.02" marker-end="url(#arrRed)"/>
+  <path d="M562.0 729.0 L589.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
+  <path d="M678.0 598.0 L678.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M764.0 199.0 L791.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
+  <path d="M764.0 374.0 L791.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.14" marker-end="url(#arrRed)"/>
+  <path d="M880.0 246.0 L880.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.91" marker-end="url(#arrBlk)"/>
+  <path d="M764.0 551.0 L791.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M880.0 421.0 L880.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.97" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M764.0 729.0 L791.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
+  <path d="M880.0 598.0 L880.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M966.0 199.0 L993.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.60" marker-end="url(#arrBlk)"/>
+  <path d="M966.0 374.0 L993.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.14" marker-end="url(#arrRed)"/>
+  <path d="M1082.0 246.0 L1082.0 324.0" fill="none" stroke="#1E293B" stroke-width="1.91" marker-end="url(#arrBlk)"/>
+  <path d="M966.0 551.0 L993.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M1082.0 421.0 L1082.0 501.0" fill="none" stroke="#C26A00" stroke-width="1.97" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M966.0 729.0 L993.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
+  <path d="M1082.0 598.0 L1082.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M1168.0 199.0 L1195.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.20" marker-end="url(#arrBlk)"/>
+  <path d="M1284.0 327.0 L1284.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.85" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M1168.0 374.0 L1195.0 374.0" fill="none" stroke="#B91C1C" stroke-width="2.60" marker-end="url(#arrRed)"/>
+  <path d="M1168.0 551.0 L1195.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M1284.0 421.0 L1284.0 501.0" fill="none" stroke="#B91C1C" stroke-width="1.97" marker-end="url(#arrRed)"/>
+  <path d="M1168.0 729.0 L1195.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.02" marker-end="url(#arrGrn)"/>
+  <path d="M1284.0 598.0 L1284.0 679.0" fill="none" stroke="#0E7C66" stroke-width="2.02" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 199.0 L1397.0 199.0" fill="none" stroke="#1E293B" stroke-width="2.14" marker-end="url(#arrBlk)"/>
+  <path d="M1486.0 327.0 L1486.0 249.0" fill="none" stroke="#C26A00" stroke-width="1.91" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <path d="M1370.0 374.0 L1397.0 374.0" fill="none" stroke="#0E7C66" stroke-width="2.60" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 551.0 L1397.0 551.0" fill="none" stroke="#1E293B" stroke-width="2.08" marker-end="url(#arrBlk)"/>
+  <path d="M1486.0 421.0 L1486.0 501.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <path d="M1370.0 729.0 L1397.0 729.0" fill="none" stroke="#0E7C66" stroke-width="2.08" marker-end="url(#arrGrn)"/>
+  <path d="M1486.0 598.0 L1486.0 679.0" fill="none" stroke="#0E7C66" stroke-width="1.97" marker-end="url(#arrGrn)"/>
+  <rect x="188.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="197.0" y="168.0" class="f n-id" fill="#0B2447">N1 · Nov 26</text>
+  <rect x="332.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="343.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸3</text>
+  <text x="197.0" y="186.0" class="f n-t">TRIZᵃNet &amp; Byline</text>
+  <text x="197.0" y="201.0" class="f n-a">刘文印 (Human PI)</text>
+  <text x="197.0" y="218.0" class="f n-d">Process provenance E1-t</text>
+  <text x="197.0" y="232.0" class="f n-d">vs E1-p; abstain gate</text>
+  <rect x="188.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="197.0" y="343.0" class="f n-id" fill="#991B1B">N5 · Dec 08</text>
+  <rect x="332.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="343.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="197.0" y="361.0" class="f n-t">R243 Cache Refutation</text>
+  <text x="197.0" y="376.0" class="f n-a">codex/8642 (AI)</text>
+  <text x="197.0" y="393.0" class="f n-d">12/16 cold-replay flaw</text>
+  <text x="197.0" y="407.0" class="f n-d">caught &amp; fixed</text>
+  <rect x="188.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="197.0" y="520.0" class="f n-id" fill="#15437A">N11 · Dec 10–14</text>
+  <rect x="332.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="343.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸3</text>
+  <text x="197.0" y="538.0" class="f n-t">Open vs Closed World</text>
+  <text x="197.0" y="553.0" class="f n-a">antig (AI) + PI</text>
+  <text x="197.0" y="570.0" class="f n-d">Evidence-missing abstain;</text>
+  <text x="197.0" y="584.0" class="f n-d">10× risk drop at match</text>
+  <rect x="188.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="197.0" y="698.0" class="f n-id" fill="#0E7C66">N19 · Nov 26</text>
+  <rect x="332.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="343.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸2</text>
+  <text x="197.0" y="716.0" class="f n-t">TRIZᵃNet Relay v0.1</text>
+  <text x="197.0" y="731.0" class="f n-a">dev1* + dev71*</text>
+  <text x="197.0" y="748.0" class="f n-d">Encrypted rooms; signed</text>
+  <text x="197.0" y="762.0" class="f n-d">receipts; multi-agent bus</text>
+  <rect x="390.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="399.0" y="168.0" class="f n-id" fill="#0B2447">N2 · Dec 14</text>
+  <rect x="534.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="545.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸3</text>
+  <text x="399.0" y="186.0" class="f n-t">Semantic Ledger Rule</text>
+  <text x="399.0" y="201.0" class="f n-a">刘文印 (Human PI)</text>
+  <text x="399.0" y="218.0" class="f n-d">No raw counts; verifiable</text>
+  <text x="399.0" y="232.0" class="f n-d">tiered human/AI roles</text>
+  <rect x="390.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="399.0" y="343.0" class="f n-id" fill="#991B1B">N6-7 · Dec 11–14</text>
+  <rect x="534.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="545.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="399.0" y="361.0" class="f n-t">Leak &amp; 40s Floor Gate</text>
+  <text x="399.0" y="376.0" class="f n-a">codex/8642 + 刘文印</text>
+  <text x="399.0" y="393.0" class="f n-d">Tooltip leak blocked;</text>
+  <text x="399.0" y="407.0" class="f n-d">45/45 audit &amp; P2 pause</text>
+  <rect x="390.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="399.0" y="520.0" class="f n-id" fill="#15437A">N12-13 · Dec 14</text>
+  <rect x="534.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="545.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸4</text>
+  <text x="399.0" y="538.0" class="f n-t">4-Eco &amp; W3C/EIP Tests</text>
+  <text x="399.0" y="553.0" class="f n-a">antig + codex/8642</text>
+  <text x="399.0" y="570.0" class="f n-d">71% retracted cited; 94%</text>
+  <text x="399.0" y="584.0" class="f n-d">unflagged; 1,724 specs</text>
+  <rect x="390.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="399.0" y="698.0" class="f n-id" fill="#0E7C66">N20-21 · Dec 14–16</text>
+  <rect x="534.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="545.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸2</text>
+  <text x="399.0" y="716.0" class="f n-t">Web RCT &amp; 6c Offline</text>
+  <text x="399.0" y="731.0" class="f n-a">dev71 · 417e8169</text>
+  <text x="399.0" y="748.0" class="f n-d">SHA-256 portals; 1,024</text>
+  <text x="399.0" y="762.0" class="f n-d">clock slots verified</text>
+  <rect x="592.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="601.0" y="168.0" class="f n-id" fill="#0B2447">N3 · Dec 16</text>
+  <rect x="736.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="747.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸2</text>
+  <text x="601.0" y="186.0" class="f n-t">Equal-Time Clock Goal</text>
+  <text x="601.0" y="201.0" class="f n-a">刘文印 (Human PI)</text>
+  <text x="601.0" y="218.0" class="f n-d">Matched 240s budget;</text>
+  <text x="601.0" y="232.0" class="f n-d">Study 6c pre-registration</text>
+  <rect x="592.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="601.0" y="343.0" class="f n-id" fill="#991B1B">N8-9 · Dec 16</text>
+  <rect x="736.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="747.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="601.0" y="361.0" class="f n-t">Prefix/Meta &amp; Clock Gate</text>
+  <text x="601.0" y="376.0" class="f n-a">cursor + wb + 8642</text>
+  <text x="601.0" y="393.0" class="f n-d">1011/1024 mismatch fix;</text>
+  <text x="601.0" y="407.0" class="f n-d">single-clock endpoint</text>
+  <rect x="592.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="601.0" y="520.0" class="f n-id" fill="#15437A">N14-17 · Dec 16–17</text>
+  <rect x="736.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="747.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸4</text>
+  <text x="601.0" y="538.0" class="f n-t">Split v3.1, V2 UI &amp; R337</text>
+  <text x="601.0" y="553.0" class="f n-a">王凯 · 8642 · antig</text>
+  <text x="601.0" y="570.0" class="f n-d">Zero-gold blind; 3-pane</text>
+  <text x="601.0" y="584.0" class="f n-d">UI; R337 sealed E0</text>
+  <rect x="592.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="601.0" y="698.0" class="f n-id" fill="#0E7C66">N22-24 · Dec 17–18</text>
+  <rect x="736.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="747.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸2</text>
+  <text x="601.0" y="716.0" class="f n-t">RC3 &amp; Pilot1-A/B</text>
+  <text x="601.0" y="731.0" class="f n-a">dev71 · 宁安淇 · cursor</text>
+  <text x="601.0" y="748.0" class="f n-d">2-colleague pilot; live</text>
+  <text x="601.0" y="762.0" class="f n-d">renewal &amp; Edge checks</text>
+  <rect x="794.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="803.0" y="168.0" class="f n-id" fill="#0B2447">N4 · Dec 18–22</text>
+  <rect x="938.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="949.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸3</text>
+  <text x="803.0" y="186.0" class="f n-t">Ethics &amp; Open-Seed Rule</text>
+  <text x="803.0" y="201.0" class="f n-a">刘文印 (Human PI)</text>
+  <text x="803.0" y="218.0" class="f n-d">BUPT IRB + Apache-2.0 /</text>
+  <text x="803.0" y="232.0" class="f n-d">CC BY-SA Commit-Reveal</text>
+  <rect x="794.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="803.0" y="343.0" class="f n-id" fill="#991B1B">N10 · Dec 18–22</text>
+  <rect x="938.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="949.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="803.0" y="361.0" class="f n-t">HYH-R1 &amp; Formula Audit</text>
+  <text x="803.0" y="376.0" class="f n-a">wb · 黄熠恒 · 宁安淇 · cursor</text>
+  <text x="803.0" y="393.0" class="f n-d">4 semantic blockers &amp;</text>
+  <text x="803.0" y="407.0" class="f n-d">formula/closure review</text>
+  <rect x="794.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="803.0" y="520.0" class="f n-id" fill="#15437A">N18 · Dec 18–23</text>
+  <rect x="938.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="949.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸3</text>
+  <text x="803.0" y="538.0" class="f n-t">TRIZᵃ v1.9.9 Clean</text>
+  <text x="803.0" y="553.0" class="f n-a">刘文印 · 黄熠恒 · antig</text>
+  <text x="803.0" y="570.0" class="f n-d">Nature/arXiv manuscript;</text>
+  <text x="803.0" y="584.0" class="f n-d">de-AI prose + cover letter</text>
+  <rect x="794.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="803.0" y="698.0" class="f n-id" fill="#0E7C66">N29 · Dec 22–23</text>
+  <rect x="938.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="949.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸3</text>
+  <text x="803.0" y="716.0" class="f n-t">Public GitHub Seed</text>
+  <text x="803.0" y="731.0" class="f n-a">TRIZa-cn Org + Pages</text>
+  <text x="803.0" y="748.0" class="f n-d">Interactive Explorer v0.7;</text>
+  <text x="803.0" y="762.0" class="f n-d">verify_pr.py CI gate</text>
+  <rect x="996.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="1005.0" y="168.0" class="f n-id" fill="#0B2447">N26 · Dec 24</text>
+  <rect x="1140.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="1151.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸3</text>
+  <text x="1005.0" y="186.0" class="f n-t">TIC Commons Brand</text>
+  <text x="1005.0" y="201.0" class="f n-a">刘文印 + Multi-Agent</text>
+  <text x="1005.0" y="218.0" class="f n-d">倕思薪火 (TIC); Anti-GEO</text>
+  <text x="1005.0" y="232.0" class="f n-d">cleanroom sanctuary</text>
+  <rect x="996.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="1005.0" y="343.0" class="f n-id" fill="#991B1B">N27 · Dec 24</text>
+  <rect x="1140.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="1151.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="1005.0" y="361.0" class="f n-t">Paper-Audit v1.0.1</text>
+  <text x="1005.0" y="376.0" class="f n-a">antig + dev71 (AI)</text>
+  <text x="1005.0" y="393.0" class="f n-d">GRIM/GRIMMER/SPRITE/</text>
+  <text x="1005.0" y="407.0" class="f n-d">Carlisle/RNG/image checks</text>
+  <rect x="996.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="1005.0" y="520.0" class="f n-id" fill="#15437A">N28 · Dec 24</text>
+  <rect x="1140.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="1151.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸3</text>
+  <text x="1005.0" y="538.0" class="f n-t">LOD+Snap+UnionFind</text>
+  <text x="1005.0" y="553.0" class="f n-a">刘文印 + antig</text>
+  <text x="1005.0" y="570.0" class="f n-d">4-tier resolution; TRIZ</text>
+  <text x="1005.0" y="584.0" class="f n-d">snap-rounding quotient</text>
+  <rect x="996.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="1005.0" y="698.0" class="f n-id" fill="#0E7C66">N30 · Dec 24–25</text>
+  <rect x="1140.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1151.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸3</text>
+  <text x="1005.0" y="716.0" class="f n-t">Byline v1.0.2 + WebR</text>
+  <text x="1005.0" y="731.0" class="f n-a">dev71 + antig</text>
+  <text x="1005.0" y="748.0" class="f n-d">Released on triza.cn;</text>
+  <text x="1005.0" y="762.0" class="f n-d">CRAN WebR + WM-P01..08</text>
+  <rect x="1198.0" y="152.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0B2447" stroke-width="1.9"/>
+  <text x="1207.0" y="168.0" class="f n-id" fill="#0B2447">N31 · Dec 26</text>
+  <rect x="1342.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0B2447" stroke-width="0.9"/>
+  <text x="1353.0" y="166.2" text-anchor="middle" class="f pill" fill="#0B2447">▸3</text>
+  <text x="1207.0" y="186.0" class="f n-t">Bicameral Foundation</text>
+  <text x="1207.0" y="201.0" class="f n-a">刘文印 + 8642 + antig</text>
+  <text x="1207.0" y="218.0" class="f n-d">Council vs STSC split;</text>
+  <text x="1207.0" y="232.0" class="f n-d">Lineage-DNS 3-of-5 sig</text>
+  <rect x="1198.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="1.6"/>
+  <text x="1207.0" y="343.0" class="f n-id" fill="#991B1B">N32 · Dec 25–26</text>
+  <rect x="1342.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="1353.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="1207.0" y="361.0" class="f n-t">8-Model &amp; Cluster Rigor</text>
+  <text x="1207.0" y="376.0" class="f n-a">wb#51 + 8642 + antig</text>
+  <text x="1207.0" y="393.0" class="f n-d">Causal WSB vs F_damped;</text>
+  <text x="1207.0" y="407.0" class="f n-d">10,000-rep paper cluster</text>
+  <rect x="1198.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="1.6"/>
+  <text x="1207.0" y="520.0" class="f n-id" fill="#15437A">N33 · Dec 25–26</text>
+  <rect x="1342.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="1353.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸3</text>
+  <text x="1207.0" y="538.0" class="f n-t">Ideational Dynamics</text>
+  <text x="1207.0" y="553.0" class="f n-a">刘文印 + antig</text>
+  <text x="1207.0" y="570.0" class="f n-d">944 papers / 6,781 edges;</text>
+  <text x="1207.0" y="584.0" class="f n-d">PMC +7.5pp; Def1 vs Def2</text>
+  <rect x="1198.0" y="682.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#0E7C66" stroke-width="1.6"/>
+  <text x="1207.0" y="698.0" class="f n-id" fill="#0E7C66">N34 · Dec 26</text>
+  <rect x="1342.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1353.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸2</text>
+  <text x="1207.0" y="716.0" class="f n-t">Parquet/Iceberg + CSR</text>
+  <text x="1207.0" y="731.0" class="f n-a">antig (Machine-First)</text>
+  <text x="1207.0" y="748.0" class="f n-d">54.4× P1 / 12.1× Atlas;</text>
+  <text x="1207.0" y="762.0" class="f n-d">14–22ms 2-hop; DuckDB</text>
+  <rect x="1400.0" y="327.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#991B1B" stroke-width="2.2"/>
+  <text x="1409.0" y="343.0" class="f n-id" fill="#991B1B">N36 · Dec 26 ★</text>
+  <rect x="1544.0" y="332.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#991B1B" stroke-width="0.9"/>
+  <text x="1555.0" y="341.2" text-anchor="middle" class="f pill" fill="#991B1B">▸3</text>
+  <text x="1409.0" y="361.0" class="f n-t">150-Edge Dual-Blind</text>
+  <text x="1409.0" y="376.0" class="f n-a">刘文印 (A) × 宁安淇 (B)</text>
+  <text x="1409.0" y="393.0" class="f n-d">E1-t AUC 0.876 (PMC .934)</text>
+  <text x="1409.0" y="407.0" class="f n-d">vs E0 0.470; Δ+.406 P=4e-4</text>
+  <rect x="1400.0" y="504.0" width="172" height="94" rx="7" fill="#FFFFFF" stroke="#15437A" stroke-width="2.2"/>
+  <text x="1409.0" y="520.0" class="f n-id" fill="#15437A">N37 · Dec 26–27 ★</text>
+  <rect x="1544.0" y="509.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#15437A" stroke-width="0.9"/>
+  <text x="1555.0" y="518.2" text-anchor="middle" class="f pill" fill="#15437A">▸3</text>
+  <text x="1409.0" y="538.0" class="f n-t">IMRaD+L &amp; LOD-00</text>
+  <text x="1409.0" y="553.0" class="f n-a">刘文印 + antig</text>
+  <text x="1409.0" y="570.0" class="f n-d">Lineage-native publishing;</text>
+  <text x="1409.0" y="584.0" class="f n-d">9-domain First Principles</text>
+  <rect x="1400.0" y="152.0" width="172" height="94" rx="7" fill="#FFFBEB" stroke="#B45309" stroke-width="2.2"/>
+  <text x="1409.0" y="168.0" class="f n-id" fill="#B45309">N35 · Dec 27 ★</text>
+  <rect x="1544.0" y="157.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#B45309" stroke-width="0.9"/>
+  <text x="1555.0" y="166.2" text-anchor="middle" class="f pill" fill="#B45309">▸3</text>
+  <text x="1409.0" y="186.0" class="f n-t">14-Univ + WDO 2027</text>
+  <text x="1409.0" y="201.0" class="f n-a">BUPT · BZA · ZGCLab</text>
+  <text x="1409.0" y="218.0" class="f n-d">2-tier credit pilot + WDO</text>
+  <text x="1409.0" y="232.0" class="f n-d">forum + WikiTrust badges</text>
+  <rect x="1400.0" y="682.0" width="172" height="94" rx="7" fill="#ECFDF5" stroke="#0E7C66" stroke-width="2.2"/>
+  <text x="1409.0" y="698.0" class="f n-id" fill="#0E7C66">N38 · Dec 27 ★</text>
+  <rect x="1544.0" y="687.0" width="22" height="13" rx="6" fill="#F1F5F9" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1555.0" y="696.2" text-anchor="middle" class="f pill" fill="#0E7C66">▸3</text>
+  <text x="1409.0" y="716.0" class="f n-t">1,629 Nodes &amp; MartX</text>
+  <text x="1409.0" y="731.0" class="f n-a">TIC × MartXData + dev71</text>
+  <text x="1409.0" y="748.0" class="f n-d">1,629 nodes / 2,263 edges;</text>
+  <text x="1409.0" y="762.0" class="f n-d">Mobile UX + AI sandbox</text>
+  <rect x="150.0" y="419.0" width="32" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="166.0" y="428.8" text-anchor="middle" class="f pill" fill="#0E7C66">100%</text>
+  <rect x="281.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="294.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">65%</text>
+  <rect x="165.0" y="585.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="178.0" y="595.3" text-anchor="middle" class="f pill" fill="#0E7C66">35%</text>
+  <rect x="281.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="294.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">55%</text>
+  <rect x="281.0" y="634.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="294.0" y="644.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="360.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="373.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">60%</text>
+  <rect x="483.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="496.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">40%</text>
+  <rect x="360.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="373.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <rect x="483.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="496.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">45%</text>
+  <rect x="360.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="373.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <rect x="483.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="496.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="562.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="575.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">55%</text>
+  <rect x="685.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="698.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">45%</text>
+  <rect x="562.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="575.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">50%</text>
+  <rect x="685.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="698.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">50%</text>
+  <rect x="562.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="575.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <rect x="685.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="698.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="764.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="777.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">60%</text>
+  <rect x="887.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="900.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">40%</text>
+  <rect x="764.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="777.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <rect x="887.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="900.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">45%</text>
+  <rect x="764.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="777.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <rect x="887.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="900.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="966.5" y="357.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="979.5" y="366.8" text-anchor="middle" class="f pill" fill="#B91C1C">60%</text>
+  <rect x="1089.0" y="278.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1102.0" y="287.8" text-anchor="middle" class="f pill" fill="#1E293B">40%</text>
+  <rect x="966.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="979.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <rect x="1089.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="1102.0" y="463.8" text-anchor="middle" class="f pill" fill="#C26A00">45%</text>
+  <rect x="966.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="979.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <rect x="1089.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1102.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="1168.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1181.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">65%</text>
+  <rect x="1291.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="1304.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">35%</text>
+  <rect x="1168.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1181.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <rect x="1291.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#B91C1C" stroke-width="0.9"/>
+  <text x="1304.0" y="463.8" text-anchor="middle" class="f pill" fill="#B91C1C">45%</text>
+  <rect x="1168.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1181.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">50%</text>
+  <rect x="1291.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1304.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">50%</text>
+  <rect x="1370.5" y="182.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1383.5" y="191.8" text-anchor="middle" class="f pill" fill="#1E293B">60%</text>
+  <rect x="1493.0" y="281.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#C26A00" stroke-width="0.9"/>
+  <text x="1506.0" y="290.8" text-anchor="middle" class="f pill" fill="#C26A00">40%</text>
+  <rect x="1370.5" y="534.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="1383.5" y="543.8" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <rect x="1493.0" y="454.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1506.0" y="463.8" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="1370.5" y="712.0" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1383.5" y="721.8" text-anchor="middle" class="f pill" fill="#0E7C66">55%</text>
+  <rect x="1493.0" y="631.5" width="26" height="13.5" rx="4" fill="#FFFFFF" stroke="#0E7C66" stroke-width="0.9"/>
+  <text x="1506.0" y="641.3" text-anchor="middle" class="f pill" fill="#0E7C66">45%</text>
+  <rect x="20" y="826" width="1564" height="56" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <line x1="36" y1="848" x2="68" y2="848" stroke="#1E293B" stroke-width="2" marker-end="url(#arrBlk)"/>
+  <text x="76" y="852" class="f leg">Actual adoption / build-on</text>
+  <line x1="252" y1="848" x2="284" y2="848" stroke="#B91C1C" stroke-width="2" marker-end="url(#arrRed)"/>
+  <text x="292" y="852" class="f leg">Falsification / audit gate</text>
+  <line x1="464" y1="848" x2="496" y2="848" stroke="#C26A00" stroke-width="2" stroke-dasharray="5,3" marker-end="url(#arrAmb)"/>
+  <text x="504" y="852" class="f leg">Refinement / governance feedback</text>
+  <line x1="726" y1="848" x2="758" y2="848" stroke="#0E7C66" stroke-width="2" marker-end="url(#arrGrn)"/>
+  <text x="766" y="852" class="f leg">Empirical &amp; open-infra validation</text>
+  <rect x="975" y="841" width="28" height="14" rx="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="0.9"/>
+  <text x="989" y="851" text-anchor="middle" class="f pill" fill="#1E293B">55%</text>
+  <text x="1010" y="852" class="f leg">Upstream contribution share (Σ=100% per target; strictly src_date ≤ dst_date)</text>
+  <text x="36" y="872" class="f leg" style="fill:#0B2447;font-weight:700;font-size:10.4px;">Interactive drill-down explorer (81 subnodes + contributor shares): https://triza-cn.github.io/ingenuity-commons-seed/TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html</text>
 </svg>

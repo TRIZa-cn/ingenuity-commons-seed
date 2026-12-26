@@ -1,6 +1,6 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T17:39:51Z",
+  "generated_utc": "2026-12-26T17:49:57Z",
   "counts": {
     "atlas_nodes": 1528,
     "atlas_edges": 2173,
@@ -17,9 +17,9 @@
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 54.05,
-    "duckdb_parquet_cross_domain_join_ms": 39.82,
-    "csr_full_graph_2hop_scan_ms": 14.19
+    "parse_raw_jsonl_shards_ms": 54.74,
+    "duckdb_parquet_cross_domain_join_ms": 55.56,
+    "csr_full_graph_2hop_scan_ms": 23.69
   },
   "top_cross_domain_bridges": [
     {

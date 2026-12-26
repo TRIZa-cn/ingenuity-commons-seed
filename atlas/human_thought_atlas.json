@@ -27222,6 +27222,231 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=730) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1677747913",
+      "title": "Design and synthesis of an exceptionally stable and highly porous metal-organic framework",
+      "year": 1999,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Hailian Li",
+        "Mohamed Eddaoudi",
+        "Michael O'Keeffe",
+        "Omar M. Yaghi"
+      ],
+      "doi": "10.1038/46248",
+      "cited_by_count": 9611,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1999, cited=9,611) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1990918587",
+      "title": "Selective binding and removal of guests in a microporous metal–organic framework",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Omar M. Yaghi",
+        "Guangming Li",
+        "Hailian Li"
+      ],
+      "doi": "10.1038/378703a0",
+      "cited_by_count": 3562,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1995, cited=3,562) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2950580013",
+      "title": "Synthetic Strategies, Structure Patterns, and Emerging Properties in the Chemistry of Modular Porous Solids",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Omar M. Yaghi",
+        "Hailian Li",
+        "Charles Davis",
+        "David A. Richardson",
+        "Thomas L. Groy"
+      ],
+      "doi": "10.1021/ar970151f",
+      "cited_by_count": 2363,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=2,363) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2079546053",
+      "title": "Establishing Microporosity in Open Metal−Organic Frameworks: Gas Sorption Isotherms for Zn(BDC) (BDC = 1,4-Benzenedicarboxylate)",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Hailian Li",
+        "Mohamed Eddaoudi",
+        "Thomas L. Groy",
+        "Omar M. Yaghi"
+      ],
+      "doi": "10.1021/ja981669x",
+      "cited_by_count": 1484,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=1,484) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2028805274",
+      "title": "Spontaneous assembly of a hinged coordination network",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Geoffrey B. Gardner",
+        "Dhandapani Venkataraman",
+        "Jeffrey S. Moore",
+        "Stephen Lee"
+      ],
+      "doi": "10.1038/374792a0",
+      "cited_by_count": 911,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1995, cited=911) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2025598522",
+      "title": "Coordination Polymers of Co(NCS)2 with Pyrazine and 4,4‘-Bipyridine: Syntheses and Structures",
+      "year": 1997,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Jian Lü",
+        "Tasneem Paliwala",
+        "Shiao C. Lim",
+        "Carolyn Yu",
+        "Tianyan Niu"
+      ],
+      "doi": "10.1021/ic961158g",
+      "cited_by_count": 415,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1997, cited=415) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2036170029",
+      "title": "Zeolite-like crystal structure of an empty microporous molecular framework",
+      "year": 1999,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Cameron J. Kepert",
+        "Matthew J. Rosseinsky"
+      ],
+      "doi": "10.1039/a809746a",
+      "cited_by_count": 315,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1999, cited=315) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2022085591",
+      "title": "Systematic Design of Pore Size and Functionality in Isoreticular MOFs and Their Application in Methane Storage",
+      "year": 2002,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Mohamed Eddaoudi",
+        "Jaheon Kim",
+        "Nathaniel L. Rosi",
+        "David T. Vodak",
+        "Joseph Wachter"
+      ],
+      "doi": "10.1126/science.1067208",
+      "cited_by_count": 9139,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2002, cited=9,139) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2030841140",
+      "title": "van der Waals Volumes and Radii",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "A. Bondì"
+      ],
+      "doi": "10.1021/j100785a001",
+      "cited_by_count": 20147,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1964, cited=20,147) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2151046161",
+      "title": "Aerogels—Airy Materials: Chemistry, Structure, and Properties",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Nicola Hüsing",
+        "Ulrich S. Schubert"
+      ],
+      "doi": "10.1002/(sici)1521-3773(19980202)37:1/2<22::aid-anie22>3.0.co;2-i",
+      "cited_by_count": 1908,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=1,908) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1982362492",
+      "title": "Infinite polymeric frameworks consisting of three dimensionally linked rod-like segments",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Bernard F. Hoskins",
+        "Richard Robson"
+      ],
+      "doi": "10.1021/ja00197a079",
+      "cited_by_count": 1425,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1989, cited=1,425) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2014909360",
+      "title": "Highly Porous and Stable Metal−Organic Frameworks: Structure Design and Sorption Properties",
+      "year": 2000,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Mohamed Eddaoudi",
+        "Hailian Li",
+        "Omar M. Yaghi"
+      ],
+      "doi": "10.1021/ja9933386",
+      "cited_by_count": 1240,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2000, cited=1,240) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1990324553",
+      "title": "Turning Down the Heat: Design and Mechanism in Solid-State Synthesis",
+      "year": 1993,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Andreas Stein",
+        "Steven W. Keller",
+        "Thomas E. Mallouk"
+      ],
+      "doi": "10.1126/science.259.5101.1558",
+      "cited_by_count": 659,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1993, cited=659) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -43601,6 +43826,90 @@
     {
       "source": "OA_W2067964664",
       "target": "OA_W2018858346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1990918587",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2950580013",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2079546053",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2028805274",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2025598522",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2036170029",
+      "target": "OA_W1677747913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2030841140",
+      "target": "OA_W2022085591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1677747913",
+      "target": "OA_W2022085591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2151046161",
+      "target": "OA_W2022085591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1982362492",
+      "target": "OA_W2022085591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2014909360",
+      "target": "OA_W2022085591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1990324553",
+      "target": "OA_W2022085591",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

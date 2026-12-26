@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:29:49Z",
+  "generatedAt": "2026-12-26T16:39:43Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1463,
-    "totalEdges": 2111,
+    "totalNodes": 1470,
+    "totalEdges": 2117,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1439,
-    "completedRounds": 130,
-    "lastUpdatedAt": "2026-12-26T16:29:49Z"
+    "autoCrawledNodes": 1446,
+    "completedRounds": 131,
+    "lastUpdatedAt": "2026-12-26T16:39:43Z"
   },
   "nodes": [
     {
@@ -442,6 +442,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125,
       "summary": "Round-125 TopAncestor (Physics; cited_by=801); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4248990348",
+      "title": "Inside front cover",
+      "authors": "Unknown",
+      "year": 1948,
+      "domain": "Hardware",
+      "tier": "L131_HighImpactSeed",
+      "doi": "10.1109/ee.1948.6444089",
+      "openalex_id": "https://openalex.org/W4248990348",
+      "cited_by_count": 0,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 HighImpactSeed (Hardware; cited_by=0); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2109394932",
@@ -5218,6 +5234,22 @@
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=1,373); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1999706070",
+      "title": "Scheme for reducing decoherence in quantum computer memory",
+      "authors": "Peter W. Shor",
+      "year": 1995,
+      "domain": "Hardware",
+      "tier": "L131_TopAncestor",
+      "doi": "10.1103/physreva.52.r2493",
+      "openalex_id": "https://openalex.org/W1999706070",
+      "cited_by_count": 6287,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 TopAncestor (Hardware; cited_by=6,287); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2000359198",
       "title": "A Limited Memory Algorithm for Bound Constrained Optimization",
       "authors": "Richard H. Byrd; Peihuang Lu; Jorge M. Nocedal et al.",
@@ -5506,6 +5538,22 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,513); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2040792108",
+      "title": "Universal Quantum Simulators",
+      "authors": "Seth Lloyd",
+      "year": 1996,
+      "domain": "Cybersecurity",
+      "tier": "L131_TopAncestor",
+      "doi": "10.1126/science.273.5278.1073",
+      "openalex_id": "https://openalex.org/W2040792108",
+      "cited_by_count": 4769,
+      "ref_count": 49,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 TopAncestor (Cybersecurity; cited_by=4,769); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2068052921",
       "title": "An approach to fuzzy control of nonlinear systems: stability and design issues",
       "authors": "Hua O. Wang; Kazuo A. TANAKA; M.F. Griffin",
@@ -5712,6 +5760,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopDescendant (Computing & AI; OpenAlex cited_by=6,032); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1839785972",
+      "title": "Stabilizer Codes and Quantum Error Correction",
+      "authors": "Daniel Gottesman",
+      "year": 1997,
+      "domain": "Hardware",
+      "tier": "L131_TopAncestor",
+      "doi": "10.48550/arxiv.quant-ph/9705052",
+      "openalex_id": "https://openalex.org/W1839785972",
+      "cited_by_count": 3688,
+      "ref_count": 56,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 TopAncestor (Hardware; cited_by=3,688); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981276685",
@@ -7582,6 +7646,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=2,654); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2088636071",
+      "title": "Topological quantum memory",
+      "authors": "Eric Dennis; Alexei Kitaev; Andrew John Landahl et al.",
+      "year": 2002,
+      "domain": "Hardware",
+      "tier": "L131_TopAncestor",
+      "doi": "10.1063/1.1499754",
+      "openalex_id": "https://openalex.org/W2088636071",
+      "cited_by_count": 3479,
+      "ref_count": 37,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 TopAncestor (Hardware; cited_by=3,479); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2120409145",
@@ -11886,6 +11966,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105,
       "summary": "Round-105 TopAncestor (Systems & Standards; OpenAlex cited_by=1,436); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2030867075",
+      "title": "Surface codes: Towards practical large-scale quantum computation",
+      "authors": "Austin G. Fowler; Matteo Mariantoni; John M. Martinis et al.",
+      "year": 2012,
+      "domain": "Hardware",
+      "tier": "L131_TopAncestor",
+      "doi": "10.1103/physreva.86.032324",
+      "openalex_id": "https://openalex.org/W2030867075",
+      "cited_by_count": 4698,
+      "ref_count": 53,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 TopAncestor (Hardware; cited_by=4,698); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2046074714",
@@ -22156,6 +22252,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopDescendant (Cybersecurity; OpenAlex cited_by=48); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4405183524",
+      "title": "Quantum error correction below the surface code threshold",
+      "authors": "Rajeev Acharya; Dmitry A. Abanin; Laleh Aghababaie Beni et al.",
+      "year": 2024,
+      "domain": "Hardware",
+      "tier": "L131_HighImpactSeed",
+      "doi": "10.1038/s41586-024-08449-y",
+      "openalex_id": "https://openalex.org/W4405183524",
+      "cited_by_count": 2556,
+      "ref_count": 81,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131,
+      "summary": "Round-131 HighImpactSeed (Hardware; cited_by=2,556); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4415795831",
@@ -38167,6 +38279,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 130
+    },
+    {
+      "source": "OA_W1999706070",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
+    },
+    {
+      "source": "OA_W2040792108",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
+    },
+    {
+      "source": "OA_W2030867075",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
+    },
+    {
+      "source": "OA_W1963734567",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
+    },
+    {
+      "source": "OA_W1839785972",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
+    },
+    {
+      "source": "OA_W2088636071",
+      "target": "OA_W4405183524",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 131
     }
   ]
 }

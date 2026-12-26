@@ -125,3 +125,4 @@
 {"round": 128, "domain": "Math & GameTheory", "mode": "bidirectional_top6", "timestamp": "2026-12-26T16:09:54Z", "frontier_expanded": 2, "new_nodes": 14, "new_edges": 12, "total_nodes": 1442, "total_edges": 2093}
 {"round": 129, "domain": "Math & GameTheory", "mode": "bidirectional_top6", "timestamp": "2026-12-26T16:20:09Z", "frontier_expanded": 2, "new_nodes": 13, "new_edges": 12, "total_nodes": 1455, "total_edges": 2105}
 {"round": 130, "domain": "Hardware", "mode": "bidirectional_top6", "timestamp": "2026-12-26T16:29:49Z", "frontier_expanded": 2, "new_nodes": 8, "new_edges": 6, "total_nodes": 1463, "total_edges": 2111}
+{"round": 131, "domain": "Hardware", "mode": "bidirectional_top6", "timestamp": "2026-12-26T16:39:43Z", "frontier_expanded": 2, "new_nodes": 7, "new_edges": 6, "total_nodes": 1470, "total_edges": 2117}

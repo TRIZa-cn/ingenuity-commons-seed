@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T17:30:00Z",
+  "generatedAt": "2026-12-26T17:39:48Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1517,
-    "totalEdges": 2163,
+    "totalNodes": 1528,
+    "totalEdges": 2173,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1493,
-    "completedRounds": 136,
-    "lastUpdatedAt": "2026-12-26T17:30:00Z"
+    "autoCrawledNodes": 1504,
+    "completedRounds": 137,
+    "lastUpdatedAt": "2026-12-26T17:39:48Z"
   },
   "nodes": [
     {
@@ -460,6 +460,22 @@
       "summary": "Round-133 TopAncestor (Physics; cited_by=5,955); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2019025561",
+      "title": "The Utility Analysis of Choices Involving Risk",
+      "authors": "Milton Friedman; Leonard J. Savage",
+      "year": 1948,
+      "domain": "Biology & Med",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1086/256692",
+      "openalex_id": "https://openalex.org/W2019025561",
+      "cited_by_count": 3788,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Biology & Med; cited_by=3,788); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4248990348",
       "title": "Inside front cover",
       "authors": "Unknown",
@@ -584,6 +600,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 54,
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=27,512); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1989285461",
+      "title": "The Utility of Wealth",
+      "authors": "Harry M. Markowitz",
+      "year": 1952,
+      "domain": "Biology & Med",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1086/257177",
+      "openalex_id": "https://openalex.org/W1989285461",
+      "cited_by_count": 2381,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Biology & Med; cited_by=2,381); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2052864234",
@@ -918,6 +950,22 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,203); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2133087726",
+      "title": "Linear Recurring Sequences",
+      "authors": "Neal Zierler",
+      "year": 1959,
+      "domain": "Cybersecurity",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1137/0107003",
+      "openalex_id": "https://openalex.org/W2133087726",
+      "cited_by_count": 470,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=470); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2053566542",
       "title": "The information available in brief visual presentations.",
       "authors": "George Sperling",
@@ -1014,6 +1062,22 @@
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=9,683); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2068933160",
+      "title": "A New Treatment of Bose-Chaudhuri Codes",
+      "authors": "Harold F. Mattson; Gustave Solomon",
+      "year": 1961,
+      "domain": "Cybersecurity",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1137/0109055",
+      "openalex_id": "https://openalex.org/W2068933160",
+      "cited_by_count": 138,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=138); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4239022279",
       "title": "𝜀-entropy and 𝜀-capacity of sets in functional spaces",
       "authors": "A. N. Kolmogorov",
@@ -1108,6 +1172,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=1,868); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1584371777",
+      "title": "Adaptation-level theory : an experimental and systematic approach to behavior",
+      "authors": "Harry Helson",
+      "year": 1964,
+      "domain": "Biology & Med",
+      "tier": "L137_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1584371777",
+      "cited_by_count": 2739,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Biology & Med; cited_by=2,739); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1996413343",
@@ -1318,6 +1398,38 @@
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1542915664",
+      "title": "WEIGHT DISTRIBUTION FORMULA FOR SOME CLASS OF CYCLIC CODES",
+      "authors": "Tadao Kasami",
+      "year": 1966,
+      "domain": "Cybersecurity",
+      "tier": "L137_TopAncestor",
+      "doi": "10.21236/ad0632574",
+      "openalex_id": "https://openalex.org/W1542915664",
+      "cited_by_count": 355,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=355); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2000995703",
+      "title": "Characteristic Linear Sequences and Their Coset Functions",
+      "authors": "Robert Gold",
+      "year": 1966,
+      "domain": "Cybersecurity",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1137/0114079",
+      "openalex_id": "https://openalex.org/W2000995703",
+      "cited_by_count": 47,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=47); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W152254645",
       "title": "An Efficient Algorithm for Exploiting Multiple Arithmetic Units",
       "authors": "R. M. Tomasulo",
@@ -1334,6 +1446,22 @@
       "summary": "Round-120 HighImpactSeed (Hardware; OpenAlex cited_by=1,123); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1984386576",
+      "title": "Optimal binary sequences for spread spectrum multiplexing (Corresp.)",
+      "authors": "R. Gold",
+      "year": 1967,
+      "domain": "Cybersecurity",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1109/tit.1967.1054048",
+      "openalex_id": "https://openalex.org/W1984386576",
+      "cited_by_count": 1252,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=1,252); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1991133427",
       "title": "Error bounds for convolutional codes and an asymptotically optimum decoding algorithm",
       "authors": "Andrew J. Viterbi",
@@ -1348,6 +1476,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2030558978",
+      "title": "Additivity, utility, and subjective probability",
+      "authors": "Amos Tversky",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1016/0022-2496(67)90049-1",
+      "openalex_id": "https://openalex.org/W2030558978",
+      "cited_by_count": 322,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Biology & Med; cited_by=322); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2122111042",
@@ -1428,6 +1572,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=855); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2024483577",
+      "title": "Maximal recursive sequences with 3-valued recursive cross-correlation functions (Corresp.)",
+      "authors": "R. Gold",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "tier": "L137_HighImpactSeed",
+      "doi": "10.1109/tit.1968.1054106",
+      "openalex_id": "https://openalex.org/W2024483577",
+      "cited_by_count": 882,
+      "ref_count": 5,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 HighImpactSeed (Math & GameTheory; cited_by=882); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2110381504",
@@ -1588,6 +1748,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopAncestor (Biology & Med; OpenAlex cited_by=12,650); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2014089538",
+      "title": "Elimination by aspects: A theory of choice.",
+      "authors": "Amos Tversky",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "tier": "L137_TopAncestor",
+      "doi": "10.1037/h0032955",
+      "openalex_id": "https://openalex.org/W2014089538",
+      "cited_by_count": 4079,
+      "ref_count": 26,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137,
+      "summary": "Round-137 TopAncestor (Biology & Med; cited_by=4,079); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2016377072",
@@ -39395,6 +39571,76 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 136
+    },
+    {
+      "source": "OA_W1984386576",
+      "target": "OA_W2024483577",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2133087726",
+      "target": "OA_W2024483577",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W1542915664",
+      "target": "OA_W2024483577",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2068933160",
+      "target": "OA_W2024483577",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2000995703",
+      "target": "OA_W2024483577",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2014089538",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2019025561",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W1584371777",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W1989285461",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
+    },
+    {
+      "source": "OA_W2030558978",
+      "target": "OA_W3011865677",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 137
     }
   ]
 }

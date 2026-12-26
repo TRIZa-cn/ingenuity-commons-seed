@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T17:30:03Z",
+  "generated_utc": "2026-12-26T17:39:51Z",
   "counts": {
-    "atlas_nodes": 1517,
-    "atlas_edges": 2163,
+    "atlas_nodes": 1528,
+    "atlas_edges": 2173,
     "p1_fulltext_edges": 6781,
     "two_hop_paths_in_atlas": 7733
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1186347,
-    "atlas_monolithic_json_bytes": 1455485,
-    "atlas_parquet_plus_csr_bytes": 120110,
+    "atlas_shards_jsonl_bytes": 1193489,
+    "atlas_monolithic_json_bytes": 1464307,
+    "atlas_parquet_plus_csr_bytes": 120796,
     "atlas_compression_ratio_vs_monolithic": 12.12,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 43.1,
-    "duckdb_parquet_cross_domain_join_ms": 51.2,
-    "csr_full_graph_2hop_scan_ms": 18.55
+    "parse_raw_jsonl_shards_ms": 54.05,
+    "duckdb_parquet_cross_domain_join_ms": 39.82,
+    "csr_full_graph_2hop_scan_ms": 14.19
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 79720,
-      "sha256": "2fa69fd8d0fb72deca18ef0afcf4d3e54faeeee3aaa9b1f9233afc3e04db2683"
+      "bytes": 80200,
+      "sha256": "da6406da84737d09781149d26e9ceedaf4a8908b5e2fe3299627b5b70502a28c"
     },
     "edges.parquet": {
-      "bytes": 27121,
-      "sha256": "a7dd3ae3399405541b0995746277585b6c60d0cb960be4fda0ae876d31dcd37a"
+      "bytes": 27254,
+      "sha256": "258615281b6317cc1800681703688c4e74273606f6462cb71cd9a993b6c3f3c3"
     },
     "graph_csr.npz": {
-      "bytes": 13269,
-      "sha256": "50ec8bcc7b925ba597075098f9af446a439cb56874c8d8996292b657911fac8c"
+      "bytes": 13342,
+      "sha256": "3cc8d9edfd79e8a91df79ca05945190c10a20ea60a95ab50362cd2cf76dbb358"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "664690efbefa91f2e29db1655266cceaa77fc2a2e2c84693bc58c22ddf1024e6"
     }
   },
-  "merkle_root_sha256": "69332e7f06a11a30dd0c45f224311f6a0d8e7e51d05b8e0cbb02fad3c49fe31e"
+  "merkle_root_sha256": "e9dd8fd17616e7e0cd1177be6fe2f11e88be0afba46677fd11cb1683f1a2f61c"
 }

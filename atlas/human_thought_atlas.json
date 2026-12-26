@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T15:29:57Z",
+  "generatedAt": "2026-12-26T15:39:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1402,
-    "totalEdges": 2052,
+    "totalNodes": 1412,
+    "totalEdges": 2061,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1378,
-    "completedRounds": 124,
-    "lastUpdatedAt": "2026-12-26T15:29:57Z"
+    "autoCrawledNodes": 1388,
+    "completedRounds": 125,
+    "lastUpdatedAt": "2026-12-26T15:39:49Z"
   },
   "nodes": [
     {
@@ -306,6 +306,22 @@
       "summary": "Round-92 TopAncestor (Math & GameTheory; OpenAlex cited_by=11,893); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1984760308",
+      "title": "Supraleitung und diamagnetismus",
+      "authors": "F. London; Heinz London",
+      "year": 1935,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1016/s0031-8914(35)90097-0",
+      "openalex_id": "https://openalex.org/W1984760308",
+      "cited_by_count": 268,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=268); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1986407511",
       "title": "Can Quantum-Mechanical Description of Physical Reality Be Considered Complete?",
       "authors": "Albert Einstein; Boris Podolsky; N. Rosen",
@@ -412,6 +428,22 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W1996633244",
+      "title": "The theory of the anomalous skin effect in metals",
+      "authors": "G. E. H. Reuter; E. H. Sondheimer",
+      "year": 1948,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1098/rspa.1948.0123",
+      "openalex_id": "https://openalex.org/W1996633244",
+      "cited_by_count": 801,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=801); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2109394932",
       "title": "Communication Theory of Secrecy Systems",
       "authors": "Claude E. Shannon",
@@ -440,6 +472,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W1977880014",
+      "title": "Superconductivity of Isotopes of Mercury",
+      "authors": "C. A. Reynolds; B. Serin; W. H. Wright et al.",
+      "year": 1950,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/physrev.78.487",
+      "openalex_id": "https://openalex.org/W1977880014",
+      "cited_by_count": 614,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=614); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2001771035",
@@ -614,6 +662,38 @@
       "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=2,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2008951355",
+      "title": "Electron-Phonon Interaction in Metals",
+      "authors": "J. Bardeen; David Pines",
+      "year": 1955,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/physrev.99.1140",
+      "openalex_id": "https://openalex.org/W2008951355",
+      "cited_by_count": 536,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=536); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1967714747",
+      "title": "Transmission of Superconducting Films at Millimeter-Microwave and Far Infrared Frequencies",
+      "authors": "Rolfe E. Glover III; Michael Tinkham",
+      "year": 1956,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/physrev.104.844",
+      "openalex_id": "https://openalex.org/W1967714747",
+      "cited_by_count": 181,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=181); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2153339042",
       "title": "Human memory and the storage of information",
       "authors": "George Armitage Miller",
@@ -628,6 +708,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=290); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2002188998",
+      "title": "Nuclear Relaxation in Superconducting Aluminum",
+      "authors": "L. Charles Hebel; Charles P. Slichter",
+      "year": 1957,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/physrev.107.901",
+      "openalex_id": "https://openalex.org/W2002188998",
+      "cited_by_count": 176,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=176); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2014437371",
+      "title": "Theory of Superconductivity",
+      "authors": "J. Bardeen; Leon N. Cooper; J. R. Schrieffer",
+      "year": 1957,
+      "domain": "Physics",
+      "tier": "L125_HighImpactSeed",
+      "doi": "10.1103/physrev.108.1175",
+      "openalex_id": "https://openalex.org/W2014437371",
+      "cited_by_count": 17915,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 HighImpactSeed (Physics; cited_by=17,915); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2037783424",
@@ -660,6 +772,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (Computing & AI; OpenAlex cited_by=618); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2226728039",
+      "title": "Discussion of Experimental Proof for the Paradox of Einstein, Rosen, and Podolsky",
+      "authors": "David Böhm; Yakir Aharonov",
+      "year": 1957,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/physrev.108.1070",
+      "openalex_id": "https://openalex.org/W2226728039",
+      "cited_by_count": 960,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=960); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1986936900",
@@ -740,6 +868,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=42,135); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1991574965",
+      "title": "Completeness of Quantum Mechanics and Charge-Conjugation Correlations of Theta Particles",
+      "authors": "David Rittenhouse Inglis",
+      "year": 1961,
+      "domain": "Physics",
+      "tier": "L125_TopAncestor",
+      "doi": "10.1103/revmodphys.33.1",
+      "openalex_id": "https://openalex.org/W1991574965",
+      "cited_by_count": 67,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 TopAncestor (Physics; cited_by=67); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2005935750",
@@ -916,6 +1060,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 35,
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=1,232); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135830616",
+      "title": "On the Einstein Podolsky Rosen paradox",
+      "authors": "J. S. Bell",
+      "year": 1964,
+      "domain": "Physics",
+      "tier": "L125_HighImpactSeed",
+      "doi": "10.1103/physicsphysiquefizika.1.195",
+      "openalex_id": "https://openalex.org/W2135830616",
+      "cited_by_count": 20156,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125,
+      "summary": "Round-125 HighImpactSeed (Physics; cited_by=20,156); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2223433365",
@@ -36778,6 +36938,69 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 124
+    },
+    {
+      "source": "OA_W1986407511",
+      "target": "OA_W2135830616",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W2226728039",
+      "target": "OA_W2135830616",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W1991574965",
+      "target": "OA_W2135830616",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W1996633244",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W1977880014",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W2008951355",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W1984760308",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W1967714747",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
+    },
+    {
+      "source": "OA_W2002188998",
+      "target": "OA_W2014437371",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 125
     }
   ]
 }

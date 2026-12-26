@@ -2127,3 +2127,13 @@
 {"source": "OA_W2103318667", "target": "OA_W2250539671", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 132}
 {"source": "OA_W2080100102", "target": "OA_W2250539671", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 132}
 {"source": "OA_W2072128103", "target": "OA_W2250539671", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 132}
+{"source": "OA_W1997093580", "target": "OA_W2179731956", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2230232462", "target": "OA_W2179731956", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2323950924", "target": "OA_W2179731956", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W4237669716", "target": "OA_W2179731956", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2057042903", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2069711632", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2052169397", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2013679555", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W2032735854", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}
+{"source": "OA_W68066231", "target": "OA_W2135273380", "relation": "cited_ancestor_candidate", "evidence_tier": "E0_auto_citation_crawl", "crawler_round": 133}

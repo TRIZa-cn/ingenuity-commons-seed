@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:49:53Z",
+  "generatedAt": "2026-12-26T16:59:48Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1478,
-    "totalEdges": 2129,
+    "totalNodes": 1490,
+    "totalEdges": 2139,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1454,
-    "completedRounds": 132,
-    "lastUpdatedAt": "2026-12-26T16:49:53Z"
+    "autoCrawledNodes": 1466,
+    "completedRounds": 133,
+    "lastUpdatedAt": "2026-12-26T16:59:48Z"
   },
   "nodes": [
     {
@@ -444,6 +444,22 @@
       "summary": "Round-125 TopAncestor (Physics; cited_by=801); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1997093580",
+      "title": "Space-Time Approach to Non-Relativistic Quantum Mechanics",
+      "authors": "Richard Phillips Feynman",
+      "year": 1948,
+      "domain": "Physics",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1103/revmodphys.20.367",
+      "openalex_id": "https://openalex.org/W1997093580",
+      "cited_by_count": 5955,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Physics; cited_by=5,955); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4248990348",
       "title": "Inside front cover",
       "authors": "Unknown",
@@ -646,6 +662,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2323950924",
+      "title": "The λ -Transition in Liquid Helium",
+      "authors": "Richard Phillips Feynman",
+      "year": 1953,
+      "domain": "Physics",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1103/physrev.90.1116.2",
+      "openalex_id": "https://openalex.org/W2323950924",
+      "cited_by_count": 115,
+      "ref_count": 2,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Physics; cited_by=115); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2034328075",
       "title": "Nature of Prejudice",
       "authors": "Gordon Willard Allport",
@@ -724,6 +756,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=290); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2230232462",
+      "title": "Structure of the Proton",
+      "authors": "E. E. Chambers; Robert Hofstadter",
+      "year": 1956,
+      "domain": "Physics",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1103/physrev.103.1454",
+      "openalex_id": "https://openalex.org/W2230232462",
+      "cited_by_count": 212,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Physics; cited_by=212); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2002188998",
@@ -2564,6 +2612,22 @@
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=1,824); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4237669716",
+      "title": "Disturbing the Universe",
+      "authors": "Hans Albrecht Bethe",
+      "year": 1979,
+      "domain": "Physics",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1063/1.2995315",
+      "openalex_id": "https://openalex.org/W4237669716",
+      "cited_by_count": 106,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Physics; cited_by=106); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1583497601",
       "title": "A general theory of optimal algorithms",
       "authors": "Joseph Frederick Traub; Henryk Woźniakowski",
@@ -2900,6 +2964,22 @@
       "summary": "Round-122 HighImpactSeed (Hardware; cited_by=2,542); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2179731956",
+      "title": "Simulating physics with computers",
+      "authors": "Richard Phillips Feynman",
+      "year": 1982,
+      "domain": "Physics",
+      "tier": "L133_HighImpactSeed",
+      "doi": "10.1007/bf02650179",
+      "openalex_id": "https://openalex.org/W2179731956",
+      "cited_by_count": 12016,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 HighImpactSeed (Physics; cited_by=12,016); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3137092842",
       "title": "The Byzantine Generals Problem",
       "authors": "Leslie Lamport; Robert E. Shostak; Marshall C. Pease",
@@ -3122,6 +3202,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 95,
       "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=21,277); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2057042903",
+      "title": "Fractional Statistics and the Quantum Hall Effect",
+      "authors": "Daniel P. Arovas; J. R. Schrieffer; Frank A. Wilczek",
+      "year": 1984,
+      "domain": "Physics",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1103/physrevlett.53.722",
+      "openalex_id": "https://openalex.org/W2057042903",
+      "cited_by_count": 1579,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Physics; cited_by=1,579); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2112246162",
@@ -4338,6 +4434,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=1,067); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2032735854",
+      "title": "QUASITRIANGULAR HOPF ALGEBRAS AND YANG-BAXTER EQUATIONS",
+      "authors": "Shahn Majid",
+      "year": 1990,
+      "domain": "Math & GameTheory",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1142/s0217751x90000027",
+      "openalex_id": "https://openalex.org/W2032735854",
+      "cited_by_count": 413,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=413); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2062706881",
       "title": "Fuzzy logic in control systems: fuzzy logic controller. I",
       "authors": "C.C. Lee",
@@ -4528,6 +4640,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,130); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2013679555",
+      "title": "Quasi hope algebras, group cohomology and orbifold models",
+      "authors": "Robbert Dijkgraaf; Vincent Pasquier; Ph. Roche",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1016/0920-5632(91)90123-v",
+      "openalex_id": "https://openalex.org/W2013679555",
+      "cited_by_count": 424,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=424); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2052117683",
@@ -5618,6 +5746,22 @@
       "summary": "Round-94 TopDescendant (Cybersecurity; OpenAlex cited_by=2,719); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2069711632",
+      "title": "Class of quantum error-correcting codes saturating the quantum Hamming bound",
+      "authors": "Daniel Gottesman",
+      "year": 1996,
+      "domain": "Hardware",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1103/physreva.54.1862",
+      "openalex_id": "https://openalex.org/W2069711632",
+      "cited_by_count": 1541,
+      "ref_count": 12,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Hardware; cited_by=1,541); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2085897137",
       "title": "AN IMPLICIT TIME-STEPPING SCHEME FOR RIGID BODY DYNAMICS WITH INELASTIC COLLISIONS AND COULOMB FRICTION",
       "authors": "David E. Stewart; Jeff Trinkle",
@@ -5744,6 +5888,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=6,467); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W68066231",
+      "title": "Threshold Accuracy for Quantum Computation",
+      "authors": "Emanuel H. Knill; R. Laflamme; Wojciech Hubert Zurek",
+      "year": 1996,
+      "domain": "Hardware",
+      "tier": "L133_TopAncestor",
+      "doi": "10.48550/arxiv.quant-ph/9610011",
+      "openalex_id": "https://openalex.org/W68066231",
+      "cited_by_count": 324,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Hardware; cited_by=324); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1595159159",
@@ -5888,6 +6048,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Biology & Med; OpenAlex cited_by=1,758); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2052169397",
+      "title": "Fault-tolerant quantum computation with constant error",
+      "authors": "Dorit Aharonov; Michael Ben-Or",
+      "year": 1997,
+      "domain": "Hardware",
+      "tier": "L133_TopAncestor",
+      "doi": "10.1145/258533.258579",
+      "openalex_id": "https://openalex.org/W2052169397",
+      "cited_by_count": 1050,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 TopAncestor (Hardware; cited_by=1,050); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2064675550",
@@ -8174,6 +8350,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopDescendant (World Models; OpenAlex cited_by=6,180); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135273380",
+      "title": "Fault-tolerant quantum computation by anyons",
+      "authors": "Alexei Kitaev",
+      "year": 2003,
+      "domain": "Physics",
+      "tier": "L133_HighImpactSeed",
+      "doi": "10.1016/s0003-4916(02)00018-0",
+      "openalex_id": "https://openalex.org/W2135273380",
+      "cited_by_count": 10409,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133,
+      "summary": "Round-133 HighImpactSeed (Physics; cited_by=10,409); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2139823104",
@@ -38533,6 +38725,76 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 132
+    },
+    {
+      "source": "OA_W1997093580",
+      "target": "OA_W2179731956",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2230232462",
+      "target": "OA_W2179731956",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2323950924",
+      "target": "OA_W2179731956",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W4237669716",
+      "target": "OA_W2179731956",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2057042903",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2069711632",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2052169397",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2013679555",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W2032735854",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
+    },
+    {
+      "source": "OA_W68066231",
+      "target": "OA_W2135273380",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 133
     }
   ]
 }

@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-25T23:40:38Z",
+  "generatedAt": "2026-12-26T02:11:17Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1226,
-    "totalEdges": 1788,
+    "totalNodes": 1248,
+    "totalEdges": 1823,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1202,
-    "completedRounds": 93,
-    "lastUpdatedAt": "2026-12-25T23:40:38Z"
+    "autoCrawledNodes": 1224,
+    "completedRounds": 95,
+    "lastUpdatedAt": "2026-12-26T02:11:17Z"
   },
   "nodes": [
     {
@@ -758,6 +758,22 @@
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=649); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2116360511",
+      "title": "Receptive fields, binocular interaction and functional architecture in the cat's visual cortex",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "year": 1962,
+      "domain": "Biology & Med",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1113/jphysiol.1962.sp006837",
+      "openalex_id": "https://openalex.org/W2116360511",
+      "cited_by_count": 16100,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Biology & Med; OpenAlex cited_by=16,100); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4236575607",
       "title": "Broken Symmetries",
       "authors": "Jeffrey Goldstone; Abdus Salam; Steven Weinberg",
@@ -1462,6 +1478,22 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=8,819); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1970104171",
+      "title": "Application of fuzzy algorithms for control of simple dynamic plant",
+      "authors": "Ebrahim H. Mamdani",
+      "year": 1974,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1049/piee.1974.0328",
+      "openalex_id": "https://openalex.org/W1970104171",
+      "cited_by_count": 5203,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=5,203); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2142635246",
       "title": "A new look at the statistical model identification",
       "authors": "Hirotugu Akaike",
@@ -2132,6 +2164,38 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=11,237); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2001340112",
+      "title": "Fuzzy control of the activated sludge wastewater treatment process",
+      "authors": "Richard M. Tong; Michael Bruce Beck; A. Latten",
+      "year": 1980,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1016/0005-1098(80)90011-4",
+      "openalex_id": "https://openalex.org/W2001340112",
+      "cited_by_count": 243,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=243); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2012257195",
+      "title": "Industrial applications of fuzzy logic control",
+      "authors": "P. Martin Larsen",
+      "year": 1980,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1016/s0020-7373(80)80050-2",
+      "openalex_id": "https://openalex.org/W2012257195",
+      "cited_by_count": 488,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2060142904",
       "title": "LixCoO2 (0<x<-1): A new cathode material for batteries of high energy density",
       "authors": "Koichi Mizushima; P. C. Jones; Philip J. Wiseman et al.",
@@ -2210,6 +2274,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (Computing & AI; OpenAlex cited_by=9,062); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W613766092",
+      "title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+      "authors": "Kunihiko Fukushima",
+      "year": 1980,
+      "domain": "Computing & AI",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1007/bf00344251",
+      "openalex_id": "https://openalex.org/W613766092",
+      "cited_by_count": 7888,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=7,888); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1968315580",
@@ -2372,6 +2452,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993820377",
+      "title": "Multi-dimensional fuzzy reasoning",
+      "authors": "Michio Sugeno; Tomohiro Takagi",
+      "year": 1983,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1016/s0165-0114(83)80030-x",
+      "openalex_id": "https://openalex.org/W1993820377",
+      "cited_by_count": 152,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=152); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2024060531",
       "title": "Optimization by Simulated Annealing",
       "authors": "Scott Kirkpatrick; C. D. Gelatt; Mario P. Vecchi",
@@ -2450,6 +2546,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,993); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2020999234",
+      "title": "Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images",
+      "authors": "Stuart Geman; Donald Geman",
+      "year": 1984,
+      "domain": "Computing & AI",
+      "tier": "L95_TopDescendant",
+      "doi": "10.1109/tpami.1984.4767596",
+      "openalex_id": "https://openalex.org/W2020999234",
+      "cited_by_count": 21277,
+      "ref_count": 34,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=21,277); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2112246162",
@@ -2706,6 +2818,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=16,234); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1541453080",
+      "title": "Attention and Performance XII: The Psychology of Reading",
+      "authors": "Max Coltheart",
+      "year": 1987,
+      "domain": "Computing & AI",
+      "tier": "L94_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1541453080",
+      "cited_by_count": 587,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=587); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1545148916",
       "title": "Dynamic programming : deterministic and stochastic models",
       "authors": "Dimitri P. Bertsekas",
@@ -2898,6 +3026,22 @@
       "summary": "Round-14 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,354); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2153988646",
+      "title": "Learning Networks of Neurons with Boolean Logic",
+      "authors": "Stefano Patarnello; Paolo Carnevali",
+      "year": 1987,
+      "domain": "Computing & AI",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1209/0295-5075/4/4/020",
+      "openalex_id": "https://openalex.org/W2153988646",
+      "cited_by_count": 76,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=76); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2162153512",
       "title": "Self-discrepancy: A theory relating self and affect.",
       "authors": "Edward Tory Higgins",
@@ -3042,6 +3186,22 @@
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=782); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2046738003",
+      "title": "Structure identification of fuzzy model",
+      "authors": "Michio Sugeno; G.T Kang",
+      "year": 1988,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopDescendant",
+      "doi": "10.1016/0165-0114(88)90113-3",
+      "openalex_id": "https://openalex.org/W2046738003",
+      "cited_by_count": 2996,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopDescendant (Cybersecurity; OpenAlex cited_by=2,996); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2054347393",
       "title": "Possessions and the Extended Self",
       "authors": "Russell William Belk",
@@ -3056,6 +3216,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=13,086); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2058841211",
+      "title": "A framework for object recognition in a visually complex environment and its application to locating address blocks on mail pieces",
+      "authors": "Ching-Huei Wang; Sargur N. Srihari",
+      "year": 1988,
+      "domain": "Computing & AI",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1007/bf00133697",
+      "openalex_id": "https://openalex.org/W2058841211",
+      "cited_by_count": 56,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=56); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2100677568",
@@ -3328,6 +3504,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=5,614); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2165758113",
+      "title": "What Size Net Gives Valid Generalization?",
+      "authors": "Eric B. Baum; David H. Haussler",
+      "year": 1989,
+      "domain": "Computing & AI",
+      "tier": "L94_TopAncestor",
+      "doi": "10.1162/neco.1989.1.1.151",
+      "openalex_id": "https://openalex.org/W2165758113",
+      "cited_by_count": 1703,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=1,703); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4248161867",
@@ -3826,6 +4018,22 @@
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=21,112); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2148534890",
+      "title": "Inference from Iterative Simulation Using Multiple Sequences",
+      "authors": "Andrew E. Gelman; Donald B. Rubin",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "tier": "L95_TopDescendant",
+      "doi": "10.1214/ss/1177011136",
+      "openalex_id": "https://openalex.org/W2148534890",
+      "cited_by_count": 20179,
+      "ref_count": 28,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Math & GameTheory; OpenAlex cited_by=20,179); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W32403112",
       "title": "Q-learning",
       "authors": "Christopher J. C. H. Watkins; Peter Dayan",
@@ -4304,6 +4512,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,513); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2068052921",
+      "title": "An approach to fuzzy control of nonlinear systems: stability and design issues",
+      "authors": "Hua O. Wang; Kazuo A. TANAKA; M.F. Griffin",
+      "year": 1996,
+      "domain": "Cybersecurity",
+      "tier": "L94_TopDescendant",
+      "doi": "10.1109/91.481841",
+      "openalex_id": "https://openalex.org/W2068052921",
+      "cited_by_count": 2719,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopDescendant (Cybersecurity; OpenAlex cited_by=2,719); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2107726111",
@@ -5870,6 +6094,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=2,913); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2161444534",
+      "title": "MRBAYES: Bayesian inference of phylogenetic trees",
+      "authors": "John P. Huelsenbeck; Fredrik Ronquist",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L95_TopDescendant",
+      "doi": "10.1093/bioinformatics/17.8.754",
+      "openalex_id": "https://openalex.org/W2161444534",
+      "cited_by_count": 24915,
+      "ref_count": 13,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Biology & Med; OpenAlex cited_by=24,915); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2168909179",
@@ -7838,6 +8078,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,792); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2110835349",
+      "title": "BEAST: Bayesian evolutionary analysis by sampling trees",
+      "authors": "Alexei J. Drummond; Andrew Rambaut",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "tier": "L95_TopDescendant",
+      "doi": "10.1186/1471-2148-7-214",
+      "openalex_id": "https://openalex.org/W2110835349",
+      "cited_by_count": 14183,
+      "ref_count": 41,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Biology & Med; OpenAlex cited_by=14,183); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2112731379",
@@ -9998,6 +10254,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopDescendant (Biology & Med; OpenAlex cited_by=2,479); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2013932252",
+      "title": "Pythagorean Membership Grades in Multicriteria Decision Making",
+      "authors": "Ronald R. Yager",
+      "year": 2013,
+      "domain": "Biology & Med",
+      "tier": "L94_TopDescendant",
+      "doi": "10.1109/tfuzz.2013.2278989",
+      "openalex_id": "https://openalex.org/W2013932252",
+      "cited_by_count": 3290,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94,
+      "summary": "Round-94 TopDescendant (Biology & Med; OpenAlex cited_by=3,290); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2019375098",
@@ -13005,6 +13277,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopDescendant (Cybersecurity; OpenAlex cited_by=2,708); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2749069611",
+      "title": "brms: An R Package for Bayesian Multilevel Models Using Stan",
+      "authors": "Paul‐Christian Bürkner",
+      "year": 2017,
+      "domain": "Math & GameTheory",
+      "tier": "L95_TopDescendant",
+      "doi": "10.18637/jss.v080.i01",
+      "openalex_id": "https://openalex.org/W2749069611",
+      "cited_by_count": 12815,
+      "ref_count": 50,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Math & GameTheory; OpenAlex cited_by=12,815); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2749680651",
@@ -16350,6 +16638,22 @@
       "summary": "Round-43 TopDescendant (Computing & AI; OpenAlex cited_by=3,251); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3170544306",
+      "title": "SegFormer: Simple and Efficient Design for Semantic Segmentation with Transformers",
+      "authors": "Enze Xie; Wenhai Wang; Zhiding Yu et al.",
+      "year": 2021,
+      "domain": "Computing & AI",
+      "tier": "L95_TopDescendant",
+      "doi": "10.48550/arxiv.2105.15203",
+      "openalex_id": "https://openalex.org/W3170544306",
+      "cited_by_count": 12744,
+      "ref_count": 70,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=12,744); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W3171718976",
       "title": "Survey of CPU Cache-Based Side-Channel Attacks: Systematic Analysis, Security Models, and Countermeasures",
       "authors": "Chao Su; Qingkai Zeng",
@@ -16380,6 +16684,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 23,
       "summary": "Round-23 TopDescendant (Computing & AI; OpenAlex cited_by=17,200); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3184439416",
+      "title": "YOLOX: Exceeding YOLO Series in 2021",
+      "authors": "Zheng Ge; Songtao Liu; Feng Wang et al.",
+      "year": 2021,
+      "domain": "Computing & AI",
+      "tier": "L95_TopDescendant",
+      "doi": "10.48550/arxiv.2107.08430",
+      "openalex_id": "https://openalex.org/W3184439416",
+      "cited_by_count": 8348,
+      "ref_count": 36,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=8,348); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3186650198",
@@ -17196,6 +17516,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 55,
       "summary": "Round-55 TopDescendant (Cybersecurity; OpenAlex cited_by=392); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4321232185",
+      "title": "Swin-Unet: Unet-Like Pure Transformer for Medical Image Segmentation",
+      "authors": "Hu Cao; Yueyue Wang; Joy Chen et al.",
+      "year": 2023,
+      "domain": "Computing & AI",
+      "tier": "L95_TopDescendant",
+      "doi": "10.1007/978-3-031-25066-8_9",
+      "openalex_id": "https://openalex.org/W4321232185",
+      "cited_by_count": 8660,
+      "ref_count": 37,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=8,660); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4322706916",
@@ -18380,6 +18716,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopDescendant (Cybersecurity; OpenAlex cited_by=48); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4415795831",
+      "title": "YOLOv10: Real-Time End-to-End Object Detection",
+      "authors": "Ao Wang; Hui Chen; Lihao Liu et al.",
+      "year": 2024,
+      "domain": "Computing & AI",
+      "tier": "L95_TopDescendant",
+      "doi": "10.52202/079017-3429",
+      "openalex_id": "https://openalex.org/W4415795831",
+      "cited_by_count": 9195,
+      "ref_count": 77,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95,
+      "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=9,195); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4415796242",
@@ -32114,6 +32466,251 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93
+    },
+    {
+      "source": "OA_W1970104171",
+      "target": "OA_W2079325629",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2012257195",
+      "target": "OA_W2079325629",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2001340112",
+      "target": "OA_W2079325629",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W1993820377",
+      "target": "OA_W2079325629",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2079325629",
+      "target": "OA_W2062706881",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2079325629",
+      "target": "OA_W2013932252",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2079325629",
+      "target": "OA_W2046738003",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2079325629",
+      "target": "OA_W1570834090",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2079325629",
+      "target": "OA_W2068052921",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2116360511",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W613766092",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2165758113",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W1541453080",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2153988646",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2058841211",
+      "target": "OA_W2147800946",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2147800946",
+      "target": "C_RESNET_2016",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2147800946",
+      "target": "OA_W1686810756",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2147800946",
+      "target": "OA_W2112796928",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2147800946",
+      "target": "OA_W639708223",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "OA_W2147800946",
+      "target": "OA_W3094502228",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 94
+    },
+    {
+      "source": "C_RESNET_2016",
+      "target": "OA_W3138516171",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2964121744",
+      "target": "OA_W3138516171",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2626778328",
+      "target": "OA_W3138516171",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W1686810756",
+      "target": "OA_W3138516171",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W4386076325",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W4312443924",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W3170544306",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W4415795831",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W4321232185",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W3138516171",
+      "target": "OA_W3184439416",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2161444534",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2020999234",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2148534890",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2110835349",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2749069611",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 95
     }
   ]
 }

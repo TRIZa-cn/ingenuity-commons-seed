@@ -35,6 +35,22 @@
 - **确定性 Merkle Root**：`075097a4dcad4f0fd0d70a48d2544106be8adb0c8ebb5d7933676be29b53084d`。
 - **百万/亿级容量推演**：按实测压缩密度推算，**10 万节点 + 50 万边仅占 ~15–25 MB**；即使扩至 **1 亿节点 + 10 亿边，机器底座也仅占 ~15–25 GB**，普通消费级 SSD 即可全量离线托管！
 
+### 2.2 破解 Parquet 不可变局限：叠加 **Apache Iceberg** 开放表格式（ACID 事务 + 时间旅行 + 与 DNS 根无缝合一）
+
+Parquet 文件一经写入即不可修改，在当前冷启动种子期（`< 5 万` 节点）全量物化只需 `< 1` 秒，尚无痛点；但进入**高频增量更新、多 Agent/多审核员并发写入、且要求严格事务一致性的大规模阶段（`5 万 → 亿级` 节点）**，若裸写 Parquet 会导致写放大爆炸与读写撕裂。为此，TIC v2.0 正式规划在 Parquet 之上叠加 **Apache Iceberg**（首选：Apache-2.0 中立开源、无单一商业厂商绑定、DuckDB / PyArrow / Spark / Trino 全面原生支持；并保持与 Delta Lake 的开放互操作）：
+
+1. **化“不可变”为“只增不改防篡改红利”**：TIC 宪章要求历史记录永不删除覆盖；Iceberg 保留底层 Parquet 文件的不可变性，高频新增节点、E1-t 核验边与撤稿/补正事件只**追加写入新的增量 Parquet 文件**，绝不原地覆写历史数据。
+2. **ACID 原子快照隔离（Snapshot Isolation）**：通过 Iceberg `Metadata JSON → Manifest List → Manifest File` 原子指针切换发布新快照 `snapshot_id`，实现高并发写不阻塞读、读者永不读到“写一半的脏图谱”。
+3. **原生时间旅行（Time-Travel）＝ 顶刊复现与历史谱系回放神器**：任意论文或审计员要精确还原某一历史投稿时刻（例如 `2026-12-26`）的全图状态，只需执行 `SELECT * FROM tic.edges VERSION AS OF <snapshot_id>`，彻底消除“滚动活体库与静态论文分母漂移”的科研复现难题。
+4. **后台异步小文件合并（Compaction）与分区剪枝**：高频流式写入先落小文件，后台定时任务无感合并为标准 128–256 MB 列式大块，并按 `(domain_zone, year_bucket)` 分区 + Z-Order 排序，扫描量压低 95% 以上。
+5. **与 Lineage-DNS 根节点天然合一**：每个学科子区 Iceberg 最新快照的 `Manifest List SHA-256` 直接构成该子区上报给 DNS 根节点多签的 **Merkle Root**，省去维护两套独立哈希树的开销！
+
+| 演进阶段 | 规模阈值 | 存储与表格式形态 | 适用理由 |
+| :--- | :---: | :--- | :--- |
+| **阶段 A（当前种子期）** | `< 5 万` 节点 | Append-Only JSONL + CI 全量物化 Parquet/CSR | 零运维、1 秒重算、Git 友好 |
+| **阶段 B（冷启动扩张期）** | `5 万 – 1,000 万` 节点 | **Apache Iceberg（REST Catalog + 对象存储 Parquet）+ DuckDB 零配置查询 + 后台 Compaction** | ACID 事务、并发安全、原生 Time-Travel、快照哈希直连 DNS 根 |
+| **阶段 C（全球活体期刊期）** | `> 1,000 万` 节点 | **分学科子区联邦 Iceberg Catalog** + 增量 CSR 邻接分片 + Lance/HNSW 向量湖仓 | 跨域自治容灾，支撑全球 AI Agent 毫秒级读写与思想涌现 |
+
 ---
 
 ## 3. 借鉴互联网 DNS 架构的「分域分级分布式防篡改安全机制」

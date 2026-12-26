@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T20:00:13Z",
+  "generatedAt": "2026-12-26T20:09:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1642,
-    "totalEdges": 2275,
+    "totalNodes": 1656,
+    "totalEdges": 2287,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1618,
-    "completedRounds": 151,
-    "lastUpdatedAt": "2026-12-26T20:00:13Z"
+    "autoCrawledNodes": 1632,
+    "completedRounds": 152,
+    "lastUpdatedAt": "2026-12-26T20:09:40Z"
   },
   "nodes": [
     {
@@ -2980,6 +2980,22 @@
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=405); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1949390209",
+      "title": "Connection management in transport protocols",
+      "authors": "Carl A. Sunshine; Yogen K. Dalal",
+      "year": 1978,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1016/0376-5075(78)90053-3",
+      "openalex_id": "https://openalex.org/W1949390209",
+      "cited_by_count": 113,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=113); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1981455414",
       "title": "An improved algorithm for computing logarithms overGF(p)and its cryptographic significance (Corresp.)",
       "authors": "S.C. Pohlig; Martin E. Hellman",
@@ -3716,6 +3732,22 @@
       "summary": "Round-122 TopAncestor (Hardware; cited_by=60); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1569590355",
+      "title": "The Specification and Verification of a Connection Establishment Protocol Using Temporal Logic",
+      "authors": "James F. Kurose",
+      "year": 1982,
+      "domain": "Computing & AI",
+      "tier": "L152_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1569590355",
+      "cited_by_count": 21,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Computing & AI; cited_by=21); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1733248925",
       "title": "Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
       "authors": "Elie Bienenstock; Leon N. Cooper; PW Munro",
@@ -4068,6 +4100,22 @@
       "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=21,277); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2039853888",
+      "title": "Protocol Verification via Projections",
+      "authors": "Simon S. Lam; A. Udaya Shankar",
+      "year": 1984,
+      "domain": "Computing & AI",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1109/tse.1984.5010246",
+      "openalex_id": "https://openalex.org/W2039853888",
+      "cited_by_count": 247,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Computing & AI; cited_by=247); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2057042903",
       "title": "Fractional Statistics and the Quantum Hall Effect",
       "authors": "Daniel P. Arovas; J. R. Schrieffer; Frank A. Wilczek",
@@ -4130,6 +4178,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=3,892); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4253782845",
+      "title": "Petri nets are good for protocols",
+      "authors": "Jean-Pierre Courtiat; Jean-Michel Ayache; B. Algayres",
+      "year": 1984,
+      "domain": "Computing & AI",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1145/800056.802062",
+      "openalex_id": "https://openalex.org/W4253782845",
+      "cited_by_count": 26,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Computing & AI; cited_by=26); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1576632858",
@@ -4402,6 +4466,38 @@
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=27,182); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2154004999",
+      "title": "An example of stepwise refinement of distributed programs: quiescence detection",
+      "authors": "Mani Chandy; Jayadev Misra",
+      "year": 1986,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1145/5956.5958",
+      "openalex_id": "https://openalex.org/W2154004999",
+      "cited_by_count": 79,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=79); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2741943953",
+      "title": "A verified sliding window protocol with variable flow control",
+      "authors": "A. Udaya Shankar",
+      "year": 1986,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1145/18172.18183",
+      "openalex_id": "https://openalex.org/W2741943953",
+      "cited_by_count": 8,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=8); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W4300402905",
       "title": "Parallel Distributed Processing: Explorations in the Microstructure of Cognition: Foundations",
       "authors": "David E. Rumelhart; James L. McClelland; AU",
@@ -4608,6 +4704,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=5,692); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2077379060",
+      "title": "A verified connection management protocol for the transport layer",
+      "authors": "Sandra Murphy; A. Udaya Shankar",
+      "year": 1987,
+      "domain": "Systems & Standards",
+      "tier": "L152_HighImpactSeed",
+      "doi": "10.1145/55482.55495",
+      "openalex_id": "https://openalex.org/W2077379060",
+      "cited_by_count": 10,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 HighImpactSeed (Systems & Standards; cited_by=10); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2088978850",
@@ -6320,6 +6432,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=296); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1558832481",
+      "title": "Foundations of databases",
+      "authors": "Serge Abiteboul; Richard B. Hull; Victor Vianu",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1558832481",
+      "cited_by_count": 1703,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=1,703); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1564897360",
@@ -10944,6 +11072,22 @@
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=816); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2119714163",
+      "title": "Interpreting the Data: Parallel Analysis with Sawzall",
+      "authors": "Rob Pike; Sean Dorward; Robert Griesemer et al.",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1155/2005/962135",
+      "openalex_id": "https://openalex.org/W2119714163",
+      "cited_by_count": 680,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=680); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2128432504",
       "title": "Polychronization: Computation with Spikes",
       "authors": "Eugene M. Izhikevich",
@@ -11984,6 +12128,22 @@
       "summary": "Round-127 TopAncestor (Hardware; cited_by=585); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1493893823",
+      "title": "DryadLINQ: a system for general-purpose distributed data-parallel computing using a high-level language",
+      "authors": "Yuan Yu; Michael Isard; Dennis Fetterly et al.",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1493893823",
+      "cited_by_count": 805,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=805); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1514707913",
       "title": "Topological field theory of time-reversal invariant insulators",
       "authors": "Xiao-Liang Qi; Taylor L. Hughes; Shoucheng Zhang",
@@ -12176,6 +12336,22 @@
       "summary": "Round-23 TopAncestor (Computing & AI; OpenAlex cited_by=139); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2098935637",
+      "title": "Pig latin: a not-so-foreign language for data processing",
+      "authors": "Christopher Olston; Benjamin C. Reed; Utkarsh Srivastava et al.",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1145/1376616.1376726",
+      "openalex_id": "https://openalex.org/W2098935637",
+      "cited_by_count": 2067,
+      "ref_count": 11,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=2,067); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2117130368",
       "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
       "authors": "Ronan Collobert; Jason E Weston",
@@ -12206,6 +12382,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 21,
       "summary": "Round-21 TopAncestor (Computing & AI; OpenAlex cited_by=8,559); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2119400430",
+      "title": "SCOPE: easy and efficient parallel processing of massive data sets",
+      "authors": "Ronnie Chaiken; Bob Jenkins; Per-Åke Larson et al.",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.14778/1454159.1454166",
+      "openalex_id": "https://openalex.org/W2119400430",
+      "cited_by_count": 856,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=856); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2120419212",
@@ -13360,6 +13552,22 @@
       "summary": "Round-127 TopAncestor (Computing & AI; cited_by=2,771); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2044490410",
+      "title": "MapReduce and parallel DBMSs: friends or foes?",
+      "authors": "Michael R Stonebraker; Daniel J. Abadi; David J. DeWitt et al.",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "tier": "L152_TopAncestor",
+      "doi": "10.1145/1629175.1629197",
+      "openalex_id": "https://openalex.org/W2044490410",
+      "cited_by_count": 564,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=564); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2063907334",
       "title": "Support vector machines in remote sensing: A review",
       "authors": "Giorgos Mountrakis; Jungho Im; Caesar Ogole",
@@ -13374,6 +13582,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 103,
       "summary": "Round-103 TopDescendant (Cybersecurity; OpenAlex cited_by=4,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2074935284",
+      "title": "Dremel: interactive analysis of web-scale datasets",
+      "authors": "Sergey Melnik; Andrey Gubarev; Jing Jing Long et al.",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "tier": "L152_HighImpactSeed",
+      "doi": "10.14778/1920841.1920886",
+      "openalex_id": "https://openalex.org/W2074935284",
+      "cited_by_count": 950,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152,
+      "summary": "Round-152 HighImpactSeed (Systems & Standards; cited_by=950); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2102074887",
@@ -42179,6 +42403,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 151
+    },
+    {
+      "source": "OA_W2039853888",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W1949390209",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2154004999",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W4253782845",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W1569590355",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2741943953",
+      "target": "OA_W2077379060",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2098935637",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W1558832481",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2119400430",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W1493893823",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2119714163",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
+    },
+    {
+      "source": "OA_W2044490410",
+      "target": "OA_W2074935284",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 152
     }
   ]
 }

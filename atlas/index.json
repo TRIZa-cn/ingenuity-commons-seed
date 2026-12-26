@@ -2,23 +2,23 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 1312,
-    "totalEdges": 1944,
+    "totalNodes": 1345,
+    "totalEdges": 2000,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1288,
-    "completedRounds": 101,
-    "lastUpdatedAt": "2026-12-26T03:39:41Z"
+    "autoCrawledNodes": 1321,
+    "completedRounds": 104,
+    "lastUpdatedAt": "2026-12-26T08:51:48Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 1944,
-      "bytes": 319000,
-      "sha256": "c57931c0b39417c8"
+      "count": 2000,
+      "bytes": 328294,
+      "sha256": "98fbb96ff8821a38"
     },
     "shards/nodes_biology_med.jsonl": {
-      "count": 92,
-      "bytes": 49821,
-      "sha256": "12e4d2864b35dfe3"
+      "count": 93,
+      "bytes": 50393,
+      "sha256": "36ba146db1525cdf"
     },
     "shards/nodes_biology_medicine.jsonl": {
       "count": 49,
@@ -26,14 +26,14 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_computing_ai.jsonl": {
-      "count": 387,
-      "bytes": 214721,
-      "sha256": "e821a6e3fd20e38a"
+      "count": 405,
+      "bytes": 224471,
+      "sha256": "7ebd3ed129fc95fd"
     },
     "shards/nodes_cybersecurity.jsonl": {
-      "count": 451,
-      "bytes": 248397,
-      "sha256": "f3636c43870ef230"
+      "count": 455,
+      "bytes": 250712,
+      "sha256": "a855b62f1a81a3e6"
     },
     "shards/nodes_engineering_hardware.jsonl": {
       "count": 6,
@@ -46,9 +46,9 @@
       "sha256": "668ad2c7cf61c709"
     },
     "shards/nodes_math_gametheory.jsonl": {
-      "count": 32,
-      "bytes": 16688,
-      "sha256": "2fdb4e2264bb8fc7"
+      "count": 34,
+      "bytes": 17804,
+      "sha256": "7cb8e856c381275c"
     },
     "shards/nodes_physics.jsonl": {
       "count": 32,
@@ -61,9 +61,9 @@
       "sha256": "15b8c6cc9d76bf61"
     },
     "shards/nodes_world_models.jsonl": {
-      "count": 212,
-      "bytes": 116236,
-      "sha256": "80176dedfbee2208"
+      "count": 220,
+      "bytes": 120710,
+      "sha256": "929880c3d566460d"
     }
   }
 }

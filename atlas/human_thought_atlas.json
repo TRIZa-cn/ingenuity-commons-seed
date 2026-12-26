@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T19:49:51Z",
+  "generatedAt": "2026-12-26T20:00:13Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1635,
-    "totalEdges": 2269,
+    "totalNodes": 1642,
+    "totalEdges": 2275,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1611,
-    "completedRounds": 150,
-    "lastUpdatedAt": "2026-12-26T19:49:51Z"
+    "autoCrawledNodes": 1618,
+    "completedRounds": 151,
+    "lastUpdatedAt": "2026-12-26T20:00:13Z"
   },
   "nodes": [
     {
@@ -2294,6 +2294,22 @@
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,720); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W26149222",
+      "title": "High temperature superconductivity in the Li–Ti–O ternary system",
+      "authors": "D. C. Johnston; H. Prakash; W. H. Zachariasen et al.",
+      "year": 1973,
+      "domain": "Physics",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1016/0025-5408(73)90183-9",
+      "openalex_id": "https://openalex.org/W26149222",
+      "cited_by_count": 461,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Physics; cited_by=461); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2732998557",
       "title": "Information Theory and an Extention of the Maximum Likelihood Principle",
       "authors": "Hirotugu Akaike",
@@ -3188,6 +3204,22 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=34,997); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2021447864",
+      "title": "Possibility of insulator to superconductor phase transition",
+      "authors": "B. K. Chakraverty",
+      "year": 1979,
+      "domain": "Cybersecurity",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1051/jphyslet:0197900400509900",
+      "openalex_id": "https://openalex.org/W2021447864",
+      "cited_by_count": 135,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Cybersecurity; cited_by=135); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2046220546",
       "title": "A psychological taxonomy of trait-descriptive terms: The interpersonal domain.",
       "authors": "Jerry S. Wiggins",
@@ -3476,6 +3508,38 @@
       "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=5,160); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2074545171",
+      "title": "Percolation description of granular superconductors",
+      "authors": "Guy Deutscher; O. Entin‐Wohlman; Shmuel Fishman et al.",
+      "year": 1980,
+      "domain": "Physics",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1103/physrevb.21.5041",
+      "openalex_id": "https://openalex.org/W2074545171",
+      "cited_by_count": 170,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Physics; cited_by=170); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2081992810",
+      "title": "Two-Band Superconductivity in Nb-Doped SrTi O3",
+      "authors": "Gerd K. Binnig; Alexis Baratoff; Hans E. Hoenig et al.",
+      "year": 1980,
+      "domain": "Physics",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1103/physrevlett.45.1352",
+      "openalex_id": "https://openalex.org/W2081992810",
+      "cited_by_count": 341,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Physics; cited_by=341); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2098162425",
       "title": "An algorithm for suffix stripping",
       "authors": "Martin Porter",
@@ -3666,6 +3730,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Biology & Med; OpenAlex cited_by=3,193); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1964729536",
+      "title": "Electronic- and crystal-structure effects on superconductivity in the BaPb1−xBixO3 system",
+      "authors": "L. F. Mattheiss; Donald R. Hamann",
+      "year": 1982,
+      "domain": "Physics",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1103/physrevb.26.2686",
+      "openalex_id": "https://openalex.org/W1964729536",
+      "cited_by_count": 111,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Physics; cited_by=111); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1988718129",
@@ -4084,6 +4164,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,239); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2058024693",
+      "title": "The oxygen defect perovskite BaLa4Cu5O13.4, a metallic conductor",
+      "authors": "C. Michel; Lahcen Er-Rakho; Bernard Raveau",
+      "year": 1985,
+      "domain": "Physics",
+      "tier": "L151_TopAncestor",
+      "doi": "10.1016/0025-5408(85)90144-8",
+      "openalex_id": "https://openalex.org/W2058024693",
+      "cited_by_count": 188,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 TopAncestor (Physics; cited_by=188); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2079325629",
       "title": "Fuzzy identification of systems and its applications to modeling and control",
       "authors": "Tomohiro Takagi; Michio Sugeno",
@@ -4144,6 +4240,22 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W1485300768",
+      "title": "Possible highT c superconductivity in the Ba?La?Cu?O system",
+      "authors": "Johannes Georg Bednorz; K. Alex M�ller",
+      "year": 1986,
+      "domain": "Physics",
+      "tier": "L151_HighImpactSeed",
+      "doi": "10.1007/bf01303701",
+      "openalex_id": "https://openalex.org/W1485300768",
+      "cited_by_count": 16635,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151,
+      "summary": "Round-151 HighImpactSeed (Physics; cited_by=16,635); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1498436455",
@@ -42025,6 +42137,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 148
+    },
+    {
+      "source": "OA_W26149222",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
+    },
+    {
+      "source": "OA_W2081992810",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
+    },
+    {
+      "source": "OA_W2058024693",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
+    },
+    {
+      "source": "OA_W2074545171",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
+    },
+    {
+      "source": "OA_W2021447864",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
+    },
+    {
+      "source": "OA_W1964729536",
+      "target": "OA_W1485300768",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 151
     }
   ]
 }

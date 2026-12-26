@@ -1,0 +1,85 @@
+{
+  "schema": "triza.tic.machine_first_manifest.v1",
+  "generated_utc": "2026-12-26T01:32:20Z",
+  "counts": {
+    "atlas_nodes": 1226,
+    "atlas_edges": 1788,
+    "p1_fulltext_edges": 4900,
+    "two_hop_paths_in_atlas": 6685
+  },
+  "compression_vs_json": {
+    "atlas_shards_jsonl_bytes": 967305,
+    "atlas_monolithic_json_bytes": 1186807,
+    "atlas_parquet_plus_csr_bytes": 99263,
+    "atlas_compression_ratio_vs_monolithic": 11.96,
+    "p1_json_bytes": 3591305,
+    "p1_parquet_bytes": 70867,
+    "p1_compression_ratio": 50.68
+  },
+  "latency_benchmarks_ms": {
+    "parse_raw_jsonl_shards_ms": 33.18,
+    "duckdb_parquet_cross_domain_join_ms": 41.53,
+    "csr_full_graph_2hop_scan_ms": 14.11
+  },
+  "top_cross_domain_bridges": [
+    {
+      "src_domain": "Computing & AI",
+      "dst_domain": "World Models",
+      "edges": 209
+    },
+    {
+      "src_domain": "World Models",
+      "dst_domain": "Computing & AI",
+      "edges": 116
+    },
+    {
+      "src_domain": "Computing & AI",
+      "dst_domain": "Cybersecurity",
+      "edges": 73
+    },
+    {
+      "src_domain": "Cybersecurity",
+      "dst_domain": "World Models",
+      "edges": 53
+    },
+    {
+      "src_domain": "World Models",
+      "dst_domain": "Biology & Med",
+      "edges": 41
+    },
+    {
+      "src_domain": "Cybersecurity",
+      "dst_domain": "Computing & AI",
+      "edges": 40
+    },
+    {
+      "src_domain": "Biology & Med",
+      "dst_domain": "World Models",
+      "edges": 38
+    },
+    {
+      "src_domain": "World Models",
+      "dst_domain": "Cybersecurity",
+      "edges": 24
+    }
+  ],
+  "artifacts": {
+    "nodes.parquet": {
+      "bytes": 65191,
+      "sha256": "2c715cc4f9204141ba0cef49b6295733fff903a0b6a71a8e94c3f8d6fdbd42e1"
+    },
+    "edges.parquet": {
+      "bytes": 22961,
+      "sha256": "2ad9df8ecb985529a154c30e4f588d5af11d18ea75b8211379c0dfb802b54fbb"
+    },
+    "graph_csr.npz": {
+      "bytes": 11111,
+      "sha256": "3b04c13d648ca556c9cb9dcaab17566513c7c9a8f49997ce430be1aeef732c5a"
+    },
+    "p1_audit_edges.parquet": {
+      "bytes": 70867,
+      "sha256": "9cb99ea87f20ab7a6a13ea73d40fb9a0dd4ddd8b57775326f600979c8091b3b6"
+    }
+  },
+  "merkle_root_sha256": "075097a4dcad4f0fd0d70a48d2544106be8adb0c8ebb5d7933676be29b53084d"
+}

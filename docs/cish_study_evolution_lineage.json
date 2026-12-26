@@ -1,0 +1,637 @@
+{
+  "schema": "triza.cish.study_evolution_lineage.v1",
+  "generated_utc": "2026-12-26T01:34:29Z",
+  "nodes": [
+    {
+      "id": "EVO_01",
+      "version": "v0.9 (TRIZaNet)",
+      "date": "2026-12-20",
+      "actor": "Human PI (W.L.) + Core Team",
+      "type": "Problem Formulation",
+      "title": "E0 vs E1-t Process Provenance Distinction",
+      "delta": "Distinguish static citation metadata (E0) from witnessed step-by-step full-text/executable provenance (E1-t)"
+    },
+    {
+      "id": "EVO_02",
+      "version": "v1.0 (TIC Seed)",
+      "date": "2026-12-23",
+      "actor": "Human PI (W.L.) + Antigravity",
+      "type": "Architecture",
+      "title": "LOD + TRIZ Snap-Rounding + Append-Only Union-Find Atlas",
+      "delta": "Solve leaf-granularity & synonym-stitching critique; launch public CC BY-SA 4.0 + Apache-2.0 TIC repo"
+    },
+    {
+      "id": "EVO_03",
+      "version": "v1.5 (P0/P1/P2)",
+      "date": "2026-12-24",
+      "actor": "Antigravity + Human PI",
+      "type": "Empirical Scale-Up",
+      "title": "10-Year Rolling Backtest + 443-Paper Cross-Ecosystem Audit + CRAN WebR",
+      "delta": "Scale P0 to 1,453 works (3,484 obs), P1 to arXiv+PMC, CRAN to 10 live WebR + 3 static recoveries, seal 8 World Models forecasts"
+    },
+    {
+      "id": "EVO_04",
+      "version": "v2.0 Audit",
+      "date": "2026-12-25",
+      "actor": "Independent AI Reviewers (Cursor + WorkBuddy #48)",
+      "type": "Adversarial Audit",
+      "title": "Critical Catch: Formula Drift, Paper Clustering & Scope Overclaim",
+      "delta": "Caught Methods-vs-code damped formula mismatch, naive edge-level burst false positive, 72-paper closure gap & 404 repo link"
+    },
+    {
+      "id": "EVO_05",
+      "version": "v2.1 (Closed)",
+      "date": "2026-12-25",
+      "actor": "Human PI (W.L.) + Antigravity + WorkBuddy #49",
+      "type": "Methodological Rigor",
+      "title": "Paper-Level Cluster Bootstrap + 3-Way Causal WSB + 150-Edge Blind Gold Kit",
+      "delta": "Proved institutional IMRaD structure (not burst noise) drives static failure; sealed SHA-256 150-edge dual-blind human kit"
+    },
+    {
+      "id": "EVO_06",
+      "version": "v2.2 Prep (Overnight)",
+      "date": "2026-12-26",
+      "actor": "Antigravity Autonomous 24-Round Pipeline",
+      "type": "Scale-Up Verification",
+      "title": "P1 Scaled +50.6% (667 Papers / 4,900 Edges) & TIC Atlas 1,226 Nodes",
+      "delta": "Top-1 invariance tightened to 21.9% vs 23.3%; PMC-ar5iv +9.39pp (P=2.53e-6); burst-vs-steady remains null"
+    },
+    {
+      "id": "EVO_07",
+      "version": "v2.2 Prep (Morning)",
+      "date": "2026-12-26",
+      "actor": "Human PI (W.L.) + Antigravity",
+      "type": "Theoretical & Systems Breakthrough",
+      "title": "8-Model F_damped Ablation + Dogfooding Self-Audit + IMRaD+L + TIC v2.0",
+      "delta": "Proved F_damped #1 across 8 causal models (27-grid stable); built Machine-First Parquet/CSR (50.7x compression); architected DNS-root security, Independent Foundation & MartXData federation"
+    }
+  ],
+  "edges": [
+    {
+      "from": "EVO_01",
+      "to": "EVO_02",
+      "relation": "instantiates_in_public_atlas"
+    },
+    {
+      "from": "EVO_02",
+      "to": "EVO_03",
+      "relation": "scales_empirically"
+    },
+    {
+      "from": "EVO_03",
+      "to": "EVO_04",
+      "relation": "audited_adversarially_by"
+    },
+    {
+      "from": "EVO_04",
+      "to": "EVO_05",
+      "relation": "remediated_and_tightened_by"
+    },
+    {
+      "from": "EVO_05",
+      "to": "EVO_06",
+      "relation": "stress_tested_at_scale_by"
+    },
+    {
+      "from": "EVO_05",
+      "to": "EVO_07",
+      "relation": "extended_theoretically_by"
+    },
+    {
+      "from": "EVO_06",
+      "to": "EVO_07",
+      "relation": "unified_and_materialized_in"
+    }
+  ],
+  "self_audit_28_refs": [
+    {
+      "ref_num": 1,
+      "short": "Fortunato et al. (2018) Science of science",
+      "year": 2018,
+      "cited_by": 2800,
+      "true_role": "Background / Framing",
+      "total_mentions": 5,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 4.03,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 12,
+      "e1t_rank": 7
+    },
+    {
+      "ref_num": 2,
+      "short": "Wang, Song & Barabasi (2013) Science WSB",
+      "year": 2013,
+      "cited_by": 1450,
+      "true_role": "Core Method (Causal WSB Baseline)",
+      "total_mentions": 8,
+      "method_mentions": 1,
+      "substantive_mentions": 3,
+      "sections": [
+        "intro_summary",
+        "methods",
+        "results"
+      ],
+      "e0_share_pct": 3.03,
+      "e1t_share_pct": 13.48,
+      "hollow_by_parser": false,
+      "e0_rank": 20,
+      "e1t_rank": 1
+    },
+    {
+      "ref_num": 3,
+      "short": "Decan, Mens & Grosjean (2019) ESE Software Deps",
+      "year": 2019,
+      "cited_by": 520,
+      "true_role": "Core Method (Software Ecosystem Design)",
+      "total_mentions": 3,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 3.31,
+      "e1t_share_pct": 2.61,
+      "hollow_by_parser": true,
+      "e0_rank": 18,
+      "e1t_rank": 15
+    },
+    {
+      "ref_num": 4,
+      "short": "Goodhart (1975) Monetary management",
+      "year": 1975,
+      "cited_by": 2100,
+      "true_role": "Background / Theoretical Framing",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 1.08,
+      "e1t_share_pct": 3.04,
+      "hollow_by_parser": true,
+      "e0_rank": 28,
+      "e1t_rank": 13
+    },
+    {
+      "ref_num": 5,
+      "short": "Strathern (1997) Improving ratings",
+      "year": 1997,
+      "cited_by": 2900,
+      "true_role": "Background / Theoretical Framing",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 1.75,
+      "e1t_share_pct": 3.04,
+      "hollow_by_parser": true,
+      "e0_rank": 26,
+      "e1t_rank": 14
+    },
+    {
+      "ref_num": 6,
+      "short": "Garfield (1972) Science Citation Analysis",
+      "year": 1972,
+      "cited_by": 5800,
+      "true_role": "Background / Historical Framing",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 1.22,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 27,
+      "e1t_rank": 23
+    },
+    {
+      "ref_num": 7,
+      "short": "Teufel et al. (2006) EMNLP Citation Function",
+      "year": 2006,
+      "cited_by": 950,
+      "true_role": "Core Method (Citation Function Taxonomy)",
+      "total_mentions": 3,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "intro_summary",
+        "results"
+      ],
+      "e0_share_pct": 2.16,
+      "e1t_share_pct": 5.22,
+      "hollow_by_parser": true,
+      "e0_rank": 25,
+      "e1t_rank": 5
+    },
+    {
+      "ref_num": 8,
+      "short": "Jurgens et al. (2018) TACL Citation Frames",
+      "year": 2018,
+      "cited_by": 620,
+      "true_role": "Core Method (Citation Frame Baseline)",
+      "total_mentions": 3,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "intro_summary",
+        "results"
+      ],
+      "e0_share_pct": 3.27,
+      "e1t_share_pct": 5.22,
+      "hollow_by_parser": true,
+      "e0_rank": 19,
+      "e1t_rank": 6
+    },
+    {
+      "ref_num": 9,
+      "short": "Bornmann & Daniel (2008) J. Doc. Citing Behavior",
+      "year": 2008,
+      "cited_by": 2400,
+      "true_role": "Background / Review",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 2.65,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 23,
+      "e1t_rank": 24
+    },
+    {
+      "ref_num": 10,
+      "short": "Aksnes et al. (2019) SAGE Open Citations",
+      "year": 2019,
+      "cited_by": 1150,
+      "true_role": "Background / Review",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "intro_summary"
+      ],
+      "e0_share_pct": 3.73,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 15,
+      "e1t_rank": 25
+    },
+    {
+      "ref_num": 11,
+      "short": "Ginev (2024) ar5iv HTML5 Corpus",
+      "year": 2024,
+      "cited_by": 180,
+      "true_role": "Core Infrastructure (arXiv Full-Text Parser Input)",
+      "total_mentions": 2,
+      "method_mentions": 1,
+      "substantive_mentions": 2,
+      "sections": [
+        "methods",
+        "results"
+      ],
+      "e0_share_pct": 3.36,
+      "e1t_share_pct": 6.96,
+      "hollow_by_parser": false,
+      "e0_rank": 17,
+      "e1t_rank": 2
+    },
+    {
+      "ref_num": 12,
+      "short": "Ferguson et al. (2021) NAR Europe PMC",
+      "year": 2021,
+      "cited_by": 410,
+      "true_role": "Core Infrastructure (PMC JATS XML Input)",
+      "total_mentions": 2,
+      "method_mentions": 1,
+      "substantive_mentions": 2,
+      "sections": [
+        "methods",
+        "results"
+      ],
+      "e0_share_pct": 3.45,
+      "e1t_share_pct": 6.96,
+      "hollow_by_parser": false,
+      "e0_rank": 16,
+      "e1t_rank": 3
+    },
+    {
+      "ref_num": 13,
+      "short": "Jinek et al. (2012) Science CRISPR-Cas9",
+      "year": 2012,
+      "cited_by": 21500,
+      "true_role": "Background / Domain Cohort Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 3.99,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 13,
+      "e1t_rank": 16
+    },
+    {
+      "ref_num": 14,
+      "short": "Anzalone et al. (2019) Nature Prime Editing",
+      "year": 2019,
+      "cited_by": 4900,
+      "true_role": "Background / Domain Cohort Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 4.49,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 4,
+      "e1t_rank": 17
+    },
+    {
+      "ref_num": 15,
+      "short": "Polack et al. (2020) NEJM BNT162b2 mRNA",
+      "year": 2020,
+      "cited_by": 14800,
+      "true_role": "Background / Domain Cohort Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 5.29,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 2,
+      "e1t_rank": 18
+    },
+    {
+      "ref_num": 16,
+      "short": "Jumper et al. (2021) Nature AlphaFold2",
+      "year": 2021,
+      "cited_by": 34000,
+      "true_role": "Background / Domain Cohort Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 5.98,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 1,
+      "e1t_rank": 19
+    },
+    {
+      "ref_num": 17,
+      "short": "Ke et al. (2015) PNAS Sleeping Beauties",
+      "year": 2015,
+      "cited_by": 780,
+      "true_role": "Background / Citation Dynamics Context",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 3.0,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 21,
+      "e1t_rank": 20
+    },
+    {
+      "ref_num": 18,
+      "short": "Priem et al. (2022) OpenAlex Open Catalog",
+      "year": 2022,
+      "cited_by": 1350,
+      "true_role": "Core Infrastructure (Longitudinal Data Source)",
+      "total_mentions": 2,
+      "method_mentions": 1,
+      "substantive_mentions": 2,
+      "sections": [
+        "methods",
+        "results"
+      ],
+      "e0_share_pct": 4.3,
+      "e1t_share_pct": 6.96,
+      "hollow_by_parser": false,
+      "e0_rank": 8,
+      "e1t_rank": 4
+    },
+    {
+      "ref_num": 19,
+      "short": "Hendrycks & Gimpel (2016) GELU",
+      "year": 2016,
+      "cited_by": 12400,
+      "true_role": "Background / Breakout Case Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 4.42,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 6,
+      "e1t_rank": 26
+    },
+    {
+      "ref_num": 20,
+      "short": "Sohl-Dickstein et al. (2015) Diffusion",
+      "year": 2015,
+      "cited_by": 9600,
+      "true_role": "Background / Breakout Case Example",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 4.13,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 10,
+      "e1t_rank": 27
+    },
+    {
+      "ref_num": 21,
+      "short": "Stagg (2024) WebR WebAssembly R",
+      "year": 2024,
+      "cited_by": 85,
+      "true_role": "Core Infrastructure (Executable CRAN Verification)",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 2.89,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 22,
+      "e1t_rank": 21
+    },
+    {
+      "ref_num": 22,
+      "short": "Kucherawy & Zwicky (2015) RFC 7489 DMARC",
+      "year": 2015,
+      "cited_by": 310,
+      "true_role": "Background / IETF Counterexample",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 0,
+      "sections": [
+        "results"
+      ],
+      "e0_share_pct": 2.59,
+      "e1t_share_pct": 0.87,
+      "hollow_by_parser": true,
+      "e0_rank": 24,
+      "e1t_rank": 28
+    },
+    {
+      "ref_num": 23,
+      "short": "Ha & Schmidhuber (2018) World Models",
+      "year": 2018,
+      "cited_by": 2900,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 1,
+      "method_mentions": 0,
+      "substantive_mentions": 1,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 4.05,
+      "e1t_share_pct": 2.17,
+      "hollow_by_parser": true,
+      "e0_rank": 11,
+      "e1t_rank": 22
+    },
+    {
+      "ref_num": 24,
+      "short": "Hafner et al. (2023) DreamerV3",
+      "year": 2023,
+      "cited_by": 1200,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 4.4,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 7,
+      "e1t_rank": 8
+    },
+    {
+      "ref_num": 25,
+      "short": "LeCun (2022) JEPA Autonomous Intelligence",
+      "year": 2022,
+      "cited_by": 1850,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 4.49,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 5,
+      "e1t_rank": 9
+    },
+    {
+      "ref_num": 26,
+      "short": "Assran et al. (2023) CVPR I-JEPA",
+      "year": 2023,
+      "cited_by": 920,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 4.24,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 9,
+      "e1t_rank": 10
+    },
+    {
+      "ref_num": 27,
+      "short": "Bruce et al. (2024) ICML Genie",
+      "year": 2024,
+      "cited_by": 460,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 3.96,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 14,
+      "e1t_rank": 11
+    },
+    {
+      "ref_num": 28,
+      "short": "Brooks et al. (2024) Sora World Simulators",
+      "year": 2024,
+      "cited_by": 1500,
+      "true_role": "Background / Prospective Benchmark Domain",
+      "total_mentions": 2,
+      "method_mentions": 0,
+      "substantive_mentions": 2,
+      "sections": [
+        "discussion"
+      ],
+      "e0_share_pct": 4.73,
+      "e1t_share_pct": 4.35,
+      "hollow_by_parser": true,
+      "e0_rank": 3,
+      "e1t_rank": 12
+    }
+  ],
+  "self_audit_summary": {
+    "total_refs": 28,
+    "e0_top1": {
+      "ref": 16,
+      "short": "Jumper et al. (2021) Nature AlphaFold2",
+      "true_role": "Background / Domain Cohort Example",
+      "e0_pct": 5.98
+    },
+    "e1t_top1": {
+      "ref": 2,
+      "short": "Wang, Song & Barabasi (2013) Science WSB",
+      "true_role": "Core Method (Causal WSB Baseline)",
+      "e1t_pct": 13.48
+    },
+    "top1_match_on_our_own_paper": false,
+    "hollow_refs_count": 24,
+    "core_method_refs_count": 4
+  }
+}

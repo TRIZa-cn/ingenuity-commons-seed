@@ -423,35 +423,45 @@ def render():
     </div>
     <div id="aboutZh">
       <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 「倕思」= TRIZ<sup>a</sup> + Ingenuity（百工巧思），「薪火」= Commons（人类知识公地），全称 TRIZ<sup>a</sup> Ingenuity Commons（简称 TIC）</p>
-      <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（TRIZ<sup>a</sup>，<a href="https://triza.cn" target="_blank">triza.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们希望把用 TRIZ 结合 AI 开展创新构思与研发的经验分享给更多同行，与大家一起探索让 AI 真正提升创新效率、而不是制造信息噪声的可行路径。</p>
-      <p>为此，我们依托 TRIZ<sup>a</sup> 平台搭建了开放协作网络 <b>倕思网（TRIZ<sup>a</sup>Net）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TRIZ<sup>a</sup> Ingenuity Commons，简称 TIC）</b>，面向科研人员、工程师、高校师生及各领域爱好者招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
+      <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（TRIZ<sup>a</sup>，<a href="https://triza.cn" target="_blank">triza.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们依托开放协作网络 <b>倕思网（TRIZ<sup>a</sup>Net）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TIC）</b>，面向全球科研人员、工程师与高校师生招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
+      <h3>三大使命与愿景</h3>
+      <ol>
+        <li><b>坚守纯净人类思想谱系与科学真理的洁净室（抗 GEO 污染圣土）</b>：在生成式引擎优化（GEO）、合成废料与学术造假持续污染公开知识体系的当下，借助 AI 提效与人类严格双盲复核，为全人类守护一块只增不改、可追责、可复算的科学真理基石与思想宝库。</li>
+        <li><b>后 AI 时代人机共创科学真理的开放实验台</b>：通过 Byline 过程溯源（区分独立见证 <code>E1-t</code> 与可摆拍自述 <code>E1-p</code>）与透明贡献率计量，实证探索人类科学家与多异构 AI Agent 协同演化的新范式（参见本项目的 <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">自指人机协作思想谱系交互图 v3.1 →</a>）。</li>
+        <li><b>下一代基座大模型与世界模型的理想高质量数据底座</b>：持续沉淀跨学科、严格时序因果（<code>src ≤ dst</code>）、经全文核验的机器优先 Parquet/CSR 思想谱系，为基座大模型、科研智能体与世界模型提供纯净、高信噪比的推理训练与评测基座。</li>
+      </ol>
       <h3>你可以这样参与 TIC 共建</h3>
       <ol>
-        <li><b>补全学科脉络</b>：在自己熟悉的学科领域补充里程碑工作、上下游思想继承关系，并支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>；当前首批节点已标注并持续补全）。</li>
-        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（证据字段升级为 <code>E1-t_fulltext_audited</code>，全图“只增不删”，每份修订永久署名留痕）。</li>
-        <li><b>零隐私顾虑地贡献本人工作</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未发表或申请专利的成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
+        <li><b>补全学科脉络（一键蜂群脚本）</b>：运行零依赖脚本 <code>scripts/tic_worker.py</code> 在九大学科均衡补全里程碑工作与上下游思想继承关系，支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>）。</li>
+        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（证据升级为 <code>E1-t_fulltext_audited</code>，全图“只增不删”，每份贡献永久署名记入学术履历）。</li>
+        <li><b>零隐私顾虑地离线贡献</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未公开发表的阶段性成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
       </ol>
-      <h3>开源许可与开放研究进展</h3>
+      <h3>永久开源许可与最新开放研究进展</h3>
       <ul>
-        <li><b>开源协议</b>：代码采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
-        <li><b>前瞻实验与开放报告</b>：<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="fig1_cish_v21_ecosystems_cran.svg" target="_blank">CISH v2.1 Fig. 1（443 篇跨生态全文核验与 CRAN 案例）</a> · <a href="fig2_cish_v21_dynamics_baselines.svg" target="_blank">Fig. 2（2016–2025 五年动力学与 WSB 三基线）</a> · <a href="CISH_v2.1_Manuscript.pdf" target="_blank">CISH v2.1 英文主稿 PDF</a>（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_v2.1_Manuscript.md" target="_blank">Markdown</a> / <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/CISH_v2.1_%E4%B8%AD%E6%96%87%E9%80%9A%E8%AF%BB%E7%A8%BF.md" target="_blank">中文通读稿</a>）。</li>
+        <li><b>开源协议</b>：全部代码与工具采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
+        <li><b>最新开放成果</b>：<a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">TRIZᵃNet &amp; TIC 自指谱系可下钻交互图 v3.1（含跨尺度贡献率）</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WDO_2027_WORLD_DATA_CONGRESS_FORUM_PROPOSAL.md" target="_blank">WDO 2027 世界数据大会分论坛提案</a> · 思想动力学实证（944 篇跨生态全文 + 150 题跨学科双盲金标准：全文 <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs 静态 <code>E0</code> <b>0.470</b>，<i>P</i> = 0.00040）。</li>
         <li><b>联系与加入</b>：通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
       </ul>
     </div>
     <div id="aboutEn" style="display:none">
       <p style="color:#5eead4;font-weight:600">Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup> · TRIZ<sup>a</sup> Ingenuity Commons (TIC; Chinese: 倕思薪火 — Chuisī fuses TRIZ<sup>a</sup> + Ingenuity; Xīnhuǒ embodies the open knowledge Commons)</p>
-      <p>Over the past several years, Wenyin Liu and collaborators built <b>TRIZ<sup>a</sup> (<a href="https://triza.cn" target="_blank">triza.cn</a>)</b>, an end-to-end ideation and development platform grounded in TRIZ methodology. Across real scientific and engineering projects, these principles and tools proved effective in practice. We now open our experience and tooling to researchers and builders worldwide to explore how AI can genuinely accelerate rigorous innovation rather than amplify citation noise.</p>
-      <p>Built atop the open collaboration network <b>TRIZ<sup>a</sup>Net</b>, we launch <b>TRIZ<sup>a</sup> Ingenuity Commons (TIC)</b> and invite volunteers across all disciplines to co-build an open, auditable, interactive <b>Atlas of Human Thought Lineage</b>.</p>
+      <p>Over the past several years, Wenyin Liu and collaborators built <b>TRIZ<sup>a</sup> (<a href="https://triza.cn" target="_blank">triza.cn</a>)</b>, an end-to-end ideation and development platform grounded in TRIZ methodology. Built atop the open collaboration network <b>TRIZ<sup>a</sup>Net</b>, we launch <b>TRIZ<sup>a</sup> Ingenuity Commons (TIC)</b> and invite volunteers worldwide to co-build an open, auditable, interactive <b>Atlas of Human Thought Lineage</b>.</p>
+      <h3>Three Core Missions &amp; Vision</h3>
+      <ol>
+        <li><b>An Anti-GEO Sanctuary for Pure Human Thought &amp; Scientific Truth</b>: As generative engine optimization (GEO), synthetic sludge, and fabricated records pollute public knowledge, TIC pairs AI efficiency with strict human dual-blind verification to safeguard an append-only, auditable bedrock of verified scientific truth.</li>
+        <li><b>An Open Testbed for Post-AI Human–Machine Scientific Co-Creation</b>: Using Byline process provenance (distinguishing independently witnessed <code>E1-t</code> from performable <code>E1-p</code>) and exact multi-scale contribution shares, TIC turns human–multi-agent research itself into a reproducible science (explore our live <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Explorer v3.1 →</a>).</li>
+        <li><b>Ideal High-Purity Training &amp; Reasoning Data for Foundation &amp; World Models</b>: By continuously curating chronologically strict (<code>src ≤ dst</code>), full-text-audited Parquet/CSR lineage across nine disciplines, TIC supplies clean, high-signal causal reasoning data for next-generation foundation models and world models.</li>
+      </ol>
       <h3>How You Can Contribute</h3>
       <ol>
-        <li><b>Curate Domain Lineage</b>: Add landmark papers, inventions, predecessor–successor links, and optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>; annotated on initial seed nodes and expanding).</li>
-        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC, institutional repositories) and submit Append-Only Pull Requests upgrading edges to <code>E1-t_fulltext_audited</code>—history is never erased, and every verified amendment carries permanent attribution.</li>
-        <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts or pending patents can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
+        <li><b>Curate Balanced Domain Lineage</b>: Run our zero-dependency worker <code>scripts/tic_worker.py</code> to expand landmarks across all nine disciplines with optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>).</li>
+        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC) and submit Append-Only Pull Requests upgrading edges to <code>E1-t_fulltext_audited</code>—history is never erased, and every verified amendment carries permanent attribution.</li>
+        <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
       </ol>
-      <h3>Open Licenses &amp; Companion Research</h3>
+      <h3>Open Licenses &amp; Latest Open Research</h3>
       <ul>
-        <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data.</li>
-        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · <a href="fig1_cish_v21_ecosystems_cran.svg" target="_blank">CISH v2.1 Fig. 1 (443-paper E1-t &amp; CRAN case study)</a> · <a href="fig2_cish_v21_dynamics_baselines.svg" target="_blank">Fig. 2 (5-yr dynamics &amp; WSB baselines)</a> · <a href="CISH_v2.1_Manuscript.pdf" target="_blank">CISH v2.1 Manuscript (PDF)</a>.</li>
+        <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data—permanently open, never enclosed.</li>
+        <li><b>Open Benchmarks</b>: <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Drill-Down Explorer v3.1</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · Ideational Dynamics (944 cross-ecosystem full texts + 150-edge dual-blind gold standard: full-text <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs static <code>E0</code> <b>0.470</b>, <i>P</i> = 0.00040).</li>
         <li><b>Join Us</b>: Open a GitHub Issue or PR at <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a> or contact <code>liuwy@zgclab.edu.cn</code>.</li>
       </ul>
     </div>

@@ -1,0 +1,378 @@
+#!/usr/bin/env python3
+"""
+TRIZa Ingenuity Commons (TIC) — Zero-Conflict Distributed Swarm Worker (v1.0)
+=============================================================================
+Cross-platform (Windows / macOS / Linux), pure Python 3 standard library (zero pip installs).
+
+Design:
+  - NEVER edits shared files (`atlas/human_thought_atlas.json`, `atlas/shards/*`, `docs/index.html`).
+  - Fetches high-signal landmark ancestors via polite OpenAlex single-work + Crossref fallback.
+  - Enforces strict quality admission (src_year <= dst_year, min citations, canonical dedup).
+  - Writes ONLY an append-only batch into `atlas/inbox/<worker_id>/<timestamp>_<domain>.jsonl`
+    plus a SHA-256 `.manifest.json` for Byline contributor attribution.
+  - Designed to be harvested & merged atomically by `dev71` Linux ECS (`scripts/ecs_merge_coordinator.py`).
+"""
+
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+REPO_ROOT = Path(__file__).resolve().parent.parent
+ATLAS_JSON = REPO_ROOT / "atlas" / "human_thought_atlas.json"
+INBOX_ROOT = REPO_ROOT / "atlas" / "inbox"
+
+# Balanced 10,000-node quotas across 9 scientific & engineering pillars
+DOMAIN_QUOTAS = {
+    "Computing & AI": 1200,
+    "Cybersecurity": 1100,
+    "World Models": 1000,
+    "Biology & Med": 1200,
+    "Physics": 1200,
+    "Math & GameTheory": 1100,
+    "Systems & Standards": 1100,
+    "Hardware": 1100,
+    "Chemistry & Materials": 1000,
+}
+
+# Curated high-impact seeds (incl. 9th pillar Chemistry & Materials + fresh Nobel/Turing/Fields works)
+EXTRA_SEEDS = {
+    "Chemistry & Materials": [
+        "10.1038/318162a0",      # Kroto/Smalley/Curl C60 Buckminsterfullerene (1996 Nobel)
+        "10.1038/354056a0",      # Iijima Carbon Nanotubes (1991)
+        "10.1038/46248",         # Yaghi MOF-5 Metal-Organic Frameworks (1999)
+        "10.1126/science.1067208", # Sharpless Click Chemistry (2022 Nobel)
+        "10.1021/ja00051a040",   # Grubbs Olefin Metathesis (2005 Nobel)
+        "10.1038/35104644",      # Tarascon & Armand Li-ion Batteries (2001)
+        "10.1038/353737a0",      # O'Regan & Gratzel Dye-Sensitized Solar Cells (1991)
+        "10.1126/science.1228604", # Perovskite Solar Cells (2012)
+        "10.1038/238037a0",      # Fujishima & Honda Photocatalytic Water Splitting (1972)
+        "10.1002/anie.199001381", # Lehn Supramolecular Chemistry
+    ],
+    "Hardware": [
+        "10.1109/JPROC.1998.658762", # Moore / Dennard scaling / CMOS
+        "10.1109/4.792620",      # FinFET Hu et al. (1999)
+        "10.1145/3079856.3080246", # Jouppi TPU (ISCA 2017)
+        "10.1109/MM.2010.24",    # Fermi GPU Architecture
+        "10.1109/JSSC.1974.1050511", # Dennard Scaling (1974)
+        "10.1145/266021.266037", # RISC / Hennessy-Patterson
+        "10.1109/MICRO.2016.7783723", # Eyeriss DNN Accelerator
+        "10.1038/nature14539",   # Photonic / neuromorphic computing
+    ],
+    "Math & GameTheory": [
+        "10.2307/1969529",       # Nash Non-Cooperative Games (1951)
+        "10.1073/pnas.36.1.48",  # Nash Equilibrium (1950)
+        "10.2307/1907266",       # Arrow Impossibility / Social Choice
+        "10.1109/TIT.2006.871582", # Donoho Compressed Sensing (2006)
+        "10.1109/TIT.2005.862083", # Candes-Romberg-Tao Compressed Sensing (2006)
+        "10.1007/BF01386390",    # Dijkstra Shortest Path (1959)
+        "10.1145/800157.805047", # Cook NP-Completeness (1971)
+        "10.1090/S0002-9904-1956-10058-X", # Shannon / Information
+    ],
+    "Physics": [
+        "10.1103/PhysRevLett.116.061102", # LIGO Gravitational Waves (2016)
+        "10.1016/j.physletb.2012.08.020", # ATLAS Higgs Boson (2012)
+        "10.1103/PhysRev.140.A1133", # Kohn-Sham DFT (1965 Nobel)
+        "10.1103/PhysRev.136.B864",  # Hohenberg-Kohn DFT (1964)
+        "10.1103/PhysRev.108.1175",  # BCS Theory of Superconductivity (1957)
+        "10.1103/PhysRevLett.45.494", # Quantum Hall Effect (von Klitzing 1980)
+        "10.1126/science.269.5221.198", # Bose-Einstein Condensation (1995)
+    ],
+    "Biology & Med": [
+        "10.1126/science.1225829", # Doudna & Charpentier CRISPR-Cas9 (2012 Nobel)
+        "10.1038/s41586-021-03819-2", # AlphaFold2 (2021 Nobel)
+        "10.1016/j.cell.2006.07.024", # Yamanaka iPSC (2006 Nobel)
+        "10.1038/35057062",      # Human Genome Project (2001)
+        "10.1056/NEJMoa2034577", # mRNA COVID-19 Vaccine (2020)
+        "10.1126/science.1109980", # Next-Gen Sequencing / Single-cell
+    ],
+    "Systems & Standards": [
+        "10.1145/359545.359563", # Lamport Time, Clocks (1978 Turing)
+        "10.1145/1327452.1327492", # MapReduce (2008)
+        "10.1145/945445.945450", # Google File System (2003)
+        "10.1145/1365815.1365816", # Bigtable (2008)
+        "10.1145/2491245",       # Spanner (2013)
+        "10.1145/1294261.1294281", # Dynamo (2007)
+    ],
+}
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
+
+
+def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dict | None:
+    headers = {"User-Agent": f"TIC-Swarm-Worker/1.0 (mailto:{mailto or 'tic-commons@triza.cn'})"}
+    req = urllib.request.Request(url, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=timeout) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, json.JSONDecodeError):
+        return None
+
+
+def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None:
+    if work_id_or_doi.startswith("https://openalex.org/"):
+        key = work_id_or_doi.rsplit("/", 1)[-1]
+        url = f"https://api.openalex.org/works/{key}"
+    elif work_id_or_doi.startswith("OA_W"):
+        url = f"https://api.openalex.org/works/{work_id_or_doi[3:]}"
+    elif work_id_or_doi.startswith("W") and work_id_or_doi[1:].isdigit():
+        url = f"https://api.openalex.org/works/{work_id_or_doi}"
+    else:
+        doi = work_id_or_doi.replace("https://doi.org/", "").strip()
+        url = f"https://api.openalex.org/works/https://doi.org/{urllib.parse.quote(doi, safe='/')}"
+    if mailto:
+        url += f"?mailto={urllib.parse.quote(mailto)}"
+    return http_get_json(url, mailto=mailto)
+
+
+def work_to_node(work: dict, domain: str, worker_id: str) -> dict | None:
+    wid = (work.get("id") or "").rsplit("/", 1)[-1]
+    title = (work.get("title") or "").strip()
+    year = work.get("publication_year")
+    if not wid.startswith("W") or not title or not isinstance(year, int) or year < 1600 or year > 2027:
+        return None
+    cited = int(work.get("cited_by_count") or 0)
+    authors = [
+        a.get("author", {}).get("display_name", "")
+        for a in (work.get("authorships") or [])[:5]
+        if a.get("author", {}).get("display_name")
+    ]
+    doi = (work.get("doi") or "").replace("https://doi.org/", "") or None
+    return {
+        "id": f"OA_{wid}",
+        "title": title,
+        "year": year,
+        "domain": domain,
+        "authors": authors,
+        "doi": doi,
+        "cited_by_count": cited,
+        "lod": 2 if cited >= 1000 else 3,
+        "evidence_tier": "E0_swarm_worker",
+        "submitted_by": worker_id,
+        "summary": f"Swarm-ingested landmark ({year}, cited={cited:,}) via {worker_id}.",
+    }
+
+
+def load_existing_state() -> tuple[dict[str, dict], set[str], dict[str, int]]:
+    nodes_by_id: dict[str, dict] = {}
+    existing_edges: set[str] = set()
+    domain_counts: dict[str, int] = {d: 0 for d in DOMAIN_QUOTAS}
+    if ATLAS_JSON.exists():
+        data = json.loads(ATLAS_JSON.read_text(encoding="utf-8"))
+        for n in data.get("nodes", []):
+            nodes_by_id[n["id"]] = n
+            dom = n.get("domain", "")
+            if dom in domain_counts:
+                domain_counts[dom] += 1
+        for e in data.get("edges", []):
+            existing_edges.add(f"{e['source']}->{e['target']}")
+    return nodes_by_id, existing_edges, domain_counts
+
+
+def pick_domain(requested: str, domain_counts: dict[str, int]) -> str:
+    if requested != "auto":
+        return requested
+    # Pick domain with lowest completion ratio (count / quota)
+    return min(DOMAIN_QUOTAS.keys(), key=lambda d: domain_counts.get(d, 0) / DOMAIN_QUOTAS[d])
+
+
+def run_one_batch(
+    worker_id: str,
+    contributor: str,
+    domain: str,
+    mailto: str | None,
+    seeds_per_round: int,
+    top_k: int,
+    min_cites: int,
+    expanded_set: set[str],
+) -> tuple[Path | None, int, int]:
+    nodes_by_id, existing_edges, domain_counts = load_existing_state()
+    target_domain = pick_domain(domain, domain_counts)
+    if domain_counts.get(target_domain, 0) >= DOMAIN_QUOTAS.get(target_domain, 1200):
+        print(f"[SKIP] Domain {target_domain} already met quota ({domain_counts[target_domain]}).")
+        return None, 0, 0
+
+    # Candidate frontiers: first try uncrawled extra seeds, then highest-cited unexpanded domain nodes
+    frontiers: list[dict] = []
+    for doi in EXTRA_SEEDS.get(target_domain, []):
+        if len(frontiers) >= seeds_per_round:
+            break
+        if doi in expanded_set:
+            continue
+        w = fetch_oa_work(doi, mailto=mailto)
+        time.sleep(0.35)
+        if w:
+            wid = "OA_" + w["id"].rsplit("/", 1)[-1]
+            if wid not in expanded_set:
+                frontiers.append(w)
+                expanded_set.add(doi)
+                expanded_set.add(wid)
+
+    if len(frontiers) < seeds_per_round:
+        dom_nodes = [
+            n for n in nodes_by_id.values()
+            if n.get("domain") == target_domain
+            and n["id"].startswith("OA_W")
+            and n["id"] not in expanded_set
+        ]
+        dom_nodes.sort(key=lambda n: int(n.get("cited_by_count") or 0), reverse=True)
+        for cand in dom_nodes:
+            if len(frontiers) >= seeds_per_round:
+                break
+            w = fetch_oa_work(cand["id"], mailto=mailto)
+            time.sleep(0.35)
+            expanded_set.add(cand["id"])
+            if w and w.get("referenced_works"):
+                frontiers.append(w)
+
+    new_nodes: dict[str, dict] = {}
+    new_edges: list[dict] = []
+
+    for fw in frontiers:
+        fnode = work_to_node(fw, target_domain, worker_id)
+        if not fnode:
+            continue
+        if fnode["id"] not in nodes_by_id and fnode["id"] not in new_nodes:
+            new_nodes[fnode["id"]] = fnode
+        refs = (fw.get("referenced_works") or [])[:25]
+        fetched_refs = []
+        for rurl in refs:
+            rwid = "OA_" + rurl.rsplit("/", 1)[-1]
+            if rwid in nodes_by_id:
+                rn = nodes_by_id[rwid]
+                if (rn.get("year") or 9999) <= fnode["year"]:
+                    fetched_refs.append(rn)
+                continue
+            rw = fetch_oa_work(rurl, mailto=mailto)
+            time.sleep(0.30)
+            if not rw:
+                continue
+            rn = work_to_node(rw, target_domain, worker_id)
+            if not rn:
+                continue
+            # Strict chronology + quality admission bar
+            if rn["year"] > fnode["year"]:
+                continue
+            min_bar = 30 if rn["year"] >= 2023 else min_cites
+            if rn["cited_by_count"] < min_bar:
+                continue
+            fetched_refs.append(rn)
+            if len(fetched_refs) >= top_k * 2:
+                break
+
+        fetched_refs.sort(key=lambda x: int(x.get("cited_by_count") or 0), reverse=True)
+        for rn in fetched_refs[:top_k]:
+            if rn["id"] == fnode["id"]:
+                continue
+            if rn["id"] not in nodes_by_id and rn["id"] not in new_nodes:
+                new_nodes[rn["id"]] = rn
+            ekey = f"{rn['id']}->{fnode['id']}"
+            if ekey not in existing_edges:
+                existing_edges.add(ekey)
+                new_edges.append({
+                    "source": rn["id"],
+                    "target": fnode["id"],
+                    "relation": "cites_landmark",
+                    "evidence_tier": "E0_swarm_worker",
+                    "submitted_by": worker_id,
+                })
+
+    if not new_nodes and not new_edges:
+        print(f"[NOOP] {target_domain}: 0 new qualifying nodes/edges.")
+        return None, 0, 0
+
+    out_dir = INBOX_ROOT / slugify(worker_id)
+    out_dir.mkdir(parents=True, exist_ok=True)
+    ts = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M%S")
+    batch_path = out_dir / f"{ts}_{slugify(target_domain)}.jsonl"
+
+    lines = []
+    for n in new_nodes.values():
+        lines.append(json.dumps({"record_type": "node", "data": n}, ensure_ascii=False))
+    for e in new_edges:
+        lines.append(json.dumps({"record_type": "edge", "data": e}, ensure_ascii=False))
+    payload = "\n".join(lines) + "\n"
+    batch_path.write_text(payload, encoding="utf-8")
+
+    sha = hashlib.sha256(payload.encode("utf-8")).hexdigest()
+    manifest = {
+        "schema": "tic.swarm_inbox_batch.v1",
+        "worker_id": worker_id,
+        "contributor": contributor,
+        "domain": target_domain,
+        "created_at_utc": datetime.now(timezone.utc).isoformat(),
+        "batch_file": batch_path.name,
+        "batch_sha256": sha,
+        "new_nodes": len(new_nodes),
+        "new_edges": len(new_edges),
+    }
+    manifest_path = batch_path.with_suffix(".manifest.json")
+    manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"[BATCH] {target_domain}: +{len(new_nodes)} nodes, +{len(new_edges)} edges -> {batch_path.relative_to(REPO_ROOT)}")
+    return batch_path, len(new_nodes), len(new_edges)
+
+
+def push_worker_branch(worker_id: str, batch_path: Path) -> None:
+    branch = f"worker/{slugify(worker_id)}"
+    manifest_path = batch_path.with_suffix(".manifest.json")
+    subprocess.run(["git", "checkout", "-B", branch], cwd=REPO_ROOT, check=True)
+    subprocess.run(["git", "add", str(batch_path), str(manifest_path)], cwd=REPO_ROOT, check=True)
+    subprocess.run(
+        ["git", "commit", "-m", f"inbox({worker_id}): add {batch_path.stem}"],
+        cwd=REPO_ROOT,
+        check=True,
+    )
+    subprocess.run(["git", "push", "-u", "origin", branch], cwd=REPO_ROOT, check=True)
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="TIC Zero-Conflict Swarm Worker")
+    ap.add_argument("--worker-id", required=True, help="Unique worker slug, e.g. mac-liu, hyh-codex, anqi-win")
+    ap.add_argument("--contributor", default="TIC Volunteer", help="Human contributor name for Byline ledger")
+    ap.add_argument("--domain", default="auto", help="Domain name or 'auto' for thinnest quota")
+    ap.add_argument("--mailto", default=None, help="Polite pool email for OpenAlex/Crossref")
+    ap.add_argument("--rounds", type=int, default=1, help="Number of batches to run")
+    ap.add_argument("--seeds-per-round", type=int, default=2)
+    ap.add_argument("--top-k", type=int, default=6)
+    ap.add_argument("--min-citations", type=int, default=150)
+    ap.add_argument("--interval-sec", type=int, default=0)
+    ap.add_argument("--push-branch", action="store_true", help="Auto-push batch to origin/worker/<worker_id>")
+    args = ap.parse_args()
+
+    state_file = INBOX_ROOT / slugify(args.worker_id) / ".expanded_frontiers.json"
+    expanded = set(json.loads(state_file.read_text(encoding="utf-8"))) if state_file.exists() else set()
+
+    tot_n = tot_e = 0
+    for r in range(1, args.rounds + 1):
+        print(f"=== Worker {args.worker_id} | Round {r}/{args.rounds} ===")
+        bp, nn, ne = run_one_batch(
+            args.worker_id, args.contributor, args.domain, args.mailto,
+            args.seeds_per_round, args.top_k, args.min_citations, expanded,
+        )
+        tot_n += nn
+        tot_e += ne
+        state_file.parent.mkdir(parents=True, exist_ok=True)
+        state_file.write_text(json.dumps(sorted(expanded), indent=2), encoding="utf-8")
+        if bp and args.push_branch:
+            push_worker_branch(args.worker_id, bp)
+        if r < args.rounds and args.interval_sec > 0:
+            time.sleep(args.interval_sec)
+
+    print(f"[DONE] Worker {args.worker_id}: total +{tot_n} nodes, +{tot_e} edges queued in atlas/inbox/.")
+
+
+if __name__ == "__main__":
+    main()

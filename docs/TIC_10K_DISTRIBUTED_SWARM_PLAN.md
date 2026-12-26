@@ -56,11 +56,11 @@
 2. **零冲突分布式写入架构（Worker 只写 Inbox，ECS 单点合并）**：
    - 所有志愿者与多 Agent 机器 **严禁直接修改** `atlas/human_thought_atlas.json`、`atlas/shards/*.jsonl` 或 `docs/index.html`！
    - 每个 Worker 仅向个人独立路径追加写入批次文件：`atlas/inbox/<worker_id>/<timestamp>_<domain>.jsonl` + `.manifest.json`（含 SHA-256 与贡献者标识），推送至个人分支 `worker/<worker_id>`（或提交 PR / 上传到 `dev71` ECS）。
-   - **`dev71` 在 Linux ECS 上每 5–10 分钟跑一次总控合并守护进程**（`scripts/ecs_merge_coordinator.py`）：
+   - **dev71 在 Linux ECS 的独立 review/ 工作树单轮复核**（`scripts/ecs_merge_coordinator.py`）：
      1. `git fetch --all` 拉取全部 `origin/worker/*` 分支与待审 Inbox 文件；
      2. 自动执行 5 道校验（Schema → `src_year <= dst_year` → 影响力准入 → 9 学科配额检查 → 全局按 OpenAlex ID/DOI 去重）；
      3. 合入规范分片 `atlas/shards/*.jsonl`、更新 `atlas/contributor_ledger.jsonl`（精确按净增合格节点/边记入 Byline 贡献台账）；
-     4. 刷新 Parquet/CSR 数据湖，运行 `python -m unittest discover -s tests` 与 `verify_pr.py PASS`，**原子推送唯一一个干净 commit 到 `origin/main`**。
+     4. 刷新 Parquet/CSR 数据湖，运行 `python -m unittest discover -s tests` 与 `verify_pr.py PASS`，**提交独立评审 PR，验证通过后再合入**。
 3. **前端万级节点防卡顿改造（请 `dev71` 在突破 2,500 节点前落地）**：
    - 当前 `1,690` 节点下 `docs/index.html` 为 `1.89 MB`（内联 JSON）；若达 `10,000` 节点内联将膨胀至 `~11 MB`，手机端会卡顿。
    - **必须拆分数据文件**：将全量数据输出至 `docs/atlas_data.json`（gzip 后约 `1.2 MB`），`docs/index.html` 轻量化至 `<80 KB`；全景 SVG 默认按 **LOD-0/1/2 渲染高引地标前 800–1,000 节点**，检索栏与下钻覆盖全部 **10,000** 节点（即把我们 `ARCHITECTURE-LOD-SNAP-UNIONFIND.md` 论文里的 LOD 架构真正吃自己的狗粮！）。
@@ -87,5 +87,7 @@ python3 scripts/tic_worker.py \
   --push-branch
 ```
 
-- **离线 / 无推仓权限志愿者模式**：去掉 `--push-branch`，脚本在 `atlas/inbox/<worker_id>/` 生成签名 `.jsonl` + `.manifest.json` 压缩包，直接提 GitHub PR 或发给 `dev71` ECS 接口即可自动并网计功。
-- **防误操作保护**：脚本绝不触碰 `experiments/p1_gold_validation/sealed_parser_key_DO_NOT_OPEN.json` 或任何盲标数据。
+- **无推仓权限**可使用 [志愿者启动脚本](../tools/tic-volunteer/README.md)，回传 ZIP 和 SHA-256。摘要只证明内容一致，身份以独立签名回传为准。
+- **接收方**在隔离工作树执行 `python3 scripts/tic_return.py RESULT.zip SHA256`，将 SHA256 替换为原席位另行提供的摘要。不要运行来件中的代码。运行 `python3 scripts/ecs_merge_coordinator.py` 预检。
+- **入库试跑**使用新建的干净 review/ 分支与独立工作树，安装 numpy、duckdb 和 pyarrow 后执行 `python3 scripts/ecs_merge_coordinator.py --apply`。出现校验失败就放弃该工作树，保留原件复核。检查台账、节点和边、来源与分类后才申请合并。脚本不会推送主干。
+- **生成候选**可运行 `python3 scripts/package_tic_worker.py TIC-Worker.zip`。在线版同时交付 `python3 scripts/render_explorer.py --split` 生成的 index.html、atlas_data.json 与现有 tic-logo.svg。直接双击使用的单文件版请在独立副本省略 --split 生成。

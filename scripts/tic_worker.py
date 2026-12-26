@@ -6,11 +6,11 @@ Cross-platform (Windows / macOS / Linux), pure Python 3 standard library (zero p
 
 Design:
   - NEVER edits shared files (`atlas/human_thought_atlas.json`, `atlas/shards/*`, `docs/index.html`).
-  - Fetches high-signal landmark ancestors via polite OpenAlex single-work + Crossref fallback.
+  - Fetches high-signal landmark ancestors via polite OpenAlex single-work.
   - Enforces strict quality admission (src_year <= dst_year, min citations, canonical dedup).
   - Writes ONLY an append-only batch into `atlas/inbox/<worker_id>/<timestamp>_<domain>.jsonl`
     plus a SHA-256 `.manifest.json` for Byline contributor attribution.
-  - Designed to be harvested & merged atomically by `dev71` Linux ECS (`scripts/ecs_merge_coordinator.py`).
+  - Designed to be harvested & reviewed by `dev71` Linux ECS (`scripts/ecs_merge_coordinator.py`).
 """
 
 from __future__ import annotations
@@ -108,6 +108,10 @@ EXTRA_SEEDS = {
 }
 
 
+def canonical_domain(name):
+    return {"Biology & Medicine":"Biology & Med", "Engineering & Hardware":"Hardware"}.get(name,name)
+
+
 def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
 
@@ -156,7 +160,7 @@ def work_to_node(work: dict, domain: str, worker_id: str) -> dict | None:
         "title": title,
         "year": year,
         "domain": domain,
-        "authors": authors,
+        "authors": "; ".join(authors),
         "doi": doi,
         "cited_by_count": cited,
         "lod": 2 if cited >= 1000 else 3,
@@ -174,7 +178,7 @@ def load_existing_state() -> tuple[dict[str, dict], set[str], dict[str, int]]:
         data = json.loads(ATLAS_JSON.read_text(encoding="utf-8"))
         for n in data.get("nodes", []):
             nodes_by_id[n["id"]] = n
-            dom = n.get("domain", "")
+            dom = canonical_domain(n.get("domain", ""))
             if dom in domain_counts:
                 domain_counts[dom] += 1
         for e in data.get("edges", []):
@@ -184,7 +188,9 @@ def load_existing_state() -> tuple[dict[str, dict], set[str], dict[str, int]]:
 
 def pick_domain(requested: str, domain_counts: dict[str, int]) -> str:
     if requested != "auto":
-        return requested
+        if canonical_domain(requested) not in DOMAIN_QUOTAS:
+            raise ValueError("Unknown domain")
+        return canonical_domain(requested)
     # Pick domain with lowest completion ratio (count / quota)
     return min(DOMAIN_QUOTAS.keys(), key=lambda d: domain_counts.get(d, 0) / DOMAIN_QUOTAS[d])
 
@@ -224,7 +230,7 @@ def run_one_batch(
     if len(frontiers) < seeds_per_round:
         dom_nodes = [
             n for n in nodes_by_id.values()
-            if n.get("domain") == target_domain
+            if canonical_domain(n.get("domain")) == target_domain
             and n["id"].startswith("OA_W")
             and n["id"] not in expanded_set
         ]
@@ -243,7 +249,7 @@ def run_one_batch(
 
     for fw in frontiers:
         fnode = work_to_node(fw, target_domain, worker_id)
-        if not fnode:
+        if not fnode or (fnode["id"] not in nodes_by_id and fnode["cited_by_count"] < (30 if fnode["year"] >= 2023 else min_cites)):
             continue
         if fnode["id"] not in nodes_by_id and fnode["id"] not in new_nodes:
             new_nodes[fnode["id"]] = fnode
@@ -305,7 +311,8 @@ def run_one_batch(
     for e in new_edges:
         lines.append(json.dumps({"record_type": "edge", "data": e}, ensure_ascii=False))
     payload = "\n".join(lines) + "\n"
-    batch_path.write_text(payload, encoding="utf-8")
+    with batch_path.open("xb") as stream:
+        stream.write(payload.encode("utf-8"))
 
     sha = hashlib.sha256(payload.encode("utf-8")).hexdigest()
     manifest = {
@@ -328,10 +335,12 @@ def run_one_batch(
 def push_worker_branch(worker_id: str, batch_path: Path) -> None:
     branch = f"worker/{slugify(worker_id)}"
     manifest_path = batch_path.with_suffix(".manifest.json")
-    subprocess.run(["git", "checkout", "-B", branch], cwd=REPO_ROOT, check=True)
+    current = subprocess.check_output(["git","branch","--show-current"],cwd=REPO_ROOT,text=True).strip()
+    if current != branch:
+        subprocess.run(["git", "switch", "-c", branch], cwd=REPO_ROOT, check=True)
     subprocess.run(["git", "add", str(batch_path), str(manifest_path)], cwd=REPO_ROOT, check=True)
     subprocess.run(
-        ["git", "commit", "-m", f"inbox({worker_id}): add {batch_path.stem}"],
+        ["git", "commit", "--only", "-m", f"inbox({worker_id}): add {batch_path.stem}", "--", str(batch_path), str(manifest_path)],
         cwd=REPO_ROOT,
         check=True,
     )
@@ -352,6 +361,8 @@ def main() -> None:
     ap.add_argument("--push-branch", action="store_true", help="Auto-push batch to origin/worker/<worker_id>")
     args = ap.parse_args()
 
+    if not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,47}", args.worker_id):
+        ap.error("Use a public, lowercase worker ID (1-48 letters, digits, _ or -)")
     state_file = INBOX_ROOT / slugify(args.worker_id) / ".expanded_frontiers.json"
     expanded = set(json.loads(state_file.read_text(encoding="utf-8"))) if state_file.exists() else set()
 

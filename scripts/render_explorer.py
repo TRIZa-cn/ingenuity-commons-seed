@@ -18,6 +18,8 @@ Upgrades:
 """
 
 import json
+import hashlib
+from pathlib import Path
 import math
 import os
 import re
@@ -199,12 +201,19 @@ def load_micro_graphs():
     return res
 
 
-def render():
+def render(split=False):
     atlas = json.load(open(ATLAS_JSON, "r", encoding="utf-8"))
     enrich_contribution_shares(atlas)
     micro = load_micro_graphs()
-    atlas_js = json.dumps(atlas, ensure_ascii=False)
-    micro_js = json.dumps(micro, ensure_ascii=False)
+    if split:
+        atlas['microGraphs'] = micro
+    atlas_js = json.dumps(atlas, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c")
+    if split:
+        data = atlas_js.encode("utf8")
+        revision = hashlib.sha256(data).hexdigest()[:16]
+        Path(OUT_HTML).with_name("atlas_data.json").write_bytes(data)
+        atlas_js = f'await fetch("atlas_data.json?v={revision}").then(r => {{if (!r.ok) throw Error("Atlas"); return r.json()}})'
+    micro_js = 'ATLAS.microGraphs' if split else json.dumps(micro, ensure_ascii=False)
 
     html = f"""<!DOCTYPE html>
 <html lang="zh-CN">
@@ -329,7 +338,7 @@ def render():
     <img src="tic-logo.svg" alt="TIC Logo" class="brand-logo" />
     <div>
       <h1>倕思薪火 · TRIZ<sup>a</sup> Ingenuity Commons (TIC) — 人类思想谱系交互全图</h1>
-      <div class="stats" id="statsBar"></div>
+      <div class="stats" id="statsBar"></div><div class="stats" id="overviewCount"></div>
     </div>
   </div>
   <div class="controls">
@@ -514,6 +523,7 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
   </div>
 </div>
 <script>
+async function loadAtlas() {{
 const ATLAS = {atlas_js};
 const MICRO = {micro_js};
 const DOMAIN_COLORS = {{
@@ -526,7 +536,8 @@ const DOMAIN_COLORS = {{
   "Math & GameTheory": "#fbbf24",
   "Systems & Standards": "#fb7185",
   "Engineering & Hardware": "#94a3b8",
-  "Hardware": "#94a3b8"
+  "Hardware": "#94a3b8",
+  "Chemistry & Materials": "#fb923c"
 }};
 
 const nodeById = new Map();
@@ -604,7 +615,7 @@ function getFilteredNodes() {{
       if (scope === "title") {{
         if (!(n.title || "").toLowerCase().includes(q) && !(n.summary || "").toLowerCase().includes(q)) return false;
       }} else if (scope === "author") {{
-        if (!(n.authors || "").toLowerCase().includes(q)) return false;
+        if (!String(n.authors || "").toLowerCase().includes(q)) return false;
       }} else if (scope === "year") {{
         if (!matchYearQuery(n.year, q)) return false;
       }} else if (scope === "doi") {{
@@ -637,6 +648,7 @@ function getFilteredNodes() {{
 window.focusNode = function(id) {{
   selectedNodeId = id;
   const cur = viewStack[viewStack.length - 1];
+  if (cur.mode === "macro" && !lastMacroPos.has(id)) renderMacro();
   if (cur.mode === "macro" && lastMacroPos.has(id)) {{
     const p = lastMacroPos.get(id);
     const rect = wrap.getBoundingClientRect();
@@ -799,8 +811,17 @@ function drawNodeShape(x, y, col, kind, isPillar) {{
 }}
 
 function renderMacro() {{
-  const visNodes = getFilteredNodes();
-  lastFilteredNodes = visNodes;
+  lastFilteredNodes = getFilteredNodes();
+  // Keep the complete search and adjacency indexes. Cap only overview DOM.
+  const limit = 900;
+  let visNodes = lastFilteredNodes;
+  if (visNodes.length>limit) {{
+    const pinned = n => n.id===selectedNodeId ? 3 : MICRO[n.id] ? 2 : n.evidence_tier==="curated_pillar" ? 1 : 0;
+    visNodes = [...visNodes].sort((a,b) => pinned(b)-pinned(a) ||
+      (b.cited_by_count||0)-(a.cited_by_count||0)).slice(0,limit);
+  }}
+  document.getElementById("overviewCount").textContent = visNodes.length<lastFilteredNodes.length ?
+    "全景取 "+visNodes.length+" 个地标，检索覆盖 "+lastFilteredNodes.length+" 个节点" : "";
   const visSet = new Set(visNodes.map(n => n.id));
   const visEdges = ATLAS.edges.filter(e => visSet.has(e.source) && visSet.has(e.target));
 
@@ -993,6 +1014,7 @@ function renderEgo(centerId) {{
 function render() {{
   updateBreadcrumb();
   const cur = viewStack[viewStack.length - 1];
+  if (cur.mode !== "macro") document.getElementById("overviewCount").textContent="";
   if (cur.mode === "macro") renderMacro();
   else if (cur.mode === "micro") renderMicro(cur.nodeId);
   else if (cur.mode === "ego") renderEgo(cur.nodeId);
@@ -1029,7 +1051,7 @@ window.selectNode = function(id) {{
   const kind = getNodeKind(n);
   const inc = [...(inMap.get(id) || [])].sort((a, b) => (b.contrib_share_pct || 0) - (a.contrib_share_pct || 0));
   const outE = outMap.get(id) || [];
-  const doiLink = n.doi ? `<a href="https://doi.org/${{n.doi}}" target="_blank" style="color:#38bdf8">${{n.doi}}</a>` : "历史经典 / 无 DOI";
+  const doiLink = n.doi ? `<a href="https://doi.org/${{n.doi.split("/").map(encodeURIComponent).join("/")}}" target="_blank" style="color:#38bdf8">${{n.doi.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;")}}</a>` : "历史经典 / 无 DOI";
   const kindBadge = kind === "micro"
     ? `<span class="badge b-micro">★ 含深层微图谱（可下钻）</span>`
     : (kind === "hub" ? `<span class="badge b-hub">◎ 可下钻枢纽（度数 ${{inc.length+outE.length}}）</span>` : `<span class="badge b-leaf">◆ 叶子终点（无法下钻）</span>`);
@@ -1124,6 +1146,11 @@ document.getElementById("onlyDrillable").addEventListener("change", onFilterChan
 document.getElementById("searchBox").addEventListener("input", onFilterChange);
 render();
 renderResultsPanel();
+Object.assign(window, {{resetView,zoomCenter}});
+}}
+loadAtlas().catch(() => {{
+  document.getElementById('inspector').textContent = '图谱加载失败。请检查 atlas_data.json 与网页是否同版，或使用单文件离线版。';
+}});
 </script>
 </body>
 </html>"""
@@ -1134,4 +1161,7 @@ renderResultsPanel();
 
 
 if __name__ == "__main__":
-    render()
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--split", action="store_true", help="Write the online explorer and its adjacent atlas_data.json")
+    render(split=parser.parse_args().split)

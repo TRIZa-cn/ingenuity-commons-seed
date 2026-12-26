@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T20:39:44Z",
+  "generatedAt": "2026-12-26T20:49:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1686,
-    "totalEdges": 2317,
+    "totalNodes": 1690,
+    "totalEdges": 2329,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1662,
-    "completedRounds": 155,
-    "lastUpdatedAt": "2026-12-26T20:39:44Z"
+    "autoCrawledNodes": 1666,
+    "completedRounds": 156,
+    "lastUpdatedAt": "2026-12-26T20:49:38Z"
   },
   "nodes": [
     {
@@ -1284,6 +1284,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=9,008); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2046033161",
+      "title": "Robust Estimation of a Location Parameter",
+      "authors": "Peter J. Huber",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "tier": "L156_TopAncestor",
+      "doi": "10.1214/aoms/1177703732",
+      "openalex_id": "https://openalex.org/W2046033161",
+      "cited_by_count": 10170,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156,
+      "summary": "Round-156 TopAncestor (Math & GameTheory; cited_by=10,170); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2097415784",
@@ -5906,6 +5922,22 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=26,717); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2102201073",
+      "title": "Multivariate Adaptive Regression Splines",
+      "authors": "Jerome H. Friedman",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "tier": "L156_TopAncestor",
+      "doi": "10.1214/aos/1176347963",
+      "openalex_id": "https://openalex.org/W2102201073",
+      "cited_by_count": 10092,
+      "ref_count": 53,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156,
+      "summary": "Round-156 TopAncestor (Math & GameTheory; cited_by=10,092); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2103318667",
       "title": "Contextual correlates of semantic similarity",
       "authors": "George Armitage Miller; Walter G. Charles",
@@ -9262,6 +9294,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=3,949); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1540007258",
+      "title": "Soft Margins for AdaBoost",
+      "authors": "Gunnar Rätsch; Takashi Onoda; K. Robert Müller",
+      "year": 2001,
+      "domain": "Computing & AI",
+      "tier": "L156_TopAncestor",
+      "doi": "10.1023/a:1007618119488",
+      "openalex_id": "https://openalex.org/W1540007258",
+      "cited_by_count": 1483,
+      "ref_count": 37,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156,
+      "summary": "Round-156 TopAncestor (Computing & AI; cited_by=1,483); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1560724230",
@@ -14622,6 +14670,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopDescendant (Cybersecurity; OpenAlex cited_by=357); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2146292423",
+      "title": "The NumPy Array: A Structure for Efficient Numerical Computation",
+      "authors": "Stéfan J. van der Walt; Steven C. Colbert; Gael P. Varoquaux",
+      "year": 2011,
+      "domain": "Systems & Standards",
+      "tier": "L156_TopAncestor",
+      "doi": "10.1109/mcse.2011.37",
+      "openalex_id": "https://openalex.org/W2146292423",
+      "cited_by_count": 12428,
+      "ref_count": 1,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156,
+      "summary": "Round-156 TopAncestor (Systems & Standards; cited_by=12,428); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2153635508",
@@ -43177,6 +43241,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 155
+    },
+    {
+      "source": "OA_W4294541781",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2146292423",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2118585731",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2152799677",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2097850441",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2040387238",
+      "target": "OA_W2101234009",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W1498436455",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2112076978",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2046033161",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2102201073",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W2024046085",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
+    },
+    {
+      "source": "OA_W1540007258",
+      "target": "OA_W1678356000",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 156
     }
   ]
 }

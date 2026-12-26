@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T20:09:40Z",
+  "generatedAt": "2026-12-26T20:19:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1656,
-    "totalEdges": 2287,
+    "totalNodes": 1668,
+    "totalEdges": 2299,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1632,
-    "completedRounds": 152,
-    "lastUpdatedAt": "2026-12-26T20:09:40Z"
+    "autoCrawledNodes": 1644,
+    "completedRounds": 153,
+    "lastUpdatedAt": "2026-12-26T20:19:40Z"
   },
   "nodes": [
     {
@@ -5520,6 +5520,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=413); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2045271686",
+      "title": "A Bridging Model for Parallel Computation",
+      "authors": "Leslie Gabriel Valiant",
+      "year": 1990,
+      "domain": "Hardware",
+      "tier": "L153_TopAncestor",
+      "doi": "10.1145/3749740.3749753",
+      "openalex_id": "https://openalex.org/W2045271686",
+      "cited_by_count": 4154,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopAncestor (Hardware; cited_by=4,154); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2055043387",
@@ -11872,6 +11888,22 @@
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,224); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2100830825",
+      "title": "Dryad: distributed data-parallel programs from sequential building blocks",
+      "authors": "Michael Isard; Mihai Budiu; Yuan Yu et al.",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopAncestor",
+      "doi": "10.1145/1272996.1273005",
+      "openalex_id": "https://openalex.org/W2100830825",
+      "cited_by_count": 2188,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopAncestor (Systems & Standards; cited_by=2,188); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2102881299",
       "title": "Provable data possession at untrusted stores",
       "authors": "Giuseppe Ateniese; Randal C. Burns; Reza Curtmola et al.",
@@ -15056,6 +15088,22 @@
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=651); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1976821017",
+      "title": "Discretized streams: fault-tolerant streaming computation at scale",
+      "authors": "Matei A. Zaharia; Tathagata Das; Haoyuan Li et al.",
+      "year": 2013,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopAncestor",
+      "doi": "10.1145/2517349.2522737",
+      "openalex_id": "https://openalex.org/W1976821017",
+      "cited_by_count": 1433,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopAncestor (Systems & Standards; cited_by=1,433); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1977655452",
       "title": "Reinforcement learning in robotics: A survey",
       "authors": "Jens Kober; James Andrew Bagnell; Jan Peters",
@@ -15118,6 +15166,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopDescendant (Biology & Med; OpenAlex cited_by=2,479); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2000041758",
+      "title": "Ligra: a lightweight graph processing framework for shared memory",
+      "authors": "Julian Shun; Guy E. Blelloch",
+      "year": 2013,
+      "domain": "Computing & AI",
+      "tier": "L153_TopAncestor",
+      "doi": "10.1145/2442516.2442530",
+      "openalex_id": "https://openalex.org/W2000041758",
+      "cited_by_count": 877,
+      "ref_count": 32,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopAncestor (Computing & AI; cited_by=877); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2013932252",
@@ -16672,6 +16736,22 @@
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=8,917); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2038412523",
+      "title": "Spark SQL: Relational Data Processing in Spark",
+      "authors": "Michael Armbrust; Reynold S. Xin; Cheng Lian et al.",
+      "year": 2015,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopAncestor",
+      "doi": "10.1145/2723372.2742797",
+      "openalex_id": "https://openalex.org/W2038412523",
+      "cited_by_count": 1843,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopAncestor (Systems & Standards; cited_by=1,843); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2051267297",
       "title": "Model Inversion Attacks that Exploit Confidence Information and Basic Countermeasures",
       "authors": "Matt Fredrikson; Somesh Jha; Thomas Ristenpart",
@@ -17806,6 +17886,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 31,
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=3,053); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2542459869",
+      "title": "Apache Spark: a unified engine for big data processing",
+      "authors": "Matei A. Zaharia; Reynold S. Xin; Patrick Wendell et al.",
+      "year": 2016,
+      "domain": "Systems & Standards",
+      "tier": "L153_HighImpactSeed",
+      "doi": "10.1145/2934664",
+      "openalex_id": "https://openalex.org/W2542459869",
+      "cited_by_count": 3981,
+      "ref_count": 17,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 HighImpactSeed (Systems & Standards; cited_by=3,981); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2548618581",
@@ -26476,6 +26572,102 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61,
       "summary": "Round-61 TopDescendant (Computing & AI; OpenAlex cited_by=274); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_30bf50e22a01388b",
+      "title": "Autonomous de novo protein binder design with Claude",
+      "authors": "Amir Shanehsazzadeh",
+      "year": 2026,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopDescendant",
+      "doi": "10.64898/2026.11.29.770055",
+      "openalex_id": "https://semanticscholar.org/S2_30bf50e22a01388b",
+      "cited_by_count": 15,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Systems & Standards; cited_by=15); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_3f5e43a355e2110d",
+      "title": "QEpy: Quantum ESPRESSO in python.",
+      "authors": "Xue-Cheng Shao; Aniket Mandal; O. Andreussi et al.",
+      "year": 2026,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopDescendant",
+      "doi": "10.26434/chemrxiv.15008640/v1",
+      "openalex_id": "https://semanticscholar.org/S2_3f5e43a355e2110d",
+      "cited_by_count": 8,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Systems & Standards; cited_by=8); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_6b7f04a42084b624",
+      "title": "Kerr metric perturbations in Lorenz gauge via numerical relativity methods",
+      "authors": "Nami Nishimura; N. Vu; Adrià Gispert-Fernández et al.",
+      "year": 2026,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopDescendant",
+      "doi": null,
+      "openalex_id": "https://semanticscholar.org/S2_6b7f04a42084b624",
+      "cited_by_count": 5,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Systems & Standards; cited_by=5); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_70f00702635485d8",
+      "title": "GeoPandas: Fundamental data structures for vector spatial data in Python",
+      "authors": "Martin Fleischmann; J. Vandenbossche; K. Jordahl et al.",
+      "year": 2026,
+      "domain": "Cybersecurity",
+      "tier": "L153_TopDescendant",
+      "doi": "10.1016/j.compenvurbsys.2026.102495",
+      "openalex_id": "https://semanticscholar.org/S2_70f00702635485d8",
+      "cited_by_count": 20,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Cybersecurity; cited_by=20); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_86ee922b8f99fbbd",
+      "title": "Extracting large-scale neural activity with Suite2p",
+      "authors": "Carsen A. Stringer; Chris S. Ki; N. Del Grosso et al.",
+      "year": 2026,
+      "domain": "Systems & Standards",
+      "tier": "L153_TopDescendant",
+      "doi": "10.64898/2026.02.04.703741",
+      "openalex_id": "https://semanticscholar.org/S2_86ee922b8f99fbbd",
+      "cited_by_count": 20,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Systems & Standards; cited_by=20); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "S2_c5d19699f59b9bdd",
+      "title": "Annealed sampling of diffusion models in lattice field theory",
+      "authors": "G. Kanwar; Octavio Vega",
+      "year": 2026,
+      "domain": "Computing & AI",
+      "tier": "L153_TopDescendant",
+      "doi": null,
+      "openalex_id": "https://semanticscholar.org/S2_c5d19699f59b9bdd",
+      "cited_by_count": 7,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153,
+      "summary": "Round-153 TopDescendant (Computing & AI; cited_by=7); awaiting volunteer Byline E1-t audit."
     }
   ],
   "edges": [
@@ -42487,6 +42679,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 152
+    },
+    {
+      "source": "OA_W2045271686",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2100830825",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2038412523",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W1976821017",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2074935284",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2000041758",
+      "target": "OA_W2542459869",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_70f00702635485d8",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_86ee922b8f99fbbd",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_30bf50e22a01388b",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_3f5e43a355e2110d",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_c5d19699f59b9bdd",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
+    },
+    {
+      "source": "OA_W2011301426",
+      "target": "S2_6b7f04a42084b624",
+      "relation": "cited_by_descendant_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 153
     }
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Chemistry & Materials",
+  "created_at_utc": "2026-12-26T23:37:23.178716+00:00",
+  "batch_file": "20261226_233723_chemistry_materials.jsonl",
+  "batch_sha256": "12e5322e0dd0349eba2485dee8ee64d128552e541b7b9907068bb5086a068912",
+  "new_nodes": 13,
+  "new_edges": 12
+}

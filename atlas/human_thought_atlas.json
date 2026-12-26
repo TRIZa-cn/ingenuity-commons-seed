@@ -27589,6 +27589,231 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2000, cited=919) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1980216394",
+      "title": "A low-cost, high-efficiency solar cell based on dye-sensitized colloidal TiO2 films",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Brian C. O’Regan",
+        "Michaël Grätzel"
+      ],
+      "doi": "10.1038/353737a0",
+      "cited_by_count": 30356,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1991, cited=30,356) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2042492216",
+      "title": "Electrochemical Photolysis of Water at a Semiconductor Electrode",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Akira Fujishima",
+        "Kenichi Honda"
+      ],
+      "doi": "10.1038/238037a0",
+      "cited_by_count": 38017,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1972, cited=38,017) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1970393749",
+      "title": "Ru(II) polypyridine complexes: photophysics, photochemistry, eletrochemistry, and chemiluminescence",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Alberto Juris",
+        "Vincenzo Balzani",
+        "Francesco Barigelletti",
+        "Sebastiano Campagna",
+        "Peter Belser"
+      ],
+      "doi": "10.1016/0010-8545(88)80032-8",
+      "cited_by_count": 5660,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1988, cited=5,660) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4213028363",
+      "title": "Photoelectrochemistry",
+      "year": 1980,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Allen J. Bard"
+      ],
+      "doi": "10.1126/science.207.4427.139",
+      "cited_by_count": 871,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1980, cited=871) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2019323854",
+      "title": "Vectorial electron injection into transparent semiconductor membranes and electric field effects on the dynamics of light-induced charge separation",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Brian C. O’Regan",
+        "Jacques‐E. Moser",
+        "Marc Arlen Anderson",
+        "Michaël Grätzel"
+      ],
+      "doi": "10.1021/j100387a017",
+      "cited_by_count": 745,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1990, cited=745) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1966159051",
+      "title": "The impact of semiconductors on the concepts of electrochemistry",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Heinz Gerischer"
+      ],
+      "doi": "10.1016/0013-4686(90)87067-c",
+      "cited_by_count": 633,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1990, cited=633) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2040189193",
+      "title": "Electrochemistry and photochemistry of MoS2 layer crystals. I",
+      "year": 1977,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "H. Tributsch",
+        "J. C. Bennett"
+      ],
+      "doi": "10.1016/s0022-0728(77)80363-x",
+      "cited_by_count": 463,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1977, cited=463) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965464747",
+      "title": "Efficient Hybrid Solar Cells Based on Meso-Superstructured Organometal Halide Perovskites",
+      "year": 2012,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Michael M. Lee",
+        "Joël Teuscher",
+        "Tsutomu Miyasaka",
+        "Takurou N. Murakami",
+        "Henry James Snaith"
+      ],
+      "doi": "10.1126/science.1228604",
+      "cited_by_count": 11757,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2012, cited=11,757) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1896289247",
+      "title": "Solid-state dye-sensitized mesoporous TiO2 solar cells with high photon-to-electron conversion efficiencies",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Udo Bach",
+        "Donald W. Lupo",
+        "Pascal Comte",
+        "Jacques‐E. Moser",
+        "Frank Weissörtel"
+      ],
+      "doi": "10.1038/26936",
+      "cited_by_count": 4009,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=4,009) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2015240500",
+      "title": "Efficient photodiodes from interpenetrating polymer networks",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "J.J.M. Halls",
+        "Caroline Walsh",
+        "Neil C. Greenham",
+        "E.A. Marseglia",
+        "Richard Henry Friend"
+      ],
+      "doi": "10.1038/376498a0",
+      "cited_by_count": 3847,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1995, cited=3,847) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1963479887",
+      "title": "The renaissance of dye-sensitized solar cells",
+      "year": 2012,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Brian E. Hardin",
+        "Henry James Snaith",
+        "Michael David McGehee"
+      ],
+      "doi": "10.1038/nphoton.2012.22",
+      "cited_by_count": 1496,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2012, cited=1,496) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965921951",
+      "title": "Tris(2-(1H-pyrazol-1-yl)pyridine)cobalt(III) as p-Type Dopant for Organic Semiconductors and Its Application in Highly Efficient Solid-State Dye-Sensitized Solar Cells",
+      "year": 2011,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Julian Burschka",
+        "Amalie Dualeh",
+        "Florian Keßler",
+        "Etienne D. Baranoff",
+        "Ngoc‐Lê Cevey‐Ha"
+      ],
+      "doi": "10.1021/ja207367t",
+      "cited_by_count": 889,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2011, cited=889) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W204759794",
+      "title": "Optical properties due to electronic transitions in two-dimensional semiconductors (C n H 2 n + 1 NH 3) 2 PbI 4",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Teruya Ishihara",
+        "Jun A. Takahashi",
+        "Takenari Goto"
+      ],
+      "doi": "10.1103/physrevb.42.11099",
+      "cited_by_count": 726,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1990, cited=726) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -44101,6 +44326,90 @@
     {
       "source": "OA_W1631502433",
       "target": "OA_W1949231392",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2042492216",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1970393749",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4213028363",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2019323854",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1966159051",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2040189193",
+      "target": "OA_W1980216394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1980216394",
+      "target": "OA_W1965464747",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1896289247",
+      "target": "OA_W1965464747",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2015240500",
+      "target": "OA_W1965464747",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1963479887",
+      "target": "OA_W1965464747",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1965921951",
+      "target": "OA_W1965464747",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W204759794",
+      "target": "OA_W1965464747",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T17:09:44Z",
+  "generatedAt": "2026-12-26T17:19:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1497,
-    "totalEdges": 2145,
+    "totalNodes": 1503,
+    "totalEdges": 2151,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1473,
-    "completedRounds": 134,
-    "lastUpdatedAt": "2026-12-26T17:09:44Z"
+    "autoCrawledNodes": 1479,
+    "completedRounds": 135,
+    "lastUpdatedAt": "2026-12-26T17:19:51Z"
   },
   "nodes": [
     {
@@ -1076,6 +1076,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,190); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1649758727",
+      "title": "Multiplication of Multidigit Numbers on Automata",
+      "authors": "Anatolij A. Karatsuba; Yu. Ofman",
+      "year": 1963,
+      "domain": "Computing & AI",
+      "tier": "L135_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W1649758727",
+      "cited_by_count": 1170,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Computing & AI; cited_by=1,170); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1526146785",
@@ -5042,6 +5058,38 @@
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=2,614); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1969728959",
+      "title": "Discrete Logarithms in $GF ( P )$ Using the Number Field Sieve",
+      "authors": "Daniel M. Gordon",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "tier": "L135_TopAncestor",
+      "doi": "10.1137/0406010",
+      "openalex_id": "https://openalex.org/W1969728959",
+      "cited_by_count": 397,
+      "ref_count": 18,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Cybersecurity; cited_by=397); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1974875620",
+      "title": "A Potentially Realizable Quantum Computer",
+      "authors": "Seth Lloyd",
+      "year": 1993,
+      "domain": "Hardware",
+      "tier": "L135_TopAncestor",
+      "doi": "10.1126/science.261.5128.1569",
+      "openalex_id": "https://openalex.org/W1974875620",
+      "cited_by_count": 793,
+      "ref_count": 26,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Hardware; cited_by=793); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1979723177",
       "title": "Coupled Oscillators and Biological Synchronization",
       "authors": "Steven H. Strogatz; Ian Stewart",
@@ -5410,6 +5458,22 @@
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,528); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967045838",
+      "title": "Maintaining coherence in quantum computers",
+      "authors": "William George Unruh",
+      "year": 1995,
+      "domain": "Hardware",
+      "tier": "L135_TopAncestor",
+      "doi": "10.1103/physreva.51.992",
+      "openalex_id": "https://openalex.org/W1967045838",
+      "cited_by_count": 754,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Hardware; cited_by=754); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1993845689",
       "title": "The \"Wake-Sleep\" Algorithm for Unsupervised Neural Networks",
       "authors": "Geoffrey E. Hinton; Peter Dayan; Brendan J. Frey et al.",
@@ -5650,6 +5714,22 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=5,590); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967037487",
+      "title": "Semiclassical Fourier Transform for Quantum Computation",
+      "authors": "Robert B. Griffiths; Chi-Sheng Niu",
+      "year": 1996,
+      "domain": "Hardware",
+      "tier": "L135_TopAncestor",
+      "doi": "10.1103/physrevlett.76.3228",
+      "openalex_id": "https://openalex.org/W1967037487",
+      "cited_by_count": 560,
+      "ref_count": 20,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Hardware; cited_by=560); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1975978582",
       "title": "A Framework for the Implementation of Task-based Instruction",
       "authors": "Peter Skehan",
@@ -5696,6 +5776,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=311); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979260239",
+      "title": "Quantum computation and Shor's factoring algorithm",
+      "authors": "Artur K. Ekert; Richard Jozsa",
+      "year": 1996,
+      "domain": "Hardware",
+      "tier": "L135_TopAncestor",
+      "doi": "10.1103/revmodphys.68.733",
+      "openalex_id": "https://openalex.org/W1979260239",
+      "cited_by_count": 1687,
+      "ref_count": 51,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135,
+      "summary": "Round-135 TopAncestor (Hardware; cited_by=1,687); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1981617416",
@@ -38949,6 +39045,48 @@
       "relation": "cited_by_descendant_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 134
+    },
+    {
+      "source": "OA_W1979260239",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
+    },
+    {
+      "source": "OA_W1649758727",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
+    },
+    {
+      "source": "OA_W1974875620",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
+    },
+    {
+      "source": "OA_W1967045838",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
+    },
+    {
+      "source": "OA_W1967037487",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
+    },
+    {
+      "source": "OA_W1969728959",
+      "target": "OA_W3023478445",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 135
     }
   ]
 }

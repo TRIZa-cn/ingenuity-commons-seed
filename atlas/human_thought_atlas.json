@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T19:19:58Z",
+  "generatedAt": "2026-12-26T19:30:12Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1629,
-    "totalEdges": 2263,
+    "totalNodes": 1635,
+    "totalEdges": 2269,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1605,
-    "completedRounds": 147,
-    "lastUpdatedAt": "2026-12-26T19:19:58Z"
+    "autoCrawledNodes": 1611,
+    "completedRounds": 148,
+    "lastUpdatedAt": "2026-12-26T19:30:12Z"
   },
   "nodes": [
     {
@@ -1110,6 +1110,22 @@
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=649); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1496057935",
+      "title": "Further Results on Tests of Separate Families of Hypotheses",
+      "authors": "David Roxbee Cox",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "tier": "L148_TopAncestor",
+      "doi": "10.1111/j.2517-6161.1962.tb00468.x",
+      "openalex_id": "https://openalex.org/W1496057935",
+      "cited_by_count": 1163,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=1,163); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2084312697",
       "title": "Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, Aequorea",
       "authors": "Osamu Shimomura; Frank H. Johnson; Yo Saiga",
@@ -1446,6 +1462,22 @@
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2125796582",
+      "title": "The prediction error of stationary Gaussian time series of unknown covariance",
+      "authors": "L. Davisson",
+      "year": 1965,
+      "domain": "Computing & AI",
+      "tier": "L148_TopAncestor",
+      "doi": "10.1109/tit.1965.1053829",
+      "openalex_id": "https://openalex.org/W2125796582",
+      "cited_by_count": 76,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Computing & AI; cited_by=76); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2319356747",
       "title": "Conversion of Mono- and Oligodeoxyribonucleotides to 5'-Triphosphates",
       "authors": "Donald E. Hoard; Donald G. Ott",
@@ -1556,6 +1588,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=322); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2099756352",
+      "title": "The behavior of maximum likelihood estimates under nonstandard conditions",
+      "authors": "Peter J. Huber",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "tier": "L148_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2099756352",
+      "cited_by_count": 5461,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=5,461); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2122111042",
@@ -1846,6 +1894,38 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=9,303); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2049889081",
+      "title": "On-line identification of linear dynamic systems with applications to Kalman filtering",
+      "authors": "R.К. Mehra",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "tier": "L148_TopAncestor",
+      "doi": "10.1109/tac.1971.1099621",
+      "openalex_id": "https://openalex.org/W2049889081",
+      "cited_by_count": 299,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=299); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2119730958",
+      "title": "Model Building for Prediction in Regression Based Upon Repeated Significance Tests",
+      "authors": "William James Kennedy; T. A. Bancroft",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "tier": "L148_TopAncestor",
+      "doi": "10.1214/aoms/1177693240",
+      "openalex_id": "https://openalex.org/W2119730958",
+      "cited_by_count": 113,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=113); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2124573902",
       "title": "The Multics Input/Output system",
       "authors": "Richard J. Feiertag; Elliott Irving Organick",
@@ -1908,6 +1988,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (Computing & AI; OpenAlex cited_by=6,033); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1974344680",
+      "title": "Statistical approach to computer control of cement rotary kilns",
+      "authors": "Teppei Otomo; Toichiro Nakagawa; Hirotugu Akaike",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "tier": "L148_TopAncestor",
+      "doi": "10.1016/0005-1098(72)90008-8",
+      "openalex_id": "https://openalex.org/W1974344680",
+      "cited_by_count": 102,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148,
+      "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=102); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1990451873",
@@ -41887,6 +41983,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 146
+    },
+    {
+      "source": "OA_W2099756352",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
+    },
+    {
+      "source": "OA_W1496057935",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
+    },
+    {
+      "source": "OA_W2049889081",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
+    },
+    {
+      "source": "OA_W2119730958",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
+    },
+    {
+      "source": "OA_W1974344680",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
+    },
+    {
+      "source": "OA_W2125796582",
+      "target": "OA_W2142635246",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 148
     }
   ]
 }

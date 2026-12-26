@@ -41,7 +41,7 @@ DOMAIN_ROTATION = [
         "Hardware",
         [
             ("10.1109/JSSC.1974.1050511", "Design of Ion-Implanted MOSFET's with Very Small Physical Dimensions (Dennard Scaling 1974)"),
-            ("10.1145/641551.641552", "The Case for the Reduced Instruction Set Computer (Patterson & Ditzel RISC 1980)"),
+            ("10.1145/641914.641917", "The Case for the Reduced Instruction Set Computer (Patterson & Ditzel RISC 1980)"),
             ("10.1147/rd.111.0025", "An Efficient Algorithm for Exploiting Multiple Arithmetic Units (Tomasulo 1967)"),
             ("10.1109/55.806100", "FinFET — A Self-Aligned Double-Gate MOSFET Scalable to 20 nm (Hisamoto, Hu et al. 2000)"),
             ("10.1109/MC.1982.1653825", "Why Systolic Architectures? (H. T. Kung 1982)"),
@@ -251,14 +251,17 @@ def openalex_get(url):
     sep = "&" if "?" in url else "?"
     if "mailto=" not in url:
         url = f"{url}{sep}mailto=liuwy@zgclab.edu.cn"
-    for attempt in range(3):
+    time.sleep(0.75)
+    for attempt in range(5):
         req = urllib.request.Request(url, headers=HEADERS)
         try:
-            with urllib.request.urlopen(req, timeout=18) as resp:
+            with urllib.request.urlopen(req, timeout=20) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as e:
-            if e.code == 429 and attempt < 2:
-                time.sleep(1.5 * (attempt + 1))
+            if e.code in (429, 500, 502, 503, 504) and attempt < 4:
+                ra = e.headers.get("Retry-After") if e.headers else None
+                wait_s = float(ra) if (ra and ra.isdigit()) else min(25.0, 2.5 * (2 ** attempt))
+                time.sleep(wait_s)
                 continue
             raise
 

@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T15:19:52Z",
+  "generatedAt": "2026-12-26T15:29:57Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1389,
-    "totalEdges": 2040,
+    "totalNodes": 1402,
+    "totalEdges": 2052,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1365,
-    "completedRounds": 123,
-    "lastUpdatedAt": "2026-12-26T15:19:52Z"
+    "autoCrawledNodes": 1378,
+    "completedRounds": 124,
+    "lastUpdatedAt": "2026-12-26T15:29:57Z"
   },
   "nodes": [
     {
@@ -2708,6 +2708,22 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=152); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1996348120",
+      "title": "Object vision and spatial vision: two cortical pathways",
+      "authors": "Mortimer Mishkin; Leslie G. Ungerleider; Kathleen A. Macko",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1016/0166-2236(83)90190-x",
+      "openalex_id": "https://openalex.org/W1996348120",
+      "cited_by_count": 3571,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=3,571); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2024060531",
       "title": "Optimization by Simulated Annealing",
       "authors": "Scott Kirkpatrick; C. D. Gelatt; Mario P. Vecchi",
@@ -3634,6 +3650,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=5,577); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2051385641",
+      "title": "Analog VLSI and Neural Systems",
+      "authors": "Carver Mead",
+      "year": 1989,
+      "domain": "Hardware",
+      "tier": "L124_TopAncestor",
+      "doi": null,
+      "openalex_id": "https://openalex.org/W2051385641",
+      "cited_by_count": 1641,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Hardware; cited_by=1,641); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2073787051",
       "title": "Model predictive control: Theory and practice—A survey",
       "authors": "Carlos E. García; David M. Prett; Manfred Morari",
@@ -4224,6 +4256,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,302); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1589549454",
+      "title": "The Computational Brain",
+      "authors": "Patricia Smith Churchland; Terrence J. Sejnowski A B",
+      "year": 1992,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.7551/mitpress/2010.001.0001",
+      "openalex_id": "https://openalex.org/W1589549454",
+      "cited_by_count": 1452,
+      "ref_count": 33,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,452); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1804524409",
@@ -6096,6 +6144,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=1,650); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1572063013",
+      "title": "Digital selection and analogue amplification coexist in a cortex-inspired silicon circuit",
+      "authors": "Richard H. R. Hahnloser; Rahul Sarpeshkar; Misha A. Mahowald et al.",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1038/35016072",
+      "openalex_id": "https://openalex.org/W1572063013",
+      "cited_by_count": 1659,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,659); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1626854854",
       "title": "Nano-sized transition-metal oxides as negative-electrode materials for lithium-ion batteries",
       "authors": "Philippe Poizot; Stéphane Laruelle; Sylvie Grugeon et al.",
@@ -7200,6 +7264,22 @@
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=1,424); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1673584506",
+      "title": "Communication in Neuronal Networks",
+      "authors": "Simon Barry Laughlin; Terrence J. Sejnowski A B",
+      "year": 2003,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1126/science.1089662",
+      "openalex_id": "https://openalex.org/W1673584506",
+      "cited_by_count": 1176,
+      "ref_count": 39,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,176); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1880262756",
       "title": "Latent dirichlet allocation",
       "authors": "David M. Blei; Andrew Y. Ng; Michael I. Jordan",
@@ -8094,6 +8174,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=816); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2128432504",
+      "title": "Polychronization: Computation with Spikes",
+      "authors": "Eugene M. Izhikevich",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1162/089976606775093882",
+      "openalex_id": "https://openalex.org/W2128432504",
+      "cited_by_count": 1290,
+      "ref_count": 58,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,290); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2132083787",
@@ -9680,6 +9776,22 @@
       "summary": "Round-61 TopDescendant (World Models; OpenAlex cited_by=1,453); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2100556411",
+      "title": "A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems",
+      "authors": "Amir Beck; Marc Teboulle",
+      "year": 2009,
+      "domain": "Computing & AI",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1137/080716542",
+      "openalex_id": "https://openalex.org/W2100556411",
+      "cited_by_count": 14449,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Computing & AI; cited_by=14,449); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2100932663",
       "title": "Origins and Mechanisms of miRNAs and siRNAs",
       "authors": "Richard W. Carthew; Erik J. Sontheimer",
@@ -9854,6 +9966,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=1,154); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2165639766",
+      "title": "Supervised Learning in Spiking Neural Networks with ReSuMe: Sequence Learning, Classification, and Spike Shifting",
+      "authors": "Filip Ponulak; Andrzej Kasiński",
+      "year": 2009,
+      "domain": "Computing & AI",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1162/neco.2009.11-08-901",
+      "openalex_id": "https://openalex.org/W2165639766",
+      "cited_by_count": 669,
+      "ref_count": 69,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Computing & AI; cited_by=669); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W3037737784",
@@ -10526,6 +10654,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=469); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2051137788",
+      "title": "Neural Dynamics as Sampling: A Model for Stochastic Computation in Recurrent Networks of Spiking Neurons",
+      "authors": "Lars Buesing; Johannes Bill; Bernhard Nessler et al.",
+      "year": 2011,
+      "domain": "Biology & Med",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1371/journal.pcbi.1002211",
+      "openalex_id": "https://openalex.org/W2051137788",
+      "cited_by_count": 485,
+      "ref_count": 67,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Biology & Med; cited_by=485); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2077217970",
@@ -11456,6 +11600,22 @@
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=505); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2037616057",
+      "title": "Carbon nanotube computer",
+      "authors": "Max Marcel Shulaker; Gage Hills; Nishant P. Patil et al.",
+      "year": 2013,
+      "domain": "Hardware",
+      "tier": "L124_TopAncestor",
+      "doi": "10.1038/nature12502",
+      "openalex_id": "https://openalex.org/W2037616057",
+      "cited_by_count": 1168,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Hardware; cited_by=1,168); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2082511574",
       "title": "V-REP: A versatile and scalable robot simulation framework",
       "authors": "Eric Rohmer; Surya P. N. Singh; Marc Freese",
@@ -12128,6 +12288,22 @@
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=21,325); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2138913040",
+      "title": "A million spiking-neuron integrated circuit with a scalable communication network and interface",
+      "authors": "Paul A. Merolla; John V. Arthur; Rodrigo Alvarez-Icaza et al.",
+      "year": 2014,
+      "domain": "Hardware",
+      "tier": "L124_HighImpactSeed",
+      "doi": "10.1126/science.1254642",
+      "openalex_id": "https://openalex.org/W2138913040",
+      "cited_by_count": 5142,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 HighImpactSeed (Hardware; cited_by=5,142); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2142224528",
       "title": "Motion planning with sequential convex optimization and convex collision checking",
       "authors": "John Schulman; Yan Duan; Jonathan Ho et al.",
@@ -12718,6 +12894,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 15,
       "summary": "Round-15 TopAncestor (Computing & AI; OpenAlex cited_by=45,933); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1975398991",
+      "title": "A reconfigurable on-line learning spiking neuromorphic processor comprising 256 neurons and 128K synapses",
+      "authors": "Ning Qiao; Hesham Mostafa; Federico Corradi et al.",
+      "year": 2015,
+      "domain": "Hardware",
+      "tier": "L124_TopAncestor",
+      "doi": "10.3389/fnins.2015.00141",
+      "openalex_id": "https://openalex.org/W1975398991",
+      "cited_by_count": 839,
+      "ref_count": 73,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 TopAncestor (Hardware; cited_by=839); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2001637908",
@@ -15405,6 +15597,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=415); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2783525259",
+      "title": "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning",
+      "authors": "Mike Davies; Narayan Srinivasa; Tsung-Han Lin et al.",
+      "year": 2018,
+      "domain": "Hardware",
+      "tier": "L124_HighImpactSeed",
+      "doi": "10.1109/mm.2018.112130359",
+      "openalex_id": "https://openalex.org/W2783525259",
+      "cited_by_count": 5618,
+      "ref_count": 14,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124,
+      "summary": "Round-124 HighImpactSeed (Hardware; cited_by=5,618); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2783918566",
@@ -36486,6 +36694,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 123
+    },
+    {
+      "source": "OA_W2100556411",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2138913040",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2128432504",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W1975398991",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2165639766",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2051137788",
+      "target": "OA_W2783525259",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W1996348120",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W1572063013",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2051385641",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W1589549454",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W1673584506",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
+    },
+    {
+      "source": "OA_W2037616057",
+      "target": "OA_W2138913040",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 124
     }
   ]
 }

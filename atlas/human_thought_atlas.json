@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T16:20:09Z",
+  "generatedAt": "2026-12-26T16:29:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1455,
-    "totalEdges": 2105,
+    "totalNodes": 1463,
+    "totalEdges": 2111,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1431,
-    "completedRounds": 129,
-    "lastUpdatedAt": "2026-12-26T16:20:09Z"
+    "autoCrawledNodes": 1439,
+    "completedRounds": 130,
+    "lastUpdatedAt": "2026-12-26T16:29:49Z"
   },
   "nodes": [
     {
@@ -1172,6 +1172,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=17,894); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2064797716",
+      "title": "Poles and zeros: Medicine and biology challenge to the engineering profession",
+      "authors": "Vladimir K. Zworykin",
+      "year": 1965,
+      "domain": "Hardware",
+      "tier": "L130_HighImpactSeed",
+      "doi": "10.1109/proc.1965.3679",
+      "openalex_id": "https://openalex.org/W2064797716",
+      "cited_by_count": 3,
+      "ref_count": 0,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 HighImpactSeed (Hardware; cited_by=3); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W152254645",
@@ -2402,6 +2418,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,881); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2054739713",
+      "title": "How to Make a Multiprocessor Computer That Correctly Executes Multiprocess Programs",
+      "authors": "Lamport",
+      "year": 1979,
+      "domain": "Systems & Standards",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1109/tc.1979.1675439",
+      "openalex_id": "https://openalex.org/W2054739713",
+      "cited_by_count": 3033,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Systems & Standards; cited_by=3,033); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2056418346",
@@ -8336,6 +8368,22 @@
       "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,429); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2129538349",
+      "title": "A Tool for Checking ANSI-C Programs",
+      "authors": "Edmund Melson Clarke Jr.; Daniel Kroening; Flavio Lerda",
+      "year": 2004,
+      "domain": "Computing & AI",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1007/978-3-540-24730-2_15",
+      "openalex_id": "https://openalex.org/W2129538349",
+      "cited_by_count": 1811,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Computing & AI; cited_by=1,811); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2133665775",
       "title": "Image quality assessment: from error visibility to structural similarity",
       "authors": "Zhou Wang; Alan Conrad Bovik; Hamid R. Sheikh et al.",
@@ -10800,6 +10848,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=22,341); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1808398105",
+      "title": "Fences in Weak Memory Models",
+      "authors": "Jade Alglave; Luc Maranget; Susmit Sarkar et al.",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1007/978-3-642-14295-6_25",
+      "openalex_id": "https://openalex.org/W1808398105",
+      "cited_by_count": 184,
+      "ref_count": 25,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Systems & Standards; cited_by=184); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1963971515",
       "title": "TaintDroid: an information-flow tracking system for realtime privacy monitoring on smartphones",
       "authors": "William Enck; Peter Gilbert; Byung-Gon Chun et al.",
@@ -11326,6 +11390,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 47,
       "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=4,042); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2015574046",
+      "title": "User-Level Implementations of Read-Copy Update",
+      "authors": "Mathieu Desnoyers; Paul E. McKenney; Alan S. Stern et al.",
+      "year": 2011,
+      "domain": "Systems & Standards",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1109/tpds.2011.159",
+      "openalex_id": "https://openalex.org/W2015574046",
+      "cited_by_count": 180,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Systems & Standards; cited_by=180); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2019149276",
@@ -12126,6 +12206,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 127,
       "summary": "Round-127 TopAncestor (Computing & AI; cited_by=4,698); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1602156367",
+      "title": "Partial Orders for Efficient Bounded Model Checking of Concurrent Software",
+      "authors": "Jade Alglave; Daniel Kroening; Michael Tautschnig",
+      "year": 2013,
+      "domain": "Computing & AI",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1007/978-3-642-39799-8_9",
+      "openalex_id": "https://openalex.org/W1602156367",
+      "cited_by_count": 211,
+      "ref_count": 63,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Computing & AI; cited_by=211); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1614298861",
@@ -14302,6 +14398,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=15,129); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2280574045",
+      "title": "Modelling the ARMv8 architecture, operationally: concurrency and ISA",
+      "authors": "Shaked Flur; Kathryn E. Gray; Christopher Pulte et al.",
+      "year": 2016,
+      "domain": "Systems & Standards",
+      "tier": "L130_TopAncestor",
+      "doi": "10.1145/2837614.2837615",
+      "openalex_id": "https://openalex.org/W2280574045",
+      "cited_by_count": 171,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 TopAncestor (Systems & Standards; cited_by=171); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2289252105",
@@ -16541,6 +16653,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 97,
       "summary": "Round-97 TopDescendant (Computing & AI; OpenAlex cited_by=9,694); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2789383461",
+      "title": "Frightening Small Children and Disconcerting Grown-ups: Concurrency in the Linux Kernel",
+      "authors": "Jade Alglave; Luc Maranget; Paul E. McKenney et al.",
+      "year": 2018,
+      "domain": "Hardware",
+      "tier": "L130_HighImpactSeed",
+      "doi": "10.1145/3173162.3177156",
+      "openalex_id": "https://openalex.org/W2789383461",
+      "cited_by_count": 64,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130,
+      "summary": "Round-130 HighImpactSeed (Hardware; cited_by=64); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2789444712",
@@ -37997,6 +38125,48 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129
+    },
+    {
+      "source": "OA_W2054739713",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
+    },
+    {
+      "source": "OA_W2129538349",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
+    },
+    {
+      "source": "OA_W1602156367",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
+    },
+    {
+      "source": "OA_W1808398105",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
+    },
+    {
+      "source": "OA_W2015574046",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
+    },
+    {
+      "source": "OA_W2280574045",
+      "target": "OA_W2789383461",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 130
     }
   ]
 }

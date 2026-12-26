@@ -10,8 +10,8 @@ Harvests zero-conflict batches from `atlas/inbox/<worker_id>/*.jsonl`, enforces:
   5. Byline contributor ledger accounting (`atlas/contributor_ledger.jsonl`)
   6. Parquet/CSR refresh + Explorer rebuild + unit tests + `verify_pr.py PASS`
 
-Run on dev71 Linux ECS via cron/systemd every 5-10 minutes:
-  python3 scripts/ecs_merge_coordinator.py --apply --push
+Run manually in a clean disposable review branch:
+  python3 scripts/ecs_merge_coordinator.py --apply
 """
 
 from __future__ import annotations
@@ -34,17 +34,61 @@ INBOX_ROOT = ATLAS_DIR / "inbox"
 LEDGER_PATH = ATLAS_DIR / "contributor_ledger.jsonl"
 PROCESSED_PATH = ATLAS_DIR / "inbox_processed.json"
 
-DOMAIN_QUOTAS = {
-    "Computing & AI": 1200,
-    "Cybersecurity": 1100,
-    "World Models": 1000,
-    "Biology & Med": 1200,
-    "Physics": 1200,
-    "Math & GameTheory": 1100,
-    "Systems & Standards": 1100,
-    "Hardware": 1100,
-    "Chemistry & Materials": 1000,
-}
+if __package__:
+    from .tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+else:
+    from tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+
+
+def read_batch(path):
+    if path.is_symlink() or path.parent.is_symlink() or path.stat().st_size > 65536:
+        raise ValueError("invalid manifest path or length")
+    m = json.loads(path.read_text(encoding="utf-8"))
+    worker = m["worker_id"]
+    name = m["batch_file"]
+    if (m["schema"] != "tic.swarm_inbox_batch.v1" or m["domain"] not in DOMAIN_QUOTAS
+            or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,47}", worker)
+            or slugify(worker) != path.parent.name or not re.fullmatch(r"[a-zA-Z0-9_-]+[.]jsonl",name)
+            or path.name != name[:-6]+".manifest.json"):
+        raise ValueError("manifest scope mismatch")
+    source = path.with_name(name)
+    if source.is_symlink() or not source.is_file() or source.stat().st_size > 4_000_000:
+        raise ValueError("invalid payload path or length")
+    payload = source.read_bytes()
+    if hashlib.sha256(payload).hexdigest() != m["batch_sha256"]:
+        raise ValueError("SHA-256 mismatch")
+    nodes, edges = [], []
+    for line in payload.decode("utf-8").splitlines():
+        if not line.strip():
+            continue
+        rec = json.loads(line)
+        row = rec["data"]
+        if row["submitted_by"] != worker or row["evidence_tier"] != "E0_swarm_worker":
+            raise ValueError("unexpected worker or tier")
+        if rec["record_type"] == "node":
+            if (not re.fullmatch(r"OA_W[0-9]+",row["id"]) or row["domain"] != m["domain"]
+                    or type(row["year"]) is not int or not 1600 <= row["year"] <= 2027
+                    or type(row["cited_by_count"]) is not int
+                    or row["cited_by_count"] < (30 if row["year"] >= 2023 else 150)):
+                raise ValueError("invalid work, domain, year or citation threshold")
+            if isinstance(row["authors"],list):
+                row["authors"] = "; ".join(row["authors"])
+            if set(row)-set("id title year domain authors doi cited_by_count lod evidence_tier submitted_by summary".split()):
+                raise ValueError("unexpected work fields")
+            if not row["title"].strip() or any(not isinstance(row[k],str) or "<" in row[k] for k in ("authors","title","summary")):
+                raise ValueError("invalid text fields")
+            if row.get("doi") is not None and not re.fullmatch(r'10[.][0-9]{4,9}/[^"\s]+',row["doi"]):
+                raise ValueError("invalid DOI")
+            nodes.append(row)
+        elif rec["record_type"] == "edge" and row["relation"]=="cites_landmark":
+            if set(row)!=set("source target relation evidence_tier submitted_by".split()):
+                raise ValueError("unexpected edge fields")
+            edges.append(row)
+        else:
+            raise ValueError("unknown record")
+    if (len(nodes),len(edges)) != (m["new_nodes"],m["new_edges"]):
+        raise ValueError("count mismatch")
+    return m,nodes,edges
 
 
 def shard_filename_for_domain(domain: str) -> str:
@@ -55,18 +99,25 @@ def shard_filename_for_domain(domain: str) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser(description="TIC Central ECS Merge Coordinator")
     ap.add_argument("--apply", action="store_true", help="Apply verified inbox batches into canonical atlas")
-    ap.add_argument("--push", action="store_true", help="Run tests, verify_pr, commit and push origin/main")
+
     args = ap.parse_args()
 
+    if args.apply:
+        branch=subprocess.check_output(["git","branch","--show-current"],cwd=REPO_ROOT,text=True).strip()
+        if not branch.startswith("review/") or subprocess.check_output(["git","status","--porcelain","--","atlas", "docs",":!atlas/inbox"],cwd=REPO_ROOT):
+            ap.error("Use a clean isolated review/ worktree. No automatic push.")
+        subprocess.run([sys.executable,"-c","import pyarrow, numpy, duckdb"],check=True)
     if not ATLAS_JSON.exists():
         raise SystemExit(f"Missing {ATLAS_JSON}")
 
     atlas = json.loads(ATLAS_JSON.read_text(encoding="utf-8"))
     nodes_by_id = {n["id"]: n for n in atlas["nodes"]}
+    if atlas["stats"]["totalNodes"]!=len(nodes_by_id) or atlas["stats"]["totalEdges"]!=len(atlas["edges"]):
+        print("REVIEW snapshot/index totals are stale")
     existing_edges = {(e["source"], e["target"]) for e in atlas["edges"]}
     domain_counts = defaultdict(int)
     for n in atlas["nodes"]:
-        domain_counts[n.get("domain", "Unknown")] += 1
+        domain_counts[canonical_domain(n.get("domain", "Unknown"))] += 1
 
     processed = set(json.loads(PROCESSED_PATH.read_text(encoding="utf-8"))) if PROCESSED_PATH.exists() else set()
 
@@ -76,43 +127,32 @@ def main() -> None:
     rejected_reasons: list[str] = []
     ledger_entries: list[dict] = []
 
+    known_doi = {(n.get("doi") or "").strip().lower() for n in atlas["nodes"] if n.get("doi")}
     for mpath in manifests:
-        m = json.loads(mpath.read_text(encoding="utf-8"))
-        bpath = mpath.with_name(m["batch_file"])
-        if not bpath.exists():
+        try:
+            m,pending_nodes,pending_edges = read_batch(mpath)
+        except (ValueError,KeyError,TypeError,OSError,AttributeError) as error:
+            rejected_reasons.append(f"{mpath.name}: {error}")
             continue
-        key = f"{m['worker_id']}/{m['batch_file']}:{m['batch_sha256']}"
+        actual_sha=m["batch_sha256"]
+        key=f"{m['worker_id']}/{m['batch_file']}:{actual_sha}"
         if key in processed:
             continue
-
-        raw = bpath.read_text(encoding="utf-8")
-        actual_sha = hashlib.sha256(raw.encode("utf-8")).hexdigest()
-        if actual_sha != m["batch_sha256"]:
-            rejected_reasons.append(f"SHA mismatch: {bpath}")
-            continue
-
-        batch_nodes_ok = 0
-        batch_edges_ok = 0
-        pending_nodes: list[dict] = []
-        pending_edges: list[dict] = []
-        for line in raw.splitlines():
-            if not line.strip():
-                continue
-            rec = json.loads(line)
-            if rec.get("record_type") == "node":
-                pending_nodes.append(rec["data"])
-            elif rec.get("record_type") == "edge":
-                pending_edges.append(rec["data"])
-
+        batch_nodes_ok = batch_edges_ok = 0
         for n in pending_nodes:
             nid = n.get("id")
             dom = n.get("domain", "Computing & AI")
             yr = n.get("year")
             if not nid or nid in nodes_by_id or not isinstance(yr, int) or yr < 1600 or yr > 2027:
                 continue
-            if domain_counts[dom] >= DOMAIN_QUOTAS.get(dom, 1200):
+            doi=(n.get("doi") or "").strip().lower()
+            if doi and doi in known_doi:
+                continue
+            if domain_counts[dom] >= DOMAIN_QUOTAS[dom]:
                 rejected_reasons.append(f"Quota full for {dom}: skipped {nid}")
                 continue
+            if doi:
+                known_doi.add(doi)
             nodes_by_id[nid] = n
             domain_counts[dom] += 1
             accepted_nodes.append(n)
@@ -148,6 +188,10 @@ def main() -> None:
         f"+{len(accepted_nodes)} nodes, +{len(accepted_edges)} edges | "
         f"rejected={len(rejected_reasons)}"
     )
+    for reason in rejected_reasons[:10]:
+        print("REVIEW",reason)
+    if rejected_reasons and args.apply:
+        raise SystemExit("Rejected records need review before any writes")
     if not args.apply or (not accepted_nodes and not accepted_edges):
         return
 
@@ -165,9 +209,9 @@ def main() -> None:
             fh.write(json.dumps(e, ensure_ascii=False) + "\n")
 
     # Update monolithic snapshot & index & contributor ledger
-    atlas["nodes"].extend(accepted_nodes)
-    atlas["edges"].extend(accepted_edges)
-    ATLAS_JSON.write_text(json.dumps(atlas, ensure_ascii=False, indent=2), encoding="utf-8")
+    from crawl_round import rebuild_index
+    edges={(e["source"],e["target"]):e for e in [*atlas["edges"], *accepted_edges]}
+    rebuild_index(nodes_by_id,edges,[{"round":atlas["stats"]["completedRounds"]}])
     PROCESSED_PATH.write_text(json.dumps(sorted(processed), indent=2) + "\n", encoding="utf-8")
     with LEDGER_PATH.open("a", encoding="utf-8") as fh:
         for entry in ledger_entries:
@@ -175,22 +219,11 @@ def main() -> None:
 
     # Rebuild Parquet/CSR + Explorer + run all unit tests + verify_pr
     subprocess.run([sys.executable, "scripts/export_machine_first_parquet.py"], cwd=REPO_ROOT, check=True)
-    subprocess.run([sys.executable, "scripts/render_explorer.py"], cwd=REPO_ROOT, check=True)
+    subprocess.run([sys.executable, "scripts/render_explorer.py", "--split"], cwd=REPO_ROOT, check=True)
     subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=REPO_ROOT, check=True)
 
-    if args.push:
-        subprocess.run(["git", "add", "atlas/", "docs/index.html"], cwd=REPO_ROOT, check=True)
-        subprocess.run(
-            ["git", "commit", "-m", f"data(swarm): merge +{len(accepted_nodes)} nodes / +{len(accepted_edges)} edges via ECS coordinator"],
-            cwd=REPO_ROOT,
-            check=True,
-        )
-        subprocess.run(
-            [sys.executable, "scripts/verify_pr.py", "--atlas-dir", "atlas", "--base-ref", "HEAD~1", "--repo-dir", "."],
-            cwd=REPO_ROOT,
-            check=True,
-        )
-        subprocess.run(["git", "push", "origin", "main"], cwd=REPO_ROOT, check=True)
+    subprocess.run([sys.executable,"scripts/verify_pr.py","--atlas-dir","atlas"], cwd=REPO_ROOT, check=True)
+    print("Review candidate ready. Review git diff and use a PR. No remote writes.")
 
 
 if __name__ == "__main__":

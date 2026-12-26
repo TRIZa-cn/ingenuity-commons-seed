@@ -613,6 +613,7 @@ def rebuild_index(nodes, edges, history_rows):
         "totalEdges": len(edge_list),
         "curatedPillars": sum(1 for n in node_list if n["evidence_tier"] == "curated_pillar"),
         "autoCrawledNodes": sum(1 for n in node_list if n["evidence_tier"] == "E0_auto_citation_crawl"),
+        "swarmNodes": sum(1 for n in node_list if n["evidence_tier"] == "E0_swarm_worker"),
         "completedRounds": history_rows[-1]["round"] if history_rows else 3,
         "lastUpdatedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
@@ -830,7 +831,7 @@ def main():
     rebuild_index(nodes, edges, hist_rows)
 
     # 5. Re-render interactive drillable Explorer
-    subprocess.run([sys.executable, RENDER_SCRIPT], check=True)
+    subprocess.run([sys.executable, RENDER_SCRIPT, "--split"], check=True)
     print(f"Round {round_num} ({domain} bidirectional) COMPLETE: +{total_new_nodes} nodes, +{len(new_edges)} edges -> Total: {len(nodes)} nodes, {len(edges)} edges")
 
     # 6. Run verify_pr.py gate

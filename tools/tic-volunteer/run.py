@@ -1,0 +1,45 @@
+"""Run one small batch. No Git or account credentials required."""
+from pathlib import Path
+import hashlib
+import re
+import subprocess
+import sys
+
+ROOT=Path(__file__).resolve().parent
+sys.path.insert(0,str(ROOT/"scripts"))
+
+
+def main():
+    for line in (ROOT/"SHA256SUMS.txt").read_text("ascii").splitlines():
+        digest,name=line.split("  ",1)
+        if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest:
+            raise SystemExit("Checksum mismatch: "+name)
+    from tic_worker import DOMAIN_QUOTAS,slugify
+    from tic_return import pack
+    if "--check" in sys.argv:
+        print("PASS offline package verification")
+        return
+    worker=input("Public worker ID (letters/digits, no personal details): ").strip().lower()
+    if not re.fullmatch("[a-z0-9][a-z0-9_-]{0,47}",worker):
+        raise SystemExit("Invalid ID")
+    options=["auto",*DOMAIN_QUOTAS]
+    for i,name in enumerate(options):
+        print(i,name)
+    choice=input("Domain number [0]: ").strip() or "0"
+    if choice not in map(str,range(len(options))):
+        raise SystemExit("Invalid choice")
+    folder=ROOT/"atlas"/"inbox"/slugify(worker)
+    before=set(folder.glob("*.manifest.json"))
+    subprocess.run([sys.executable,"-B",str(ROOT/"scripts"/"tic_worker.py"),"--worker-id",worker,
+                    "--contributor",worker,"--domain",options[int(choice)],"--rounds","1"],cwd=ROOT,check=True)
+    manifests=set(folder.glob("*.manifest.json"))-before
+    if not manifests:
+        print("No qualifying new records. Nothing to send.")
+    for m in manifests:
+        out=ROOT/(slugify(worker)+"_"+m.name.split(".")[0]+".zip")
+        digest=pack(m,out)
+        print("Return only",out.name,"and SHA-256",digest)
+
+
+if __name__=="__main__":
+    main()

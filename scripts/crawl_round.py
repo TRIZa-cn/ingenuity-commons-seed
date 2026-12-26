@@ -43,7 +43,7 @@ DOMAIN_ROTATION = [
             ("10.1109/JSSC.1974.1050511", "Design of Ion-Implanted MOSFET's with Very Small Physical Dimensions (Dennard Scaling 1974)"),
             ("10.1145/641914.641917", "The Case for the Reduced Instruction Set Computer (Patterson & Ditzel RISC 1980)"),
             ("10.1147/rd.111.0025", "An Efficient Algorithm for Exploiting Multiple Arithmetic Units (Tomasulo 1967)"),
-            ("10.1109/55.806100", "FinFET — A Self-Aligned Double-Gate MOSFET Scalable to 20 nm (Hisamoto, Hu et al. 2000)"),
+            ("10.1109/16.887014", "FinFET — A Self-Aligned Double-Gate MOSFET Scalable to 20 nm (Hisamoto, Hu et al. IEEE TED 2000)"),
             ("10.1109/MC.1982.1653825", "Why Systolic Architectures? (H. T. Kung 1982)"),
             ("10.1145/3079856.3080246", "In-Datacenter Performance Analysis of a Tensor Processing Unit (TPU, Jouppi et al. ISCA 2017)"),
             ("10.1038/s41586-019-1666-5", "Quantum Supremacy Using a Programmable Superconducting Processor (Sycamore, Arute et al. Nature 2019)"),
@@ -428,6 +428,63 @@ def fetch_by_doi(doi):
         return None
 
 
+def fetch_single_oa(oa_id_or_doi_url):
+    """Fetch a single work by OpenAlex ID or DOI URL (does NOT consume OpenAlex list/filter daily budget!)."""
+    if oa_id_or_doi_url.startswith("https://doi.org/"):
+        key = urllib.parse.quote(oa_id_or_doi_url, safe="")
+    else:
+        key = oa_id_or_doi_url.split("/")[-1]
+    url = f"https://api.openalex.org/works/{key}?select={SELECT_FIELDS}&mailto=liuwy@zgclab.edu.cn"
+    time.sleep(0.18)
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=14) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except Exception:
+        return None
+
+
+def fetch_opencitations_forward_oa(doi, top_k=6, sample_cap=14):
+    """Fetch citing DOIs from OpenCitations COCI v2 (free, no key) and resolve via OpenAlex single-work endpoint."""
+    if not doi:
+        return []
+    clean_doi = doi.replace("https://doi.org/", "").strip()
+    url = f"https://api.opencitations.net/index/api/v2/citations/doi:{urllib.parse.quote(clean_doi, safe='')}"
+    req = urllib.request.Request(url, headers=HEADERS)
+    try:
+        with urllib.request.urlopen(req, timeout=16) as resp:
+            rows = json.loads(resp.read().decode("utf-8"))
+    except Exception as e:
+        print(f"  [WARN] OpenCitations fetch failed ({clean_doi}): {e}")
+        return []
+    citing_dois = []
+    seen = set()
+    for r in rows:
+        c = r.get("citing") or ""
+        for tok in c.split():
+            if tok.startswith("doi:"):
+                d = tok[4:].strip().lower()
+                if d and d not in seen:
+                    seen.add(d)
+                    citing_dois.append(d)
+                break
+    if not citing_dois:
+        return []
+    # Spread sample across the citation list (early landmarks + mid + recent) to catch high-impact descendants
+    if len(citing_dois) > sample_cap:
+        step = max(1, len(citing_dois) // sample_cap)
+        picked = citing_dois[::step][:sample_cap]
+    else:
+        picked = citing_dois
+    works = []
+    for d in picked:
+        w = fetch_single_oa(f"https://doi.org/{d}")
+        if w and w.get("title"):
+            works.append(w)
+    works.sort(key=lambda x: x.get("cited_by_count") or 0, reverse=True)
+    return works[: max(top_k + 2, 8)]
+
+
 def fetch_batch(oa_ids):
     if not oa_ids:
         return []
@@ -436,18 +493,25 @@ def fetch_batch(oa_ids):
     try:
         return openalex_get(url).get("results", [])
     except Exception as e:
-        print(f"  [WARN] Batch fetch failed: {e}")
-        return []
+        print(f"  [INFO] OpenAlex batch fallback -> single-work fetch ({e})")
+        res = []
+        for wid in short[:12]:
+            w = fetch_single_oa(wid)
+            if w and w.get("title"):
+                res.append(w)
+        return res
 
 
-def fetch_forward_citing(oa_id, top_k=6):
-    """Fetch highest-cited papers that CITE oa_id (forward lineage extension)."""
+def fetch_forward_citing(oa_id, top_k=6, doi=None):
+    """Fetch highest-cited papers that CITE oa_id (OpenAlex primary -> OpenCitations+OA-single failover)."""
     short = oa_id.split("/")[-1]
     url = f"https://api.openalex.org/works?filter=cites:{short}&sort=cited_by_count:desc&per-page={max(10, top_k + 4)}&select={SELECT_FIELDS}"
     try:
         return openalex_get(url).get("results", [])
     except Exception as e:
-        print(f"  [WARN] Forward citing fetch failed ({short}): {e}")
+        print(f"  [INFO] OpenAlex forward fallback -> OpenCitations+OA-single ({short}: {e})")
+        if doi:
+            return fetch_opencitations_forward_oa(doi, top_k=top_k)
         return []
 
 
@@ -661,7 +725,7 @@ def main():
         # 3a. BACKWARD (referenced_works -> highest-cited ancestors)
         ref_ids = center_work.get("referenced_works") or []
         anc_cands = fetch_batch(ref_ids[:40]) if ref_ids else []
-        fwd_cands = fetch_forward_citing(center_work["id"], top_k=args.top_k)
+        fwd_cands = fetch_forward_citing(center_work["id"], top_k=args.top_k, doi=center_doi)
 
         # Automatic dual-engine failover to Semantic Scholar when OpenAlex list budget is exhausted
         if (not anc_cands and not fwd_cands) and center_doi:

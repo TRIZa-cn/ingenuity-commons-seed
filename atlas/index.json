@@ -6,8 +6,8 @@
     "totalEdges": 2016,
     "curatedPillars": 24,
     "autoCrawledNodes": 1336,
-    "completedRounds": 113,
-    "lastUpdatedAt": "2026-12-26T10:21:33Z"
+    "completedRounds": 116,
+    "lastUpdatedAt": "2026-12-26T10:51:49Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {

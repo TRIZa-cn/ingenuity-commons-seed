@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-26T23:47:15Z",
+  "generated_utc": "2026-12-26T23:57:01Z",
   "counts": {
-    "atlas_nodes": 1744,
-    "atlas_edges": 2378,
+    "atlas_nodes": 1751,
+    "atlas_edges": 2384,
     "p1_fulltext_edges": 6781,
     "two_hop_paths_in_atlas": 7792
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1339675,
-    "atlas_monolithic_json_bytes": 1644743,
-    "atlas_parquet_plus_csr_bytes": 137229,
-    "atlas_compression_ratio_vs_monolithic": 11.99,
+    "atlas_shards_jsonl_bytes": 1343469,
+    "atlas_monolithic_json_bytes": 1649658,
+    "atlas_parquet_plus_csr_bytes": 137761,
+    "atlas_compression_ratio_vs_monolithic": 11.97,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 105.54,
-    "duckdb_parquet_cross_domain_join_ms": 134.64,
-    "csr_full_graph_2hop_scan_ms": 32.93
+    "parse_raw_jsonl_shards_ms": 93.14,
+    "duckdb_parquet_cross_domain_join_ms": 101.54,
+    "csr_full_graph_2hop_scan_ms": 41.07
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 91936,
-      "sha256": "a4c9cc5434c4502098e9407dedabfe9a19a315b87b88f017b5aa6ef7519edac3"
+      "bytes": 92354,
+      "sha256": "7af88429e466c66651f54e5e2a6312029c7bca34bd8bdfeb166a611cf9191221"
     },
     "edges.parquet": {
-      "bytes": 30597,
-      "sha256": "d9cabd42b5aabd1d5bc25acff6aa8d23608959c67eba6ba6c7c0ae0f23df82fa"
+      "bytes": 30658,
+      "sha256": "47af999f3b496e97b9d1731977ca2ed8cd4b6188934714edd0e12a80152dbce6"
     },
     "graph_csr.npz": {
-      "bytes": 14696,
-      "sha256": "4f5ed5d3ee88a6da7a51fb351868f05d2ebe430071d395bbb40edee0fcc98ed0"
+      "bytes": 14749,
+      "sha256": "a4a897946e64b9605f8ca8b69dda7bd30f877557acba5b05dca28466a68e4749"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "664690efbefa91f2e29db1655266cceaa77fc2a2e2c84693bc58c22ddf1024e6"
     }
   },
-  "merkle_root_sha256": "a12373f65edd520b22e66709fead800d213af59e0a2ffaa8a3cc0c29251ab6ff"
+  "merkle_root_sha256": "c7725dd48524d8f9f3889f203f3ae715ad73d41a29ac2fe16b26c154a950be60"
 }

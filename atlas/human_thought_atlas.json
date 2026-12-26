@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T18:09:49Z",
+  "generatedAt": "2026-12-26T18:19:50Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1550,
-    "totalEdges": 2193,
+    "totalNodes": 1563,
+    "totalEdges": 2205,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1526,
-    "completedRounds": 140,
-    "lastUpdatedAt": "2026-12-26T18:09:49Z"
+    "autoCrawledNodes": 1539,
+    "completedRounds": 141,
+    "lastUpdatedAt": "2026-12-26T18:19:50Z"
   },
   "nodes": [
     {
@@ -1636,6 +1636,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 51,
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=2,504); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2028815089",
+      "title": "Proposed Experiment to Test Local Hidden-Variable Theories",
+      "authors": "John F. Clauser; Michael A. Horne; Abner Shimony et al.",
+      "year": 1969,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevlett.23.880",
+      "openalex_id": "https://openalex.org/W2028815089",
+      "cited_by_count": 10611,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=10,611); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2074231493",
@@ -3284,6 +3300,22 @@
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,762); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2014306526",
+      "title": "Experimental Test of Bell's Inequalities Using Time- Varying Analyzers",
+      "authors": "Alain Aspect; Jean Dalibard; Gérard Roger",
+      "year": 1982,
+      "domain": "Physics",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevlett.49.1804",
+      "openalex_id": "https://openalex.org/W2014306526",
+      "cited_by_count": 6188,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Physics; cited_by=6,188); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2017369466",
       "title": "Why systolic architectures?",
       "authors": "Kung",
@@ -3298,6 +3330,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 122,
       "summary": "Round-122 HighImpactSeed (Hardware; cited_by=2,542); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2049471987",
+      "title": "A single quantum cannot be cloned",
+      "authors": "William K. Wootters; Wojciech Hubert Zurek",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1038/299802a0",
+      "openalex_id": "https://openalex.org/W2049471987",
+      "cited_by_count": 7582,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=7,582); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2179731956",
@@ -5010,6 +5058,22 @@
       "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=424); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2051051926",
+      "title": "Quantum cryptography based on Bell’s theorem",
+      "authors": "Artur K. Ekert",
+      "year": 1991,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevlett.67.661",
+      "openalex_id": "https://openalex.org/W2051051926",
+      "cited_by_count": 13357,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=13,357); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2052117683",
       "title": "Learning to Perceive and Act by Trial and Error",
       "authors": "Steven D. Whitehead; Dana H. Ballard",
@@ -5170,6 +5234,22 @@
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,302); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1546518322",
+      "title": "A method for simulating chiral fermions on the lattice",
+      "authors": "David B. Kaplan",
+      "year": 1992,
+      "domain": "Physics",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1016/0370-2693(92)91112-m",
+      "openalex_id": "https://openalex.org/W1546518322",
+      "cited_by_count": 1944,
+      "ref_count": 42,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Physics; cited_by=1,944); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1589549454",
       "title": "The Computational Brain",
       "authors": "Patricia Smith Churchland; Terrence J. Sejnowski A B",
@@ -5200,6 +5280,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 54,
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2020725861",
+      "title": "Communication via one- and two-particle operators on Einstein-Podolsky-Rosen states",
+      "authors": "Charles H. Bennett; Stephen J. Wiesner",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevlett.69.2881",
+      "openalex_id": "https://openalex.org/W2020725861",
+      "cited_by_count": 6517,
+      "ref_count": 6,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=6,517); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2032490333",
@@ -5408,6 +5504,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135,
       "summary": "Round-135 TopAncestor (Hardware; cited_by=793); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1978553093",
+      "title": "Teleporting an unknown quantum state via dual classical and Einstein-Podolsky-Rosen channels",
+      "authors": "Charles H. Bennett; Gilles Brassard; Claude Crépeau et al.",
+      "year": 1993,
+      "domain": "Physics",
+      "tier": "L141_HighImpactSeed",
+      "doi": "10.1103/physrevlett.70.1895",
+      "openalex_id": "https://openalex.org/W1978553093",
+      "cited_by_count": 16866,
+      "ref_count": 16,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 HighImpactSeed (Physics; cited_by=16,866); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1979723177",
@@ -6384,6 +6496,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Hardware; cited_by=324); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1528946541",
+      "title": "Nonstandard symmetry classes in mesoscopic normal-superconducting hybrid structures",
+      "authors": "Alexander Altland; Martin R. Zirnbauer",
+      "year": 1997,
+      "domain": "Physics",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevb.55.1142",
+      "openalex_id": "https://openalex.org/W1528946541",
+      "cited_by_count": 3081,
+      "ref_count": 37,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Physics; cited_by=3,081); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1595159159",
@@ -10816,6 +10944,22 @@
       "summary": "Round-127 TopAncestor (Hardware; cited_by=585); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1514707913",
+      "title": "Topological field theory of time-reversal invariant insulators",
+      "authors": "Xiao-Liang Qi; Taylor L. Hughes; Shoucheng Zhang",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevb.78.195424",
+      "openalex_id": "https://openalex.org/W1514707913",
+      "cited_by_count": 3659,
+      "ref_count": 75,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=3,659); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1710734607",
       "title": "KLEE: unassisted and automatic generation of high-coverage tests for complex systems programs",
       "authors": "Cristian Cadar; Daniel Dunbar; Dawson R. Engler",
@@ -11296,6 +11440,22 @@
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=1,522); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1491881499",
+      "title": "The Universe in a Helium Droplet",
+      "authors": "Григорий Ефимович Воловик",
+      "year": 2009,
+      "domain": "Cybersecurity",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1093/acprof:oso/9780199564842.001.0001",
+      "openalex_id": "https://openalex.org/W1491881499",
+      "cited_by_count": 963,
+      "ref_count": 429,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=963); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1507511940",
       "title": "High-Frequency, Long-Range Coupling Between Prefrontal and Visual Cortex During Attention",
       "authors": "Georgia G. Gregoriou; Stephen J. Gotts; Huihui Zhou et al.",
@@ -11326,6 +11486,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 27,
       "summary": "Round-27 TopAncestor (Cybersecurity; OpenAlex cited_by=1,728); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1524641833",
+      "title": "Topological phases and the quantum spin Hall effect in three dimensions",
+      "authors": "Rahul Roy",
+      "year": 2009,
+      "domain": "Physics",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1103/physrevb.79.195322",
+      "openalex_id": "https://openalex.org/W1524641833",
+      "cited_by_count": 1089,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Physics; cited_by=1,089); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1787929695",
@@ -11872,6 +12048,22 @@
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=5,150); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1501955150",
+      "title": "Topological insulators and superconductors: tenfold way and dimensional hierarchy",
+      "authors": "Shinsei Ryu; Andreas P. Schnyder; Akira Furusaki et al.",
+      "year": 2010,
+      "domain": "Physics",
+      "tier": "L141_TopAncestor",
+      "doi": "10.1088/1367-2630/12/6/065010",
+      "openalex_id": "https://openalex.org/W1501955150",
+      "cited_by_count": 2996,
+      "ref_count": 85,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 TopAncestor (Physics; cited_by=2,996); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1523493493",
       "title": "Evaluation of Pooling Operations in Convolutional Architectures for Object Recognition",
       "authors": "Dominik Scherer; Andreas Müller; Sven Behnke",
@@ -12110,6 +12302,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 103,
       "summary": "Round-103 TopDescendant (Cybersecurity; OpenAlex cited_by=4,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2102074887",
+      "title": "Colloquium: Topological insulators",
+      "authors": "M. Zahid Hasan; C. L. Kane",
+      "year": 2010,
+      "domain": "Physics",
+      "tier": "L141_HighImpactSeed",
+      "doi": "10.1103/revmodphys.82.3045",
+      "openalex_id": "https://openalex.org/W2102074887",
+      "cited_by_count": 23029,
+      "ref_count": 179,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141,
+      "summary": "Round-141 HighImpactSeed (Physics; cited_by=23,029); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2103972604",
@@ -40133,6 +40341,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 140
+    },
+    {
+      "source": "OA_W1514707913",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1528946541",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1501955150",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1546518322",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1524641833",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1491881499",
+      "target": "OA_W2102074887",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W1986407511",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W2051051926",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W2028815089",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W2049471987",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W2020725861",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
+    },
+    {
+      "source": "OA_W2014306526",
+      "target": "OA_W1978553093",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 141
     }
   ]
 }

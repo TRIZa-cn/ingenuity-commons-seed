@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T15:49:56Z",
+  "generatedAt": "2026-12-26T16:00:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1417,
-    "totalEdges": 2070,
+    "totalNodes": 1428,
+    "totalEdges": 2081,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1393,
-    "completedRounds": 126,
-    "lastUpdatedAt": "2026-12-26T15:49:56Z"
+    "autoCrawledNodes": 1404,
+    "completedRounds": 127,
+    "lastUpdatedAt": "2026-12-26T16:00:11Z"
   },
   "nodes": [
     {
@@ -8048,6 +8048,22 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,351); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4241513866",
+      "title": "Brook for GPUs: stream computing on graphics hardware",
+      "authors": "Ian Buck; Tim Foley; Daniel Reiter Horn et al.",
+      "year": 2004,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1145/1186562.1015800",
+      "openalex_id": "https://openalex.org/W4241513866",
+      "cited_by_count": 483,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=483); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1488058190",
       "title": "Cache Attacks and Countermeasures: The Case of AES",
       "authors": "Dag Arne Osvik; Adi Shamir; Eran Tromer",
@@ -8864,6 +8880,22 @@
       "summary": "Round-101 TopAncestor (Computing & AI; OpenAlex cited_by=55,186); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1523532434",
+      "title": "Concurrent Number Cruncher: An Efficient Sparse Linear Solver on the GPU",
+      "authors": "Luc Buatois; Guillaume Caumon; Bruno Lévy",
+      "year": 2007,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1007/978-3-540-75444-2_37",
+      "openalex_id": "https://openalex.org/W1523532434",
+      "cited_by_count": 99,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=99); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1534216444",
       "title": "An Evaluation of Extended Validation and Picture-in-Picture Phishing Attacks",
       "authors": "Collin Jackson; Daniel R. Simon; Desney S. Tan et al.",
@@ -9200,6 +9232,22 @@
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=2,504); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2159497832",
+      "title": "Accelerating molecular modeling applications with graphics processors",
+      "authors": "John E. Stone; James C. Phillips; Lydia Freddolino et al.",
+      "year": 2007,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1002/jcc.20829",
+      "openalex_id": "https://openalex.org/W2159497832",
+      "cited_by_count": 818,
+      "ref_count": 61,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=818); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2161234420",
       "title": "Disk failures in the real world: what does an MTTF of 1,000,000 hours mean to you?",
       "authors": "Bianca Schroeder; Garth A. Gibson",
@@ -9246,6 +9294,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=7,738); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W6907659760",
+      "title": "Scan Primitives for GPU Computing",
+      "authors": "Shubhabrata Sengupta; Harris, Mark; Zhang, Yao et al.",
+      "year": 2007,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.2312/eggh/eggh07/097-106",
+      "openalex_id": "https://openalex.org/W6907659760",
+      "cited_by_count": 585,
+      "ref_count": 15,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=585); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1710734607",
@@ -9520,6 +9584,22 @@
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=2,296); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2155503253",
+      "title": "NVIDIA Tesla: A Unified Graphics and Computing Architecture",
+      "authors": "Erik Lindholm; John R. Nickolls; Stuart F. Oberman et al.",
+      "year": 2008,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1109/mm.2008.31",
+      "openalex_id": "https://openalex.org/W2155503253",
+      "cited_by_count": 1788,
+      "ref_count": 9,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=1,788); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2161768424",
       "title": "Predictive Control in Power Electronics and Drives",
       "authors": "Patricio Cortés; Marian P. Kaźmierkowski; Ralph Kennel et al.",
@@ -9614,6 +9694,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 103,
       "summary": "Round-103 TopDescendant (Computing & AI; OpenAlex cited_by=3,533); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3138798301",
+      "title": "Scalable Parallel Programming with CUDA: Is CUDA the parallel programming model that application developers have been waiting for?",
+      "authors": "John R. Nickolls; Ian Buck; Michael Garland et al.",
+      "year": 2008,
+      "domain": "Hardware",
+      "tier": "L127_HighImpactSeed",
+      "doi": "10.1145/1365490.1365500",
+      "openalex_id": "https://openalex.org/W3138798301",
+      "cited_by_count": 2571,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 HighImpactSeed (Hardware; cited_by=2,571); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4205184193",
@@ -10304,6 +10400,22 @@
       "summary": "Round-102 TopAncestor (Computing & AI; OpenAlex cited_by=127); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1974420955",
+      "title": "A 48-Core IA-32 message-passing processor with DVFS in 45nm CMOS",
+      "authors": "Jason Howard; Saurabh Dighe; Yatin Hoskote et al.",
+      "year": 2010,
+      "domain": "Hardware",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1109/isscc.2010.5434077",
+      "openalex_id": "https://openalex.org/W1974420955",
+      "cited_by_count": 697,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Hardware; cited_by=697); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1976878954",
       "title": "TaintScope: A Checksum-Aware Directed Fuzzing Tool for Automatic Software Vulnerability Detection",
       "authors": "Tielei Wang; Tao Wei; Guofei Gu et al.",
@@ -10350,6 +10462,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,492); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2015861736",
+      "title": "Convolutional networks and applications in vision",
+      "authors": "Yann LeCun; Koray Kavukcuoglu; Clément Farabet",
+      "year": 2010,
+      "domain": "Computing & AI",
+      "tier": "L127_TopAncestor",
+      "doi": "10.1109/iscas.2010.5537907",
+      "openalex_id": "https://openalex.org/W2015861736",
+      "cited_by_count": 2771,
+      "ref_count": 49,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Computing & AI; cited_by=2,771); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2063907334",
@@ -11550,6 +11678,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=1,742); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1487583988",
+      "title": "OverFeat: Integrated Recognition, Localization and Detection using Convolutional Networks",
+      "authors": "Pierre Sermanet; David Eigen; Xiang Zhang et al.",
+      "year": 2013,
+      "domain": "Computing & AI",
+      "tier": "L127_TopAncestor",
+      "doi": "10.48550/arxiv.1312.6229",
+      "openalex_id": "https://openalex.org/W1487583988",
+      "cited_by_count": 4698,
+      "ref_count": 28,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Computing & AI; cited_by=4,698); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1614298861",
@@ -13008,6 +13152,22 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=45,338); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1845051632",
+      "title": "Learning both Weights and Connections for Efficient Neural Networks",
+      "authors": "Song Han; Jeff Pool; John J. Tran et al.",
+      "year": 2015,
+      "domain": "Computing & AI",
+      "tier": "L127_TopAncestor",
+      "doi": "10.48550/arxiv.1506.02626",
+      "openalex_id": "https://openalex.org/W1845051632",
+      "cited_by_count": 7882,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 TopAncestor (Computing & AI; cited_by=7,882); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1885185971",
       "title": "Image Super-Resolution Using Deep Convolutional Networks",
       "authors": "Chao Dong; Chen Change Loy; Kaiming He et al.",
@@ -13710,6 +13870,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=15,129); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2289252105",
+      "title": "Eyeriss: An Energy-Efficient Reconfigurable Accelerator for Deep Convolutional Neural Networks",
+      "authors": "Yu‐Hsin Chen; Tushar Krishna; Joel S. Emer et al.",
+      "year": 2016,
+      "domain": "Hardware",
+      "tier": "L127_HighImpactSeed",
+      "doi": "10.1109/jssc.2016.2616357",
+      "openalex_id": "https://openalex.org/W2289252105",
+      "cited_by_count": 3664,
+      "ref_count": 34,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127,
+      "summary": "Round-127 HighImpactSeed (Hardware; cited_by=3,664); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2295598076",
@@ -37144,6 +37320,83 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 126
+    },
+    {
+      "source": "OA_W2155503253",
+      "target": "OA_W3138798301",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W2159497832",
+      "target": "OA_W3138798301",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W6907659760",
+      "target": "OA_W3138798301",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W4241513866",
+      "target": "OA_W3138798301",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1523532434",
+      "target": "OA_W3138798301",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1686810756",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1665214252",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1845051632",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1487583988",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W2015861736",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
+    },
+    {
+      "source": "OA_W1974420955",
+      "target": "OA_W2289252105",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 127
     }
   ]
 }

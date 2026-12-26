@@ -121,3 +121,4 @@
 {"round": 124, "domain": "Hardware", "mode": "bidirectional_top6", "timestamp": "2026-12-26T15:29:57Z", "frontier_expanded": 2, "new_nodes": 13, "new_edges": 12, "total_nodes": 1402, "total_edges": 2052}
 {"round": 125, "domain": "Physics", "mode": "bidirectional_top6", "timestamp": "2026-12-26T15:39:49Z", "frontier_expanded": 2, "new_nodes": 10, "new_edges": 9, "total_nodes": 1412, "total_edges": 2061}
 {"round": 126, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-26T15:49:56Z", "frontier_expanded": 2, "new_nodes": 5, "new_edges": 9, "total_nodes": 1417, "total_edges": 2070}
+{"round": 127, "domain": "Hardware", "mode": "bidirectional_top6", "timestamp": "2026-12-26T16:00:11Z", "frontier_expanded": 2, "new_nodes": 11, "new_edges": 11, "total_nodes": 1428, "total_edges": 2081}

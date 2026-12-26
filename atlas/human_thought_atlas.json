@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T18:39:32Z",
+  "generatedAt": "2026-12-26T18:49:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1589,
-    "totalEdges": 2227,
+    "totalNodes": 1603,
+    "totalEdges": 2239,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1565,
-    "completedRounds": 143,
-    "lastUpdatedAt": "2026-12-26T18:39:32Z"
+    "autoCrawledNodes": 1579,
+    "completedRounds": 144,
+    "lastUpdatedAt": "2026-12-26T18:49:51Z"
   },
   "nodes": [
     {
@@ -7920,6 +7920,22 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=10,836); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1514540900",
+      "title": "A Toll-like receptor recognizes bacterial DNA",
+      "authors": "Hiroaki Hemmi; Osamu Takeuchi; Taro Kawai et al.",
+      "year": 2000,
+      "domain": "Cybersecurity",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1038/35047123",
+      "openalex_id": "https://openalex.org/W1514540900",
+      "cited_by_count": 7462,
+      "ref_count": 31,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Cybersecurity; cited_by=7,462); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1534477342",
       "title": "Ensemble Methods in Machine Learning",
       "authors": "Thomas G. Dietterich",
@@ -8238,6 +8254,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopAncestor (Systems & Standards; OpenAlex cited_by=1,955); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2130479394",
+      "title": "The Protein Data Bank",
+      "authors": "Helen Miriam Berman; J Westbrook; Z Feng et al.",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1093/nar/28.1.235",
+      "openalex_id": "https://openalex.org/W2130479394",
+      "cited_by_count": 45844,
+      "ref_count": 22,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=45,844); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2135274583",
@@ -8592,6 +8624,22 @@
       "summary": "Round-100 TopDescendant (Math & GameTheory; OpenAlex cited_by=3,321); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2004773897",
+      "title": "Toll-like receptors and innate immunity",
+      "authors": "Ruslan M. Medzhitov",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1038/35100529",
+      "openalex_id": "https://openalex.org/W2004773897",
+      "cited_by_count": 4938,
+      "ref_count": 109,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,938); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2023991906",
       "title": "Does Doing Good Always Lead to Doing Better? Consumer Reactions to Corporate Social Responsibility",
       "authors": "Sankar Sen; CB Bhattacharya",
@@ -8862,6 +8910,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Cybersecurity; cited_by=812); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1991236592",
+      "title": "Human TLR7 or TLR8 independently confer responsiveness to the antiviral compound R-848",
+      "authors": "Marion Jurk; Florian Heil; Jörg Vollmer et al.",
+      "year": 2002,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1038/ni0602-499",
+      "openalex_id": "https://openalex.org/W1991236592",
+      "cited_by_count": 1197,
+      "ref_count": 10,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=1,197); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W1997397294",
@@ -9408,6 +9472,22 @@
       "summary": "Round-36 TopAncestor (Hardware; OpenAlex cited_by=1,003); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2110483430",
+      "title": "LGA: a method for finding 3D similarities in protein structures",
+      "authors": "Adam T Zemla",
+      "year": 2003,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1093/nar/gkg571",
+      "openalex_id": "https://openalex.org/W2110483430",
+      "cited_by_count": 1188,
+      "ref_count": 10,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=1,188); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2110868467",
       "title": "Revealing information while preserving privacy",
       "authors": "Irit Dinur; Kobbi Nissim",
@@ -9712,6 +9792,22 @@
       "summary": "Round-93 TopDescendant (Cybersecurity; OpenAlex cited_by=14,860); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1969072247",
+      "title": "Species-Specific Recognition of Single-Stranded RNA via Toll-like Receptor 7 and 8",
+      "authors": "Florian Heil; Hiroaki Hemmi; Hubertus Hochrein et al.",
+      "year": 2004,
+      "domain": "Cybersecurity",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1126/science.1093620",
+      "openalex_id": "https://openalex.org/W1969072247",
+      "cited_by_count": 4641,
+      "ref_count": 23,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Cybersecurity; cited_by=4,641); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1976878409",
       "title": "p53 induces differentiation of mouse embryonic stem cells by suppressing Nanog expression",
       "authors": "Tongxiang Lin; Connie Chao; Shinichi Saito et al.",
@@ -9744,6 +9840,22 @@
       "summary": "Round-64 TopDescendant (World Models; OpenAlex cited_by=2,100); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1986178107",
+      "title": "mRNA Is an Endogenous Ligand for Toll-like Receptor 3",
+      "authors": "Katalin Karikó; Houping Ni; John Capodici et al.",
+      "year": 2004,
+      "domain": "Cybersecurity",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1074/jbc.m310175200",
+      "openalex_id": "https://openalex.org/W1986178107",
+      "cited_by_count": 1211,
+      "ref_count": 60,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Cybersecurity; cited_by=1,211); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W1989454102",
       "title": "Mechanisms of gene silencing by double-stranded RNA",
       "authors": "Gunter Meister; Thomas Tuschl",
@@ -9774,6 +9886,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=124); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1994391392",
+      "title": "Innate Antiviral Responses by Means of TLR7-Mediated Recognition of Single-Stranded RNA",
+      "authors": "Sandra S. Diebold; Tsuneyasu Kaisho; Hiroaki Hemmi et al.",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1126/science.1093616",
+      "openalex_id": "https://openalex.org/W1994391392",
+      "cited_by_count": 4083,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,083); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2001082470",
@@ -9966,6 +10094,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopDescendant (Computing & AI; OpenAlex cited_by=1,227); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2161151688",
+      "title": "Scoring function for automated assessment of protein structure template quality",
+      "authors": "Yang Zhang; Jeffrey Skolnick",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1002/prot.20264",
+      "openalex_id": "https://openalex.org/W2161151688",
+      "cited_by_count": 2820,
+      "ref_count": 34,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=2,820); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2162042436",
@@ -10190,6 +10334,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=561); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2025980739",
+      "title": "Suppression of RNA Recognition by Toll-like Receptors: The Impact of Nucleoside Modification and the Evolutionary Origin of RNA",
+      "authors": "Katalin Karikó; Michael H. Buckstein; Houping Ni et al.",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "tier": "L144_HighImpactSeed",
+      "doi": "10.1016/j.immuni.2005.06.008",
+      "openalex_id": "https://openalex.org/W2025980739",
+      "cited_by_count": 3183,
+      "ref_count": 30,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 HighImpactSeed (Biology & Med; cited_by=3,183); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2027450919",
@@ -12336,6 +12496,22 @@
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=21,862); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2134967712",
+      "title": "AutoDock Vina: Improving the speed and accuracy of docking with a new scoring function, efficient optimization, and multithreading",
+      "authors": "Oleg Trott; Arthur J. Olson",
+      "year": 2009,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1002/jcc.21334",
+      "openalex_id": "https://openalex.org/W2134967712",
+      "cited_by_count": 43906,
+      "ref_count": 21,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=43,906); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2136310957",
       "title": "seL4: formal verification of an OS kernel",
       "authors": "Gerwin Klein; Kevin J. Elphinstone; Gernot A. Heiser et al.",
@@ -14382,6 +14558,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=599); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2140673705",
+      "title": "lDDT: a local superposition-free score for comparing protein structures and models using distance difference tests",
+      "authors": "Valerio Mariani; Marco Biasini; Alessandro Barbato et al.",
+      "year": 2013,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1093/bioinformatics/btt473",
+      "openalex_id": "https://openalex.org/W2140673705",
+      "cited_by_count": 1399,
+      "ref_count": 38,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=1,399); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2143612262",
@@ -17581,6 +17773,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 102,
       "summary": "Round-102 TopAncestor (Cybersecurity; OpenAlex cited_by=1,267); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2610903912",
+      "title": "Impact of cytosine methylation on DNA binding specificities of human transcription factors",
+      "authors": "Yimeng Yin; Ekaterina Yu. Morgunova; Arttu Jolma et al.",
+      "year": 2017,
+      "domain": "Biology & Med",
+      "tier": "L144_TopAncestor",
+      "doi": "10.1126/science.aaj2239",
+      "openalex_id": "https://openalex.org/W2610903912",
+      "cited_by_count": 1366,
+      "ref_count": 94,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 TopAncestor (Biology & Med; cited_by=1,366); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2611817064",
@@ -23724,6 +23932,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 41,
       "summary": "Round-41 TopDescendant (Computing & AI; OpenAlex cited_by=830); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4396721167",
+      "title": "Accurate structure prediction of biomolecular interactions with AlphaFold 3",
+      "authors": "Josh Abramson; Jonas Adler; Jack Dunger et al.",
+      "year": 2024,
+      "domain": "Biology & Med",
+      "tier": "L144_HighImpactSeed",
+      "doi": "10.1038/s41586-024-07487-w",
+      "openalex_id": "https://openalex.org/W4396721167",
+      "cited_by_count": 21389,
+      "ref_count": 69,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144,
+      "summary": "Round-144 HighImpactSeed (Biology & Med; cited_by=21,389); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4396754486",
@@ -40995,6 +41219,90 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 143
+    },
+    {
+      "source": "OA_W1514540900",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2004773897",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W1969072247",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W1994391392",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W1986178107",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W1991236592",
+      "target": "OA_W2025980739",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2130479394",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2134967712",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2161151688",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2140673705",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2610903912",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
+    },
+    {
+      "source": "OA_W2110483430",
+      "target": "OA_W4396721167",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 144
     }
   ]
 }

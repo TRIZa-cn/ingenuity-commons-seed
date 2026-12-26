@@ -133,3 +133,4 @@
 {"round": 136, "domain": "Physics", "mode": "bidirectional_top6", "timestamp": "2026-12-26T17:30:00Z", "frontier_expanded": 2, "new_nodes": 14, "new_edges": 12, "total_nodes": 1517, "total_edges": 2163}
 {"round": 137, "domain": "Math & GameTheory", "mode": "bidirectional_top6", "timestamp": "2026-12-26T17:39:48Z", "frontier_expanded": 2, "new_nodes": 11, "new_edges": 10, "total_nodes": 1528, "total_edges": 2173}
 {"round": 138, "domain": "World Models", "mode": "bidirectional_top6", "timestamp": "2026-12-26T17:49:53Z", "frontier_expanded": 2, "new_nodes": 0, "new_edges": 0, "total_nodes": 1528, "total_edges": 2173}
+{"round": 139, "domain": "Systems & Standards", "mode": "bidirectional_top6", "timestamp": "2026-12-26T17:59:37Z", "frontier_expanded": 2, "new_nodes": 10, "new_edges": 8, "total_nodes": 1538, "total_edges": 2181}

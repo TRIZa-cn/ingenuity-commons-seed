@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-26T17:49:54Z",
+  "generatedAt": "2026-12-26T17:59:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 1528,
-    "totalEdges": 2173,
+    "totalNodes": 1538,
+    "totalEdges": 2181,
     "curatedPillars": 24,
-    "autoCrawledNodes": 1504,
-    "completedRounds": 138,
-    "lastUpdatedAt": "2026-12-26T17:49:54Z"
+    "autoCrawledNodes": 1514,
+    "completedRounds": 139,
+    "lastUpdatedAt": "2026-12-26T17:59:37Z"
   },
   "nodes": [
     {
@@ -1958,6 +1958,22 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=1,817); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2140958645",
+      "title": "Dissemination of System Time",
+      "authors": "C. Ellingson; R.J. Kulpinski",
+      "year": 1973,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1109/tcom.1973.1091674",
+      "openalex_id": "https://openalex.org/W2140958645",
+      "cited_by_count": 60,
+      "ref_count": 27,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=60); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2154831602",
       "title": "On self tuning regulators",
       "authors": "Karl Johan Åström; Björn Wittenmark",
@@ -2564,6 +2580,22 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,458); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2047482026",
+      "title": "The implementation of reliable distributed multiprocess systems",
+      "authors": "Leslie Lamport",
+      "year": 1978,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1016/0376-5075(78)90045-4",
+      "openalex_id": "https://openalex.org/W2047482026",
+      "cited_by_count": 298,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=298); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2047925852",
       "title": "Secure communications over insecure channels",
       "authors": "Ralph C. Merkle",
@@ -2626,6 +2658,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 HighImpactSeed (Cybersecurity; OpenAlex cited_by=2,743); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3137220996",
+      "title": "Time, clocks, and the ordering of events in a distributed system",
+      "authors": "Leslie Lamport",
+      "year": 1978,
+      "domain": "Systems & Standards",
+      "tier": "L139_HighImpactSeed",
+      "doi": "10.1145/359545.359563",
+      "openalex_id": "https://openalex.org/W3137220996",
+      "cited_by_count": 11062,
+      "ref_count": 3,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 HighImpactSeed (Systems & Standards; cited_by=11,062); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W4232836212",
@@ -2802,6 +2850,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 65,
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=722); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2110765100",
+      "title": "A Majority consensus approach to concurrency control for multiple copy databases",
+      "authors": "Robert H. Thomas",
+      "year": 1979,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/320071.320076",
+      "openalex_id": "https://openalex.org/W2110765100",
+      "cited_by_count": 1126,
+      "ref_count": 4,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=1,126); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2141420453",
@@ -5810,6 +5874,22 @@
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=3,599); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2117260615",
+      "title": "Managing update conflicts in Bayou, a weakly connected replicated storage system",
+      "authors": "Doug Terry; Marvin M. Theimer; Karin Petersen et al.",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/224056.224070",
+      "openalex_id": "https://openalex.org/W2117260615",
+      "cited_by_count": 926,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=926); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2118615399",
       "title": "Neural Mechanisms of Selective Visual Attention",
       "authors": "Robert Desimone; John Duncan",
@@ -6146,6 +6226,22 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=11,449); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2111586962",
+      "title": "The dangers of replication and a solution",
+      "authors": "Jim Gray; Pat Helland; Patrick E. O׳Neil et al.",
+      "year": 1996,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/233269.233330",
+      "openalex_id": "https://openalex.org/W2111586962",
+      "cited_by_count": 798,
+      "ref_count": 7,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=798); awaiting volunteer Byline E1-t audit."
+    },
+    {
       "id": "OA_W2112076978",
       "title": "Experiments with a new boosting algorithm",
       "authors": "Yoav Freund; Robert E. Schapire",
@@ -6400,6 +6496,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=7,330); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2020765652",
+      "title": "Consistent hashing and random trees: distributed caching protocols for relieving hot spots on the World Wide Web",
+      "authors": "David Ron Karger; Eric Lehman; Tom Leighton et al.",
+      "year": 1997,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/258533.258660",
+      "openalex_id": "https://openalex.org/W2020765652",
+      "cited_by_count": 2433,
+      "ref_count": 8,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=2,433); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2022995207",
@@ -8014,6 +8126,38 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 45,
       "summary": "Round-45 TopAncestor (Computing & AI; OpenAlex cited_by=6,035); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2123820820",
+      "title": "Storage management and caching in PAST, a large-scale, persistent peer-to-peer storage utility",
+      "authors": "Antony I.T. Rowstron; Peter Druschel",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/502034.502053",
+      "openalex_id": "https://openalex.org/W2123820820",
+      "cited_by_count": 939,
+      "ref_count": 24,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=939); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2126022651",
+      "title": "SEDA: an architecture for well-conditioned, scalable internet services",
+      "authors": "Matt Welsh; David E. Culler; Eric A. Brewer",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "tier": "L139_TopAncestor",
+      "doi": "10.1145/502034.502057",
+      "openalex_id": "https://openalex.org/W2126022651",
+      "cited_by_count": 624,
+      "ref_count": 29,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=624); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2127625785",
@@ -10494,6 +10638,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=999); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2153704625",
+      "title": "Dynamo: amazon's highly available key-value store",
+      "authors": "Giuseppe DeCandia; Deniz Hastorun; Madan Jampani et al.",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "tier": "L139_HighImpactSeed",
+      "doi": "10.1145/1294261.1294281",
+      "openalex_id": "https://openalex.org/W2153704625",
+      "cited_by_count": 3697,
+      "ref_count": 19,
+      "expandable": true,
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139,
+      "summary": "Round-139 HighImpactSeed (Systems & Standards; cited_by=3,697); awaiting volunteer Byline E1-t audit."
     },
     {
       "id": "OA_W2153890685",
@@ -39641,6 +39801,62 @@
       "relation": "cited_ancestor_candidate",
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137
+    },
+    {
+      "source": "OA_W2047482026",
+      "target": "OA_W3137220996",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2140958645",
+      "target": "OA_W3137220996",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2020765652",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2110765100",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2123820820",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2117260615",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2111586962",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
+    },
+    {
+      "source": "OA_W2126022651",
+      "target": "OA_W2153704625",
+      "relation": "cited_ancestor_candidate",
+      "evidence_tier": "E0_auto_citation_crawl",
+      "crawler_round": 139
     }
   ]
 }

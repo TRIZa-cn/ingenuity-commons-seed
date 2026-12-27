@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T17:44:07Z",
+  "generatedAt": "2026-12-27T18:04:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2235,
-    "totalEdges": 2918,
+    "totalNodes": 2247,
+    "totalEdges": 2930,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 525,
-    "completedRounds": 170,
-    "lastUpdatedAt": "2026-12-27T17:44:07Z"
+    "swarmNodes": 537,
+    "completedRounds": 171,
+    "lastUpdatedAt": "2026-12-27T18:04:25Z"
   },
   "nodes": [
     {
@@ -460,6 +460,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1934, cited=3,526) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2137591261",
+      "title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
+      "year": 1934,
+      "domain": "Humanities, Education & Policy",
+      "authors": "C. J. Clopper; E. S. Pearson",
+      "doi": "10.1093/biomet/26.4.404",
+      "cited_by_count": 7153,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1934, cited=7,153) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2331612920",
@@ -3231,6 +3245,20 @@
       "summary": "Round-143 TopAncestor (Computing & AI; cited_by=56); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W573599649",
+      "title": "Party systems and voter alignments : cross-national perspectives",
+      "year": 1967,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Seymour Martin Lipset; Stein Rokkan",
+      "doi": null,
+      "cited_by_count": 4347,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1967, cited=4,347) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W85844224",
       "title": "Organization and environment",
       "year": 1967,
@@ -5985,6 +6013,20 @@
       "summary": "Round-139 TopAncestor (Systems & Standards; cited_by=1,126); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2121044470",
+      "title": "A Simple Sequentially Rejective Multiple Test Procedure",
+      "year": 1979,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Sture Holm",
+      "doi": null,
+      "cited_by_count": 36760,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1979, cited=36,760) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2141420453",
       "title": "How to share a secret",
       "authors": "Adi Shamir",
@@ -6136,6 +6178,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1980, cited=952) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W153048087",
+      "title": "The Printing Press as an Agent of Change",
+      "year": 1980,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Elizabeth L. Eisenstein",
+      "doi": "10.1017/cbo9781107049963",
+      "cited_by_count": 1799,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (1980, cited=1,799) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1567885833",
@@ -8119,6 +8175,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=355) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2143457654",
+      "title": "Identifiability, Exchangeability, and Epidemiological Confounding",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Sander Greenland; James M. Robins",
+      "doi": "10.1093/ije/15.3.413",
+      "cited_by_count": 776,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1986, cited=776) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2149706766",
@@ -11759,6 +11829,20 @@
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=1,904); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W267114332",
+      "title": "The Comparative Method",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "authors": "David Collier",
+      "doi": null,
+      "cited_by_count": 224,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1993, cited=224) via antig-thinkpad-v2."
+    },
+    {
       "id": "H_GIBBONS_1994",
       "title": "The New Production of Knowledge: The Dynamics of Science and Research in Contemporary Societies",
       "authors": "Michael Gibbons, Camille Limoges, Helga Nowotny, Simon Schwartzman, Peter Scott, Martin Trow",
@@ -13813,6 +13897,20 @@
       "summary": "Round-57 TopAncestor (World Models; OpenAlex cited_by=6,072); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W136741111",
+      "title": "Confidence in Political and Private Institutions",
+      "year": 1998,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Ola Listhaug; Matti Wiberg",
+      "doi": "10.1093/0198294735.003.0010",
+      "cited_by_count": 151,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1998, cited=151) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1486855687",
       "title": "Two Cold Atoms in a Harmonic Trap",
       "year": 1998,
@@ -14851,6 +14949,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=315) via antig-thinkpad."
     },
     {
+      "id": "OA_W205834801",
+      "title": "Field theory in comparative context: A new paradigm for media studies",
+      "year": 1999,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Rodney Benson",
+      "doi": "10.1023/a:1006982529917",
+      "cited_by_count": 495,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1999, cited=495) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2075382077",
       "title": "Stereotype Threat and Women's Math Performance",
       "authors": "Steven James Spencer; Claude M. Steele; Diane M. Quinn",
@@ -15777,6 +15889,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 96,
       "summary": "Round-96 TopDescendant (World Models; OpenAlex cited_by=2,518); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W235546266",
+      "title": "Watchdog journalism in South America : news, accountability, and democracy",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Silvio Waisbord",
+      "doi": null,
+      "cited_by_count": 691,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (2000, cited=691) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W28957472",
@@ -18226,6 +18352,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopAncestor (Cybersecurity; OpenAlex cited_by=809); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1569736468",
+      "title": "Permutation, Parametric and Bootstrap Tests of Hypotheses",
+      "year": 2005,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Phillip I. Good",
+      "doi": "10.1007/b138696",
+      "cited_by_count": 1063,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (2005, cited=1,063) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1573820523",
@@ -23187,6 +23327,20 @@
       "summary": "Round-44 TopAncestor (Computing & AI; OpenAlex cited_by=19,283); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2152065333",
+      "title": "Smart, useful, scary, creepy: perceptions of online behavioral advertising",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Blase Ur; Pedro Giovanni Leon; Lorrie Faith Cranor; Richard Shay; Yang Wang",
+      "doi": "10.1145/2335356.2335362",
+      "cited_by_count": 512,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (2012, cited=512) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2158782408",
       "title": "MuJoCo: A physics engine for model-based control",
       "authors": "Emanuel V. Todorov; Tom Erez; Yuval Tassa",
@@ -23701,6 +23855,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61,
       "summary": "Round-61 TopDescendant (Cybersecurity; OpenAlex cited_by=2,082); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2095932468",
+      "title": "Discrimination in online ad delivery",
+      "year": 2013,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Latanya Sweeney",
+      "doi": "10.1145/2447976.2447990",
+      "cited_by_count": 789,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2013, cited=789) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2100831964",
@@ -56033,6 +56201,90 @@
     {
       "source": "OA_W4252364404",
       "target": "OA_W2110765100",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W573599649",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W153048087",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W235546266",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W205834801",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W267114332",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W136741111",
+      "target": "OA_W1512096531",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121044470",
+      "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2137591261",
+      "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1569736468",
+      "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095932468",
+      "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2143457654",
+      "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2152065333",
+      "target": "OA_W1648303880",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

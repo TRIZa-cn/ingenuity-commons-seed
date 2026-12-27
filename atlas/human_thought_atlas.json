@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T22:54:20Z",
+  "generatedAt": "2026-12-27T23:04:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2498,
-    "totalEdges": 3226,
+    "totalNodes": 2505,
+    "totalEdges": 3235,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 788,
-    "completedRounds": 200,
-    "lastUpdatedAt": "2026-12-27T22:54:20Z"
+    "swarmNodes": 795,
+    "completedRounds": 201,
+    "lastUpdatedAt": "2026-12-27T23:04:28Z"
   },
   "nodes": [
     {
@@ -2127,6 +2127,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=2,867); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1999538654",
+      "title": "Asymptotic Normality and Efficiency of Certain Nonparametric Test Statistics",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "Herman Chernoff; I. Richard Savage",
+      "doi": "10.1214/aoms/1177706436",
+      "cited_by_count": 577,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1958, cited=577) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2012796155",
       "title": "Photovoltaic Effect and Photoconductivity in Laminated Organic Systems",
       "year": 1958,
@@ -3671,6 +3685,20 @@
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=322); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2040333653",
+      "title": "Image Restoration by the Method of Least Squares",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Carl W. Helstrom",
+      "doi": "10.1364/josa.57.000297",
+      "cited_by_count": 521,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1967, cited=521) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2058730894",
       "title": "Scientific Output and Recognition: A Study in the Operation of the Reward System in Science",
       "year": 1967,
@@ -4197,6 +4225,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=180); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2139480859",
+      "title": "The Kinoform: A New Wavefront Reconstruction Device",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Louis B. Lesem; P. Hirsch; J. A. Jordan",
+      "doi": "10.1147/rd.132.0150",
+      "cited_by_count": 687,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1969, cited=687) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2145821613",
@@ -4869,6 +4911,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1971, cited=663) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1484412996",
+      "title": "A practical algorithm for the determination of phase from image and diffraction plane pictures",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "R.W. Gerchberg",
+      "doi": null,
+      "cited_by_count": 6994,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=6,994) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1536990986",
+      "title": "Speech Analysis Synthesis and Perception",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "James L. Flanagan",
+      "doi": "10.1007/978-3-662-01562-9",
+      "cited_by_count": 1597,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1972, cited=1,597) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1675757446",
@@ -5915,6 +5985,20 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W1520822062",
+      "title": "The Phase Correlation Image Alignment Methed",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": "Charles D. Kuglin",
+      "doi": null,
+      "cited_by_count": 1445,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=1,445) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1524975913",
@@ -7832,6 +7916,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1980, cited=1,613) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2095992616",
+      "title": "Signal reconstruction from phase or magnitude",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "Monson H. Hayes III; Jae S. Lim; Alan V. Oppenheim",
+      "doi": "10.1109/tassp.1980.1163463",
+      "cited_by_count": 427,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1980, cited=427) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2098162425",
@@ -61870,6 +61968,69 @@
     {
       "source": "OA_W2041799448",
       "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1484412996",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1536990986",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1520822062",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2139480859",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040333653",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095992616",
+      "target": "OA_W264456315",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3044681081",
+      "target": "OA_W2148347826",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967228187",
+      "target": "OA_W2148347826",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999538654",
+      "target": "OA_W2148347826",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

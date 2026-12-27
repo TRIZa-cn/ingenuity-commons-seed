@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-27T02:17:36Z",
+  "generated_utc": "2026-12-27T02:27:00Z",
   "counts": {
-    "atlas_nodes": 1847,
-    "atlas_edges": 2487,
+    "atlas_nodes": 1851,
+    "atlas_edges": 2491,
     "p1_fulltext_edges": 6781,
-    "two_hop_paths_in_atlas": 7895
+    "two_hop_paths_in_atlas": 7899
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1400499,
-    "atlas_monolithic_json_bytes": 1723286,
-    "atlas_parquet_plus_csr_bytes": 144766,
+    "atlas_shards_jsonl_bytes": 1402772,
+    "atlas_monolithic_json_bytes": 1726211,
+    "atlas_parquet_plus_csr_bytes": 145086,
     "atlas_compression_ratio_vs_monolithic": 11.9,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 118.93,
-    "duckdb_parquet_cross_domain_join_ms": 174.97,
-    "csr_full_graph_2hop_scan_ms": 20.81
+    "parse_raw_jsonl_shards_ms": 116.38,
+    "duckdb_parquet_cross_domain_join_ms": 238.21,
+    "csr_full_graph_2hop_scan_ms": 36.4
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 97377,
-      "sha256": "bf01b52f13f5df6037d033b8ce63ae8da69ff8b1d10ee80adcf476a84aa51707"
+      "bytes": 97598,
+      "sha256": "f012bd8929ad6c77f4696e2ee1b84b70f5dc1b2df422731e147cfa15fbb34ab7"
     },
     "edges.parquet": {
-      "bytes": 31954,
-      "sha256": "1d2c739ae8a5c42a6b6d43212519d86dd3810dd9eb4ef2c85646c2ce2c207397"
+      "bytes": 32037,
+      "sha256": "a19997a341ff42cafe1310ee15d9fa08f2fff8d33d6b87fbd1afb05d886e620d"
     },
     "graph_csr.npz": {
-      "bytes": 15435,
-      "sha256": "14558ebd83e50fbd877314eb5d1e7156e619b982819c012840b1ff7cea6ac1f4"
+      "bytes": 15451,
+      "sha256": "f22eda1efc8a7a4fca7d70f25057d50943a644d4e5a947cf1e44d9d2b3df1b23"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "664690efbefa91f2e29db1655266cceaa77fc2a2e2c84693bc58c22ddf1024e6"
     }
   },
-  "merkle_root_sha256": "2d50d4b0d7e70fd0cec5d4fc228fc5278d24d8190cb05df6e519aa39a6f0ade9"
+  "merkle_root_sha256": "7b71e84e2b77cddccdad551f94519e4c9a6d7c5daa628de1de9a8113a59df0fc"
 }

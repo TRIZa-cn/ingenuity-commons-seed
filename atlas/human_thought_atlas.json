@@ -29663,6 +29663,70 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1957, cited=510) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2025490132",
+      "title": "Evolutionary games and spatial chaos",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Martin A. Nowak",
+        "Robert Mccredie May"
+      ],
+      "doi": "10.1038/359826a0",
+      "cited_by_count": 4821,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1992, cited=4,821) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1976624377",
+      "title": "Belief in the law of small numbers.",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Amos Tversky",
+        "Daniel J. Kahneman"
+      ],
+      "doi": "10.1037/h0031322",
+      "cited_by_count": 3752,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1971, cited=3,752) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2079199322",
+      "title": "Comparison of Bayesian and regression approaches to the study of information processing in judgment",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Paul Slovic",
+        "Sarah Lichtenstein"
+      ],
+      "doi": "10.1016/0030-5073(71)90033-x",
+      "cited_by_count": 2104,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1971, cited=2,104) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2018507693",
+      "title": "Illusory correlation as an obstacle to the use of valid psychodiagnostic signs.",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Loren J. Chapman",
+        "Jean P. Chapman"
+      ],
+      "doi": "10.1037/h0027592",
+      "cited_by_count": 1148,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1969, cited=1,148) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -47071,6 +47135,34 @@
     {
       "source": "OA_W2031876963",
       "target": "OA_W285749399",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2025490132",
+      "target": "OA_W2112090702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1976624377",
+      "target": "OA_W4292157289",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2079199322",
+      "target": "OA_W4292157289",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2018507693",
+      "target": "OA_W4292157289",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

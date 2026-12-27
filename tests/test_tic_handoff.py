@@ -108,3 +108,14 @@ class Handoff(unittest.TestCase):
                        urllib.error.HTTPError("url",503,"gateway",{},None)):
             with patch.object(w.urllib.request,"urlopen",side_effect=reason),self.assertRaises(SystemExit):
                 w.fetch_oa_work("W1234")
+
+    def test_seams_do_not_count_islands_or_reverse_time(self):
+        from scripts.tic_seam_check import review
+        base={"nodes":[{"id":"old","year":1999}]}
+        self.assertEqual(len(review(base,self.meta)["disconnected"]),2)
+        base["nodes"][0]["id"]="OA_W12345"
+        self.assertEqual(review(base,self.meta)["connected"],1)
+        base["nodes"][0]["year"]=2022
+        report=review(base,self.meta)
+        self.assertEqual(report["connected"],0)
+        self.assertEqual(len(report["invalid_edges"]),1)

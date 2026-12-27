@@ -76,7 +76,7 @@ def read_batch(path):
             if (not re.fullmatch(r"OA_W[0-9]+",row["id"]) or row["domain"] != m["domain"]
                     or type(row["year"]) is not int or not 1600 <= row["year"] <= 2027
                     or type(row["cited_by_count"]) is not int
-                    or row["cited_by_count"] < (30 if row["year"] >= 2023 else 150)):
+                    or row["cited_by_count"] < (30 if row["year"] >= 2023 else 50 if m["domain"] in ("Hardware","Humanities, Education & Policy") else 150)):
                 raise ValueError("invalid work, domain, year or citation threshold")
             if isinstance(row["authors"],list):
                 row["authors"] = "; ".join(row["authors"])

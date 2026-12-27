@@ -508,41 +508,44 @@ def render(split=False):
     </div>
     <p>所有核心审计与谱系工具均坚持 <b>100% 本地优先、离线可跑、零云端上传</b>，保障科研草稿与商业机密安全。</p>
     <div class="tool-grid">
+      <div class="tool-card" style="border-color:rgba(16,185,129,0.55);background:rgba(16,185,129,0.08)">
+        <b>1. 外部志愿者 30 秒一键启动包（RC2.4 · 推荐）</b>
+        <div class="sub">免注册、免审批、免 Git · 支持两下回车或 <code>python -B run.py --auto</code> 自动分配 <code>v-</code> 公开代号并按 10 大学科缺口补图，只读查 OpenAlex、绝不自动上传。</div>
+        <a href="https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip" target="_blank">下载 TIC-Worker-RC2.4.zip →</a><br/>
+        <a href="https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip.sha256" target="_blank" style="font-size:11.5px;color:#34d399">官方整包 SHA-256 校验清单 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md" target="_blank" style="font-size:11.5px;color:#93c5fd">10 秒转发话术卡 →</a>
+      </div>
       <div class="tool-card">
-        <b>1. 倕思桌面端 &amp; 插件下载中心</b>
+        <b>2. 倕思桌面端 &amp; 插件下载中心</b>
         <div class="sub">TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（含问题分析、构思、决策、谱系）。</div>
         <a href="https://triza.cn/app/#downloads" target="_blank">前往 triza.cn/app/#downloads →</a>
       </div>
       <div class="tool-card">
-        <b>2. triza-byline（过程溯源与谱系 CLI）</b>
-        <div class="sub">Apache-2.0 · 生成人机协作与参考文献二维贡献谱系（R(t) 与 F(t,H) 分栏）、交互 DAG 渲染与防刷门禁。</div>
-        <a href="https://github.com/TRIZa-cn/triza-byline" target="_blank">GitHub: TRIZa-cn/triza-byline →</a>
+        <b>3. triza-byline &amp; triza-paper-audit（离线审计 CLI）</b>
+        <div class="sub">Apache-2.0 · 生成人机协作二维贡献谱系 + 本地科研诚信审计（statcheck / GRIM / GRIMMER / Carlisle / SPRITE / RNG / FDRS / 图像取证）。</div>
+        <a href="https://github.com/TRIZa-cn/triza-byline" target="_blank">triza-byline →</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">triza-paper-audit →</a>
       </div>
       <div class="tool-card">
-        <b>3. triza-paper-audit v1.0.1（本地论文诚信审计）</b>
-        <div class="sub">Apache-2.0 · 离线集成 statcheck、GRIM/GRIMMER、Carlisle、SPRITE、MT19937 RNG 匹配、FDRS、pHash/Copy-Move 图像取证与硬件 Roofline。</div>
-        <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">GitHub: TRIZa-cn/triza-paper-audit →</a>
-      </div>
-      <div class="tool-card">
-        <b>4. TIC 人类思想谱系公地数据仓</b>
-        <div class="sub">CC BY-SA 4.0 数据 + Apache-2.0 校验脚本 · 开放 PR 通道，支持在线预览与本地离线复算。</div>
-        <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">GitHub: ingenuity-commons-seed →</a>
+        <b>4. TIC 演进脉络星河全图 &amp; 开源公地仓</b>
+        <div class="sub">CC BY-SA 4.0 数据 + Apache-2.0 代码 · 交互星河总览、Parquet 机器优先湖仓与 Append-Only PR 校验器。</div>
+        <a href="river.html" target="_blank">打开演进脉络星河图 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">GitHub 仓库 →</a>
       </div>
     </div>
-    <h3>3 步参与共建（5 分钟上手）</h3>
-    <pre># 1. 克隆并安装本地开源工具（Node.js &gt;= 20 / Python &gt;= 3.10）
-git clone https://github.com/TRIZa-cn/triza-byline.git
-git clone https://github.com/TRIZa-cn/triza-paper-audit.git
-git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
+    <h3>路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）</h3>
+    <pre># 1. 下载 TIC-Worker-RC2.4.zip 并核对官方 SHA-256：
+#    bd8329c6941e56d206efe99009e3ca9daee1775074169906136efeace5b65e69
+# 2. 解压到独立目录，Windows 双击 run.bat 按两次回车（macOS/Linux: sh run.sh），
+#    或直接让本机 AI Agent 运行（免申请代号和学科，自动选 10 支柱中最薄弱学科）：
+python -B run.py --check
+python -B run.py --auto
 
-# 2. 在本机离线审计未发表草稿（零云端泄露）或生成脱敏贡献谱系
-node triza-paper-audit/bin/paper-audit.mjs --input my_audit_spec.json
-node triza-byline/bin/byline-lineage.mjs --in my_lineage.json --mode contribution2d
-
-# 3. Fork ingenuity-commons-seed，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
+# 3. 跑完一轮后，将生成的 TIC-*.zip 与终端打印的 TIC-SUBMIT 一行交回邀请人即可！
+#    私密认领凭证自动保存在本机 ~/.tic-volunteer/claims/（请私密备份，切勿分享）。</pre>
+    <h3>路径 B：开发者 Git PR 进阶通道（本地离线审计 + Append-Only 追加）</h3>
+    <pre>git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
+cd ingenuity-commons-seed
 python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
-# 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核（提交者不可自批，AI 仅做初筛）后永久署名并入全图！</pre>
-    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>正在投稿或申请专利的工作可按 <code>triza.ingenuity.placeholder_commitment.v1</code> 仅提交含 SHA-256 <code>commitmentDigest</code> 的未拆分占位回执（不暴露正文，详见 <code>VOLUNTEER-CONTRIBUTION-GUIDE.md</code>），待正式公开后再追加补全节点与边。</p>
+# 校验 PASS 后提交 Pull Request；经自动 CI 与独立人类复核后永久署名并入全图！</pre>
+    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>尚未发表的科研工作可按 <code>triza.ingenuity.placeholder_commitment.v1</code> 仅提交含 SHA-256 <code>commitmentDigest</code> 的承诺占位（不暴露正文，详见 <code>VOLUNTEER-CONTRIBUTION-GUIDE.md</code>），待正式公开后再追加补全节点与边。</p>
   </div>
 </div>
 <script>

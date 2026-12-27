@@ -21,43 +21,61 @@
 
 Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</sup> ([triza.cn](https://triza.cn))**, an end-to-end ideation and development platform grounded in TRIZ methodology. Having validated these methods across real scientific and engineering projects, we now open our experience and tooling via the collaboration network **TRIZ<sup>a</sup>Net** to launch **TRIZ<sup>a</sup> Ingenuity Commons (TIC)**—an open, append-only, verifiable **Atlas of Human Thought Lineage**. We invite researchers, engineers, students, and domain enthusiasts worldwide to co-build and audit the atlas via GitHub Pull Requests, with zero privacy leakage (unpublished manuscripts support **Commit-Now, Reveal-Later** SHA-256 placeholders).
 
-目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈与系统标准等 **1,150+ 核心节点、1,660+ 有向边与 670 条 Append-Only 核验/补正记录**，支持多视角搜索与双击下钻查看前序工作贡献率）：
-- 🌐 **在线交互全图**：https://triza-cn.github.io/ingenuity-commons-seed/
-- 📊 **CISH 跨三学科（AI/世界模型、网络安全、物理）1,453 篇论文实证四联主图**：[docs/fig_cish_p0_p1_p2.svg](docs/fig_cish_p0_p1_p2.svg)
-- 📄 **CISH 论文 arXiv v1.1 完整稿**：[docs/CISH_arXiv_v1.1.pdf](docs/CISH_arXiv_v1.1.pdf) · [docs/CISH_Manuscript_v1.1_arXiv_Ready.md](docs/CISH_Manuscript_v1.1_arXiv_Ready.md)
+目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈、系统标准、硬件、化学材料与人文教育科技政策等 **10 大支柱、2,100+ 核心节点、2,700+ 有向边与 670 条 Append-Only 核验/补正记录**，并配备机器优先 Apache Parquet/CSR 湖仓，支持演进脉络星河总览与多视角下钻查看贡献率）：
+- ✨ **演进脉络 · 交互星河全图（推荐直览）**：https://triza-cn.github.io/ingenuity-commons-seed/river.html
+- 🌐 **深度谱系探索器（10 支柱搜索/下钻）**：https://triza-cn.github.io/ingenuity-commons-seed/
+- 🚀 **外部志愿者 30 秒上手指南 & 邀请人 10 秒转发话术卡**：[docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)
+- 📜 **开放科学贡献协议与量级评价规范（v1.2，含证伪加权、双盲两队与 TRIZ×朗道对数尺）**：[docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md](docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md)
+- 🎓 **高校研究生课程共建倡议书（首批 10 校精锐试点）**：[docs/BUPT_GRADUATE_SCHOOL_INITIATIVE_TIC.md](docs/BUPT_GRADUATE_SCHOOL_INITIATIVE_TIC.md)
+- 🌍 **2027 北京世界数据大会（WDO）专题分论坛议题建议书**：[docs/WDO_2027_WORLD_DATA_CONGRESS_FORUM_PROPOSAL.md](docs/WDO_2027_WORLD_DATA_CONGRESS_FORUM_PROPOSAL.md)
 - 🔮 **World Models 2026–2030 盲封前瞻预测协议**：[docs/WORLD-MODELS-FORECAST-2026-2030.md](docs/WORLD-MODELS-FORECAST-2026-2030.md)
-- 📐 **核心架构白皮书（LOD 分层 + Snap-Rounding + Append-Only 商图）**：[docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md](docs/ARCHITECTURE-LOD-SNAP-UNIONFIND.md)
 
 ---
 
-## 二、开源工具下载与离线使用方法（100% 本地优先，零隐私泄露）
+## 二、开源工具下载与零门槛参与方式（100% 本地优先，零隐私泄露）
 
 | 工具 / 仓库 | 定位与核心功能 | 下载 / 获取地址 | 许可 |
 | :--- | :--- | :--- | :---: |
+| **`TIC-Worker-RC2.4.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.4.zip](https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip) · [官方 SHA-256](https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
 | **倕思桌面端 & 插件中心** | TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（问题分析、构思、决策、谱系） | https://triza.cn/app/#downloads | 免费/开源生态 |
 | **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | https://github.com/TRIZa-cn/triza-byline | Apache-2.0 |
 | **`triza-paper-audit` (`v1.0.1`)** | 100% 本地离线科研诚信审计器（内置 `statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、`MT19937 RNG`、`FDRS`、`pHash/Copy-Move` 图像取证与硬件 Roofline） | https://github.com/TRIZa-cn/triza-paper-audit | Apache-2.0 |
-| **`ingenuity-commons-seed` (TIC)** | 公共思想谱系数据仓、多视角交互图谱浏览器与自动 Append-Only PR 校验器 | https://github.com/TRIZa-cn/ingenuity-commons-seed | Apache-2.0 / CC BY-SA 4.0 |
+| **`ingenuity-commons-seed` (TIC)** | 公共思想谱系数据仓、星河与深度双视角交互浏览器、Parquet 湖仓与自动 Append-Only PR 校验器 | https://github.com/TRIZa-cn/ingenuity-commons-seed | Apache-2.0 / CC BY-SA 4.0 |
 
-### 志愿者 3 步参与指南（5 分钟上手）
+### 路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）
 
 ```bash
-# 第 1 步：克隆本地开源工具（Node.js >= 20 / Python >= 3.10）
+# 第 1 步：下载 TIC-Worker-RC2.4.zip 并核对官方整包 SHA-256：
+#   bd8329c6941e56d206efe99009e3ca9daee1775074169906136efeace5b65e69
+# 解压到独立目录（需 Python 3.11+），可先离线自检：
+python -B run.py --check
+
+# 第 2 步：无需申请代号或学科！Windows 双击 run.bat 按两次回车（macOS/Linux: sh run.sh），
+# 或直接命令行 / 交给本机 AI Agent 运行一轮（自动分配 v- 公开代号并按 10 支柱缺口自动选科）：
+python -B run.py --auto
+
+# 第 3 步：只回传本轮新生成的 TIC-*.zip 与终端打印的 TIC-SUBMIT 一行给邀请人即可！
+# （私密认领凭证保存在本机 ~/.tic-volunteer/claims/，请私密备份，切勿分享或上传。）
+```
+
+### 路径 B：开发者 Git PR 进阶参与（本地离线审计 + Append-Only 追加）
+
+```bash
 git clone https://github.com/TRIZa-cn/triza-byline.git
 git clone https://github.com/TRIZa-cn/triza-paper-audit.git
 git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
 
-# 第 2 步：在本机离线审计草稿或生成脱敏贡献谱系（绝不上传云端）
+# 在本机离线审计草稿或生成脱敏贡献谱系（绝不上传云端）
 node triza-paper-audit/bin/paper-audit.mjs --input my_audit_spec.json
 node triza-byline/bin/byline-lineage.mjs --in my_lineage.json --mode contribution2d
 
-# 第 3 步：Fork 本仓库，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
+# Fork 本仓库，向 atlas/shards/ 或 atlas/amendments/ 追加记录并本地校验
 cd ingenuity-commons-seed
 python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
-# 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核（提交者不可自批，AI 仅做初筛）后永久署名并入全图！
+# 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核后永久署名并入全图！
 ```
 
-> **保密期零顾虑（Commit-Now, Reveal-Later）**：尚未发表的论文或待审专利可按 `triza.ingenuity.placeholder_commitment.v1`（字段 `placeholderId` / `commitmentDigest`，详见 [VOLUNTEER-CONTRIBUTION-GUIDE.md](VOLUNTEER-CONTRIBUTION-GUIDE.md)）先仅提交含 `SHA-256` 摘要的承诺占位（不暴露正文），待正式公开后再以追加方式补全节点与边。
+> **未公开成果零顾虑（Commit-Now, Reveal-Later）**：尚未发表的科研工作可按 `triza.ingenuity.placeholder_commitment.v1`（字段 `placeholderId` / `commitmentDigest`，详见 [VOLUNTEER-CONTRIBUTION-GUIDE.md](VOLUNTEER-CONTRIBUTION-GUIDE.md)）先仅提交含 `SHA-256` 摘要的承诺占位（不暴露正文），待正式公开后再以追加方式补全节点与边。
 
 ---
 

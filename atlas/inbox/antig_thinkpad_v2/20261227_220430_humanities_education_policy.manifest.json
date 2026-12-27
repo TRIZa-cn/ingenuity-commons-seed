@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Humanities, Education & Policy",
+  "created_at_utc": "2026-12-27T22:04:30.796468+00:00",
+  "batch_file": "20261227_220430_humanities_education_policy.jsonl",
+  "batch_sha256": "fe2ca4914d1dcabf50871c80820c29ea1af7465750a09c940c69d1c2f8990f2b",
+  "new_nodes": 10,
+  "new_edges": 12
+}

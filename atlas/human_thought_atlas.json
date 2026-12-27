@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T21:54:21Z",
+  "generatedAt": "2026-12-27T22:04:31Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2452,
-    "totalEdges": 3169,
+    "totalNodes": 2462,
+    "totalEdges": 3181,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 742,
-    "completedRounds": 194,
-    "lastUpdatedAt": "2026-12-27T21:54:21Z"
+    "swarmNodes": 752,
+    "completedRounds": 195,
+    "lastUpdatedAt": "2026-12-27T22:04:31Z"
   },
   "nodes": [
     {
@@ -4050,6 +4050,20 @@
       "summary": "Round-128 TopAncestor (Biology & Med; cited_by=5,412); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2016874644",
+      "title": "Patent Statistics as a Measure of Technical Change",
+      "year": 1969,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William S. Comanor; Frederic M. Scherer",
+      "doi": "10.1086/259522",
+      "cited_by_count": 418,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1969, cited=418) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2018507693",
       "title": "Illusory correlation as an obstacle to the use of valid psychodiagnostic signs.",
       "year": 1969,
@@ -5599,6 +5613,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=374) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2121505103",
+      "title": "THE COMMODITY COMPOSITION OF INTERNATIONAL TRADE IN MANUFACTURES: AN EMPIRICAL ANALYSIS 1",
+      "year": 1974,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Edward E. Leamer",
+      "doi": "10.1093/oxfordjournals.oep.a041294",
+      "cited_by_count": 248,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1974, cited=248) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2131791649",
       "title": "Monitors: an operating system structuring concept",
       "year": 1974,
@@ -6723,6 +6751,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=311) via antig-thinkpad."
     },
     {
+      "id": "OA_W2094144709",
+      "title": "Relative Backwardness, Direct Foreign Investment, and the Transfer of Technology: A Simple Dynamic Model",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Ronald E. Findlay",
+      "doi": "10.2307/1885996",
+      "cited_by_count": 1695,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1978, cited=1,695) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2146855196",
       "title": "Estimating the Dimension of a Model",
       "authors": "Gideon Schwarz",
@@ -6893,6 +6935,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 122,
       "summary": "Round-122 TopAncestor (Hardware; cited_by=133); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971711898",
+      "title": "A Model of Innovation, Technology Transfer, and the World Distribution of Income",
+      "year": 1979,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Paul R. Krugman",
+      "doi": "10.1086/260755",
+      "cited_by_count": 1623,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1979, cited=1,623) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2011039300",
@@ -9647,6 +9703,20 @@
       "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=929); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2078030311",
+      "title": "Measurement and Effects of Attention to Media News",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Steven H. Chaffee; Joan Schleuder",
+      "doi": "10.1111/j.1468-2958.1986.tb00096.x",
+      "cited_by_count": 552,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1986, cited=552) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2086422007",
       "title": "Energy-Dependent State-Density Corrugation of a Graphite Surface as Seen by Scanning Tunneling Microscopy",
       "year": 1986,
@@ -10718,6 +10788,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=795) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2014177627",
+      "title": "Constructing the political spectacle",
+      "year": 1988,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Murray J. Edelman",
+      "doi": null,
+      "cited_by_count": 2332,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1988, cited=2,332) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029875668",
@@ -12266,6 +12350,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 54,
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=17,795); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1984901792",
+      "title": "Is Anyone Responsible? How Television Frames Political Issues",
+      "year": 1991,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Shanto Iyengar",
+      "doi": "10.7208/chicago/9780226388533.001.0001",
+      "cited_by_count": 4815,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1991, cited=4,815) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991544298",
@@ -13820,6 +13918,19 @@
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=1,232); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2083319565",
+      "title": "Out of order",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Thomas E. Patterson",
+      "doi": null,
+      "cited_by_count": 1828,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "summary": "Swarm-ingested landmark (1993, cited=1,828) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2092755522",
       "title": "The visible differences predictor: an algorithm for the assessment of image fidelity",
       "authors": "Scott J. Daly",
@@ -13899,6 +14010,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=1,904); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2141598607",
+      "title": "Messages Received: The Political Impact of Media Exposure",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Larry M. Bartels",
+      "doi": "10.2307/2939040",
+      "cited_by_count": 838,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1993, cited=838) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W267114332",
@@ -14991,6 +15116,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=4,612); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2335154748",
+      "title": "Political Environments, Cohesive Social Groups, and the Communication of Public Opinion",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert Huckfeldt; Paul Allen Beck; Russell J. Dalton; Jeffrey Levine",
+      "doi": "10.2307/2111668",
+      "cited_by_count": 454,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1995, cited=454) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4231127907",
@@ -60828,6 +60967,90 @@
     {
       "source": "OA_W1537151756",
       "target": "OA_W2010398371",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984901792",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014177627",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083319565",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2141598607",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078030311",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2335154748",
+      "target": "OA_W2001938430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2080476054",
+      "target": "OA_W1975737772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148086252",
+      "target": "OA_W1975737772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094144709",
+      "target": "OA_W1975737772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971711898",
+      "target": "OA_W1975737772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016874644",
+      "target": "OA_W1975737772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121505103",
+      "target": "OA_W1975737772",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

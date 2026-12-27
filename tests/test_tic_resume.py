@@ -61,3 +61,18 @@ class Resume(unittest.TestCase):
         self.assertIsNone(m.report()["total_usage_usd"])
         self.assertEqual(m.report()["missing_cost"], 1)
         self.assertNotIn("hidden", str(m.report()))
+
+    def test_rate_limit_redaction(self):
+        for reason in ('requests_per_second', 'daily_budget', 'private-text'):
+            with tempfile.TemporaryDirectory() as d:
+                b = Budget(d)
+                payload = ('{"reason":"%s","message":"private-text"}' % reason).encode()
+                error = HTTPError('hidden',429,'limited',{'Retry-After':'12'},io.BytesIO(payload))
+                f = Mock(side_effect=error)
+                for _ in range(2):
+                    with self.assertRaises(SystemExit):
+                        b.fetch('work',f)
+                f.assert_called_once()
+                self.assertEqual(b.meter.limit['reason'],reason if reason!='private-text' else 'unknown')
+                self.assertNotIn('private-text',b.stop.read_text())
+                self.assertEqual(b.meter.limit['wait_seconds'],12)

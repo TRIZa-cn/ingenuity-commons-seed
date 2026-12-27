@@ -34,3 +34,5 @@ RC2.3 内含程序、基准快照、PLAN.md 学科任务表和可选的本地 Ag
 
 ### RC2.3 计量试用
 TIC-USAGE 行仅统计本次启动的本轮请求。requests 是发出的调用次数，cache_hits 与 resumed 为缓存和断点复用次数。known_usage_usd 汇总服务返回的 X-RateLimit-Cost-USD；missing_cost 大于零时总额显示 null。多次续跑需合计各次用量。额度消耗不等于现金账单，未含模型、网络或设备成本。不回传密钥、完整日志、网址或账户信息。原 RC2.3 继续有效，更新时不要覆盖自己的 inbox。
+
+当收到 HTTP 429，TIC-USAGE 的 limit 只保留允许的原因码与建议等待秒数。requests_per_second 表示频率超限，daily_budget 表示日额度耗尽。unknown 代表缺少可识别的原因，不能据此推断额度耗尽。没有等待时间时仍需先人工核实。不要提交响应正文、密钥或账户截图。

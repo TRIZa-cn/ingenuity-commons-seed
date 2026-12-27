@@ -20,11 +20,25 @@ def delay(headers, now):
     return max(0,retry,reset)
 
 
+def limited_reason(exc):
+    """Keep only documented categories, never response text or account details."""
+    known = ("requests_per_second", "daily_budget", "broad_boolean_query",
+             "wide_or_filter", "semantic_search")
+    try:
+        data = json.loads(exc.read(8192))
+        if isinstance(data, dict) and data.get("reason") in known:
+            return data["reason"]
+    except (OSError, ValueError, AttributeError, RecursionError):
+        pass
+    return "unknown"
+
+
 class Meter:
     """Per-attempt aggregate only. Never log URLs, headers or identity."""
     def __init__(self):
         self.requests = self.known = self.cache = self.resume = 0
         self.usd = Decimal("0")
+        self.limit = None
 
     def charge(self, headers):
         try:
@@ -36,7 +50,7 @@ class Meter:
             pass
 
     def report(self):
-        return dict(requests=self.requests, cache_hits=self.cache, resumed=self.resume,
+        return dict(limit=self.limit, requests=self.requests, cache_hits=self.cache, resumed=self.resume,
                     missing_cost=self.requests-self.known, known_usage_usd=str(self.usd),
                     total_usage_usd=str(self.usd) if self.known == self.requests else None)
 
@@ -92,7 +106,9 @@ class Budget:
             if exc.code!=429:raise
             now=time.time()
             seconds=delay(exc.headers,now)
-            self.stop.write_text(json.dumps({"until":now+seconds if seconds else None}),"ascii")
+            self.meter.limit = dict(reason=limited_reason(exc), wait_seconds=seconds or None)
+            self.stop.write_text(json.dumps(dict(until=now+seconds if seconds else None,
+                                                **self.meter.limit)), "ascii")
             note=f"wait at least {seconds}s" if seconds else "unknown reset; manual review required"
             raise SystemExit("OpenAlex HTTP 429. Stopped without retry; "+note) from None
         if result:

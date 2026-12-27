@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Systems & Standards",
+  "created_at_utc": "2026-12-27T20:54:16.980936+00:00",
+  "batch_file": "20261227_205416_systems_standards.jsonl",
+  "batch_sha256": "2bff20c53d23e72601b49f14a2a0b937a9919d7cc274fabee0db186082946156",
+  "new_nodes": 7,
+  "new_edges": 8
+}

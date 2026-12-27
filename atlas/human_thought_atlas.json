@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T20:44:31Z",
+  "generatedAt": "2026-12-27T20:54:17Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2397,
-    "totalEdges": 3105,
+    "totalNodes": 2404,
+    "totalEdges": 3113,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 687,
-    "completedRounds": 187,
-    "lastUpdatedAt": "2026-12-27T20:44:31Z"
+    "swarmNodes": 694,
+    "completedRounds": 188,
+    "lastUpdatedAt": "2026-12-27T20:54:17Z"
   },
   "nodes": [
     {
@@ -3831,6 +3831,20 @@
       "summary": "Round-137 HighImpactSeed (Math & GameTheory; cited_by=882); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2078250023",
+      "title": "A constructive approach to the problem of program correctness",
+      "year": 1968,
+      "domain": "Systems & Standards",
+      "authors": "Edsger W. Dijkstra",
+      "doi": "10.1007/bf01933419",
+      "cited_by_count": 289,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1968, cited=289) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2103819762",
       "title": "Global Structure of the Kerr Family of Gravitational Fields",
       "year": 1968,
@@ -4535,6 +4549,20 @@
       "summary": "Round-64 TopAncestor (Computing & AI; OpenAlex cited_by=6,033); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2792939069",
+      "title": "The programming language pascal",
+      "year": 1971,
+      "domain": "Systems & Standards",
+      "authors": "Niklaus Wirth",
+      "doi": "10.1007/bf00264291",
+      "cited_by_count": 866,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=866) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3157578321",
       "title": "Class number, a theory of factorization, and genera",
       "year": 1971,
@@ -4807,6 +4835,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=404) via antig-thinkpad."
     },
     {
+      "id": "OA_W2335888987",
+      "title": "Structured multiprogramming",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "Per Brinch Hansen",
+      "doi": "10.1145/361454.361473",
+      "cited_by_count": 258,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=258) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2401610261",
       "title": "Reducibility among Combinatorial Problems",
       "authors": "Richard M. Karp",
@@ -4837,6 +4879,34 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=103); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3023216518",
+      "title": "Proof of correctness of data representations",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "Tony Hoare",
+      "doi": "10.1007/bf00289507",
+      "cited_by_count": 1257,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=1,257) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3146519985",
+      "title": "Towards a Theory of Parallel Programming",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "Tony Hoare",
+      "doi": "10.1007/978-1-4757-3472-0_6",
+      "cited_by_count": 249,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=249) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4012559",
@@ -5844,6 +5914,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1976, cited=1,250) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2130140280",
+      "title": "A data transfer protocol",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "N.V. Stenning",
+      "doi": "10.1016/0376-5075(76)90015-5",
+      "cited_by_count": 197,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=197) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4252364404",
@@ -7392,6 +7476,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1981, cited=357) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2038952689",
+      "title": "Proofs of Networks of Processes",
+      "year": 1981,
+      "domain": "Systems & Standards",
+      "authors": "Jayadev Misra; K. Mani Chandy",
+      "doi": "10.1109/tse.1981.230844",
+      "cited_by_count": 581,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=581) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040598998",
@@ -59610,6 +59708,62 @@
     {
       "source": "OA_W7006091237",
       "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3023216518",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2792939069",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049764332",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078250023",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2335888987",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3146519985",
+      "target": "OA_W2131791649",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038952689",
+      "target": "OA_W2741943953",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2130140280",
+      "target": "OA_W2741943953",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

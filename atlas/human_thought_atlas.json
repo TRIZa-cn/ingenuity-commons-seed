@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T17:34:37Z",
+  "generatedAt": "2026-12-27T17:44:07Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2231,
-    "totalEdges": 2910,
+    "totalNodes": 2235,
+    "totalEdges": 2918,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 521,
-    "completedRounds": 169,
-    "lastUpdatedAt": "2026-12-27T17:34:37Z"
+    "swarmNodes": 525,
+    "completedRounds": 170,
+    "lastUpdatedAt": "2026-12-27T17:44:07Z"
   },
   "nodes": [
     {
@@ -5067,6 +5067,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=7,205) via antig-thinkpad."
     },
     {
+      "id": "OA_W1991199257",
+      "title": "The notions of consistency and predicate locks in a database system",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "Kapali P. Eswaran; Jim Gray; Raymond A. Lorie; Irving L. Traiger",
+      "doi": "10.1145/360363.360369",
+      "cited_by_count": 2224,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=2,224) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2012857639",
       "title": "Riemann's hypothesis and tests for primality",
       "authors": "Gary Lee Miller",
@@ -5130,6 +5144,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,494); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4252364404",
+      "title": "Ethernet: distributed packet switching for local computer networks",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "Robert Melancton Metcalfe; David R. Boggs",
+      "doi": "10.1145/360248.360253",
+      "cited_by_count": 1844,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=1,844) via antig-thinkpad-v2."
     },
     {
       "id": "S_DIFFIE_1976",
@@ -12094,6 +12122,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Physics; cited_by=27,844); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W135863099",
+      "title": "The Cascades Framework for Query Optimization.",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Goetz Graefe",
+      "doi": null,
+      "cited_by_count": 433,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=433) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1503432700",
@@ -19768,6 +19810,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=1,017); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2154894831",
+      "title": "Map-reduce-merge: simplified relational data processing on large clusters",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Hung‐Chih Yang; Ali Dasdan; Ruey-Lung Hsiao; D. Stott Parker",
+      "doi": "10.1145/1247480.1247602",
+      "cited_by_count": 834,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=834) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2156858199",
@@ -55921,6 +55977,62 @@
     {
       "source": "OA_W1574539612",
       "target": "OA_W1605552950",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4238584892",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2100830825",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098935637",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2154894831",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2119714163",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W135863099",
+      "target": "OA_W2119400430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991199257",
+      "target": "OA_W2110765100",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4252364404",
+      "target": "OA_W2110765100",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

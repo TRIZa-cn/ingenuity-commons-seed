@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T06:37:06Z",
+  "generatedAt": "2026-12-27T06:47:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2104,
-    "totalEdges": 2761,
+    "totalNodes": 2114,
+    "totalEdges": 2773,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:37:06Z"
+    "lastUpdatedAt": "2026-12-27T06:47:20Z"
   },
   "nodes": [
     {
@@ -627,6 +627,21 @@
       "summary": "Articulates the Mertonian ethos of science (CUDOS: Communalism, Universalism, Disinterestedness, Organized Skepticism) underpinning open non-exclusive knowledge commons."
     },
     {
+      "id": "OA_W2005047575",
+      "title": "The Brownian Movement and Stochastic Equations",
+      "year": 1942,
+      "domain": "Hardware",
+      "authors": [
+        "J. L. Doob"
+      ],
+      "doi": "10.2307/1968873",
+      "cited_by_count": 795,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1942, cited=795) via antig-thinkpad."
+    },
+    {
       "id": "OA_W2008669501",
       "title": "Some Properties of Solutions of Long-chain Compounds.",
       "year": 1942,
@@ -897,6 +912,21 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 HighImpactSeed (Hardware; cited_by=0); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2015278484",
+      "title": "Pressure Broadening in the Microwave and Infra-Red Regions",
+      "year": 1949,
+      "domain": "Hardware",
+      "authors": [
+        "Philip Warren Anderson"
+      ],
+      "doi": "10.1103/physrev.76.647",
+      "cited_by_count": 1315,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1949, cited=1,315) via antig-thinkpad."
     },
     {
       "id": "OA_W2109394932",
@@ -1206,6 +1236,37 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W1525536549",
+      "title": "Atomic Theory of the λ Transition in Helium",
+      "year": 1953,
+      "domain": "Hardware",
+      "authors": [
+        "Richard Phillips Feynman"
+      ],
+      "doi": "10.1103/physrev.91.1291",
+      "cited_by_count": 603,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1953, cited=603) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1976126344",
+      "title": "The Dynamical Theory of Nuclear Induction",
+      "year": 1953,
+      "domain": "Hardware",
+      "authors": [
+        "Ronald K. Wangsness",
+        "Felix Bloch"
+      ],
+      "doi": "10.1103/physrev.89.728",
+      "cited_by_count": 980,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1953, cited=980) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1991139021",
       "title": "Some Experiments on the Recognition of Speech, with One and with Two Ears",
       "authors": "E. Colin Cherry",
@@ -1252,6 +1313,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=47,283); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2066860838",
+      "title": "Exchange Narrowing in Paramagnetic Resonance",
+      "year": 1953,
+      "domain": "Hardware",
+      "authors": [
+        "Philip Warren Anderson",
+        "P. R. Weiss"
+      ],
+      "doi": "10.1103/revmodphys.25.269",
+      "cited_by_count": 1426,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1953, cited=1,426) via antig-thinkpad."
     },
     {
       "id": "OA_W2323950924",
@@ -10615,6 +10692,21 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=1,897); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1488655027",
+      "title": "Interacting Electrons and Quantum Magnetism",
+      "year": 1994,
+      "domain": "Hardware",
+      "authors": [
+        "Assa Auerbach"
+      ],
+      "doi": "10.1007/978-1-4612-0869-3",
+      "cited_by_count": 1834,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1994, cited=1,834) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1541048963",
       "title": "Systematic Reviews: Rationale for systematic reviews",
       "year": 1994,
@@ -12528,6 +12620,24 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (World Models; OpenAlex cited_by=6,072); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1486855687",
+      "title": "Two Cold Atoms in a Harmonic Trap",
+      "year": 1998,
+      "domain": "Hardware",
+      "authors": [
+        "Thomas Busch",
+        "Berthold‐Georg Englert",
+        "Kazimierz Rza̧żewski",
+        "Martin Wilkens"
+      ],
+      "doi": "10.1023/a:1018705520999",
+      "cited_by_count": 866,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=866) via antig-thinkpad."
     },
     {
       "id": "OA_W1512098439",
@@ -15521,6 +15631,21 @@
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=983); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1542921455",
+      "title": "Quantum Physics in One Dimension",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": [
+        "Thierry Giamarchi"
+      ],
+      "doi": "10.1093/acprof:oso/9780198525004.001.0001",
+      "cited_by_count": 5289,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2003, cited=5,289) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1572593068",
       "title": "Plutus: Scalable Secure File Sharing on Untrusted Storage",
       "authors": "Mahesh Kallahalla; Erik Riedel; Ram Swaminathan et al.",
@@ -16437,6 +16562,23 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,351); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W27243674",
+      "title": "Colloquium: Exactly solvable Richardson-Gaudin models for many-body quantum systems",
+      "year": 2004,
+      "domain": "Hardware",
+      "authors": [
+        "Jorge Dukelsky",
+        "Stuart Pittel",
+        "Germán Sierra"
+      ],
+      "doi": "10.1103/revmodphys.76.643",
+      "cited_by_count": 499,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2004, cited=499) via antig-thinkpad."
     },
     {
       "id": "OA_W4241513866",
@@ -17594,6 +17736,23 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=141); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1578596938",
+      "title": "Mott-Insulator Transition in a Two-Dimensional Atomic Bose Gas",
+      "year": 2007,
+      "domain": "Hardware",
+      "authors": [
+        "Ian B. Spielman",
+        "William D. Phillips",
+        "J. V. Porto"
+      ],
+      "doi": "10.1103/physrevlett.98.080404",
+      "cited_by_count": 532,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2007, cited=532) via antig-thinkpad."
     },
     {
       "id": "OA_W1714211023",
@@ -53059,6 +53218,90 @@
     {
       "source": "OA_W200434350",
       "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1542921455",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1488655027",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1486855687",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1525536549",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1578596938",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W27243674",
+      "target": "OA_W1979308046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1995875735",
+      "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2032558547",
+      "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2066860838",
+      "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2015278484",
+      "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1976126344",
+      "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2005047575",
+      "target": "OA_W4252028749",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

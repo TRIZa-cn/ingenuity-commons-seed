@@ -31815,6 +31815,52 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1968, cited=196) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2148132004",
+      "title": "Quantum theory, the Church–Turing principle and the universal quantum computer",
+      "year": 1985,
+      "domain": "Hardware",
+      "authors": [
+        "David Elieser Deutsch"
+      ],
+      "doi": "10.1098/rspa.1985.0070",
+      "cited_by_count": 6858,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1985, cited=6,858) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4231127907",
+      "title": "Quantum coding",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": [
+        "Benjamin W. Schumacher"
+      ],
+      "doi": "10.1103/physreva.51.2738",
+      "cited_by_count": 1767,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1995, cited=1,767) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2025187617",
+      "title": "A New Proof of the Quantum Noiseless Coding Theorem",
+      "year": 1994,
+      "domain": "Hardware",
+      "authors": [
+        "Richard Jozsa",
+        "Benjamin W. Schumacher"
+      ],
+      "doi": "10.1080/09500349414552191",
+      "cited_by_count": 367,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1994, cited=367) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -50245,6 +50291,48 @@
     {
       "source": "OA_W4240961964",
       "target": "OA_W1979505044",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2148132004",
+      "target": "OA_W1999706070",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4231127907",
+      "target": "OA_W1999706070",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2101088258",
+      "target": "OA_W1999706070",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1993248778",
+      "target": "OA_W1999706070",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1967045838",
+      "target": "OA_W1999706070",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2025187617",
+      "target": "OA_W1999706070",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

@@ -30817,6 +30817,184 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2014, cited=489) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4239525205",
+      "title": "A Comparison of Results of Meta-analyses of Randomized Control Trials and Recommendations of Clinical Experts: Treatments for Myocardial Infarction",
+      "year": 1992,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Elliott Marshall Antman",
+        "Joseph Lau",
+        "Bruce Kupelnick",
+        "Frederick C. Mosteller",
+        "Thomas C. Chalmers"
+      ],
+      "doi": "10.1001/jama.1992.03490020088036",
+      "cited_by_count": 1739,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1992, cited=1,739) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2073020593",
+      "title": "Evidence-based Policy: In Search of a Method",
+      "year": 2002,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Ray Pawson"
+      ],
+      "doi": "10.1177/1358902002008002512",
+      "cited_by_count": 523,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2002, cited=523) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1508276673",
+      "title": "Including qualitative research in systematic reviews: opportunities and problems",
+      "year": 2001,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Mary Dixon‐Woods",
+        "Ray M. Fitzpatrick",
+        "Karen Roberts"
+      ],
+      "doi": "10.1046/j.1365-2753.2001.00257.x",
+      "cited_by_count": 389,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=389) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W7135681777",
+      "title": "Studying the Organisation and Delivery of Health Services: Research Methods",
+      "year": 2001,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Naomi J. Fulop",
+        "Pauline W. Allen",
+        "A. Clarke",
+        "N Black"
+      ],
+      "doi": null,
+      "cited_by_count": 285,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=285) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1966015622",
+      "title": "Should All Literature Reviews be Systematic?",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Douglas Badger",
+        "Jean P. Nursten",
+        "Paul R Williams",
+        "Mark Woodward"
+      ],
+      "doi": "10.1080/09500790008666974",
+      "cited_by_count": 224,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2000, cited=224) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W3122992687",
+      "title": "The Economic Implications of Learning by Doing",
+      "year": 1962,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Kenneth Joseph Arrow"
+      ],
+      "doi": "10.2307/2295952",
+      "cited_by_count": 11614,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1962, cited=11,614) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2080476054",
+      "title": "Invention and Economic Growth",
+      "year": 1966,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Jacob Schmookler"
+      ],
+      "doi": "10.4159/harvard.9780674432833",
+      "cited_by_count": 4244,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1966, cited=4,244) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W3123279112",
+      "title": "Economic Welfare and the Allocation of Resources for Invention",
+      "year": 1962,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Kenneth Joseph Arrow"
+      ],
+      "doi": null,
+      "cited_by_count": 3112,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1962, cited=3,112) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4235903336",
+      "title": "In search of useful theory of innovation",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Richard R. Nelson",
+        "Sidney G. Winter"
+      ],
+      "doi": "10.1016/0048-7333(77)90029-4",
+      "cited_by_count": 2723,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1977, cited=2,723) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W32026160",
+      "title": "Industrial research and technological innovation",
+      "year": 1968,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Edwin Mansfield"
+      ],
+      "doi": null,
+      "cited_by_count": 1160,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1968, cited=1,160) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1975737772",
+      "title": "A general test of technological gap trade theory",
+      "year": 1981,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Luc L. G. Soete"
+      ],
+      "doi": "10.1007/bf02708115",
+      "cited_by_count": 330,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1981, cited=330) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -48750,6 +48928,83 @@
     {
       "source": "OA_W1998490996",
       "target": "OA_W2467034934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4239525205",
+      "target": "OA_W2075950485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2073020593",
+      "target": "OA_W2075950485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1508276673",
+      "target": "OA_W2075950485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W7135681777",
+      "target": "OA_W2075950485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1966015622",
+      "target": "OA_W2075950485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W3122992687",
+      "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2080476054",
+      "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W3123279112",
+      "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4235903336",
+      "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W32026160",
+      "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1975737772",
+      "target": "OA_W1535129021",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

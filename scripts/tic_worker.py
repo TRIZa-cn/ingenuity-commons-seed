@@ -123,11 +123,24 @@ else:
 _budget=Budget(Path.home()/".tic-volunteer"/"openalex-cache")
 
 
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
 def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dict | None:
     headers = {"User-Agent": f"TIC-Swarm-Worker/1.0 (mailto:{mailto or 'tic-commons@triza.cn'})"}
     req = urllib.request.Request(url, headers=headers)
+    key=os.environ.get("OPENALEX_API_KEY","").strip()
+    opener=urllib.request.urlopen
+    if key:
+        parts=urllib.parse.urlsplit(url)
+        if (parts.scheme,parts.netloc)!=("https","api.openalex.org") or not re.fullmatch(r"[!-~]{1,512}",key):
+            raise SystemExit("Invalid OpenAlex endpoint or key format.")
+        req.add_unredirected_header("Authorization","Bearer "+key)
+        opener=urllib.request.build_opener(NoRedirect()).open
     try:
-        with urllib.request.urlopen(req, timeout=timeout) as resp:
+        with opener(req, timeout=timeout) as resp:
             value=json.loads(resp.read().decode("utf-8"))
             if not isinstance(value,dict) or not re.fullmatch(r"W[0-9]+",str(value.get("id","")).rsplit("/",1)[-1]):
                 raise SystemExit("OpenAlex returned an invalid work. No complete round.")
@@ -228,6 +241,18 @@ def run_one_batch(
     expanded_set: set[str],
 ) -> tuple[Path | None, int, int]:
     nodes_by_id, existing_edges, domain_counts = load_existing_state()
+    # Prior verified batches are local deduplication hints, never edits to the atlas.
+    if __package__:
+        from .tic_return import read_batch
+    else:
+        from tic_return import read_batch
+    for manifest in sorted((INBOX_ROOT / slugify(worker_id)).glob("*.manifest.json")):
+        info, prior_nodes, prior_edges = read_batch(manifest)
+        if info["worker_id"] != worker_id:
+            raise ValueError("Worker directory belongs to another ID")
+        for n in prior_nodes:
+            nodes_by_id.setdefault(n["id"], n)
+        existing_edges.update(f"{e['source']}->{e['target']}" for e in prior_edges)
     target_domain = pick_domain(domain, domain_counts)
     if domain_counts.get(target_domain, 0) >= DOMAIN_QUOTAS.get(target_domain, 1200):
         print(f"[SKIP] Domain {target_domain} already met quota ({domain_counts[target_domain]}).")
@@ -374,10 +399,11 @@ def push_worker_branch(worker_id: str, batch_path: Path) -> None:
     if read_batch(manifest)[0]["worker_id"] != worker_id:
         raise ValueError("Wrong batch owner")
     branch = f"worker/{slugify(worker_id)}"
-    origin = subprocess.check_output(["git","remote","get-url","origin"],cwd=REPO_ROOT,text=True).strip()
+    git_env={k:v for k,v in os.environ.items() if k!="OPENALEX_API_KEY"}
+    origin = subprocess.check_output(["git","remote","get-url","origin"],cwd=REPO_ROOT,env=git_env,text=True).strip()
     with tempfile.TemporaryDirectory() as tmp:
         def git(*args):
-            subprocess.run(["git",*args],cwd=tmp,check=True)
+            subprocess.run(["git",*args],cwd=tmp,env=git_env,check=True)
         git("clone","--quiet","--no-checkout","--",origin,".")
         has = subprocess.run(["git","show-ref","--verify","--quiet","refs/remotes/origin/"+branch],cwd=tmp)
         base="origin/"+branch if has.returncode==0 else "origin/main"
@@ -387,7 +413,7 @@ def push_worker_branch(worker_id: str, batch_path: Path) -> None:
             rel=source.relative_to(REPO_ROOT)
             dest=Path(tmp)/rel
             dest.parent.mkdir(parents=True,exist_ok=True)
-            if subprocess.run(["git","ls-files","--error-unmatch","--",str(rel)],cwd=tmp,capture_output=True).returncode==0:
+            if subprocess.run(["git","ls-files","--error-unmatch","--",str(rel)],cwd=tmp,env=git_env,capture_output=True).returncode==0:
                 raise ValueError("Already submitted path")
             copyfile(source,dest)
             paths.append(str(rel))
@@ -420,6 +446,8 @@ def main() -> None:
     tot_n = tot_e = 0
     for r in range(1, args.rounds + 1):
         print(f"=== Worker {args.worker_id} | Round {r}/{args.rounds} ===")
+        _budget.begin(json.dumps([args.worker_id,args.domain,args.seeds_per_round,args.top_k,
+                                  args.min_citations,sorted(expanded)]))
         bp, nn, ne = run_one_batch(
             args.worker_id, args.contributor, args.domain, args.mailto,
             args.seeds_per_round, args.top_k, args.min_citations, expanded,
@@ -427,7 +455,10 @@ def main() -> None:
         tot_n += nn
         tot_e += ne
         state_file.parent.mkdir(parents=True, exist_ok=True)
-        state_file.write_text(json.dumps(sorted(expanded), indent=2), encoding="utf-8")
+        tmp=state_file.with_suffix(".tmp")
+        tmp.write_text(json.dumps(sorted(expanded), indent=2), encoding="utf-8")
+        os.replace(tmp,state_file)
+        _budget.finish()
         if bp and args.push_branch:
             push_worker_branch(args.worker_id, bp)
         if r < args.rounds and args.interval_sec > 0:

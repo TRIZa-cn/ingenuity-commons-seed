@@ -24,13 +24,35 @@ class Budget:
         self.folder=Path(folder)
         self.stop=self.folder/"paused.json"
         self.last=0
+        self.checkpoint=None
+        self.done={}
+
+    def begin(self, scope):
+        self.checkpoint=self.folder/"resume"/(hashlib.sha256(scope.encode()).hexdigest()+".json")
+        self.done=json.loads(self.checkpoint.read_text("utf8")) if self.checkpoint.exists() else {}
+
+    def remember(self,key,value):
+        if self.checkpoint:
+            self.done[key]=value
+            self.checkpoint.parent.mkdir(mode=0o700,parents=True,exist_ok=True)
+            tmp=self.checkpoint.with_suffix(f".{os.getpid()}.tmp")
+            tmp.write_text(json.dumps(self.done),"utf8")
+            os.replace(tmp,self.checkpoint)
+        return value
+
+    def finish(self):
+        if self.checkpoint:
+            self.checkpoint.unlink(missing_ok=True)
+        self.checkpoint=None
+        self.done={}
 
     def fetch(self,url,request):
         key=hashlib.sha256(url.split("?")[0].encode()).hexdigest()
+        if key in self.done:return self.done[key]
         path=self.folder/(key+".json")
         self.folder.mkdir(mode=0o700,parents=True,exist_ok=True)
         if path.exists() and time.time()-path.stat().st_mtime<86400:
-            return json.loads(path.read_text("utf8"))
+            return self.remember(key,json.loads(path.read_text("utf8")))
         if self.stop.exists():
             until=json.loads(self.stop.read_text("ascii"))["until"]
             if until is None or time.time()<until:
@@ -51,4 +73,4 @@ class Budget:
             tmp=path.with_suffix(f".{os.getpid()}.tmp")
             tmp.write_text(json.dumps(safe),"utf8")
             os.replace(tmp,path)
-        return result
+        return self.remember(key,safe if result else None)

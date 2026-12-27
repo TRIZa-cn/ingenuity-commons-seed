@@ -31,6 +31,19 @@ def main():
     choice=input("Domain number [0]: ").strip() or "0"
     if choice not in map(str,range(len(options))):
         raise SystemExit("Invalid choice")
+    if "--key" in sys.argv:
+        import getpass,warnings
+        if not sys.stdin.isatty():
+            raise SystemExit("Use an interactive terminal for private input.")
+        with warnings.catch_warnings():
+            warnings.simplefilter("error",getpass.GetPassWarning)
+            try:
+                key=getpass.getpass("Private OpenAlex key (hidden): ").strip()
+            except getpass.GetPassWarning:
+                raise SystemExit("Hidden input unavailable.") from None
+        if not key:
+            raise SystemExit("No key entered.")
+        os.environ["OPENALEX_API_KEY"]=key
     print("One round, no uploads. Ctrl+C stops.")
     folder=ROOT/"atlas"/"inbox"/slugify(worker)
     before=set(folder.glob("*.manifest.json"))

@@ -1,0 +1,50 @@
+import io,os,unittest,tempfile
+from pathlib import Path
+from unittest.mock import patch,Mock
+from urllib.error import HTTPError
+from scripts import tic_worker as w
+from scripts.tic_budget import Budget
+
+class Resume(unittest.TestCase):
+    def test_restart(self):
+        with tempfile.TemporaryDirectory() as d, patch("time.sleep"), patch("time.time",return_value=100) as clock:
+            b=Budget(d)
+            b.begin("one")
+            fetch=Mock(return_value=dict(id="W1",private="fakeKey"))
+            b.fetch("works/W1",fetch)
+            b.fetch("works/W2",lambda:None)
+            bad=Mock(side_effect=HTTPError("url",429,"quota",{"Retry-After":"30"},None))
+            with self.assertRaises(SystemExit):b.fetch("works/W3",bad)
+            b=Budget(d)
+            b.begin("one")
+            with self.assertRaises(SystemExit):b.fetch("works/W3",bad)
+            bad.assert_called_once()
+            for p in Path(d).rglob("*.json"):
+                os.utime(p,(100,100))
+                self.assertNotIn("fakeKey",p.read_text())
+            clock.return_value=90000
+            self.assertEqual(b.fetch("works/W1",fetch)["id"],"W1")
+            self.assertIsNone(b.fetch("works/W2",fetch))
+            fetch.assert_called_once()
+            b.fetch("works/W3",lambda:dict(id="W3"))
+            b.finish()
+            self.assertFalse(list((Path(d)/"resume").glob("*.json")))
+    def test_key(self):
+        with patch.dict(os.environ,OPENALEX_API_KEY="fakeKey"),patch("urllib.request.build_opener") as op:
+            op.return_value.open.return_value=io.BytesIO(b'{"id":"W1"}')
+            w.http_get_json("https://api.openalex.org/works/W1")
+            req=op.return_value.open.call_args.args[0]
+            self.assertNotIn("fakeKey",req.full_url)
+            self.assertEqual(req.get_header("Authorization"),"Bearer fakeKey")
+            self.assertIsNone(op.call_args.args[0].redirect_request())
+            with self.assertRaises(SystemExit):w.http_get_json("https://example.org/")
+            op.return_value.open.assert_called_once()
+
+    def test_local_batch_reuse(self):
+        seed=dict(id="https://openalex.org/W981342019",title="Fixture",publication_year=2010,cited_by_count=410,referenced_works=["https://openalex.org/W981342018"])
+        ref=dict(id="https://openalex.org/W981342018",title="Reference",publication_year=2009,cited_by_count=410)
+        with tempfile.TemporaryDirectory() as d,patch.object(w,"REPO_ROOT",Path(d)),patch.object(w,"INBOX_ROOT",Path(d)),patch.object(w.time,"sleep"),patch.object(w,"fetch_oa_work",side_effect=[seed,ref,seed]) as f:
+            args=("v-local","v-local","Chemistry & Materials",None,1,1,150)
+            self.assertEqual(w.run_one_batch(*args,set())[1:],(2,1))
+            self.assertEqual(w.run_one_batch(*args,set()),(None,0,0))
+            self.assertEqual(f.call_count,3)

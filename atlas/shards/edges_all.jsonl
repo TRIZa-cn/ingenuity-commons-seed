@@ -2470,3 +2470,6 @@
 {"source": "OA_W4242688646", "target": "OA_W2142635246", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W2156064084", "target": "OA_W2142635246", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W4243797702", "target": "OA_W2142635246", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1993248778", "target": "OA_W3023478445", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1993688167", "target": "OA_W3023478445", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1965628368", "target": "OA_W2982169647", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}

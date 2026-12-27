@@ -28727,6 +28727,69 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1950, cited=9,625) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2103559027",
+      "title": "Nonlinear total variation based noise removal algorithms",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "L. Rudin",
+        "Stanley Osher",
+        "Emad Fatemi"
+      ],
+      "doi": "10.1016/0167-2789(92)90242-f",
+      "cited_by_count": 18395,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1992, cited=18,395) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2099641086",
+      "title": "Uncertainty principles and ideal atomic decomposition",
+      "year": 2001,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "David L. Donoho",
+        "Xiaoming Huo"
+      ],
+      "doi": "10.1109/18.959265",
+      "cited_by_count": 2204,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=2,204) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2169528473",
+      "title": "A note on two problems in connexion with graphs",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "E. Dijkstra"
+      ],
+      "doi": "10.1007/bf01386390",
+      "cited_by_count": 31186,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1959, cited=31,186) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965680834",
+      "title": "On the Shortest Spanning Subtree of a Graph and the Traveling Salesman Problem",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Joseph B. Kruskal"
+      ],
+      "doi": "10.1090/s0002-9939-1956-0078686-7",
+      "cited_by_count": 6798,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1956, cited=6,798) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -45701,6 +45764,27 @@
     {
       "source": "OA_W2010398371",
       "target": "OA_W2064152568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2103559027",
+      "target": "OA_W2145096794",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2099641086",
+      "target": "OA_W2145096794",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1965680834",
+      "target": "OA_W2169528473",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

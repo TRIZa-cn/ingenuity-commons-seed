@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T20:34:38Z",
+  "generatedAt": "2026-12-27T20:44:31Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2386,
-    "totalEdges": 3093,
+    "totalNodes": 2397,
+    "totalEdges": 3105,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 676,
-    "completedRounds": 186,
-    "lastUpdatedAt": "2026-12-27T20:34:38Z"
+    "swarmNodes": 687,
+    "completedRounds": 187,
+    "lastUpdatedAt": "2026-12-27T20:44:31Z"
   },
   "nodes": [
     {
@@ -1630,6 +1630,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=3,555) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2032231305",
+      "title": "Methods of Theoretical Physics",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Philip M. Morse; Herman Feshbach; Edward L. Hill",
+      "doi": "10.1119/1.1933765",
+      "cited_by_count": 3645,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=3,645) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2034328075",
       "title": "Nature of Prejudice",
       "authors": "Gordon Willard Allport",
@@ -1767,6 +1781,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1956, cited=279) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2136885855",
+      "title": "An algorithm for quadratic programming",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Marguerite Frank; Philip Wolfe",
+      "doi": "10.1002/nav.3800030109",
+      "cited_by_count": 4264,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1956, cited=4,264) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2153339042",
@@ -2092,6 +2120,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=5,863) via antig-thinkpad."
     },
     {
+      "id": "OA_W7006091237",
+      "title": "Studies In Linear And Non-Linear Programming",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "Kenneth J.Arrow; Leonid Hurwichz",
+      "doi": null,
+      "cited_by_count": 479,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1958, cited=479) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1697596806",
       "title": "Identity and the life cycle: Selected papers.",
       "authors": "Erik Homburger Erikson",
@@ -2259,6 +2301,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=3,444) via antig-thinkpad."
     },
     {
+      "id": "OA_W2069808690",
+      "title": "The Cutting-Plane Method for Solving Convex Programs",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "James E. Kelley",
+      "doi": "10.1137/0108053",
+      "cited_by_count": 2047,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=2,047) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2089419485",
       "title": "Fermi Surface and Some Simple Equilibrium Properties of a System of Interacting Fermions",
       "year": 1960,
@@ -2288,6 +2344,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=42,135); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2143101939",
+      "title": "The Gradient Projection Method for Nonlinear Programming. Part I. Linear Constraints",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "J. B. Rosen",
+      "doi": "10.1137/0108011",
+      "cited_by_count": 1426,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=1,426) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3044681081",
@@ -2465,6 +2535,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 148,
       "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=1,163); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1996647346",
+      "title": "A Steepest-Ascent Method for Solving Optimum Programming Problems",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "Arthur E. Bryson; Walter F. Denham",
+      "doi": "10.1115/1.3640537",
+      "cited_by_count": 556,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1962, cited=556) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005140191",
@@ -2785,6 +2869,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1964, cited=20,147) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2040006905",
+      "title": "Convex programming in Hilbert space",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Allen A. Goldstein",
+      "doi": "10.1090/s0002-9904-1964-11178-2",
+      "cited_by_count": 724,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1964, cited=724) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040518118",
@@ -9387,6 +9485,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=1,948) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1984757472",
+      "title": "Representation of local geometry in the visual system",
+      "year": 1987,
+      "domain": "Math & GameTheory",
+      "authors": "Jan J. Koenderink; Andrea J. van Doorn",
+      "doi": "10.1007/bf00318371",
+      "cited_by_count": 864,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1987, cited=864) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1985454926",
       "title": "Attentional requirements of learning: Evidence from performance measures",
       "authors": "Mary Jo Nissen; Peter T. Bullemer",
@@ -9452,6 +9564,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (World Models; OpenAlex cited_by=1,296); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2002260191",
+      "title": "Feature detection from local energy",
+      "year": 1987,
+      "domain": "Math & GameTheory",
+      "authors": "Maria Concetta Morrone; Robyn A. Owens",
+      "doi": "10.1016/0167-8655(87)90013-4",
+      "cited_by_count": 732,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=732) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005383273",
@@ -9594,6 +9720,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=4,295); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2045870530",
+      "title": "Analyzing oriented patterns",
+      "year": 1987,
+      "domain": "Math & GameTheory",
+      "authors": "Michael Kass; Andrew Witkin",
+      "doi": "10.1016/0734-189x(87)90043-0",
+      "cited_by_count": 738,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=738) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2059448777",
@@ -10049,6 +10189,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=4,382) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1983024748",
+      "title": "Feature detection in human vision: a phase-dependent energy model",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Maria Concetta Morrone; David Charles Burr",
+      "doi": "10.1098/rspb.1988.0073",
+      "cited_by_count": 753,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1988, cited=753) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1987082790",
@@ -59372,6 +59526,90 @@
     {
       "source": "OA_W2029656838",
       "target": "OA_W2017712799",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032231305",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1627054999",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984757472",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983024748",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045870530",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002260191",
+      "target": "OA_W1991605728",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2136885855",
+      "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069808690",
+      "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2143101939",
+      "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040006905",
+      "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996647346",
+      "target": "OA_W2013243898",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7006091237",
+      "target": "OA_W2013243898",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

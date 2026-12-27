@@ -2,18 +2,18 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 2114,
-    "totalEdges": 2773,
+    "totalNodes": 2119,
+    "totalEdges": 2779,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:47:20Z"
+    "lastUpdatedAt": "2026-12-27T06:57:03Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 2773,
-      "bytes": 453215,
-      "sha256": "c7daf2370fd95253"
+      "count": 2779,
+      "bytes": 454163,
+      "sha256": "8e1ccb0af08d1b19"
     },
     "shards/nodes_biology_med.jsonl": {
       "count": 151,
@@ -61,9 +61,9 @@
       "sha256": "3f592c3267a33e24"
     },
     "shards/nodes_physics.jsonl": {
-      "count": 132,
-      "bytes": 63558,
-      "sha256": "32987b2b917bf1ea"
+      "count": 137,
+      "bytes": 65806,
+      "sha256": "a5fef7ab3f660c97"
     },
     "shards/nodes_systems_standards.jsonl": {
       "count": 117,

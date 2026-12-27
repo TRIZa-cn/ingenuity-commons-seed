@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T06:47:20Z",
+  "generatedAt": "2026-12-27T06:57:03Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2114,
-    "totalEdges": 2773,
+    "totalNodes": 2119,
+    "totalEdges": 2779,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:47:20Z"
+    "lastUpdatedAt": "2026-12-27T06:57:03Z"
   },
   "nodes": [
     {
@@ -12719,6 +12719,23 @@
       "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=3,506); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1646294624",
+      "title": "Room-temperature transistor based on a single carbon nanotube",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": [
+        "Sander J. Tans",
+        "Alwin R. M. Verschueren",
+        "Cees Dekker"
+      ],
+      "doi": "10.1038/29954",
+      "cited_by_count": 6186,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=6,186) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1647075334",
       "title": "Potent and specific genetic interference by double-stranded RNA in Caenorhabditis elegans",
       "authors": "Andrew Z. Fire; Siqun Xu; Mary K. Montgomery et al.",
@@ -12863,6 +12880,25 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Computing & AI; cited_by=7,272); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1997070558",
+      "title": "Synthesis of Large Arrays of Well-Aligned Carbon Nanotubes on Glass",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": [
+        "Zhifeng Ren",
+        "Zhiwei Huang",
+        "Jiasai Xu",
+        "Jinhui Wang",
+        "Peter J. Bush"
+      ],
+      "doi": "10.1126/science.282.5391.1105",
+      "cited_by_count": 2837,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=2,837) via antig-thinkpad."
     },
     {
       "id": "OA_W2013729196",
@@ -13471,6 +13507,25 @@
       "summary": "Swarm-ingested landmark (1999, cited=1,949) via antig-thinkpad."
     },
     {
+      "id": "OA_W1996097396",
+      "title": "Self-Oriented Regular Arrays of Carbon Nanotubes and Their Field Emission Properties",
+      "year": 1999,
+      "domain": "Physics",
+      "authors": [
+        "Shoushan Fan",
+        "Michael G. Chapline",
+        "Nathan Franklin",
+        "Thomas W. Tombler",
+        "Alan M. Cassell"
+      ],
+      "doi": "10.1126/science.283.5401.512",
+      "cited_by_count": 3332,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1999, cited=3,332) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1999497459",
       "title": "An integrated congestion management architecture for Internet hosts",
       "authors": "Hari Balakrishnan; Hariharan Shankar Rahul; Srinivasan Seshan",
@@ -14066,6 +14121,24 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=6,714); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1984261480",
+      "title": "Tensile Loading of Ropes of Single Wall Carbon Nanotubes and their Mechanical Properties",
+      "year": 2000,
+      "domain": "Physics",
+      "authors": [
+        "Min‐Feng Yu",
+        "Bradley S. Files",
+        "Sivaram Arepalli",
+        "Rodney S. Ruoff"
+      ],
+      "doi": "10.1103/physrevlett.84.5552",
+      "cited_by_count": 3224,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2000, cited=3,224) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1984374364",
       "title": "Efficient identification of Web communities",
       "authors": "Gary William Flake; Steve Lawrence; Clyde Lee Giles",
@@ -14612,6 +14685,24 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 9,
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=23,661); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1965020427",
+      "title": "Logic Circuits with Carbon Nanotube Transistors",
+      "year": 2001,
+      "domain": "Physics",
+      "authors": [
+        "Adrian Bachtold",
+        "Peter Hadley",
+        "Takeshi Nakanishi",
+        "Cees Dekker"
+      ],
+      "doi": "10.1126/science.1065824",
+      "cited_by_count": 2943,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=2,943) via antig-thinkpad."
     },
     {
       "id": "OA_W1970066470",
@@ -53302,6 +53393,48 @@
     {
       "source": "OA_W2005047575",
       "target": "OA_W4252028749",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1980516378",
+      "target": "OA_W2094963548",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1646294624",
+      "target": "OA_W2094963548",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1996097396",
+      "target": "OA_W2094963548",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1984261480",
+      "target": "OA_W2094963548",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1965020427",
+      "target": "OA_W2094963548",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1997070558",
+      "target": "OA_W2094963548",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T21:24:19Z",
+  "generatedAt": "2026-12-27T21:34:23Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2425,
-    "totalEdges": 3136,
+    "totalNodes": 2432,
+    "totalEdges": 3146,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 715,
-    "completedRounds": 191,
-    "lastUpdatedAt": "2026-12-27T21:24:19Z"
+    "swarmNodes": 722,
+    "completedRounds": 192,
+    "lastUpdatedAt": "2026-12-27T21:34:23Z"
   },
   "nodes": [
     {
@@ -1400,6 +1400,20 @@
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=2,381); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2004049172",
+      "title": "Solubility and Diffusion Coefficient of Carbon in Nickel: Reaction Rates of Nickel-Carbon Alloys with Barium Oxide",
+      "year": 1952,
+      "domain": "Chemistry & Materials",
+      "authors": "John J. Lander; H. E. Kern; A. L. Beach",
+      "doi": "10.1063/1.1702064",
+      "cited_by_count": 330,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1952, cited=330) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2052864234",
       "title": "Note on the Free Volume Equation of State for Hard Spheres",
       "authors": "William W. Wood",
@@ -2264,6 +2278,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1959, cited=31,186) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2330728835",
+      "title": "Carbon Formation from Carbon Monoxide-Hydrogen Mixtures over Iron Catalysts.I. Properties of Carbon Formed",
+      "year": 1959,
+      "domain": "Chemistry & Materials",
+      "authors": "Philip L. Walker Jr.; J.F. Rakszawski; G. R. Imperial",
+      "doi": "10.1021/j150572a002",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1959, cited=180) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3203931103",
@@ -3405,6 +3433,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1966, cited=1,118) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2056820938",
+      "title": "Pyrolytic Formation of Highly Crystalline Graphite Films",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "Alexander E. Karu; Michael Beer",
+      "doi": "10.1063/1.1708759",
+      "cited_by_count": 187,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=187) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071249181",
@@ -8022,6 +8064,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=4,565) via antig-thinkpad."
     },
     {
+      "id": "OA_W1975190552",
+      "title": "Aluminophosphate molecular sieves: a new class of microporous crystalline inorganic solids",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "Stephen T. Wilson; B.M. Lok; Celeste A. Messina; Thomas R. Cannan; Edith M. Flanigen",
+      "doi": "10.1021/ja00368a062",
+      "cited_by_count": 2203,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1982, cited=2,203) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1988718129",
       "title": "Internal model control. A unifying review and some new results",
       "authors": "Carlos E. García; Manfred Morari",
@@ -10974,6 +11030,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=4,324) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1967977241",
+      "title": "Framework density distribution of zeolite-type tetrahedral nets",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": "G. O. Bnmner; W.M. Meier",
+      "doi": "10.1038/337146a0",
+      "cited_by_count": 305,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1989, cited=305) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970606468",
       "title": "The Knowledge Complexity of Interactive Proof Systems",
       "authors": "Shafi Goldwasser; Silvio Micali; Charles Rackoff",
@@ -11664,6 +11734,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 146,
       "summary": "Round-146 TopAncestor (Biology & Med; cited_by=109,603); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2055405437",
+      "title": "Framework topology of AIPO4-8: the first 14-ring molecular sieve",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": "Ralph M. Dessau; John L. Schlenker; John B. Higgins",
+      "doi": "10.1016/s0144-2449(05)80306-9",
+      "cited_by_count": 188,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1990, cited=188) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2057220024",
@@ -12525,6 +12609,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopAncestor (Cybersecurity; OpenAlex cited_by=2,763); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2951152378",
+      "title": "Low-temperature synthesis of hydrated zinco(beryllo)-phosphate and arsenate molecular sieves",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "T. E. Gier; Galen Dean Stucky",
+      "doi": "10.1038/349508a0",
+      "cited_by_count": 374,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1991, cited=374) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W603131179",
@@ -60219,6 +60317,76 @@
     {
       "source": "OA_W1573558634",
       "target": "OA_W1990313671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975190552",
+      "target": "OA_W2025157535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987082790",
+      "target": "OA_W2025157535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2951152378",
+      "target": "OA_W2025157535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967977241",
+      "target": "OA_W2025157535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055405437",
+      "target": "OA_W2025157535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2091254705",
+      "target": "OA_W2045067254",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004049172",
+      "target": "OA_W2045067254",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068183336",
+      "target": "OA_W2045067254",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056820938",
+      "target": "OA_W2045067254",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2330728835",
+      "target": "OA_W2045067254",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

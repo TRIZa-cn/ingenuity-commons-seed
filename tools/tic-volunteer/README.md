@@ -31,3 +31,6 @@ RC2.3 内含程序、基准快照、PLAN.md 学科任务表和可选的本地 Ag
 可在 https://openalex.org/settings/api 领取个人免费 Key。Windows 双击 run-key.bat，macOS/Linux 在包目录运行 sh run.sh --key。选择代号和学科后在本机终端隐藏输入，每次启动重新输入。也可让本机安全环境注入 OPENALEX_API_KEY，按普通方式启动。只发送给 OpenAlex，不放进 URL、聊天、提交或结果包。不要让 Agent 代填。
 
 一次仅运行一份。未完成轮次的已返回记录保存在 ~/.tic-volunteer/openalex-cache/resume，超过一天仍可复用。额度恢复后在原目录用相同代号和学科重开，程序会跳过已记录的查询，完成本轮后清理对应断点。更换 Key 不解除暂停。升级请解压到新目录，复制旧包 atlas/inbox 下自己的整个代号目录（含隐藏的 .expanded_frontiers.json 和此前批次），保留原主目录缓存。旧版没有留下的轮内断点无法追溯。请勿将缓存、断点或整个目录交给他人。
+
+### RC2.3 计量试用
+TIC-USAGE 行仅统计本次启动的本轮请求。requests 是发出的调用次数，cache_hits 与 resumed 为缓存和断点复用次数。known_usage_usd 汇总服务返回的 X-RateLimit-Cost-USD；missing_cost 大于零时总额显示 null。多次续跑需合计各次用量。额度消耗不等于现金账单，未含模型、网络或设备成本。不回传密钥、完整日志、网址或账户信息。原 RC2.3 继续有效，更新时不要覆盖自己的 inbox。

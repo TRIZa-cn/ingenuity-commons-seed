@@ -1,6 +1,7 @@
 """Per-installation cache. No background retries or credentials in filenames."""
 import hashlib,json,os,time,urllib.error
 from pathlib import Path
+from decimal import Decimal, InvalidOperation
 from email.utils import parsedate_to_datetime
 
 
@@ -19,15 +20,38 @@ def delay(headers, now):
     return max(0,retry,reset)
 
 
+class Meter:
+    """Per-attempt aggregate only. Never log URLs, headers or identity."""
+    def __init__(self):
+        self.requests = self.known = self.cache = self.resume = 0
+        self.usd = Decimal("0")
+
+    def charge(self, headers):
+        try:
+            amount = Decimal(str((headers or {}).get("X-RateLimit-Cost-USD")))
+            if amount.is_finite() and amount >= 0:
+                self.known += 1
+                self.usd += amount
+        except InvalidOperation:
+            pass
+
+    def report(self):
+        return dict(requests=self.requests, cache_hits=self.cache, resumed=self.resume,
+                    missing_cost=self.requests-self.known, known_usage_usd=str(self.usd),
+                    total_usage_usd=str(self.usd) if self.known == self.requests else None)
+
+
 class Budget:
     def __init__(self, folder):
         self.folder=Path(folder)
         self.stop=self.folder/"paused.json"
         self.last=0
+        self.meter=Meter()
         self.checkpoint=None
         self.done={}
 
     def begin(self, scope):
+        self.meter=Meter()
         self.checkpoint=self.folder/"resume"/(hashlib.sha256(scope.encode()).hexdigest()+".json")
         self.done=json.loads(self.checkpoint.read_text("utf8")) if self.checkpoint.exists() else {}
 
@@ -48,10 +72,13 @@ class Budget:
 
     def fetch(self,url,request):
         key=hashlib.sha256(url.split("?")[0].encode()).hexdigest()
-        if key in self.done:return self.done[key]
+        if key in self.done:
+            self.meter.resume += 1
+            return self.done[key]
         path=self.folder/(key+".json")
         self.folder.mkdir(mode=0o700,parents=True,exist_ok=True)
         if path.exists() and time.time()-path.stat().st_mtime<86400:
+            self.meter.cache += 1
             return self.remember(key,json.loads(path.read_text("utf8")))
         if self.stop.exists():
             until=json.loads(self.stop.read_text("ascii"))["until"]

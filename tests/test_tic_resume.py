@@ -48,3 +48,16 @@ class Resume(unittest.TestCase):
             self.assertEqual(w.run_one_batch(*args,set())[1:],(2,1))
             self.assertEqual(w.run_one_batch(*args,set()),(None,0,0))
             self.assertEqual(f.call_count,3)
+
+    def test_meter(self):
+        from scripts.tic_budget import Meter
+        m = Meter()
+        m.requests = 3
+        for x in ("0", "0.0001", "0.001"):
+            m.charge({"X-RateLimit-Cost-USD": x, "Authorization": "hidden"})
+        self.assertEqual(m.report()["total_usage_usd"], "0.0011")
+        m.requests += 1
+        m.charge({})
+        self.assertIsNone(m.report()["total_usage_usd"])
+        self.assertEqual(m.report()["missing_cost"], 1)
+        self.assertNotIn("hidden", str(m.report()))

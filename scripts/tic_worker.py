@@ -140,12 +140,15 @@ def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dic
         req.add_unredirected_header("Authorization","Bearer "+key)
         opener=urllib.request.build_opener(NoRedirect()).open
     try:
+        _budget.meter.requests += 1
         with opener(req, timeout=timeout) as resp:
+            _budget.meter.charge(getattr(resp,"headers",None))
             value=json.loads(resp.read().decode("utf-8"))
             if not isinstance(value,dict) or not re.fullmatch(r"W[0-9]+",str(value.get("id","")).rsplit("/",1)[-1]):
                 raise SystemExit("OpenAlex returned an invalid work. No complete round.")
             return value
     except urllib.error.HTTPError as exc:
+        _budget.meter.charge(exc.headers)
         if exc.code == 429:
             raise
         if exc.code in (401,403):
@@ -448,10 +451,13 @@ def main() -> None:
         print(f"=== Worker {args.worker_id} | Round {r}/{args.rounds} ===")
         _budget.begin(json.dumps([args.worker_id,args.domain,args.seeds_per_round,args.top_k,
                                   args.min_citations,sorted(expanded)]))
-        bp, nn, ne = run_one_batch(
-            args.worker_id, args.contributor, args.domain, args.mailto,
-            args.seeds_per_round, args.top_k, args.min_citations, expanded,
-        )
+        try:
+            bp, nn, ne = run_one_batch(
+                args.worker_id, args.contributor, args.domain, args.mailto,
+                args.seeds_per_round, args.top_k, args.min_citations, expanded,
+            )
+        finally:
+            print("TIC-USAGE",json.dumps(_budget.meter.report()))
         tot_n += nn
         tot_e += ne
         state_file.parent.mkdir(parents=True, exist_ok=True)

@@ -35,8 +35,10 @@ LEDGER_PATH = ATLAS_DIR / "contributor_ledger.jsonl"
 PROCESSED_PATH = ATLAS_DIR / "inbox_processed.json"
 
 if __package__:
+    from .tic_receipt import doi_key
     from .tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
 else:
+    from tic_receipt import doi_key
     from tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
 
 
@@ -45,6 +47,11 @@ def read_batch(path):
         raise ValueError("invalid manifest path or length")
     m = json.loads(path.read_text(encoding="utf-8"))
     worker = m["worker_id"]
+    if "claim_commitment" in m or "claim_scheme" in m:
+        if m.get("claim_scheme")!="tic-claim-v1" or not re.fullmatch("[0-9a-f]{64}",m.get("claim_commitment","")):
+            raise ValueError("invalid claim metadata")
+    if set(m)-set("schema worker_id contributor domain created_at_utc batch_file batch_sha256 new_nodes new_edges claim_scheme claim_commitment".split()):
+        raise ValueError("unexpected manifest fields")
     name = m["batch_file"]
     if (m["schema"] != "tic.swarm_inbox_batch.v1" or m["domain"] not in DOMAIN_QUOTAS
             or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,47}", worker)
@@ -73,8 +80,10 @@ def read_batch(path):
                 raise ValueError("invalid work, domain, year or citation threshold")
             if isinstance(row["authors"],list):
                 row["authors"] = "; ".join(row["authors"])
-            if set(row)-set("id title year domain authors doi cited_by_count lod evidence_tier submitted_by summary".split()):
+            if set(row)-set("id title year domain authors doi cited_by_count lod evidence_tier submitted_by summary field_hint".split()):
                 raise ValueError("unexpected work fields")
+            if "field_hint" in row and not re.fullmatch(r"[\w ,&/().’-]{1,120}",row["field_hint"]):
+                raise ValueError("invalid field hint")
             if type(row["lod"]) is not int or row["lod"] not in (2,3) or not row["title"].strip() or any(not isinstance(row[k],str) or "<" in row[k] for k in ("authors","title","summary")):
                 raise ValueError("invalid text fields")
             if row.get("doi") is not None and not re.fullmatch(r'10[.][0-9]{4,9}/[^"\s]+',row["doi"]):
@@ -129,7 +138,7 @@ def main() -> None:
     rejected_reasons: list[str] = []
     ledger_entries: list[dict] = []
 
-    known_doi = {(n.get("doi") or "").strip().lower() for n in atlas["nodes"] if n.get("doi")}
+    known_doi = {doi_key(n.get("doi")) for n in atlas["nodes"] if n.get("doi")}
     for mpath in manifests:
         try:
             m,pending_nodes,pending_edges = read_batch(mpath)
@@ -141,13 +150,16 @@ def main() -> None:
         if key in processed:
             continue
         batch_nodes_ok = batch_edges_ok = 0
+        if any(doi_key(n.get("doi")) in known_doi and n["id"] not in nodes_by_id for n in pending_nodes):
+            rejected_reasons.append(f"{mpath.name}: existing DOI requires alias review")
+            continue
         for n in pending_nodes:
             nid = n.get("id")
             dom = n.get("domain", "Computing & AI")
             yr = n.get("year")
             if not nid or nid in nodes_by_id or not isinstance(yr, int) or yr < 1600 or yr > 2027:
                 continue
-            doi=(n.get("doi") or "").strip().lower()
+            doi=doi_key(n.get("doi"))
             if doi and doi in known_doi:
                 continue
             if domain_counts[dom] >= DOMAIN_QUOTAS[dom]:

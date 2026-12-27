@@ -116,6 +116,13 @@ def slugify(text: str) -> str:
     return re.sub(r"[^a-z0-9]+", "_", text.lower()).strip("_")
 
 
+if __package__:
+    from .tic_budget import Budget
+else:
+    from tic_budget import Budget
+_budget=Budget(Path.home()/".tic-volunteer"/"openalex-cache")
+
+
 def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dict | None:
     headers = {"User-Agent": f"TIC-Swarm-Worker/1.0 (mailto:{mailto or 'tic-commons@triza.cn'})"}
     req = urllib.request.Request(url, headers=headers)
@@ -126,7 +133,9 @@ def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dic
                 raise SystemExit("OpenAlex returned an invalid work. No complete round.")
             return value
     except urllib.error.HTTPError as exc:
-        if exc.code in (401,403,429):
+        if exc.code == 429:
+            raise
+        if exc.code in (401,403):
             raise SystemExit(f"OpenAlex HTTP {exc.code}. Stop this round and check access/quota.")
         if exc.code in (404,410):
             print(f"[SKIP] OpenAlex HTTP {exc.code}: record unavailable.")
@@ -149,14 +158,14 @@ def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None
         url = f"https://api.openalex.org/works/https://doi.org/{urllib.parse.quote(doi, safe='/')}"
     if mailto:
         url += f"?mailto={urllib.parse.quote(mailto)}"
-    return http_get_json(url, mailto=mailto)
+    return _budget.fetch(url,lambda: http_get_json(url, mailto=mailto))
 
 
 def work_to_node(work: dict, domain: str, worker_id: str) -> dict | None:
     wid = (work.get("id") or "").rsplit("/", 1)[-1]
     title = (work.get("title") or "").strip()
     year = work.get("publication_year")
-    if not wid.startswith("W") or not title or not isinstance(year, int) or year < 1600 or year > 2027:
+    if work.get("is_retracted") or not wid.startswith("W") or not title or not isinstance(year, int) or year < 1600 or year > 2027:
         return None
     cited = int(work.get("cited_by_count") or 0)
     authors = [
@@ -176,6 +185,9 @@ def work_to_node(work: dict, domain: str, worker_id: str) -> dict | None:
         "lod": 2 if cited >= 1000 else 3,
         "evidence_tier": "E0_swarm_worker",
         "submitted_by": worker_id,
+        **({"field_hint": work["primary_topic"]["field"]["display_name"]}
+           if isinstance(work.get("primary_topic"),dict) and isinstance(work["primary_topic"].get("field"),dict)
+           and isinstance(work["primary_topic"]["field"].get("display_name"),str) else {}),
         "summary": f"Swarm-ingested landmark ({year}, cited={cited:,}) via {worker_id}.",
     }
 
@@ -337,6 +349,13 @@ def run_one_batch(
         "new_nodes": len(new_nodes),
         "new_edges": len(new_edges),
     }
+    if __package__:
+        from .tic_receipt import register
+    else:
+        from tic_receipt import register
+    if os.environ.get("TIC_LOCAL_CLAIM")=="1":
+        manifest["claim_commitment"]=register(worker_id,sha)
+        manifest["claim_scheme"]="tic-claim-v1"
     manifest_path = batch_path.with_suffix(".manifest.json")
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"[BATCH] {target_domain}: +{len(new_nodes)} nodes, +{len(new_edges)} edges -> {batch_path.relative_to(REPO_ROOT)}")

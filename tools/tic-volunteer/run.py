@@ -1,6 +1,6 @@
 """Run one small batch. No Git or account credentials required."""
 from pathlib import Path
-import hashlib
+import hashlib,os
 import re
 import subprocess
 import sys
@@ -35,7 +35,7 @@ def main():
     folder=ROOT/"atlas"/"inbox"/slugify(worker)
     before=set(folder.glob("*.manifest.json"))
     subprocess.run([sys.executable,"-B",str(ROOT/"scripts"/"tic_worker.py"),"--worker-id",worker,
-                    "--contributor",worker,"--domain",options[int(choice)],"--rounds","1"],cwd=ROOT,check=True)
+                    "--contributor",worker,"--domain",options[int(choice)],"--rounds","1"],cwd=ROOT,check=True,env=dict(os.environ,TIC_LOCAL_CLAIM="1"))
     manifests=set(folder.glob("*.manifest.json"))-before
     if not manifests:
         print("No qualifying new records. Nothing to send.")
@@ -43,6 +43,7 @@ def main():
         out=ROOT/("TIC-"+slugify(worker)+"_"+m.name.split(".")[0]+".zip")
         digest=pack(m,out)
         out.with_suffix(".zip.sha256").write_text(digest+"  "+out.name+"\n","ascii")
+        print("Keep ~/.tic-volunteer/claims private. Do not share or commit receipts.")
         print("Return only",out.name,"and the following line:")
         print("TIC-SUBMIT",worker,digest)
 

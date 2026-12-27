@@ -1,0 +1,660 @@
+{
+  "batch_sha256": "e769e752773eb1f211b42cef849553709cf260a77012f76afd9a3f72ca3060c0",
+  "source": "f9ae4ad8e0dea0a2f18f60cc7dec702e889cdec9",
+  "review": "proposed only; verify editions, classifications and citations independently before adopting",
+  "books": [
+    {
+      "id": "OA_W1602987005",
+      "title": "Hands-on systematic innovation",
+      "isbn": "9077071024",
+      "source": "https://the-trizjournal.com/hands-systematic-innovation/",
+      "doi": null
+    },
+    {
+      "id": "OA_W2170152162",
+      "title": "40 principles : TRIZ keys to technical innovation",
+      "isbn": "9780964074033",
+      "source": "https://openalex.org/W2170152162",
+      "doi": null
+    },
+    {
+      "id": "OA_W564538153",
+      "title": "The QFD handbook",
+      "isbn": "9780471173816",
+      "source": "https://www.wiley.com/en-us/-p-9780471173816",
+      "doi": null
+    },
+    {
+      "id": "OA_W565401094",
+      "title": "The innovation algorithm : TRIZ, systematic innovation and technical creativity",
+      "isbn": "9780964074040",
+      "source": "https://cir.nii.ac.jp/crid/1970304959831097728",
+      "doi": null
+    },
+    {
+      "id": "OA_W586627694",
+      "title": "Design for Six Sigma: A Roadmap for Product Development",
+      "isbn": "9780071412087",
+      "source": "https://obnb.uk/p10034061-design-for-six-sigma-a-roadmap-for-product-development",
+      "doi": null
+    },
+    {
+      "id": "OA_W619347130",
+      "title": "And suddenly the inventor appeared : TRIZ, the theory of inventive problem solving",
+      "isbn": "9780964074026",
+      "source": "https://books.google.com/books?id=s7Qk_6WELWUC",
+      "doi": null
+    }
+  ],
+  "bridges": [
+    {
+      "id": "OA_W2138285584",
+      "title": "Teaching Creativity and Inventive Problem Solving in Science",
+      "anchor": "OA_W3030163527",
+      "anchor_title": "Language Models are Few-Shot Learners",
+      "citing": "OA_W4392932744",
+      "citing_title": "ChatGPT improves creative problem-solving performance in university students: An experimental study",
+      "doi": "https://doi.org/10.1016/j.compedu.2024.105031",
+      "source": "https://api.openalex.org/works/W4392932744",
+      "year": 2024,
+      "citations": 702,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W2151587352",
+      "title": "The mechanical design process",
+      "anchor": "OA_W2098997221",
+      "anchor_title": "Creativity As an Exact Science",
+      "citing": "OA_W2119907556",
+      "citing_title": "A functional basis for engineering design: Reconciling and evolving previous efforts",
+      "doi": "https://doi.org/10.1007/s00163-001-0008-3",
+      "source": "https://api.openalex.org/works/W2119907556",
+      "year": 2002,
+      "citations": 1216,
+      "hold": [
+        "human review of shared citation, no influence inference",
+        "check Choice review vs original book"
+      ]
+    },
+    {
+      "id": "OA_W2154705572",
+      "title": "Creative Problem Solving: The History, Development, and Implications for Gifted Education and Talent Development",
+      "anchor": "OA_W2149604183",
+      "anchor_title": "Towards a Methodology for Developing Evidence‐Informed Management Knowledge by Means of Systematic Review",
+      "citing": "OA_W4393346053",
+      "citing_title": "Complex problem solving as a source of competitive advantage",
+      "doi": "https://doi.org/10.1016/j.joitmc.2024.100258",
+      "source": "https://api.openalex.org/works/W4393346053",
+      "year": 2024,
+      "citations": 52,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W2663109639",
+      "title": "Application of S-shaped curves",
+      "anchor": "OA_W3003257820",
+      "anchor_title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+      "citing": "OA_W4408201118",
+      "citing_title": "Feasibility of meeting future battery demand via domestic cell production in Europe",
+      "doi": "https://doi.org/10.1038/s41560-025-01722-y",
+      "source": "https://api.openalex.org/works/W4408201118",
+      "year": 2025,
+      "citations": 91,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W4244503020",
+      "title": "The OEE Primer: Understanding Overall Equipment Effectiveness, Reliability, and Maintainability",
+      "anchor": "OA_W2173213060",
+      "anchor_title": "MapReduce: simplified data processing on large clusters",
+      "citing": "OA_W2962328801",
+      "citing_title": "DOD-ETL: distributed on-demand ETL for near real-time business intelligence",
+      "doi": "https://doi.org/10.1186/s13174-019-0121-z",
+      "source": "https://api.openalex.org/works/W2962328801",
+      "year": 2019,
+      "citations": 79,
+      "hold": [
+        "human review of shared citation, no influence inference",
+        "below citation threshold"
+      ]
+    },
+    {
+      "id": "OA_W4392385353",
+      "title": "Virtual Worlds for Learning in Metaverse: A Narrative Review",
+      "anchor": "OA_W1959608418",
+      "anchor_title": "Auto-Encoding Variational Bayes",
+      "citing": "OA_W4406676560",
+      "citing_title": "Unleashing Creativity in the Metaverse: Generative AI and Multimodal Content",
+      "doi": "https://doi.org/10.1145/3713075",
+      "source": "https://api.openalex.org/works/W4406676560",
+      "year": 2025,
+      "citations": 52,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W564538153",
+      "title": "The QFD handbook",
+      "anchor": "OA_W2105934661",
+      "anchor_title": "A New Approach to Linear Filtering and Prediction Problems",
+      "citing": "OA_W2033800551",
+      "citing_title": "Prognostics and health management design for rotary machinery systems—Reviews, methodology and applications",
+      "doi": "https://doi.org/10.1016/j.ymssp.2013.06.004",
+      "source": "https://api.openalex.org/works/W2033800551",
+      "year": 2013,
+      "citations": 2075,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W586627694",
+      "title": "Design for Six Sigma: A Roadmap for Product Development",
+      "anchor": "OA_W2767346351",
+      "anchor_title": "Intelligent Manufacturing in the Context of Industry 4.0: A Review",
+      "citing": "OA_W3155708634",
+      "citing_title": "Quality 4.0: a review of big data challenges in manufacturing",
+      "doi": "https://doi.org/10.1007/s10845-021-01765-4",
+      "source": "https://api.openalex.org/works/W3155708634",
+      "year": 2021,
+      "citations": 316,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    },
+    {
+      "id": "OA_W597729624",
+      "title": "TRIZ for Engineers: Enabling Inventive Problem Solving",
+      "anchor": "OA_W1989056512",
+      "anchor_title": "A review of TRIZ, and its benefits and challenges in practice",
+      "citing": "OA_W2788311125",
+      "citing_title": "The barriers to the progression of additive manufacture: Perspectives from UK industry",
+      "doi": "https://doi.org/10.1016/j.ijpe.2018.02.003",
+      "source": "https://api.openalex.org/works/W2788311125",
+      "year": 2018,
+      "citations": 284,
+      "hold": [
+        "human review of shared citation, no influence inference"
+      ]
+    }
+  ],
+  "source_checks": [
+    [
+      "OA_W565401094",
+      "OA_W2144487372",
+      "https://api.openalex.org/works/W2144487372"
+    ],
+    [
+      "OA_W2093745988",
+      "OA_W2144487372",
+      "https://api.openalex.org/works/W2144487372"
+    ],
+    [
+      "OA_W2024730326",
+      "OA_W2144487372",
+      "https://api.openalex.org/works/W2144487372"
+    ],
+    [
+      "OA_W2144814097",
+      "OA_W2144487372",
+      "https://api.openalex.org/works/W2144487372"
+    ],
+    [
+      "OA_W1911979586",
+      "OA_W2144487372",
+      "https://api.openalex.org/works/W2144487372"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W1989056512",
+      "https://api.openalex.org/works/W1989056512"
+    ],
+    [
+      "OA_W4256540590",
+      "OA_W1989056512",
+      "https://api.openalex.org/works/W1989056512"
+    ],
+    [
+      "OA_W2154705572",
+      "OA_W2138285584",
+      "https://api.openalex.org/works/W2138285584"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W1551303532",
+      "https://api.openalex.org/works/W1551303532"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W2142149595",
+      "https://api.openalex.org/works/W2142149595"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W4389955475",
+      "https://api.openalex.org/works/W4389955475"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W4388722964",
+      "https://api.openalex.org/works/W4388722964"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W4404179055",
+      "https://api.openalex.org/works/W4404179055"
+    ],
+    [
+      "OA_W4256540590",
+      "OA_W2142149595",
+      "https://api.openalex.org/works/W2142149595"
+    ],
+    [
+      "OA_W4256540590",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4256540590",
+      "OA_W4407152229",
+      "https://api.openalex.org/works/W4407152229"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W2093745988",
+      "https://api.openalex.org/works/W2093745988"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W4213256309",
+      "https://api.openalex.org/works/W4213256309"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W2105025556",
+      "https://api.openalex.org/works/W2105025556"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W2938825866",
+      "https://api.openalex.org/works/W2938825866"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W565401094",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W2170152162",
+      "OA_W2093745988",
+      "https://api.openalex.org/works/W2093745988"
+    ],
+    [
+      "OA_W619347130",
+      "OA_W1989305484",
+      "https://api.openalex.org/works/W1989305484"
+    ],
+    [
+      "OA_W2048555809",
+      "OA_W1989305484",
+      "https://api.openalex.org/works/W1989305484"
+    ],
+    [
+      "OA_W2170152162",
+      "OA_W2142149595",
+      "https://api.openalex.org/works/W2142149595"
+    ],
+    [
+      "OA_W4238958392",
+      "OA_W2142149595",
+      "https://api.openalex.org/works/W2142149595"
+    ],
+    [
+      "OA_W4253526182",
+      "OA_W2142149595",
+      "https://api.openalex.org/works/W2142149595"
+    ],
+    [
+      "OA_W2144487372",
+      "OA_W2105025556",
+      "https://api.openalex.org/works/W2105025556"
+    ],
+    [
+      "OA_W1602987005",
+      "OA_W653244462",
+      "https://api.openalex.org/works/W653244462"
+    ],
+    [
+      "OA_W2170152162",
+      "OA_W653244462",
+      "https://api.openalex.org/works/W653244462"
+    ],
+    [
+      "OA_W4238958392",
+      "OA_W653244462",
+      "https://api.openalex.org/works/W653244462"
+    ],
+    [
+      "OA_W619347130",
+      "OA_W2007189595",
+      "https://api.openalex.org/works/W2007189595"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W2007189595",
+      "https://api.openalex.org/works/W2007189595"
+    ],
+    [
+      "OA_W2046074714",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2108366027",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2597150627",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2605428484",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2607234710",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2757110387",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W2982689699",
+      "OA_W3048296440",
+      "https://api.openalex.org/works/W3048296440"
+    ],
+    [
+      "OA_W1602987005",
+      "OA_W1992300369",
+      "https://api.openalex.org/works/W1992300369"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W1992300369",
+      "https://api.openalex.org/works/W1992300369"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W2082926884",
+      "https://api.openalex.org/works/W2082926884"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W1998838261",
+      "https://api.openalex.org/works/W1998838261"
+    ],
+    [
+      "OA_W2142149595",
+      "OA_W2938825866",
+      "https://api.openalex.org/works/W2938825866"
+    ],
+    [
+      "OA_W2017332455",
+      "OA_W1977171458",
+      "https://api.openalex.org/works/W1977171458"
+    ],
+    [
+      "OA_W2048555809",
+      "OA_W1977171458",
+      "https://api.openalex.org/works/W1977171458"
+    ],
+    [
+      "OA_W2098997221",
+      "OA_W1977171458",
+      "https://api.openalex.org/works/W1977171458"
+    ],
+    [
+      "OA_W1551303532",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W1977171458",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W1989056512",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W1989305484",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W1992300369",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W1998838261",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2007189595",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2017332455",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2048555809",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2082926884",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2093745988",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2105025556",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2127771537",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2142149595",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2144487372",
+      "OA_W2500693146",
+      "https://api.openalex.org/works/W2500693146"
+    ],
+    [
+      "OA_W2092839170",
+      "OA_W1968545456",
+      "https://api.openalex.org/works/W1968545456"
+    ],
+    [
+      "OA_W2055043387",
+      "OA_W2092839170",
+      "https://api.openalex.org/works/W2092839170"
+    ],
+    [
+      "OA_W1989056512",
+      "OA_W4389955475",
+      "https://api.openalex.org/works/W4389955475"
+    ],
+    [
+      "OA_W1992300369",
+      "OA_W4389955475",
+      "https://api.openalex.org/works/W4389955475"
+    ],
+    [
+      "OA_W2048555809",
+      "OA_W4388722964",
+      "https://api.openalex.org/works/W4388722964"
+    ],
+    [
+      "OA_W2170152162",
+      "OA_W4388722964",
+      "https://api.openalex.org/works/W4388722964"
+    ],
+    [
+      "OA_W4389955475",
+      "OA_W4404179055",
+      "https://api.openalex.org/works/W4404179055"
+    ],
+    [
+      "OA_W7133224126",
+      "OA_W4404179055",
+      "https://api.openalex.org/works/W4404179055"
+    ],
+    [
+      "OA_W653244462",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W1989056512",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W1998838261",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W3098425262",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4221161695",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4283026156",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4327810158",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4403327684",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4414281281",
+      "OA_W4409156407",
+      "https://api.openalex.org/works/W4409156407"
+    ],
+    [
+      "OA_W4327810158",
+      "OA_W4407152229",
+      "https://api.openalex.org/works/W4407152229"
+    ],
+    [
+      "OA_W4389984066",
+      "OA_W4407152229",
+      "https://api.openalex.org/works/W4407152229"
+    ],
+    [
+      "OA_W2007189595",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W2626778328",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W2963341956",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W2981852735",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W3098425262",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W4221161695",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W4384918448",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W4389984066",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W4390041933",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W7133224126",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ],
+    [
+      "OA_W7133231369",
+      "OA_W4403327684",
+      "https://api.openalex.org/works/W4403327684"
+    ]
+  ]
+}

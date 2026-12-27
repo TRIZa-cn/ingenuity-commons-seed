@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T23:24:29Z",
+  "generatedAt": "2026-12-27T23:49:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2524,
-    "totalEdges": 3258,
+    "totalNodes": 2532,
+    "totalEdges": 3266,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 814,
-    "completedRounds": 203,
-    "lastUpdatedAt": "2026-12-27T23:24:29Z"
+    "swarmNodes": 822,
+    "completedRounds": 204,
+    "lastUpdatedAt": "2026-12-27T23:49:49Z"
   },
   "nodes": [
     {
@@ -1732,6 +1732,20 @@
       "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=2,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1985332128",
+      "title": "Cyclotron Resonance of Electrons and Holes in Silicon and Germanium Crystals",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "G. Dresselhaus; Arthur F. Kip; Charles Kittel",
+      "doi": "10.1103/physrev.98.368",
+      "cited_by_count": 1478,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1955, cited=1,478) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008951355",
       "title": "Electron-Phonon Interaction in Metals",
       "authors": "J. Bardeen; David Pines",
@@ -2904,6 +2918,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=2,542) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W97187038",
+      "title": "Covalency Effects in KNi F3 . III. Theoretical Studies",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "Satoru Sugano; R. G. Shulman",
+      "doi": "10.1103/physrev.130.517",
+      "cited_by_count": 354,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1963, cited=354) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1526146785",
       "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
       "authors": "М.А. Айзерман",
@@ -2936,6 +2964,20 @@
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=2,739); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1981741654",
+      "title": "Superconductivity in Semiconducting SrTi O 3",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "James F. Schooley; William R. Hosler; Marvin Lou Cohen",
+      "doi": "10.1103/physrevlett.12.474",
+      "cited_by_count": 1020,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1964, cited=1,020) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1982249382",
       "title": "Changes in reference phrases as a function of frequency of usage in social interaction: a preliminary study",
       "year": 1964,
@@ -2948,6 +2990,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1964, cited=370) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1985710990",
+      "title": "X-Ray Diffractometry of Low-Temperature Phase Transformations in Strontium Titanate",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Farrel W. Lytle",
+      "doi": "10.1063/1.1702820",
+      "cited_by_count": 615,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1964, cited=615) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1996413343",
@@ -3459,6 +3515,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1966, cited=13,144) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1969703606",
+      "title": "Interpolation Scheme for Band Structure of Noble and Transition Metals: Ferromagnetism and Neutron Diffraction in Ni",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "Laurent Hodges; H. Ehrenreich; N. D. Lang",
+      "doi": "10.1103/physrev.152.505",
+      "cited_by_count": 577,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1966, cited=577) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2000995703",
@@ -4391,6 +4461,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1970, cited=963) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1980001854",
+      "title": "Optical Properties of NiO and CoO",
+      "year": 1970,
+      "domain": "Chemistry & Materials",
+      "authors": "R. J. Powell; W. E. Spicer",
+      "doi": "10.1103/physrevb.2.2182",
+      "cited_by_count": 565,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=565) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1992812527",
@@ -11462,6 +11546,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=824) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2040251389",
+      "title": "The framework topology of zeolite beta",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "John B. Higgins; R.B. LaPierre; John L. Schlenker; A.C. Rohrman; J. D. Wood",
+      "doi": "10.1016/s0144-2449(88)80219-7",
+      "cited_by_count": 674,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=674) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2046074640",
       "title": "Nuclear protein with sequence homology to translation initiation factor eIF-4A",
       "year": 1988,
@@ -11506,6 +11604,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopDescendant (Cybersecurity; OpenAlex cited_by=2,996); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2053746350",
+      "title": "Two new three-dimensional twelve-ring zeolite frameworks of which zeolite beta is a disordered intergrowth",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Michael M. J. Treacy; John M. Newsam",
+      "doi": "10.1038/332249a0",
+      "cited_by_count": 526,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=526) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2054347393",
@@ -62458,6 +62570,62 @@
     {
       "source": "OA_W2074794933",
       "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040251389",
+      "target": "OA_W1967977241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053746350",
+      "target": "OA_W1967977241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985332128",
+      "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981741654",
+      "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985710990",
+      "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969703606",
+      "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980001854",
+      "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W97187038",
+      "target": "OA_W1675757446",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T17:24:45Z",
+  "generatedAt": "2026-12-27T17:34:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2223,
-    "totalEdges": 2902,
+    "totalNodes": 2231,
+    "totalEdges": 2910,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 513,
-    "completedRounds": 168,
-    "lastUpdatedAt": "2026-12-27T17:24:45Z"
+    "swarmNodes": 521,
+    "completedRounds": 169,
+    "lastUpdatedAt": "2026-12-27T17:34:37Z"
   },
   "nodes": [
     {
@@ -1166,6 +1166,20 @@
       "summary": "Swarm-ingested landmark (1950, cited=1,803) via antig-thinkpad."
     },
     {
+      "id": "OA_W113699569",
+      "title": "Psychological analysis of economic behavior",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "George M. Katona",
+      "doi": null,
+      "cited_by_count": 606,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1951, cited=606) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994616650",
       "title": "A Stochastic Approximation Method",
       "authors": "Herbert E. Robbins; Sutton Monro",
@@ -1954,6 +1968,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,203); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1968181674",
+      "title": "Reasoning Foundations of Medical Diagnosis: Symbolic logic, probability, and value theory aid our understanding of how physicians reason",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "Robert S. Ledley; Lee B. Lusted",
+      "doi": "10.1126/science.130.3366.9",
+      "cited_by_count": 1210,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1959, cited=1,210) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1971782430",
       "title": "The Simple Economics of Basic Scientific Research",
       "year": 1959,
@@ -2423,6 +2451,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1963, cited=6,792) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1967485420",
+      "title": "Bayesian statistical inference for psychological research.",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Ward Edwards; Harold R. Lindman; Leonard J. Savage",
+      "doi": "10.1037/h0044139",
+      "cited_by_count": 1862,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=1,862) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2025739397",
@@ -2943,6 +2985,20 @@
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=355); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1784695092",
+      "title": "Signal detection theory and psychophysics",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "David M. Green; John Arthur Swets",
+      "doi": null,
+      "cited_by_count": 13144,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1966, cited=13,144) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000995703",
       "title": "Characteristic Linear Sequences and Their Coset Functions",
       "authors": "Robert Gold",
@@ -3257,6 +3313,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (Cybersecurity; OpenAlex cited_by=11,264); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1966048734",
+      "title": "An analysis-of-variance model for the assessment of configural cue utilization in clinical judgment.",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "authors": "Paul J. Hoffman; Paul Slovic; Leonard G. Rorer",
+      "doi": "10.1037/h0025665",
+      "cited_by_count": 355,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1968, cited=355) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967134681",
@@ -3757,6 +3827,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1970, cited=1,650) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1966831164",
+      "title": "Conjoint-measurement analysis of composition rules in psychology.",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "David H. Krantz; Amos Tversky",
+      "doi": "10.1037/h0030637",
+      "cited_by_count": 432,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1971, cited=432) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976624377",
@@ -7132,6 +7216,20 @@
       "summary": "Round-63 TopAncestor (Cybersecurity; OpenAlex cited_by=13,219); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2098910318",
+      "title": "Limited-Dependent and Qualitative Variables in Econometrics",
+      "year": 1983,
+      "domain": "Math & GameTheory",
+      "authors": "Gangadharrao S. Maddala",
+      "doi": "10.1017/cbo9780511810176",
+      "cited_by_count": 14872,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1983, cited=14,872) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2150500908",
       "title": "Spatial Planning: A Configuration Space Approach",
       "authors": "Tomás Lozano‐Pérez",
@@ -9132,6 +9230,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,164); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1574539612",
+      "title": "Anatomy of the Selection Problem",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "authors": "Charles F. Manski",
+      "doi": "10.2307/145818",
+      "cited_by_count": 668,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=668) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1605552950",
@@ -55753,6 +55865,62 @@
     {
       "source": "OA_W2105877798",
       "target": "OA_W2024681562",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1784695092",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967485420",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968181674",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W113699569",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966831164",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966048734",
+      "target": "OA_W2079199322",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098910318",
+      "target": "OA_W1605552950",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1574539612",
+      "target": "OA_W1605552950",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

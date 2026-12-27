@@ -185,7 +185,7 @@ def main() -> None:
     subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=REPO_ROOT, check=True)
 
     if args.push:
-        subprocess.run(["git", "add", "atlas/", "docs/index.html", "docs/river.html"], cwd=REPO_ROOT, check=True)
+        subprocess.run(["git", "add", "atlas/", "docs/index.html", "docs/river.html", "docs/explorer.html"], cwd=REPO_ROOT, check=True)
         subprocess.run(
             ["git", "commit", "-m", f"data(swarm): merge +{len(accepted_nodes)} nodes / +{len(accepted_edges)} edges via ECS coordinator"],
             cwd=REPO_ROOT,

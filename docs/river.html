@@ -178,6 +178,9 @@
 .tic .tc-prev{font-size:10px}
 }
 @media(max-width:680px){#tic-viz .tic{height:708px}}
+.tic .tc-tools a.tc-deep{display:inline-flex;align-items:center;min-height:34px;margin-right:6px;padding:0 11px;white-space:nowrap;color:#70eadc;background:#0c2632;border:1px solid #225157;border-radius:8px;font-size:13px;text-decoration:none}
+.tic .tc-tools a.tc-deep:hover,.tic .tc-tools a.tc-deep:focus-visible{background:#164352;outline:1px solid #70eadc}
+@media(max-width:580px){.tic .tc-modelabel{display:none}.tic .tc-tools{margin-left:auto}.tic .tc-tools a.tc-deep{font-size:12px;padding:0 6px;margin-right:0}}
 @media(prefers-reduced-motion:reduce){.tic *{transition:none!important}}
 
 </style>
@@ -249,7 +252,7 @@ function setup(el,init){
  const cut=()=>Math.round(el.getBoundingClientRect().width);
  el.innerHTML=`<header class="tc-head"><div class="tc-brand">${mark}<div><strong>倕思薪火</strong><small>INGENUITY COMMONS</small></div></div>
 <div class="tc-modelabel">${icon(icons[mode],18)}${modes[mode]}</div>
- <div class="tc-tools">${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
+ <div class="tc-tools"><a class="tc-deep" href="explorer.html">深度谱系分析</a>${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
  <div class="tc-top"></div><div class="tc-area"></div><div class="tc-lower"></div>
  <footer class="tc-foot"></footer><div class="tc-popup" hidden></div><div class="tc-shade" hidden></div><aside class="tc-panel" hidden aria-label="文献资料"></aside><div class="tc-tip" hidden></div>`;
  const area=Q('.tc-area'),top=Q('.tc-top'),lower=Q('.tc-lower'),pop=Q('.tc-popup'),panel=Q('.tc-panel'),shade=Q('.tc-shade'),tipBox=Q('.tc-tip');

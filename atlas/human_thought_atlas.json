@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T23:14:19Z",
+  "generatedAt": "2026-12-27T23:24:29Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2514,
-    "totalEdges": 3246,
+    "totalNodes": 2524,
+    "totalEdges": 3258,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 804,
-    "completedRounds": 202,
-    "lastUpdatedAt": "2026-12-27T23:14:19Z"
+    "swarmNodes": 814,
+    "completedRounds": 203,
+    "lastUpdatedAt": "2026-12-27T23:24:29Z"
   },
   "nodes": [
     {
@@ -4657,6 +4657,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=288) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1982982953",
+      "title": "Properties of Microstrip Line on Si-SiO2 System",
+      "year": 1971,
+      "domain": "Hardware",
+      "authors": "Hiroshi Hasegawa; M. Furukawa; H. Yanai",
+      "doi": "10.1109/tmtt.1971.1127658",
+      "cited_by_count": 633,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1971, cited=633) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2023616637",
       "title": "Optical Levitation by Radiation Pressure",
       "year": 1971,
@@ -8187,6 +8201,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=330) via antig-thinkpad."
     },
     {
+      "id": "OA_W1987770341",
+      "title": "Design Considerations for Monolithic Microwave Circuits",
+      "year": 1981,
+      "domain": "Hardware",
+      "authors": "Robert A. Pucel",
+      "doi": "10.1109/tmtt.1981.1130387",
+      "cited_by_count": 282,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1981, cited=282) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2004065653",
       "title": "Phthalocyanine organic solar cells: Indium/x-metal free phthalocyanine Schottky barriers",
       "year": 1981,
@@ -8686,6 +8714,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1982, cited=438) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2075979955",
+      "title": "Electron and hole mobilities in silicon as a function of concentration and temperature",
+      "year": 1982,
+      "domain": "Hardware",
+      "authors": "N.D. Arora; John R. Hauser; David J. Roulston",
+      "doi": "10.1109/t-ed.1982.20698",
+      "cited_by_count": 1223,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1982, cited=1,223) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2105816471",
+      "title": "Data Flow Program Graphs",
+      "year": 1982,
+      "domain": "Hardware",
+      "authors": "Davis; Keller",
+      "doi": "10.1109/mc.1982.1653939",
+      "cited_by_count": 369,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=369) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2151574092",
@@ -9243,6 +9299,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1984, cited=8,297) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1996429813",
+      "title": "Pict: An Interactive Graphical Programming Environment",
+      "year": 1984,
+      "domain": "Hardware",
+      "authors": "Glinert; Tanimoto",
+      "doi": "10.1109/mc.1984.1658997",
+      "cited_by_count": 252,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=252) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008791564",
@@ -10892,6 +10962,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=2,299) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2114853767",
+      "title": "The State of Software Maintenance",
+      "year": 1987,
+      "domain": "Hardware",
+      "authors": "Norman F. Schneidewind",
+      "doi": "10.1109/tse.1987.233161",
+      "cited_by_count": 284,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=284) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2150847526",
       "title": "An Intrusion-Detection Model",
       "authors": "Dorothy E. Denning",
@@ -11221,6 +11305,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=330) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1975033347",
+      "title": "The Programmer's Apprentice: a research overview",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Charles Rich; Richard C. Waters",
+      "doi": "10.1109/2.86782",
+      "cited_by_count": 218,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=218) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978762857",
@@ -11898,6 +11996,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 65,
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=4,738); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2079239826",
+      "title": "User-interface tools: introduction and survey",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Brad A. Myers",
+      "doi": "10.1109/52.16898",
+      "cited_by_count": 260,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=260) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090270852",
@@ -12636,6 +12748,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=15,292); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2114877339",
+      "title": "Taxonomies of visual programming and program visualization",
+      "year": 1990,
+      "domain": "Hardware",
+      "authors": "Brad A. Myers",
+      "doi": "10.1016/s1045-926x(05)80036-9",
+      "cited_by_count": 648,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=648) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2138484437",
@@ -16181,6 +16307,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Hardware; cited_by=1,541); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2074794933",
+      "title": "Microwave inductors and capacitors in standard multilevel interconnect silicon technology",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Joachim N. Burghartz; Mehmet Soyuer; Keith A. Jenkins",
+      "doi": "10.1109/22.481391",
+      "cited_by_count": 254,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=254) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2085897137",
@@ -62234,6 +62374,90 @@
     {
       "source": "OA_W2018605588",
       "target": "OA_W1521087868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114877339",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105816471",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114853767",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079239826",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996429813",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975033347",
+      "target": "OA_W2026793883",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2075979955",
+      "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018008910",
+      "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982982953",
+      "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2109832933",
+      "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987770341",
+      "target": "OA_W2102096768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074794933",
+      "target": "OA_W2102096768",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

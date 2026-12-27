@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T23:04:28Z",
+  "generatedAt": "2026-12-27T23:14:19Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2505,
-    "totalEdges": 3235,
+    "totalNodes": 2514,
+    "totalEdges": 3246,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 795,
-    "completedRounds": 201,
-    "lastUpdatedAt": "2026-12-27T23:04:28Z"
+    "swarmNodes": 804,
+    "completedRounds": 202,
+    "lastUpdatedAt": "2026-12-27T23:14:19Z"
   },
   "nodes": [
     {
@@ -2710,6 +2710,20 @@
       "summary": "Round-94 TopAncestor (Biology & Med; OpenAlex cited_by=16,100); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3121707495",
+      "title": "Economic Welfare and the Allocation of Resources for Invention",
+      "year": 1962,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Kenneth Joseph Arrow",
+      "doi": "10.1515/9781400879762-024",
+      "cited_by_count": 7789,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1962, cited=7,789) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3122992687",
       "title": "The Economic Implications of Learning by Doing",
       "year": 1962,
@@ -4227,6 +4241,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=180); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2088028416",
+      "title": "Scientific Research and the Innovative Process",
+      "year": 1969,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William J. Price; Lawrence Wade Bass",
+      "doi": "10.1126/science.164.3881.802",
+      "cited_by_count": 100,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1969, cited=100) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2139480859",
       "title": "The Kinoform: A New Wavefront Reconstruction Device",
       "year": 1969,
@@ -5347,6 +5375,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopAncestor (Computing & AI; OpenAlex cited_by=3,494); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1957087",
+      "title": "Research Expenditures and Growth Accounting",
+      "year": 1973,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Zvi Griliches",
+      "doi": "10.1007/978-1-349-01731-7_3",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1973, cited=232) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967829443",
@@ -7329,6 +7371,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1979, cited=553) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018605588",
+      "title": "The Production and Application of New Industrial Technology",
+      "year": 1979,
+      "domain": "Humanities, Education & Policy",
+      "authors": "John S. Fryer; Edwin Mansfield; John Rapoport; Anthony Romeo; Edmond Villani",
+      "doi": "10.2307/257785",
+      "cited_by_count": 68,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1979, cited=68) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021447864",
@@ -11702,6 +11758,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,014); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979147581",
+      "title": "Protein structure alignment",
+      "year": 1989,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William R. Taylor; Christine Anne Orengo",
+      "doi": "10.1016/0022-2836(89)90084-3",
+      "cited_by_count": 698,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1989, cited=698) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982362492",
@@ -18766,6 +18836,20 @@
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=2,454); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2111973517",
+      "title": "The ENZYME database in 2000",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Amos Bairoch",
+      "doi": "10.1093/nar/28.1.304",
+      "cited_by_count": 1376,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=1,376) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2114916156",
       "title": "Experiences of developing and deploying a context-aware tourist guide: the GUIDE project",
       "year": 2000,
@@ -19777,6 +19861,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Cybersecurity; cited_by=812); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1965582988",
+      "title": "Scoring residue conservation",
+      "year": 2002,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William S. J. Valdar",
+      "doi": "10.1002/prot.10146",
+      "cited_by_count": 737,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2002, cited=737) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981970632",
@@ -20830,6 +20928,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopAncestor (Hardware; OpenAlex cited_by=2,731); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2133657429",
+      "title": "The ASTRAL Compendium in 2004",
+      "year": 2003,
+      "domain": "Humanities, Education & Policy",
+      "authors": "John‐Marc Chandonia; Gary Hon; Nigel S. Walker; Loredana Lo Conte; Patrice Koehl",
+      "doi": "10.1093/nar/gkh034",
+      "cited_by_count": 577,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2003, cited=577) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134031328",
@@ -24280,6 +24392,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=1,522); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1236321187",
+      "title": "The Gene Ontology in 2010: extensions and refinements",
+      "year": 2009,
+      "domain": "Humanities, Education & Policy",
+      "authors": "The Gene Ontology Consortium",
+      "doi": "10.1093/nar/gkp1018",
+      "cited_by_count": 501,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2009, cited=501) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1491881499",
@@ -62031,6 +62157,83 @@
     {
       "source": "OA_W1999538654",
       "target": "OA_W2148347826",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055043387",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111973517",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965582988",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979147581",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2133657429",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1236321187",
+      "target": "OA_W1998490996",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3121707495",
+      "target": "OA_W1521087868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971782430",
+      "target": "OA_W1521087868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1957087",
+      "target": "OA_W1521087868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088028416",
+      "target": "OA_W1521087868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018605588",
+      "target": "OA_W1521087868",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

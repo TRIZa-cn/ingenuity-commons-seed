@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T22:44:28Z",
+  "generatedAt": "2026-12-27T22:54:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2489,
-    "totalEdges": 3214,
+    "totalNodes": 2498,
+    "totalEdges": 3226,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 779,
-    "completedRounds": 199,
-    "lastUpdatedAt": "2026-12-27T22:44:28Z"
+    "swarmNodes": 788,
+    "completedRounds": 200,
+    "lastUpdatedAt": "2026-12-27T22:54:20Z"
   },
   "nodes": [
     {
@@ -4338,6 +4338,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=2,098) via antig-thinkpad."
     },
     {
+      "id": "OA_W1995681663",
+      "title": "Atomic-Beam Deflection by Resonance-Radiation Pressure",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "Arthur Ashkin",
+      "doi": "10.1103/physrevlett.25.1321",
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2031498913",
       "title": "Thin Film Phenomena",
       "year": 1970,
@@ -4571,6 +4585,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1971, cited=288) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2023616637",
+      "title": "Optical Levitation by Radiation Pressure",
+      "year": 1971,
+      "domain": "Physics",
+      "authors": "Arthur Ashkin; J. M. Dziedzic",
+      "doi": "10.1063/1.1653919",
+      "cited_by_count": 965,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1971, cited=965) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2036265926",
@@ -5327,6 +5355,20 @@
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=12,338); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2036442731",
+      "title": "Radiation Forces and Momenta in Dielectric Media",
+      "year": 1973,
+      "domain": "Physics",
+      "authors": "James P. Gordon",
+      "doi": "10.1103/physreva.8.14",
+      "cited_by_count": 618,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1973, cited=618) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2041280856",
       "title": "Outline of a New Approach to the Analysis of Complex Systems and Decision Processes",
       "authors": "Lotfi Asker Zadeh",
@@ -5697,6 +5739,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=224) via antig-thinkpad."
     },
     {
+      "id": "OA_W2041799448",
+      "title": "cw Self-Focusing and Self-Trapping of Light in Sodium Vapor",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "John E. Bjorkholm; Arthur Ashkin",
+      "doi": "10.1103/physrevlett.32.129",
+      "cited_by_count": 355,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=355) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2045067254",
       "title": "Carbon formation on iron and nickel foils by hydrocarbon pyrolysis—reactions at 700°C",
       "year": 1974,
@@ -6028,6 +6084,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1975, cited=607) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2071401061",
+      "title": "Cooling of gases by laser radiation",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Theodor W. Hänsch; Arthur L. Schawlow",
+      "doi": "10.1016/0030-4018(75)90159-5",
+      "cited_by_count": 1703,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1975, cited=1,703) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2077207253",
@@ -8601,6 +8671,20 @@
       "summary": "Round-98 TopAncestor (Systems & Standards; OpenAlex cited_by=8,077); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1963826472",
+      "title": "Anomalous Quantum Hall Effect: An Incompressible Quantum Fluid with Fractionally Charged Excitations",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Robert B. Laughlin",
+      "doi": "10.1103/physrevlett.50.1395",
+      "cited_by_count": 7219,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=7,219) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966802938",
       "title": "Electrochemical Synthesis of Electrically Conducting Polymers from Aromatic Compounds",
       "year": 1983,
@@ -8854,6 +8938,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=14,872) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2111408625",
+      "title": "Fractional Quantization of the Hall Effect: A Hierarchy of Incompressible Quantum Fluid States",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "F. D. M. Haldane",
+      "doi": "10.1103/physrevlett.51.605",
+      "cited_by_count": 2747,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=2,747) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2137358449",
       "title": "An Evolutionary Theory of Economic Change.",
       "year": 1983,
@@ -8993,6 +9091,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=8,297) via antig-thinkpad."
     },
     {
+      "id": "OA_W2008791564",
+      "title": "Appearance of Gauge Structure in Simple Dynamical Systems",
+      "year": 1984,
+      "domain": "Physics",
+      "authors": "Frank A. Wilczek; A. Zee",
+      "doi": "10.1103/physrevlett.52.2111",
+      "cited_by_count": 2418,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=2,418) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2020999234",
       "title": "Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images",
       "authors": "Stuart Geman; Donald Geman",
@@ -9085,6 +9197,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1984, cited=1,030) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2097780038",
+      "title": "Quantal phase factors accompanying adiabatic changes",
+      "year": 1984,
+      "domain": "Physics",
+      "authors": "Michael Berry",
+      "doi": "10.1098/rspa.1984.0023",
+      "cited_by_count": 12737,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=12,737) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2112246162",
@@ -61660,6 +61786,90 @@
     {
       "source": "OA_W2020601345",
       "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2097780038",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061000251",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963826472",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111408625",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081112065",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008791564",
+      "target": "OA_W2057042903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060519194",
+      "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071401061",
+      "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023616637",
+      "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036442731",
+      "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995681663",
+      "target": "OA_W2011012278",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041799448",
+      "target": "OA_W2011012278",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

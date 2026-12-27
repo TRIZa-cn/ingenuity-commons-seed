@@ -2,18 +2,18 @@
   "schema": "triza.ingenuity.index.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "stats": {
-    "totalNodes": 2086,
-    "totalEdges": 2742,
+    "totalNodes": 2097,
+    "totalEdges": 2753,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:07:20Z"
+    "lastUpdatedAt": "2026-12-27T06:17:43Z"
   },
   "shards": {
     "shards/edges_all.jsonl": {
-      "count": 2742,
-      "bytes": 448324,
-      "sha256": "d0b574ce590abff8"
+      "count": 2753,
+      "bytes": 450062,
+      "sha256": "a51063e34c61b591"
     },
     "shards/nodes_biology_med.jsonl": {
       "count": 151,
@@ -26,9 +26,9 @@
       "sha256": "0865f5c22514e30a"
     },
     "shards/nodes_chemistry_materials.jsonl": {
-      "count": 112,
-      "bytes": 50376,
-      "sha256": "602c58c8fe70d26b"
+      "count": 123,
+      "bytes": 54804,
+      "sha256": "e944936471fcd94c"
     },
     "shards/nodes_computing_ai.jsonl": {
       "count": 444,

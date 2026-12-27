@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T06:07:20Z",
+  "generatedAt": "2026-12-27T06:17:43Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2086,
-    "totalEdges": 2742,
+    "totalNodes": 2097,
+    "totalEdges": 2753,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:07:20Z"
+    "lastUpdatedAt": "2026-12-27T06:17:43Z"
   },
   "nodes": [
     {
@@ -627,6 +627,66 @@
       "summary": "Articulates the Mertonian ethos of science (CUDOS: Communalism, Universalism, Disinterestedness, Organized Skepticism) underpinning open non-exclusive knowledge commons."
     },
     {
+      "id": "OA_W2008669501",
+      "title": "Some Properties of Solutions of Long-chain Compounds.",
+      "year": 1942,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Maurice L. Huggins"
+      ],
+      "doi": "10.1021/j150415a018",
+      "cited_by_count": 1659,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1942, cited=1,659) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2052657903",
+      "title": "THERMODYNAMIC PROPERTIES OF SOLUTIONS OF LONG‐CHAIN COMPOUNDS",
+      "year": 1942,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Maurice L. Huggins"
+      ],
+      "doi": "10.1111/j.1749-6632.1942.tb47940.x",
+      "cited_by_count": 1099,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1942, cited=1,099) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2166295771",
+      "title": "Thermodynamics of High Polymer Solutions",
+      "year": 1942,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Paul J. Flory"
+      ],
+      "doi": "10.1063/1.1723621",
+      "cited_by_count": 5075,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1942, cited=5,075) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2334930567",
+      "title": "Theory of Solutions of High Polymers",
+      "year": 1942,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Maurice L. Huggins"
+      ],
+      "doi": "10.1021/ja01259a068",
+      "cited_by_count": 805,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1942, cited=805) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1967542656",
       "title": "Statistical Mechanics of Cross-Linked Polymer Networks I. Rubberlike Elasticity",
       "year": 1943,
@@ -673,6 +733,21 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1943, cited=1,475) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4234096190",
+      "title": "Molecular Weights and Intrinsic Viscosities of Polyisobutylenes",
+      "year": 1943,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Paul J. Flory"
+      ],
+      "doi": "10.1021/ja01243a022",
+      "cited_by_count": 289,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1943, cited=289) via antig-thinkpad."
     },
     {
       "id": "H_BUSH_1945",
@@ -6418,6 +6493,23 @@
       "summary": "Swarm-ingested landmark (1983, cited=397) via antig-thinkpad."
     },
     {
+      "id": "OA_W2022321113",
+      "title": "Optical absorption from polarons in a model of polyacetylene",
+      "year": 1983,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Klaus Fesser",
+        "A. R. Bishop",
+        "David K Campbell"
+      ],
+      "doi": "10.1103/physrevb.27.4804",
+      "cited_by_count": 622,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1983, cited=622) via antig-thinkpad."
+    },
+    {
       "id": "OA_W2024060531",
       "title": "Optimization by Simulated Annealing",
       "authors": "Scott Kirkpatrick; C. D. Gelatt; Mario P. Vecchi",
@@ -7535,6 +7627,25 @@
       "summary": "Swarm-ingested landmark (1987, cited=2,367) via antig-thinkpad."
     },
     {
+      "id": "OA_W2012738884",
+      "title": "High electrical conductivity in doped polyacetylene",
+      "year": 1987,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "N. Basescu",
+        "Z.-X. Liu",
+        "Daniel J. Moses",
+        "Alan J. Heeger",
+        "H. Naarmann"
+      ],
+      "doi": "10.1038/327403a0",
+      "cited_by_count": 485,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1987, cited=485) via antig-thinkpad."
+    },
+    {
       "id": "OA_W2025028380",
       "title": "Achievable cases in an asynchronous environment",
       "authors": "Hagit Attiya; Amotz Bar-Noy; Danny Dolev et al.",
@@ -7581,6 +7692,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=5,692); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2077188122",
+      "title": "Organic electroluminescent diodes",
+      "year": 1987,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Ching Wan Tang",
+        "S. A. VanSlyke"
+      ],
+      "doi": "10.1063/1.98799",
+      "cited_by_count": 16157,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1987, cited=16,157) via antig-thinkpad."
     },
     {
       "id": "OA_W2077379060",
@@ -8296,6 +8423,23 @@
       "summary": "Round-124 TopAncestor (Hardware; cited_by=1,641); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2061352573",
+      "title": "Electroluminescence of doped organic thin films",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Ching Wan Tang",
+        "S. A. VanSlyke",
+        "C. H. Chen"
+      ],
+      "doi": "10.1063/1.343409",
+      "cited_by_count": 3292,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1989, cited=3,292) via antig-thinkpad."
+    },
+    {
       "id": "OA_W2073787051",
       "title": "Model predictive control: Theory and practice—A survey",
       "authors": "Carlos E. García; David M. Prett; Manfred Morari",
@@ -8421,6 +8565,23 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=5,614); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2163156789",
+      "title": "Organic electroluminescent device having a hole conductor as an emitting layer",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Chihaya Adachi",
+        "Tetsuo Tsutsui",
+        "Shōgo Saito"
+      ],
+      "doi": "10.1063/1.101586",
+      "cited_by_count": 640,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1989, cited=640) via antig-thinkpad."
     },
     {
       "id": "OA_W2165758113",
@@ -8593,6 +8754,23 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,741); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1974219338",
+      "title": "Blue light-emitting organic electroluminescent devices",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": [
+        "Chihaya Adachi",
+        "Tetsuo Tsutsui",
+        "Shōgo Saito"
+      ],
+      "doi": "10.1063/1.103177",
+      "cited_by_count": 776,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1990, cited=776) via antig-thinkpad."
     },
     {
       "id": "OA_W1990517717",
@@ -52634,6 +52812,83 @@
     {
       "source": "OA_W2080100102",
       "target": "OA_W2483215953",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2061352573",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1974219338",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2163156789",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2022321113",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2012738884",
+      "target": "OA_W3023854223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2166295771",
+      "target": "OA_W1972675654",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2008669501",
+      "target": "OA_W1972675654",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2052657903",
+      "target": "OA_W1972675654",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2334930567",
+      "target": "OA_W1972675654",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4234096190",
+      "target": "OA_W1972675654",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

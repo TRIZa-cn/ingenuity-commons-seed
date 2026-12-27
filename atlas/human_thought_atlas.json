@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:44:46Z",
+  "generatedAt": "2026-12-27T16:54:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2185,
-    "totalEdges": 2859,
+    "totalNodes": 2193,
+    "totalEdges": 2870,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 475,
-    "completedRounds": 164,
-    "lastUpdatedAt": "2026-12-27T16:44:46Z"
+    "swarmNodes": 483,
+    "completedRounds": 165,
+    "lastUpdatedAt": "2026-12-27T16:54:26Z"
   },
   "nodes": [
     {
@@ -5172,6 +5172,20 @@
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=1,486); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2025896589",
+      "title": "Multiprocessor Scheduling with the Aid of Network Flow Algorithms",
+      "year": 1977,
+      "domain": "Systems & Standards",
+      "authors": "Harold S. Stone",
+      "doi": "10.1109/tse.1977.233840",
+      "cited_by_count": 770,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1977, cited=770) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027980028",
       "title": "Encryption-based protection for interactive user/computer communication",
       "authors": "Stephen Kent",
@@ -6514,6 +6528,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 152,
       "summary": "Round-152 TopAncestor (Computing & AI; cited_by=21); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1589576271",
+      "title": "Scheduling Techniques for Concurrent Systems.",
+      "year": 1982,
+      "domain": "Systems & Standards",
+      "authors": "John K. Ousterhout",
+      "doi": null,
+      "cited_by_count": 620,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=620) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1597739853",
@@ -13074,6 +13102,20 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=18,441); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1990313671",
+      "title": "Approximation Algorithms for NP-Hard Problems",
+      "year": 1997,
+      "domain": "Systems & Standards",
+      "authors": "Dorit S. Hochba",
+      "doi": "10.1145/261342.571216",
+      "cited_by_count": 1400,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=1,400) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1992525863",
       "title": "Viable offspring derived from fetal and adult mammalian cells",
       "authors": "Ian Wilmut; Angelika Schnieke; Jim McWhir et al.",
@@ -18835,6 +18877,20 @@
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=238); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2002964284",
+      "title": "A comparison of machine learning techniques for phishing detection",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Saeed Abu‐Nimeh; Dario Nappa; Xinlei Wang; Suku Nair",
+      "doi": "10.1145/1299015.1299021",
+      "cited_by_count": 677,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=677) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007087405",
       "title": "An overview of anomaly detection techniques: Existing solutions and latest technological trends",
       "authors": "Animesh Patcha; Jung-Min Jerry Park",
@@ -18881,6 +18937,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105,
       "summary": "Round-105 TopAncestor (Systems & Standards; OpenAlex cited_by=862); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2053774863",
+      "title": "A framework for detection and measurement of phishing attacks",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Sujata Garera; Niels Provos; Monica Chew; Aviel D. Rubin",
+      "doi": "10.1145/1314389.1314391",
+      "cited_by_count": 675,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=675) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2055313665",
@@ -19090,6 +19160,20 @@
       "summary": "Round-36 TopAncestor (Systems & Standards; OpenAlex cited_by=695); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2134750673",
+      "title": "Learning to detect phishing emails",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Ian Fette; Norman Sadeh; Anthony Tomasic",
+      "doi": "10.1145/1242572.1242660",
+      "cited_by_count": 793,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=793) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2134807578",
       "title": "The Case for Energy-Proportional Computing",
       "year": 2007,
@@ -19296,6 +19380,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=4,260); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1861377444",
+      "title": "Improving MapReduce performance in heterogeneous environments",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "authors": "Matei A. Zaharia; Andy Konwinski; Anthony D. Joseph; Randy Howard Katz; Ion Gabriel Stoica",
+      "doi": null,
+      "cited_by_count": 1706,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=1,706) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975437957",
@@ -20367,6 +20465,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=2,584); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2121990650",
+      "title": "Identifying suspicious URLs: an application of large-scale online learning",
+      "year": 2009,
+      "domain": "Systems & Standards",
+      "authors": "Justin H. Ma; Lawrence K. Saul; Stefan Savage; Geoffrey M. Voelker",
+      "doi": "10.1145/1553374.1553462",
+      "cited_by_count": 684,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2009, cited=684) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2122646361",
@@ -54920,6 +55032,83 @@
     {
       "source": "OA_W1894682158",
       "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2139565456",
+      "target": "OA_W2146729596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2134750673",
+      "target": "OA_W2146729596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121990650",
+      "target": "OA_W2146729596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002964284",
+      "target": "OA_W2146729596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053774863",
+      "target": "OA_W2146729596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2100830825",
+      "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1861377444",
+      "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990313671",
+      "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1493893823",
+      "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025896589",
+      "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1589576271",
+      "target": "OA_W2022678927",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

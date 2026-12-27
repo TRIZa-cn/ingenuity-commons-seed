@@ -35,15 +35,16 @@ LEDGER_PATH = ATLAS_DIR / "contributor_ledger.jsonl"
 PROCESSED_PATH = ATLAS_DIR / "inbox_processed.json"
 
 DOMAIN_QUOTAS = {
-    "Computing & AI": 1200,
-    "Cybersecurity": 1100,
-    "World Models": 1000,
-    "Biology & Med": 1200,
-    "Physics": 1200,
-    "Math & GameTheory": 1100,
-    "Systems & Standards": 1100,
-    "Hardware": 1100,
-    "Chemistry & Materials": 1000,
+    "Computing & AI": 1100,
+    "Cybersecurity": 1000,
+    "World Models": 950,
+    "Biology & Med": 1100,
+    "Physics": 1100,
+    "Math & GameTheory": 1000,
+    "Systems & Standards": 1000,
+    "Hardware": 1000,
+    "Chemistry & Materials": 950,
+    "Humanities, Education & Policy": 1000,
 }
 
 

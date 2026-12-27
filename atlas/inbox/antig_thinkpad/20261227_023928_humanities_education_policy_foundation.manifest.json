@@ -1,0 +1,11 @@
+{
+  "schema": "triza.tic.worker_batch_manifest.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Humanities, Education & Policy",
+  "batch_file": "20261227_023928_humanities_education_policy_foundation.jsonl",
+  "batch_sha256": "a3ced8634d7fc0c6c81256368ad58ccb0eb4ba4b8370b8aff00579da12deb356",
+  "nodes_proposed": 20,
+  "edges_proposed": 24,
+  "created_utc": "2026-12-27T02:39:28.022754+00:00"
+}

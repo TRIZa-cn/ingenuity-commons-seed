@@ -2489,3 +2489,51 @@
 {"source": "OA_W1976624377", "target": "OA_W4292157289", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W2079199322", "target": "OA_W4292157289", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W2018507693", "target": "OA_W4292157289", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "H_POPPER_1934", "target": "H_KUHN_1962", "relation": "paradigm_critique_and_evolution", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_MERTON_1942", "target": "H_MERTON_1968", "relation": "extends_sociology_of_science", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_MERTON_1942", "target": "H_POLANYI_1962", "relation": "institutional_norms_foundation", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_BUSH_1945", "target": "H_STOKES_1997", "relation": "reframes_linear_policy_model", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_KUHN_1962", "target": "H_LATOUR_1987", "relation": "sociotechnical_lineage_extension", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_HARDIN_1968", "target": "H_OSTROM_1990", "relation": "resolves_commons_contradiction", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_POLANYI_1962", "target": "H_OSTROM_1990", "relation": "polycentric_order_foundation", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_DEWEY_1916", "target": "H_VYGOTSKY_1978", "relation": "experiential_inquiry_foundation", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_DEWEY_1916", "target": "H_PAPERT_1980", "relation": "constructionist_pedagogy_lineage", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_VYGOTSKY_1978", "target": "H_PAPERT_1980", "relation": "mediated_cognition_extension", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_STOKES_1997", "target": "H_ETZKOWITZ_2000", "relation": "use_inspired_innovation_bridge", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_GIBBONS_1994", "target": "H_ETZKOWITZ_2000", "relation": "mode2_to_triple_helix", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_OSTROM_1990", "target": "H_FLORIDI_2018", "relation": "commons_governance_to_ai_ethics", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_SEN_1999", "target": "H_FLORIDI_2018", "relation": "capability_justice_foundation", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_FLORIDI_2018", "target": "H_JOBIN_2019", "relation": "global_ai_ethics_synthesis", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_LATOUR_1987", "target": "H_RAHWAN_2019", "relation": "sociotechnical_actor_analysis", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_DEWEY_1916", "target": "H_ZHANG_ZHANG_2025", "relation": "educational_philosophy_foundation", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_PAPERT_1980", "target": "H_ZHANG_ZHANG_2025", "relation": "tech_mediated_pedagogy_lineage", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_STOKES_1997", "target": "H_ZHANG_ZHANG_2025", "relation": "science_tech_integration_bridge", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "H_ETZKOWITZ_2000", "target": "H_ZHANG_ZHANG_2025", "relation": "education_tech_talent_integration", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "C_TRANSFORMER_2017", "target": "H_RAHWAN_2019", "relation": "cross_domain_fos_ai_governance", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "C_TRANSFORMER_2017", "target": "H_JOBIN_2019", "relation": "cross_domain_fos_ai_policy", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "OA_W2166139447", "target": "H_FLORIDI_2018", "relation": "cross_domain_fos_bioethics_to_ai", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "OA_W3137220996", "target": "H_OSTROM_1990", "relation": "cross_domain_fos_distributed_coordination", "evidence_tier": "E1-t_curated_landmark", "added_by": "antig-thinkpad (TIC Pillar 10 Foundation)"}
+{"source": "OA_W2029363644", "target": "OA_W2226396244", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1546171873", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2329738111", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W3216115334", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2058730894", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2325470334", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1642453095", "target": "OA_W4292887282", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1990360714", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1608870584", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1541762854", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1758624913", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1927338452", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1900061039", "target": "OA_W2095197847", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2075950485", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1901616594", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2573660794", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2102770351", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2068264290", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2483215953", "target": "OA_W2953522645", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1531627077", "target": "OA_W2902634493", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W3125550155", "target": "OA_W2902634493", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W6998484019", "target": "OA_W2902634493", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2766424535", "target": "OA_W2902634493", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2883539206", "target": "OA_W2902634493", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}

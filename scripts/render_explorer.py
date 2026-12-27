@@ -397,7 +397,8 @@ def render():
         <span class="dot" style="background:#fbbf24"></span>Math &amp; GameTheory &nbsp;
         <span class="dot" style="background:#fb7185"></span>Systems &amp; Standards &nbsp;
         <span class="dot" style="background:#94a3b8"></span>Hardware &nbsp;
-        <span class="dot" style="background:#f472b6"></span>Chemistry &amp; Materials
+        <span class="dot" style="background:#f472b6"></span>Chemistry &amp; Materials &nbsp;
+        <span class="dot" style="background:#e879f9"></span>Humanities, Education &amp; Policy
       </div>
       <div style="margin-top:4px;color:#38bdf8;font-weight:600">💡 操作提示：鼠标单击节点 → 右侧查看详情与前序贡献率 ｜ 双击 ◎ 双环圆 → 下钻查看子节点谱系关系 ｜ 滚轮缩放 / 拖拽向左浏览历史</div>
     </div>
@@ -439,7 +440,7 @@ def render():
       </ul>
       <h3>你可以这样参与 TIC 共建</h3>
       <ol>
-        <li><b>补全学科脉络（一键蜂群脚本）</b>：运行零依赖脚本 <code>scripts/tic_worker.py</code> 在九大学科均衡补全里程碑工作与上下游思想继承关系，支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>）。</li>
+        <li><b>补全学科脉络（一键蜂群脚本）</b>：运行零依赖脚本 <code>scripts/tic_worker.py</code> 在十大学科（含人文、教育与科技政策）均衡补全里程碑工作与上下游思想继承关系，支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>）。</li>
         <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（证据升级为 <code>E1-t_fulltext_audited</code>，全图“只增不删”，每份贡献永久署名记入学术履历）。</li>
         <li><b>零隐私顾虑地离线贡献</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未公开发表的阶段性成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
       </ol>
@@ -468,7 +469,7 @@ def render():
       </ul>
       <h3>How You Can Contribute</h3>
       <ol>
-        <li><b>Curate Balanced Domain Lineage</b>: Run our zero-dependency worker <code>scripts/tic_worker.py</code> to expand landmarks across all nine disciplines with optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>).</li>
+        <li><b>Curate Balanced Domain Lineage</b>: Run our zero-dependency worker <code>scripts/tic_worker.py</code> to expand landmarks across all ten disciplines (including Humanities, Education &amp; Policy) with optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>).</li>
         <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC) and submit Append-Only Pull Requests upgrading edges to <code>E1-t_fulltext_audited</code>—history is never erased, and every verified amendment carries permanent attribution.</li>
         <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
       </ol>
@@ -541,7 +542,8 @@ const DOMAIN_COLORS = {{
   "Systems & Standards": "#fb7185",
   "Engineering & Hardware": "#94a3b8",
   "Hardware": "#94a3b8",
-  "Chemistry & Materials": "#f472b6"
+  "Chemistry & Materials": "#f472b6",
+  "Humanities, Education & Policy": "#e879f9"
 }};
 
 const nodeById = new Map();
@@ -717,7 +719,8 @@ const DOMAIN_ICONS = {{
   "Math & GameTheory": "📐",
   "Systems & Standards": "⚙️",
   "Hardware": "🔌",
-  "Chemistry & Materials": "🧪"
+  "Chemistry & Materials": "🧪",
+  "Humanities, Education & Policy": "📚"
 }};
 let nodeHeat = {{}};
 try {{ nodeHeat = JSON.parse(localStorage.getItem("tic_node_heat_v1") || "{{}}"); }} catch {{ nodeHeat = {{}}; }}

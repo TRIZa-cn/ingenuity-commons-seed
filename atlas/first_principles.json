@@ -161,6 +161,50 @@
       ]
     },
     {
+      "domain_id": "FP_CHEM",
+      "domain": "Chemistry & Materials",
+      "domain_zh": "化学与材料科学",
+      "axioms": [
+        {
+          "axiom_id": "FP_CHEM_01",
+          "name_zh": "电子结构—化学键—构效关系与热力学/动力学双控原理",
+          "name_en": "Electronic Structure–Bonding–Property Coupling & Thermodynamic–Kinetic Control",
+          "statement_zh": "物质的宏观物理化学性质由原子排布与价电子轨道结构唯一决定；新分子与新材料的可控合成，本质是在自由能面（热力学稳定性）与活化势垒（动力学选择性、催化路径）之间实现精准解耦与定向调控。",
+          "statement_en": "Macroscopic material properties are governed by atomic geometry and valence electronic structure; rational synthesis and catalysis decouple thermodynamic stability from kinetic activation barriers on potential energy surfaces.",
+          "formal_invariant": "Delta G = Delta H - T Delta S; k = A exp(-E_a / R T); Structure -> Property",
+          "triz_tension": "极端反应活性/高能量密度与材料长寿命热力学稳定性之矛盾",
+          "derivation_examples": ["密度泛函理论与高通量材料计算", "点击化学（Click Chemistry）与超分子自组装", "金属有机框架（MOF）、钙钛矿光电材料与高比能固态电池"]
+        }
+      ]
+    },
+    {
+      "domain_id": "FP_HUM",
+      "domain": "Humanities, Education & Policy",
+      "domain_zh": "人文、教育与科技政策",
+      "axioms": [
+        {
+          "axiom_id": "FP_HUM_01",
+          "name_zh": "科学共同体规范、可证伪性与多中心公地治理原理",
+          "name_en": "Mertonian Scientific Norms, Popperian Falsifiability & Ostrom Polycentric Commons",
+          "statement_zh": "知识之所以能够跨越世代自我纠错，取决于经验命题的严格可证伪性（Popper）、科学共同体的公有与有组织怀疑规范（Merton CUDOS），以及避免“公地悲剧”又拒绝商业/单边垄断的多中心分权治理机制（Ostrom）。",
+          "statement_en": "Cumulative self-correcting knowledge depends on empirical falsifiability (Popper), communalism and organized skepticism (Mertonian CUDOS), and polycentric commons governance (Ostrom) that avoids both tragedy of the commons and centralized enclosure.",
+          "formal_invariant": "Falsifiable(H) & Polycentric_Governance(Commons) -> Sustainable_Truth",
+          "triz_tension": "学术自由开放共享与公共资源防搭便车/防商业及地缘劫持之矛盾",
+          "derivation_examples": ["双盲同行评审与阴性结果/证伪同等记功", "人类基因组计划百慕大原则与开源许可（CC BY-SA / Apache-2.0）", "TIC 理事会与独立科学指导委员会（STSC）分权治理及全球零地缘排斥"]
+        },
+        {
+          "axiom_id": "FP_HUM_02",
+          "name_zh": "科学技术的教育属性与教育—科技—人才一体化演化原理",
+          "name_en": "Intrinsic Educational Attribute of Science & Technology & Integrated Education–Tech–Talent Co-Evolution",
+          "statement_zh": "科学技术绝非外在于育人过程的被动工具，其在发现、证伪与工程化演化中天然内生塑造主体认知、锤炼批判思维与传承人类文明的教育属性；唯有把真实科研前沿、开放科学公地与拔尖人才培养融为一体（巴斯德象限与三螺旋协同），才能实现知识生产与人的全面发展的双向奔赴。",
+          "statement_en": "Science and technology are not merely external tools for schooling; their discovery, falsification, and engineering inherently cultivate human cognition, critical inquiry, and civilizational transmission—requiring integrated education–technology–talent co-evolution.",
+          "formal_invariant": "Education <-> Science_Technology <-> Talent (Co-Evolutionary Loop)",
+          "triz_tension": "标准化规模教学效率与高阶原创研究探索能力培养之矛盾",
+          "derivation_examples": ["杜威探究式学习与帕珀特建构主义", "巴斯德象限与大学—产业—政府三螺旋创新体系", "张凤、张飞龙《论科学技术的教育属性》（2025）与 TIC 研究生课程联合设计试点"]
+        }
+      ]
+    },
+    {
       "domain_id": "FP_TRIZ",
       "domain": "TRIZ & Knowledge Dynamics (Meta-Axiom)",
       "domain_zh": "倕思创新与知识动力学（TIC 元公理）",

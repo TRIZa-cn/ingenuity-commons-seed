@@ -28712,6 +28712,21 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1993, cited=301) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2017990047",
+      "title": "The Bargaining Problem",
+      "year": 1950,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "John F. Nash"
+      ],
+      "doi": "10.2307/1907266",
+      "cited_by_count": 9625,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1950, cited=9,625) via antig-thinkpad."
     }
   ],
   "edges": [

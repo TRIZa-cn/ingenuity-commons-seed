@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T20:04:26Z",
+  "generatedAt": "2026-12-27T20:14:17Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2359,
-    "totalEdges": 3061,
+    "totalNodes": 2365,
+    "totalEdges": 3069,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 649,
-    "completedRounds": 183,
-    "lastUpdatedAt": "2026-12-27T20:04:26Z"
+    "swarmNodes": 655,
+    "completedRounds": 184,
+    "lastUpdatedAt": "2026-12-27T20:14:17Z"
   },
   "nodes": [
     {
@@ -917,6 +917,20 @@
       "summary": "Swarm-ingested landmark (1945, cited=2,359) via antig-thinkpad."
     },
     {
+      "id": "OA_W2088860967",
+      "title": "The Measurement of Thermal Radiation at Microwave Frequencies",
+      "year": 1946,
+      "domain": "Physics",
+      "authors": "R. H. Dicke",
+      "doi": "10.1063/1.1770483",
+      "cited_by_count": 1190,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
+    },
+    {
       "id": "C_SHANNON_1948",
       "title": "A Mathematical Theory of Communication (Information Theory)",
       "authors": "Claude E. Shannon",
@@ -1785,6 +1799,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1956, cited=1,191) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3133787397",
+      "title": "On the Physical significance of the Riemann tensor",
+      "year": 1956,
+      "domain": "Physics",
+      "authors": "Felix A. E. Pirani",
+      "doi": null,
+      "cited_by_count": 515,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1956, cited=515) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4238874055",
@@ -5576,6 +5604,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=2,079) via antig-thinkpad."
     },
     {
+      "id": "OA_W2038531793",
+      "title": "Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "Douglas R. Hofstadter",
+      "doi": "10.1103/physrevb.14.2239",
+      "cited_by_count": 4243,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1976, cited=4,243) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050515203",
       "title": "Organic solar cells of hydroxy squarylium",
       "year": 1976,
@@ -6859,6 +6901,20 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2053170335",
+      "title": "Gravitation, gauge theories and differential geometry",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "Tohru Eguchi; Peter B. Gilkey; Andrew J. Hanson",
+      "doi": "10.1016/0370-1573(80)90130-1",
+      "cited_by_count": 2262,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=2,262) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2060142904",
       "title": "LixCoO2 (0<x<-1): A new cathode material for batteries of high energy density",
       "authors": "Koichi Mizushima; P. C. Jones; Philip J. Wiseman et al.",
@@ -7048,6 +7104,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=7,888); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1601700513",
+      "title": "Quantized Hall conductivity in two dimensions",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Robert B. Laughlin",
+      "doi": "10.1103/physrevb.23.5632",
+      "cited_by_count": 3229,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=3,229) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1968315580",
@@ -7842,6 +7912,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=6,906); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2081112065",
+      "title": "Holonomy, the Quantum Adiabatic Theorem, and Berry's Phase",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Barry Simon",
+      "doi": "10.1103/physrevlett.51.2167",
+      "cited_by_count": 2596,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=2,596) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2089876099",
@@ -58770,6 +58854,62 @@
     {
       "source": "OA_W2058839679",
       "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061000251",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037807652",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038531793",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601700513",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081112065",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053170335",
+      "target": "OA_W2063397682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088860967",
+      "target": "OA_W1966442216",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3133787397",
+      "target": "OA_W1966442216",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

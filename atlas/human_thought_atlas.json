@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T18:24:20Z",
+  "generatedAt": "2026-12-27T18:34:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2269,
-    "totalEdges": 2956,
+    "totalNodes": 2281,
+    "totalEdges": 2968,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 559,
-    "completedRounds": 173,
-    "lastUpdatedAt": "2026-12-27T18:24:20Z"
+    "swarmNodes": 571,
+    "completedRounds": 174,
+    "lastUpdatedAt": "2026-12-27T18:34:53Z"
   },
   "nodes": [
     {
@@ -11835,6 +11835,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=1,854) via antig-thinkpad."
     },
     {
+      "id": "OA_W1996931099",
+      "title": "A methodology for implementing highly concurrent data objects",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Maurice P. Herlihy",
+      "doi": "10.1145/161468.161469",
+      "cited_by_count": 524,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=524) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2004068104",
       "title": "Hardware-software cosynthesis for microcontrollers",
       "year": 1993,
@@ -18532,6 +18546,20 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=5,351); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2187800381",
+      "title": "Practical lock-freedom",
+      "year": 2004,
+      "domain": "Systems & Standards",
+      "authors": "Keir A. Fraser",
+      "doi": "10.48456/tr-579",
+      "cited_by_count": 430,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=430) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W27243674",
       "title": "Colloquium: Exactly solvable Richardson-Gaudin models for many-body quantum systems",
       "year": 2004,
@@ -18580,6 +18608,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2004, cited=682) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1071953",
+      "title": "RFID Field Guide: Deploying Radio Frequency Identification Systems",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Manish Bhuptani; Shahram Moradpour",
+      "doi": null,
+      "cited_by_count": 318,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=318) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W131533222",
@@ -18743,6 +18785,20 @@
       "summary": "Swarm-ingested landmark (2005, cited=707) via antig-thinkpad."
     },
     {
+      "id": "OA_W1969198541",
+      "title": "RFID enhances visitors' museum experience at the Exploratorium",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Sherry Hsi; Holly Fait",
+      "doi": "10.1145/1081992.1082021",
+      "cited_by_count": 259,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (2005, cited=259) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1978337436",
       "title": "Microarray analysis shows that some microRNAs downregulate large numbers of target mRNAs",
       "authors": "Lee P. Lim; Nelson C. Lau; Philip W. Garrett-Engele et al.",
@@ -18775,6 +18831,34 @@
       "summary": "Round-47 TopAncestor (Biology & Med; OpenAlex cited_by=1,842); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1981752360",
+      "title": "Power reflection coefficient analysis for complex impedances in RFID tag design",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Pavel Nikitin; K.V.S. Rao; S.F. Lam; V. Pillai; Ricardo Martínez",
+      "doi": "10.1109/tmtt.2005.854191",
+      "cited_by_count": 393,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=393) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1988486393",
+      "title": "Rfid Technologies: Supply-Chain Applications and Implementation Issues",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Rebecca Angeles",
+      "doi": "10.1201/1078/44912.22.1.20051201/85739.7",
+      "cited_by_count": 1000,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=1,000) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989170879",
       "title": "Evolution of Binary Black-Hole Spacetimes",
       "authors": "Frans Pretorius",
@@ -18805,6 +18889,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=2,932); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1993546472",
+      "title": "RFID Privacy: An Overview of Problems and Proposed Solutions",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Simson L. Garfinkel; Ari Juels; Ravikanth Pappu",
+      "doi": "10.1109/msp.2005.78",
+      "cited_by_count": 562,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=562) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2010608681",
@@ -19839,6 +19937,20 @@
       "summary": "Round-123 TopAncestor (Cybersecurity; cited_by=4,212); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1963754104",
+      "title": "Making the ‘MOST’ out of RFID technology: a research agenda for the study of the adoption, usage and impact of RFID",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "John Curtin; Robert J. Kauffman; Frederick J. Riggins",
+      "doi": "10.1007/s10799-007-0010-1",
+      "cited_by_count": 381,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=381) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983970619",
       "title": "Topological Insulators in Three Dimensions",
       "year": 2007,
@@ -19943,6 +20055,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 92,
       "summary": "Round-92 TopAncestor (Systems & Standards; OpenAlex cited_by=49,054); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2034963261",
+      "title": "Concurrent programming without locks",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Keir A. Fraser; Tim Harris",
+      "doi": "10.1145/1233307.1233309",
+      "cited_by_count": 284,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=284) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2044676049",
@@ -21405,6 +21531,20 @@
       "summary": "Round-61 TopDescendant (World Models; OpenAlex cited_by=1,453); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2100091242",
+      "title": "Early experience with a commercial hardware transactional memory implementation",
+      "year": 2009,
+      "domain": "Systems & Standards",
+      "authors": "Dave Dice; Yossi Lev; Mark Moir; Daniel A. Nussbaum",
+      "doi": "10.1145/1508244.1508263",
+      "cited_by_count": 289,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2009, cited=289) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2100556411",
       "title": "A Fast Iterative Shrinkage-Thresholding Algorithm for Linear Inverse Problems",
       "authors": "Amir Beck; Marc Teboulle",
@@ -21889,6 +22029,20 @@
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=456); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1938553034",
+      "title": "An analysis of Linux scalability to many cores",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "authors": "Silas Boyd-Wickizer; Austin T. Clements; Yandong Mao; A. A. Pesterev; M. Frans Kaashoek",
+      "doi": null,
+      "cited_by_count": 410,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=410) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963971515",
       "title": "TaintDroid: an information-flow tracking system for realtime privacy monitoring on smartphones",
       "authors": "William Enck; Peter Gilbert; Byung-Gon Chun et al.",
@@ -22326,6 +22480,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 6,
       "summary": "Round-6 high-impact landmark seed (Biology & Medicine; cited_by=1,244); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2155500238",
+      "title": "NOrec: streamlining STM by abolishing ownership records",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "authors": "Luke Dalessandro; Michael F. Spear; Michael Lee Scott",
+      "doi": "10.1145/1693453.1693464",
+      "cited_by_count": 267,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=267) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2157342211",
@@ -56775,6 +56943,90 @@
     {
       "source": "OA_W1977895003",
       "target": "OA_W2007600675",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988486393",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993546472",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981752360",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963754104",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1071953",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969198541",
+      "target": "OA_W2044676049",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996931099",
+      "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2187800381",
+      "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1938553034",
+      "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2100091242",
+      "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034963261",
+      "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2155500238",
+      "target": "OA_W2015574046",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

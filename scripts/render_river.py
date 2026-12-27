@@ -30,7 +30,7 @@ def render(graph, date, output):
     for e in graph["edges"]:
         if not {e["source"], e["target"]} <= seen:
             raise ValueError("Unresolved endpoint")
-        curated = e.get("evidence_tier") in ("curated_pillar", "E1-t_curated_landmark")
+        curated = e.get("evidence_tier") in ("curated_pillar", "E1-t_curated_landmark", "E1-t_fulltext_audited")
         atlas["links"].append([e["source"], e["target"], 2 if curated else 0])
     data = json.dumps(atlas, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     template = (ASSETS / "view.html").read_text(encoding="utf-8")

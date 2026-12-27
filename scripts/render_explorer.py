@@ -340,7 +340,7 @@ def render():
     </div>
   </div>
   <div class="controls">
-    <a href="river.html" style="color:#52eccf">演进脉络</a>
+    <a href="river.html" style="display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;background:linear-gradient(90deg,#0f766e,#0284c7);color:#fff;font-size:12px;font-weight:600;text-decoration:none;box-shadow:0 0 12px rgba(82,236,207,0.35)" title="切换安淇设计的「人类思想的历史长河 · 演进脉络」星河视图">🌌 演进脉络（星河视图）</a>
     <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>
     <select id="searchScope" title="选择搜索视角">
       <option value="all">全部视角</option>

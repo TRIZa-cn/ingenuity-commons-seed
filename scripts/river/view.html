@@ -238,7 +238,7 @@ for(const n of all){
 }
 const ranked=(a,b)=>b.score-a.score||b.degree-a.degree||a.year-b.year;
 const evidence=['候选关联','全文核验','人工整理','人工核定地标'];
-const scopeNames=['计算与人工智能','世界模型','全部学科'];
+const scopeNames=['计算与人工智能（含世界模型）','世界模型','全部学科'];
 function setup(el,init){
  let mode=init,scope=0,limits=[1936,2026],range=limits.slice(),cat=-1,active=null,focus='OA_W2963341956',trail=[],sidePages=[0,0],rated=false;
  let lastList=null,listPage=0,sort='score',cleanup,dragEnd, raf,visible=true,rangeMove;

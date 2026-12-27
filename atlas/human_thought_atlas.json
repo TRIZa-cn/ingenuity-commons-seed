@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T19:44:13Z",
+  "generatedAt": "2026-12-27T19:54:36Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2343,
-    "totalEdges": 3037,
+    "totalNodes": 2351,
+    "totalEdges": 3049,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 633,
-    "completedRounds": 181,
-    "lastUpdatedAt": "2026-12-27T19:44:13Z"
+    "swarmNodes": 641,
+    "completedRounds": 182,
+    "lastUpdatedAt": "2026-12-27T19:54:36Z"
   },
   "nodes": [
     {
@@ -282,6 +282,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 98,
       "summary": "Round-98 TopAncestor (Math & GameTheory; OpenAlex cited_by=2,179); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2005420533",
+      "title": "THE CRYSTAL STRUCTURE OF MOLYBDENITE",
+      "year": 1923,
+      "domain": "Chemistry & Materials",
+      "authors": "Roscoe G. Dickinson; Linus Carl Pauling",
+      "doi": "10.1021/ja01659a020",
+      "cited_by_count": 691,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1923, cited=691) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1568868224",
@@ -4111,6 +4125,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=3,752) via antig-thinkpad."
     },
     {
+      "id": "OA_W1978670008",
+      "title": "Trigonal-prismatic coordination in solid compounds of transition metals",
+      "year": 1971,
+      "domain": "Chemistry & Materials",
+      "authors": "R. Huisman; R. de Jonge; C. Haas; Franz Jellinek",
+      "doi": "10.1016/0022-4596(71)90007-7",
+      "cited_by_count": 288,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1971, cited=288) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2036265926",
       "title": "The complexity of theorem-proving procedures",
       "authors": "Stephen A Cook",
@@ -4353,6 +4381,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=663) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1675757446",
+      "title": "Energy Bands for KNi F3 , SrTi O3 , KMo O3 , and KTa O3",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "L. F. Mattheiss",
+      "doi": "10.1103/physrevb.6.4718",
+      "cited_by_count": 696,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=696) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965571158",
       "title": "Black holes and the second law",
       "year": 1972,
@@ -4398,6 +4440,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopAncestor (Biology & Med; OpenAlex cited_by=12,650); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1991792649",
+      "title": "Chemical Bonding of a Molecular Transition-Metal Ion in a Crystalline Environment",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "K. H. Johnson; Franklin C. Smith",
+      "doi": "10.1103/physrevb.5.831",
+      "cited_by_count": 322,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=322) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007233433",
@@ -4460,6 +4516,34 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 8,
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=6,096); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2022123012",
+      "title": "Transmission spectra of some transition metal dichalcogenides. II. Group VIA: trigonal prismatic coordination",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "A R Beal; John C. Knights; Wenyao Liang",
+      "doi": "10.1088/0022-3719/5/24/016",
+      "cited_by_count": 346,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=346) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029208233",
+      "title": "The band structures of some transition metal dichalcogenides. III. Group VIA: trigonal prism materials",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "R A Bromley; R B Murray; Abraham D. Yoffe",
+      "doi": "10.1088/0022-3719/5/7/007",
+      "cited_by_count": 385,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=385) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2042492216",
@@ -11447,6 +11531,20 @@
       "summary": "Round-122 TopAncestor (Hardware; cited_by=176); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2083942832",
+      "title": "Blue Electroluminescent Diodes Utilizing Poly(alkylfluorene)",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "Yutaka Ohmori; Masao Uchida; Keiro Muro; Katsumi Yoshino",
+      "doi": "10.1143/jjap.30.l1941",
+      "cited_by_count": 672,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=672) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2085535888",
       "title": "Optical spectroscopy of field-induced charge in poly(3-hexyl thienylene) metal-insulator-semiconductor structures: Evidence for polarons",
       "year": 1991,
@@ -11788,6 +11886,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1992, cited=2,699) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2010512597",
+      "title": "Poly(p-phenylenevinylene) light-emitting diodes: Enhanced electroluminescent efficiency through charge carrier confinement",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "Adam R. Brown; Donal D. C. Bradley; J. H. Burroughes; Richard Henry Friend; Neil C. Greenham",
+      "doi": "10.1063/1.108094",
+      "cited_by_count": 747,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1992, cited=747) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2020725861",
@@ -58378,6 +58490,90 @@
     {
       "source": "OA_W1568868224",
       "target": "OA_W1884836326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1675757446",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005420533",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029208233",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022123012",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991792649",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978670008",
+      "target": "OA_W2053869524",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001154320",
+      "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057731465",
+      "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068267143",
+      "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065247513",
+      "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010512597",
+      "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083942832",
+      "target": "OA_W2021878030",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

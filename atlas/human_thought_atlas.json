@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T20:14:17Z",
+  "generatedAt": "2026-12-27T20:24:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2365,
-    "totalEdges": 3069,
+    "totalNodes": 2377,
+    "totalEdges": 3081,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 655,
-    "completedRounds": 184,
-    "lastUpdatedAt": "2026-12-27T20:14:17Z"
+    "swarmNodes": 667,
+    "completedRounds": 185,
+    "lastUpdatedAt": "2026-12-27T20:24:37Z"
   },
   "nodes": [
     {
@@ -4841,6 +4841,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=760) via antig-thinkpad."
     },
     {
+      "id": "OA_W2077791698",
+      "title": "The Pricing of Options and Corporate Liabilities",
+      "year": 1973,
+      "domain": "Hardware",
+      "authors": "Fischer Black; Myron S. Scholes",
+      "doi": "10.1086/260062",
+      "cited_by_count": 35699,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1973, cited=35,699) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2099137371",
       "title": "A note on the confinement problem",
       "authors": "Butler Lampson",
@@ -6130,6 +6144,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 152,
       "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=113); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1973203087",
+      "title": "The mechanism of threshold switching in amorphous alloys",
+      "year": 1978,
+      "domain": "Hardware",
+      "authors": "David Adler; Heinz K. Henisch; N. F. Mott",
+      "doi": "10.1103/revmodphys.50.209",
+      "cited_by_count": 453,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1978, cited=453) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981455414",
@@ -8834,6 +8862,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=472) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2003132088",
+      "title": "Compound materials for reversible, phase-change optical data storage",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "M. Chen; Kurt A. Rubin; Roger Barton",
+      "doi": "10.1063/1.97617",
+      "cited_by_count": 433,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1986, cited=433) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2006555881",
       "title": "Single-Atom Laser Spectroscopy. Looking for Dark Periods in Fluorescence Light",
       "year": 1986,
@@ -8985,6 +9027,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1986, cited=1,013) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2068306188",
+      "title": "A hierarchical O(N log N) force-calculation algorithm",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Josh Barnes; Piet Hut",
+      "doi": "10.1038/324446a0",
+      "cited_by_count": 4984,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=4,984) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2075894130",
@@ -10407,6 +10463,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1989, cited=2,600) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2044118191",
+      "title": "TREESPH - A unification of SPH with the hierarchical tree method",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Lars Hernquist; Neal S. Katz",
+      "doi": "10.1086/191344",
+      "cited_by_count": 1298,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1989, cited=1,298) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2051385641",
@@ -16662,6 +16732,20 @@
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,659); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1599433024",
+      "title": "Structural transformations of Ge2Sb2Te5 films studied by electrical resistance measurements",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Inés Friedrich; Volker Weidenhof; Walter Kamande Njoroge; Philipp Franz; Matthias Wuttig",
+      "doi": "10.1063/1.373041",
+      "cited_by_count": 727,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2000, cited=727) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1607705556",
       "title": "Experimental entanglement of four particles",
       "year": 2000,
@@ -17944,6 +18028,20 @@
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=535); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1949687736",
+      "title": "Streaming-data algorithms for high-quality clustering",
+      "year": 2002,
+      "domain": "Hardware",
+      "authors": "Liadan O'Callaghan; Nina Mishra; Adam Meyerson; Sudipto Guha; Rajeev Motwani",
+      "doi": "10.1109/icde.2002.994785",
+      "cited_by_count": 628,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=628) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1964742508",
       "title": "Myc suppression of the p21Cip1 Cdk inhibitor influences the outcome of the p53 response to DNA damage",
       "authors": "Joan Seoane; H V Le; Joan Massagué",
@@ -18552,6 +18650,20 @@
       "summary": "Swarm-ingested landmark (2003, cited=5,289) via antig-thinkpad."
     },
     {
+      "id": "OA_W1564435487",
+      "title": "Models for phase-change of Ge2Sb2Te5 in optical and electrical memory devices",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Semih Senkader; Christopher David Wright",
+      "doi": "10.1063/1.1633984",
+      "cited_by_count": 258,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2003, cited=258) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1572593068",
       "title": "Plutus: Scalable Secure File Sharing on Untrusted Storage",
       "authors": "Mahesh Kallahalla; Erik Riedel; Ram Swaminathan et al.",
@@ -18566,6 +18678,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W159524162",
+      "title": "Efficiently Using Prefix-trees in Mining Frequent Itemsets.",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Gösta Grahne; Jianfei Zhu",
+      "doi": null,
+      "cited_by_count": 484,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=484) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1641762327",
@@ -19354,6 +19480,20 @@
       "summary": "Round-92 TopAncestor (Computing & AI; OpenAlex cited_by=7,501); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2006178360",
+      "title": "Articulated Body Motion Capture by Stochastic Search",
+      "year": 2004,
+      "domain": "Hardware",
+      "authors": "Jonathan Deutscher; Ian D. Reid",
+      "doi": "10.1023/b:visi.0000043757.18370.9c",
+      "cited_by_count": 480,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=480) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007095775",
       "title": "Excitation-Neurogenesis Coupling in Adult Neural Stem/Progenitor Cells",
       "authors": "Karl A. Deisseroth; Sheela Singla; Hiroki Toda et al.",
@@ -19981,6 +20121,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2005, cited=441) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2009976704",
+      "title": "Phase-change recording materials with a growth-dominated crystallization mechanism: A materials overview",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "Liesbeth van Pieterson; Martijn H. R. Lankhorst; Mark van Schijndel; A. E. T. Kuiper; J. H. J. Roosen",
+      "doi": "10.1063/1.1868860",
+      "cited_by_count": 269,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2005, cited=269) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2010608681",
@@ -21097,6 +21251,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2007, cited=381) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1983267627",
+      "title": "Solution-phase deposition and nanopatterning of GeSbSe phase-change materials",
+      "year": 2007,
+      "domain": "Hardware",
+      "authors": "Delia Jane Milliron; Simone Raoux; Robert M. Shelby; Jean Jordan‐Sweet",
+      "doi": "10.1038/nmat1887",
+      "cited_by_count": 162,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2007, cited=162) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1983970619",
@@ -58910,6 +59078,90 @@
     {
       "source": "OA_W3133787397",
       "target": "OA_W1966442216",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1599433024",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973203087",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003132088",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009976704",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1564435487",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983267627",
+      "target": "OA_W1987201308",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077791698",
+      "target": "OA_W2169875292",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068306188",
+      "target": "OA_W2169875292",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2044118191",
+      "target": "OA_W2169875292",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1949687736",
+      "target": "OA_W2169875292",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W159524162",
+      "target": "OA_W2169875292",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006178360",
+      "target": "OA_W2169875292",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

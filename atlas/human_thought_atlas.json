@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T18:54:24Z",
+  "generatedAt": "2026-12-27T19:04:12Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2299,
-    "totalEdges": 2987,
+    "totalNodes": 2303,
+    "totalEdges": 2996,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 589,
-    "completedRounds": 176,
-    "lastUpdatedAt": "2026-12-27T18:54:24Z"
+    "swarmNodes": 593,
+    "completedRounds": 177,
+    "lastUpdatedAt": "2026-12-27T19:04:12Z"
   },
   "nodes": [
     {
@@ -11321,6 +11321,20 @@
       "summary": "Round-32 TopAncestor (Cybersecurity; OpenAlex cited_by=8,438); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2151089673",
+      "title": "Characterizing classes of functions computable by quantum parallelism",
+      "year": 1991,
+      "domain": "Hardware",
+      "authors": "Richard Jozsa",
+      "doi": "10.1098/rspa.1991.0161",
+      "cited_by_count": 64,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1991, cited=64) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2169004268",
       "title": "What every computer scientist should know about floating-point arithmetic",
       "authors": "David Theo Goldberg",
@@ -16704,6 +16718,20 @@
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=23,661); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1964189680",
+      "title": "Engineering Carbon Nanotubes and Nanotube Circuits Using Electrical Breakdown",
+      "year": 2001,
+      "domain": "Hardware",
+      "authors": "Philip G. Collins; Michael Scott Arnold; Phaedon Avouris",
+      "doi": "10.1126/science.1058782",
+      "cited_by_count": 2001,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2001, cited=2,001) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965020427",
       "title": "Logic Circuits with Carbon Nanotube Transistors",
       "year": 2001,
@@ -17943,6 +17971,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2003, cited=1,500) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2007737299",
+      "title": "Ballistic carbon nanotube field-effect transistors",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Ali Javey; Jing Hua Guo; Qian Wang; Mark Lundstrom; Hongjie Dai",
+      "doi": "10.1038/nature01797",
+      "cited_by_count": 3601,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2003, cited=3,601) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2027683591",
@@ -19787,6 +19829,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=86); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2044780596",
+      "title": "An Integrated Logic Circuit Assembled on a Single Carbon Nanotube",
+      "year": 2006,
+      "domain": "Hardware",
+      "authors": "Zhihong Chen; Joerg Appenzeller; Yu-Ming Lin; Jennifer Sippel-Oakley; Andrew G. Rinzler",
+      "doi": "10.1126/science.1122797",
+      "cited_by_count": 625,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2006, cited=625) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2056132907",
@@ -57412,6 +57468,69 @@
     {
       "source": "OA_W105291018",
       "target": "OA_W2022735534",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018858346",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1646294624",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007737299",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965020427",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964189680",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2044780596",
+      "target": "OA_W2037616057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011039300",
+      "target": "OA_W2050334794",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148132004",
+      "target": "OA_W2050334794",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2151089673",
+      "target": "OA_W2050334794",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

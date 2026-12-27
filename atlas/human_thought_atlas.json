@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T17:04:37Z",
+  "generatedAt": "2026-12-27T17:14:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2205,
-    "totalEdges": 2882,
+    "totalNodes": 2216,
+    "totalEdges": 2894,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 495,
-    "completedRounds": 166,
-    "lastUpdatedAt": "2026-12-27T17:04:37Z"
+    "swarmNodes": 506,
+    "completedRounds": 167,
+    "lastUpdatedAt": "2026-12-27T17:14:47Z"
   },
   "nodes": [
     {
@@ -3016,6 +3016,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1967, cited=2,237) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1507208021",
+      "title": "Infrared spectroscopy in surface chemistry",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "Michael L. Hair",
+      "doi": null,
+      "cited_by_count": 932,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1967, cited=932) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W152254645",
@@ -6740,6 +6754,20 @@
       "summary": "Round-122 HighImpactSeed (Hardware; cited_by=2,542); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2037807652",
+      "title": "Quantized Hall Conductance in a Two-Dimensional Periodic Potential",
+      "year": 1982,
+      "domain": "Physics",
+      "authors": "D. J. Thouless; Mahito Kohmoto; M. P. Nightingale; Marcel den Nijs",
+      "doi": "10.1103/physrevlett.49.405",
+      "cited_by_count": 8708,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1982, cited=8,708) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049471987",
       "title": "A single quantum cannot be cloned",
       "authors": "William K. Wootters; Wojciech Hubert Zurek",
@@ -7470,6 +7498,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 151,
       "summary": "Round-151 TopAncestor (Physics; cited_by=188); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2063397682",
+      "title": "Topological invariant and the quantization of the Hall conductance",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "Mahito Kohmoto",
+      "doi": "10.1016/0003-4916(85)90148-4",
+      "cited_by_count": 1349,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=1,349) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079325629",
@@ -11198,6 +11240,20 @@
       "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=2,922); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993382772",
+      "title": "Chern number and edge states in the integer quantum Hall effect",
+      "year": 1993,
+      "domain": "Physics",
+      "authors": "Yasuhiro Hatsugai",
+      "doi": "10.1103/physrevlett.71.3697",
+      "cited_by_count": 1869,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1993, cited=1,869) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993688167",
       "title": "Quantum complexity theory",
       "year": 1993,
@@ -12143,6 +12199,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=1,267) via antig-thinkpad."
     },
     {
+      "id": "OA_W2009508114",
+      "title": "A Carbon Nanotube Field-Emission Electron Source",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Walt A. de Heer; A. Châtelain; D. Ugarte",
+      "doi": "10.1126/science.270.5239.1179",
+      "cited_by_count": 3487,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1995, cited=3,487) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2011932878",
       "title": "Empirical Evidence of Bias: Dimensions of Methodological Quality Associated With Estimates of Treatment Effects in Controlled Trials",
       "year": 1995,
@@ -12687,6 +12757,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 TopAncestor (Cybersecurity; cited_by=4,769); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2050938834",
+      "title": "Nanotubes as nanoprobes in scanning probe microscopy",
+      "year": 1996,
+      "domain": "Physics",
+      "authors": "Hongjie Dai; Jason H. Hafner; Andrew G. Rinzler; Daniel T. Colbert; R. E. Smalley",
+      "doi": "10.1038/384147a0",
+      "cited_by_count": 2509,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1996, cited=2,509) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2065845770",
@@ -13527,6 +13611,20 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=17,543); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1526432046",
+      "title": "Covalently functionalized nanotubes as nanometre- sized probes in chemistry and biology",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": "Stanislaus S. Wong; Ernesto Joselevich; Adam T. Woolley; Chin Li Cheung; Charles M. Lieber",
+      "doi": "10.1038/27873",
+      "cited_by_count": 1605,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1998, cited=1,605) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1546345004",
       "title": "Doing a literature review : releasing the social science research imagination",
       "year": 1998,
@@ -13572,6 +13670,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 9,
       "summary": "Auto-crawled Round-9 foundational ancestor (Engineering & Hardware; cited_by=3,506); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1616932920",
+      "title": "Synthesis of individual single-walled carbon nanotubes on patterned silicon wafers",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": "Jing Kong; Hyongsok Tom Soh; Alan M. Cassell; C. F. Quate; Hongjie Dai",
+      "doi": "10.1038/27632",
+      "cited_by_count": 1555,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1998, cited=1,555) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1646294624",
@@ -18043,6 +18155,20 @@
       "summary": "Round-51 TopDescendant (Biology & Med; OpenAlex cited_by=4,168); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2030164271",
+      "title": "Quantum Spin Hall Effect in Graphene",
+      "year": 2005,
+      "domain": "Physics",
+      "authors": "C. L. Kane; E. J. Melé",
+      "doi": "10.1103/physrevlett.95.226801",
+      "cited_by_count": 9646,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2005, cited=9,646) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2035816523",
       "title": "An uncertainty principle for cyclic groups of prime order",
       "authors": "Terence C. Tao",
@@ -19013,6 +19139,20 @@
       "summary": "Round-123 TopAncestor (Cybersecurity; cited_by=4,212); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1983970619",
+      "title": "Topological Insulators in Three Dimensions",
+      "year": 2007,
+      "domain": "Physics",
+      "authors": "Liang Fu; C. L. Kane; E. J. Melé",
+      "doi": "10.1103/physrevlett.98.106803",
+      "cited_by_count": 5463,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2007, cited=5,463) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1999567494",
       "title": "Top-Down Versus Bottom-Up Control of Attention in the Prefrontal and Posterior Parietal Cortices",
       "authors": "Timothy J. Buschman; Earl K. Miller",
@@ -19073,6 +19213,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopDescendant (Cybersecurity; OpenAlex cited_by=2,126); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2008188057",
+      "title": "Topological invariants of time-reversal-invariant band structures",
+      "year": 2007,
+      "domain": "Physics",
+      "authors": "Joel E. Moore; Leon Balents",
+      "doi": "10.1103/physrevb.75.121306",
+      "cited_by_count": 2630,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2007, cited=2,630) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2011301426",
@@ -55361,6 +55515,90 @@
     {
       "source": "OA_W2047184273",
       "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030164271",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037807652",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983970619",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008188057",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993382772",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063397682",
+      "target": "OA_W1524641833",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1646294624",
+      "target": "OA_W1980516378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009508114",
+      "target": "OA_W1980516378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050938834",
+      "target": "OA_W1980516378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1526432046",
+      "target": "OA_W1980516378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1616932920",
+      "target": "OA_W1980516378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1507208021",
+      "target": "OA_W1980516378",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

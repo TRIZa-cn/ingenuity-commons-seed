@@ -236,7 +236,7 @@ for(const n of all){
  n.find=[n.short,n.title,n.authors,n.year,n.id,n.doi,n.oa,atlas.domains[n.domain],types[n.topic]].join(' ').toLowerCase();
 }
 const ranked=(a,b)=>b.score-a.score||b.degree-a.degree||a.year-b.year;
-const evidence=['候选关联','全文核验','人工整理','预印本未定位'];
+const evidence=['候选关联','全文核验','人工整理','人工核定地标'];
 const scopeNames=['计算与人工智能','世界模型','全部学科'];
 function setup(el,init){
  let mode=init,scope=0,limits=[1936,2026],range=limits.slice(),cat=-1,active=null,focus='OA_W2963341956',trail=[],sidePages=[0,0],rated=false;
@@ -608,15 +608,16 @@ function river({W,H}){
  }
  dots.push(...pins,...small);
  const adj=new Map();
- for(let e of edges)for(let [a,b] of [[e.source,e.target],[e.target,e.source]]){if(!adj.has(a))adj.set(a,[]);adj.get(a).push(placement.get(b))}
+ for(let e of edges)for(let [a,b] of [[e.source,e.target],[e.target,e.source]]){if(!adj.has(a))adj.set(a,[]);adj.get(a).push({end:placement.get(b),tier:e.t})}
  let lastHover=null;
  function light(d){
    if(d===lastHover)return;lastHover=d;if(d)area.querySelectorAll('.tc-glint').forEach(s=>s.remove());over.clearRect(0,0,W,H);if(!d){hide();return}
    over.fillStyle='#060e1d69';over.fillRect(0,27,W,H-27);
-   for(let end of adj.get(d.n.id)||[]){
+   for(let {end,tier} of adj.get(d.n.id)||[]){
+     over.setLineDash(tier ? [] : [4,4]);
      let mid=(end.x+d.x)/2;
      over.beginPath();over.moveTo(d.x,d.y);over.bezierCurveTo(mid,d.y,mid,end.y,end.x,end.y);
-     over.strokeStyle=d.col+'cf';over.lineWidth=1.35;over.stroke();
+     over.strokeStyle=d.col+'cf';over.lineWidth=tier?1.65:1;over.stroke();over.setLineDash([]);
      disc(over,end.x,end.y,3,end.col);ring(over,end.x,end.y,5.5,end.col,1.2);
    }
    markNode(over,{...d,r:Math.max(d.r,6)});ring(over,d.x,d.y,13,d.col+'b0',1.2);

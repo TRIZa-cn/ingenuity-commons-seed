@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T22:34:12Z",
+  "generatedAt": "2026-12-27T22:44:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2478,
-    "totalEdges": 3203,
+    "totalNodes": 2489,
+    "totalEdges": 3214,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 768,
-    "completedRounds": 198,
-    "lastUpdatedAt": "2026-12-27T22:34:12Z"
+    "swarmNodes": 779,
+    "completedRounds": 199,
+    "lastUpdatedAt": "2026-12-27T22:44:28Z"
   },
   "nodes": [
     {
@@ -4472,6 +4472,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=397) via antig-thinkpad."
     },
     {
+      "id": "OA_W2185907055",
+      "title": "A relational model of data for large shared data banks",
+      "year": 1970,
+      "domain": "Systems & Standards",
+      "authors": "E. F. Codd",
+      "doi": "10.1145/362384.362685",
+      "cited_by_count": 9782,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=9,782) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4243797702",
       "title": "Statistical predictor identification",
       "year": 1970,
@@ -5115,6 +5129,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=16,253); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2901608006",
+      "title": "Organization and maintenance of large ordered indexes",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "Raymond G. Bayer; Edward M. McCreight",
+      "doi": "10.1007/bf00288683",
+      "cited_by_count": 1713,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=1,713) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3021697678",
@@ -5958,6 +5986,20 @@
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=2,982); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2020601345",
+      "title": "Optimizing the performance of a relational algebra database interface",
+      "year": 1975,
+      "domain": "Systems & Standards",
+      "authors": "John Miles Smith; Philip Yen-Tang Chang",
+      "doi": "10.1145/361020.361025",
+      "cited_by_count": 236,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=236) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024681562",
       "title": "Photovoltaic effects of metal–chlorophyll-a–metal sandwich cells",
       "year": 1975,
@@ -5988,6 +6030,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=607) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2077207253",
+      "title": "Query by example",
+      "year": 1975,
+      "domain": "Systems & Standards",
+      "authors": "Moshé M. Zloof",
+      "doi": "10.1145/1499949.1500034",
+      "cited_by_count": 350,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=350) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2092784580",
       "title": "A rapid method for determining sequences in DNA by primed synthesis with DNA polymerase",
       "authors": "Frederick Sanger; Alan R. Coulson",
@@ -6002,6 +6058,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=3,828); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2103920867",
+      "title": "Implementation of integrity constraints and views by query modification",
+      "year": 1975,
+      "domain": "Systems & Standards",
+      "authors": "Michael R Stonebraker",
+      "doi": "10.1145/500080.500091",
+      "cited_by_count": 502,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=502) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2156273867",
@@ -6129,6 +6199,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1976, cited=2,224) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2012056301",
+      "title": "SEQUEL: A structured English query language",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "Donald D. Chamberlin; Raymond F. Boyce",
+      "doi": "10.1145/800296.811515",
+      "cited_by_count": 515,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=515) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2012857639",
@@ -14562,6 +14646,20 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=12,064); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2114939427",
+      "title": "\"Forget-me-not\" Intimate Computing in Support of Human Memory",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Mik Lamming; Mike Flynn",
+      "doi": null,
+      "cited_by_count": 394,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1994, cited=394) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2130212796",
       "title": "N4SID: Subspace algorithms for the identification of combined deterministic-stochastic systems",
       "authors": "Peter Van Overschee; Bart De Moor",
@@ -18444,6 +18542,20 @@
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=2,454); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2114916156",
+      "title": "Experiences of developing and deploying a context-aware tourist guide: the GUIDE project",
+      "year": 2000,
+      "domain": "Systems & Standards",
+      "authors": "Keith Cheverst; Nigel Davies; Keith Mitchell; Adrian Friday",
+      "doi": "10.1145/345910.345916",
+      "cited_by_count": 570,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2000, cited=570) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2126540423",
       "title": "Summary cache: a scalable wide-area Web cache sharing protocol",
       "authors": "Li Fan; Pei Cao; Jussara Marques Almeida et al.",
@@ -18646,6 +18758,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (2000, cited=2,200) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4233809094",
+      "title": "People, places, things: Web presence for the real world",
+      "year": 2000,
+      "domain": "Systems & Standards",
+      "authors": "Tim Kindberg; J. Barton; Jeff Morgan; G. Becker; D. Caswell",
+      "doi": "10.1109/mcsa.2000.895378",
+      "cited_by_count": 185,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2000, cited=185) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4236944670",
@@ -19019,6 +19145,20 @@
       "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,938); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2021469526",
+      "title": "Exhibiting Interaction: Conduct and Collaboration in Museums and Galleries",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "authors": "Dirk vom Lehn; Christian Heath; Jon Hindmarsh",
+      "doi": "10.1525/si.2001.24.2.189",
+      "cited_by_count": 425,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (2001, cited=425) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2023991906",
       "title": "Does Doing Good Always Lead to Doing Better? Consumer Reactions to Corporate Social Responsibility",
       "authors": "Sankar Sen; CB Bhattacharya",
@@ -19159,6 +19299,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=22,310); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2144183307",
+      "title": "A Web-based nomadic computing system",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "authors": "Tim Kindberg; John Barton",
+      "doi": "10.1016/s1389-1286(00)00181-x",
+      "cited_by_count": 280,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2001, cited=280) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2148416306",
@@ -61429,6 +61583,83 @@
     {
       "source": "OA_W2024709860",
       "target": "OA_W2951152378",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114916156",
+      "target": "OA_W2137364005",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021469526",
+      "target": "OA_W2137364005",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114939427",
+      "target": "OA_W2137364005",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144183307",
+      "target": "OA_W2137364005",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4233809094",
+      "target": "OA_W2137364005",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2185907055",
+      "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2901608006",
+      "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012056301",
+      "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103920867",
+      "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077207253",
+      "target": "OA_W2116436709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020601345",
+      "target": "OA_W2116436709",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

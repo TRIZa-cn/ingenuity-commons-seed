@@ -1,7 +1,7 @@
 """Run one small batch. No Git or account credentials required."""
 from pathlib import Path
 import hashlib,os
-import re
+import re,argparse,json,secrets
 import subprocess
 import sys
 
@@ -22,16 +22,35 @@ def main():
     if "--plan" in sys.argv:
         print((ROOT/"PLAN.md").read_text("utf-8"))
         return
-    worker=input("Public worker ID (letters/digits, no personal details): ").strip().lower()
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--worker")
+    parser.add_argument("--domain",choices=range(len(DOMAIN_QUOTAS)+1),type=int)
+    parser.add_argument("--auto",action="store_true")
+    parser.add_argument("--key",action="store_true")
+    args=parser.parse_args()
+    profile=Path.home()/".tic-volunteer"/"profile.json"
+    previous=json.loads(profile.read_text("utf8")) if profile.exists() else {}
+    default=previous.get("worker_id") or "v-"+secrets.token_hex(4)
+    worker=args.worker
+    if worker is None and not args.auto:
+        worker=input(f"Public ID [Enter to reuse or generate]: ")
+    worker=(worker or default).strip().lower()
     if not re.fullmatch("[a-z0-9][a-z0-9_-]{0,47}",worker):
         raise SystemExit("Invalid ID")
     options=["auto",*DOMAIN_QUOTAS]
     for i,name in enumerate(options):
         print(i,name)
-    choice=input("Domain number [0]: ").strip() or "0"
+    choice=str(args.domain) if args.domain is not None else ("0" if args.auto else input("Domain number [0]: ").strip() or "0")
     if choice not in map(str,range(len(options))):
         raise SystemExit("Invalid choice")
-    if "--key" in sys.argv:
+    if previous.get("worker_id") != worker:
+        profile.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
+        previous["worker_id"]=worker
+        tmp=profile.with_suffix(f".{os.getpid()}.tmp")
+        tmp.write_text(json.dumps(previous),"utf8")
+        os.replace(tmp,profile)
+    print("Public ID:",worker, "Domain:",options[int(choice)],flush=True)
+    if args.key:
         import getpass,warnings
         if not sys.stdin.isatty():
             raise SystemExit("Use an interactive terminal for private input.")

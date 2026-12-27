@@ -33,17 +33,18 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 ATLAS_JSON = REPO_ROOT / "atlas" / "human_thought_atlas.json"
 INBOX_ROOT = REPO_ROOT / "atlas" / "inbox"
 
-# Balanced 10,000-node quotas across 9 scientific & engineering pillars
+# Balanced 10,000-node quotas across 10 scientific, engineering & humanities/policy pillars
 DOMAIN_QUOTAS = {
-    "Computing & AI": 1200,
-    "Cybersecurity": 1100,
-    "World Models": 1000,
-    "Biology & Med": 1200,
-    "Physics": 1200,
-    "Math & GameTheory": 1100,
-    "Systems & Standards": 1100,
-    "Hardware": 1100,
-    "Chemistry & Materials": 1000,
+    "Computing & AI": 1080,
+    "Cybersecurity": 980,
+    "World Models": 930,
+    "Biology & Med": 1080,
+    "Physics": 1080,
+    "Math & GameTheory": 980,
+    "Systems & Standards": 980,
+    "Hardware": 980,
+    "Chemistry & Materials": 930,
+    "Humanities, Education & Policy": 980,
 }
 
 # Curated high-impact seeds (incl. 9th pillar Chemistry & Materials + fresh Nobel/Turing/Fields works)
@@ -104,6 +105,20 @@ EXTRA_SEEDS = {
         "10.1145/1365815.1365816", # Bigtable (2008)
         "10.1145/2491245",       # Spanner (2013)
         "10.1145/1294261.1294281", # Dynamo (2007)
+    ],
+    "Humanities, Education & Policy": [
+        "10.1126/science.162.3859.1243", # Garrett Hardin, Tragedy of the Commons (Science 1968)
+        "10.1017/CBO9780511807763",      # Elinor Ostrom, Governing the Commons (1990 Nobel)
+        "10.1126/science.159.3810.56",   # Robert K. Merton, Matthew Effect in Science (Science 1968)
+        "10.1016/S0048-7333(99)00055-4", # Etzkowitz & Leydesdorff, Triple Helix (Res. Policy 2000)
+        "10.1038/s42256-019-0088-2",     # Jobin, Ienca & Vayena, Global Landscape of AI Ethics (Nat. Mach. Intell. 2019)
+        "10.1007/s11023-018-9482-5",     # Floridi et al., AI4People Ethical Framework (2018)
+        "10.1038/s41586-019-1138-y",     # Rahwan et al., Machine Behaviour (Nature 2019)
+        "10.1145/3442188.3445922",       # Bender, Gebru et al., Stochastic Parrots (FAccT 2021)
+        "10.1016/j.respol.2012.03.001",  # Innovation Policy & Science Governance
+        "10.1126/science.359.6379.eaao0185", # Fortunato et al., Science of Science (Science 2018)
+        "10.1038/s41562-017-0184",       # Human Behaviour / Reproducibility / Open Science Policy
+        "10.1126/science.aaf5023",       # Science Policy / Governance
     ],
 }
 

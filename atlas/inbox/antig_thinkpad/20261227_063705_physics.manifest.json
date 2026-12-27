@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Physics",
+  "created_at_utc": "2026-12-27T06:37:05.848392+00:00",
+  "batch_file": "20261227_063705_physics.jsonl",
+  "batch_sha256": "6ebb515bc6a54bdd3d49d96e886c306eaca5fa5aba18e7cc428c9c00521ce84a",
+  "new_nodes": 5,
+  "new_edges": 6
+}

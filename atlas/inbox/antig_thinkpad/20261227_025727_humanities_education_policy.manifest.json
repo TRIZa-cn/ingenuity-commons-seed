@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Humanities, Education & Policy",
+  "created_at_utc": "2026-12-27T02:57:27.758789+00:00",
+  "batch_file": "20261227_025727_humanities_education_policy.jsonl",
+  "batch_sha256": "090837d685a9cb344dbd869206dc04071e7214a594c91de6d8a414b1bd7f666a",
+  "new_nodes": 14,
+  "new_edges": 12
+}

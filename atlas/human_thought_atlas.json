@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T23:49:49Z",
+  "generatedAt": "2026-12-27T23:59:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2532,
-    "totalEdges": 3266,
+    "totalNodes": 2536,
+    "totalEdges": 3271,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 822,
-    "completedRounds": 204,
-    "lastUpdatedAt": "2026-12-27T23:49:49Z"
+    "swarmNodes": 826,
+    "completedRounds": 205,
+    "lastUpdatedAt": "2026-12-27T23:59:25Z"
   },
   "nodes": [
     {
@@ -1231,6 +1231,20 @@
       "summary": "Swarm-ingested landmark (1950, cited=9,625) via antig-thinkpad."
     },
     {
+      "id": "OA_W2032913843",
+      "title": "Wave Functions for Superconducting Electrons",
+      "year": 1950,
+      "domain": "Physics",
+      "authors": "J. Bardeen",
+      "doi": "10.1103/physrev.80.567",
+      "cited_by_count": 152,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1950, cited=152) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2043278166",
       "title": "A Difficulty in the Concept of Social Welfare",
       "authors": "Kenneth Joseph Arrow",
@@ -1428,6 +1442,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 10,
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=89); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2057131857",
+      "title": "Interaction of electrons with lattice vibrations",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "Herbert Fröhlich",
+      "doi": "10.1098/rspa.1952.0212",
+      "cited_by_count": 604,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1952, cited=604) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060108852",
@@ -1760,6 +1788,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125,
       "summary": "Round-125 TopAncestor (Physics; cited_by=536); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2011327539",
+      "title": "Superconductivity of a Charged Ideal Bose Gas",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "M. R. Schafroth",
+      "doi": "10.1103/physrev.100.463",
+      "cited_by_count": 432,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=432) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030335602",
@@ -2498,6 +2540,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1960, cited=1,177) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3175629616",
+      "title": "Ground-State Energy of a Many-Fermion System. II",
+      "year": 1960,
+      "domain": "Physics",
+      "authors": "J. M. Luttinger; John Ward",
+      "doi": "10.1103/physrev.118.1417",
+      "cited_by_count": 2147,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1960, cited=2,147) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1642453095",
@@ -62626,6 +62682,41 @@
     {
       "source": "OA_W97187038",
       "target": "OA_W1675757446",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3175629616",
+      "target": "OA_W2089419485",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057131857",
+      "target": "OA_W2021030805",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008951355",
+      "target": "OA_W2021030805",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011327539",
+      "target": "OA_W2021030805",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032913843",
+      "target": "OA_W2021030805",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

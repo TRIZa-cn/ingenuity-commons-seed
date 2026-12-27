@@ -35,16 +35,16 @@ INBOX_ROOT = REPO_ROOT / "atlas" / "inbox"
 
 # Balanced 10,000-node quotas across 10 scientific, engineering & humanities/policy pillars
 DOMAIN_QUOTAS = {
-    "Computing & AI": 1100,
-    "Cybersecurity": 1000,
-    "World Models": 950,
-    "Biology & Med": 1100,
-    "Physics": 1100,
-    "Math & GameTheory": 1000,
-    "Systems & Standards": 1000,
-    "Hardware": 1000,
-    "Chemistry & Materials": 950,
-    "Humanities, Education & Policy": 1000,
+    "Computing & AI": 1080,
+    "Cybersecurity": 980,
+    "World Models": 930,
+    "Biology & Med": 1080,
+    "Physics": 1080,
+    "Math & GameTheory": 980,
+    "Systems & Standards": 980,
+    "Hardware": 980,
+    "Chemistry & Materials": 930,
+    "Humanities, Education & Policy": 980,
 }
 
 # Curated high-impact seeds (incl. 9th pillar Chemistry & Materials + fresh Nobel/Turing/Fields works)

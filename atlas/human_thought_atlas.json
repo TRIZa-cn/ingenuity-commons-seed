@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:34:35Z",
+  "generatedAt": "2026-12-27T16:44:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2173,
-    "totalEdges": 2847,
+    "totalNodes": 2185,
+    "totalEdges": 2859,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 463,
-    "completedRounds": 163,
-    "lastUpdatedAt": "2026-12-27T16:34:35Z"
+    "swarmNodes": 475,
+    "completedRounds": 164,
+    "lastUpdatedAt": "2026-12-27T16:44:46Z"
   },
   "nodes": [
     {
@@ -2976,6 +2976,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=909) via antig-thinkpad."
     },
     {
+      "id": "OA_W1494948774",
+      "title": "Escape from freedom",
+      "year": 1967,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Erich Fromm",
+      "doi": null,
+      "cited_by_count": 2237,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1967, cited=2,237) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W152254645",
       "title": "An Efficient Algorithm for Exploiting Multiple Arithmetic Units",
       "authors": "R. M. Tomasulo",
@@ -5541,6 +5555,20 @@
       "summary": "Round-12 HighImpactSeed (Cybersecurity; OpenAlex cited_by=19,260); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W73806441",
+      "title": "Development and Validation of the Dysfunctional Attitude Scale: A Preliminary Investigation.",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Arlene Weissman; Aaron Tim Beck",
+      "doi": null,
+      "cited_by_count": 1006,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1978, cited=1,006) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1491087240",
       "title": "Quasi-experimentation : design & analysis issues for field settings",
       "authors": "Thomas D. Cook; Donald Thomas Campbell",
@@ -7282,6 +7310,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=449); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1719054056",
+      "title": "Anxiety Disorders and Phobias: A Cognitive Perspective",
+      "year": 1985,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Aaron Tim Beck; Gary D. Emery; Ruth L. Greenberg",
+      "doi": null,
+      "cited_by_count": 3006,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1985, cited=3,006) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1999349670",
       "title": "Polycyclic aromatic hydrocarbons and the unidentified infrared emission bands - Auto exhaust along the Milky Way",
       "year": 1985,
@@ -8350,6 +8392,20 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=10,292); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W266716723",
+      "title": "Women, Fire, and Dangerous Things",
+      "year": 1987,
+      "domain": "Humanities, Education & Policy",
+      "authors": "George P. Lakoff",
+      "doi": "10.7208/chicago/9780226471013.001.0001",
+      "cited_by_count": 17028,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1987, cited=17,028) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W50251313",
       "title": "The Principle of Contrast: A Constraint on Language Acquisition",
       "year": 1987,
@@ -8896,6 +8952,34 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=1,323); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1777257223",
+      "title": "Cognitive therapy in practice : a case formulation approach",
+      "year": 1989,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Jacqueline B. Persons",
+      "doi": null,
+      "cited_by_count": 455,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1989, cited=455) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1783440668",
+      "title": "Cognitive behaviour therapy for psychiatric problems : a practical guide",
+      "year": 1989,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Keith E Hawton",
+      "doi": null,
+      "cited_by_count": 400,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1989, cited=400) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1887006513",
@@ -9843,6 +9927,20 @@
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=484); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1681790396",
+      "title": "Human change processes: the scientific foundations of psychotherapy",
+      "year": 1991,
+      "domain": "Humanities, Education & Policy",
+      "authors": "",
+      "doi": "10.5860/choice.28-6503",
+      "cited_by_count": 187,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1991, cited=187) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1741471588",
       "title": "Grounding in communication.",
       "year": 1991,
@@ -9874,6 +9972,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1991, cited=1,345) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1949683428",
+      "title": "Cognitive therapy of personality disorders",
+      "year": 1991,
+      "domain": "Humanities, Education & Policy",
+      "authors": "",
+      "doi": "10.5860/choice.28-2993",
+      "cited_by_count": 649,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1991, cited=649) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1964869747",
@@ -12298,6 +12410,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=5,590); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1662240627",
+      "title": "Attitudes and persuasion : classic and contemporary approaches",
+      "year": 1996,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Richard E. Petty; John T. Cacioppo",
+      "doi": null,
+      "cited_by_count": 3431,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1996, cited=3,431) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1927338452",
@@ -15135,6 +15261,20 @@
       "summary": "Round-96 TopDescendant (World Models; OpenAlex cited_by=2,518); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W28957472",
+      "title": "Affective Intelligence and Political Judgment",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "George E. Marcus; W. Russell Neuman; Michael MacKuen",
+      "doi": null,
+      "cited_by_count": 2200,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (2000, cited=2,200) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4236944670",
       "title": "OceanStore: an architecture for global-scale persistent storage",
       "authors": "John David Kubiatowicz; David S. Bindel; Yan Chen et al.",
@@ -16925,6 +17065,20 @@
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=38,684); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1512096531",
+      "title": "Comparing Media Systems: Three Models of Media and Politics",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Daniel C. Hallin; Paolo Mancini",
+      "doi": "10.1017/cbo9780511790867",
+      "cited_by_count": 7398,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (2004, cited=7,398) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1841014925",
       "title": "User Interest Detection on Web Pages for Building Personalized Information Agent",
       "authors": "Yin Liu; Wenyin Liu; Changjun Jiang",
@@ -16939,6 +17093,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=21); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1894682158",
+      "title": "Tides of Consent: How Public Opinion Shapes American Politics",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": "James A. Stimson",
+      "doi": "10.1017/cbo9780511791024",
+      "cited_by_count": 580,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (2004, cited=580) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W193276431",
@@ -54668,6 +54836,90 @@
     {
       "source": "OA_W2037527248",
       "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1719054056",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W73806441",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1949683428",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1777257223",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1783440668",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1681790396",
+      "target": "OA_W1891977032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W266716723",
+      "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1512096531",
+      "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1662240627",
+      "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1494948774",
+      "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W28957472",
+      "target": "OA_W1995298384",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1894682158",
+      "target": "OA_W1995298384",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

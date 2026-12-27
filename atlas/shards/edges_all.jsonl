@@ -2727,3 +2727,4 @@
 {"source": "OA_W1536497620", "target": "OA_W2749069611", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W1966576448", "target": "OA_W2749069611", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W1840847274", "target": "OA_W2749069611", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1552055731", "target": "OA_W2102074887", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}

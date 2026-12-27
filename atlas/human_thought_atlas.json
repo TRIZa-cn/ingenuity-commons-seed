@@ -33240,6 +33240,25 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2011, cited=3,223) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1552055731",
+      "title": "Observation of a large-gap topological-insulator class with a single Dirac cone on the surface",
+      "year": 2009,
+      "domain": "Physics",
+      "authors": [
+        "Y. Xia",
+        "Dong Qian",
+        "David Hsieh",
+        "L. Andrew Wray",
+        "Arijeet Pal"
+      ],
+      "doi": "10.1038/nphys1274",
+      "cited_by_count": 4254,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2009, cited=4,254) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -52342,6 +52361,13 @@
     {
       "source": "OA_W1840847274",
       "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1552055731",
+      "target": "OA_W2102074887",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

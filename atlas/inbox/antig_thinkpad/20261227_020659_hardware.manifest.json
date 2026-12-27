@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Hardware",
+  "created_at_utc": "2026-12-27T02:06:59.914562+00:00",
+  "batch_file": "20261227_020659_hardware.jsonl",
+  "batch_sha256": "02d4f6786cf6b58b728059bbe6b6032ed073d49ba4d4866d0641034a01b13b53",
+  "new_nodes": 3,
+  "new_edges": 3
+}

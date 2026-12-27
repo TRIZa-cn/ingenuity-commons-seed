@@ -373,9 +373,7 @@ def render(split=False):
 </header>
 <div class="quick-bar">
   <span>快捷多视角：</span>
-  <button class="chip" onclick="applyPreset('wm')">🌐 World Models（AI专项）</button>
-  <button class="chip" onclick="applyPreset('ai_all')">🤖 Computing &amp; AI（含 World Models）</button>
-  <button class="chip" onclick="applyPreset('phishing')">🎣 钓鱼检测 Phishing</button>
+  <span id="dynamicTopDomains" style="display:inline-flex;gap:6px;align-items:center"></span>
   <button class="chip" onclick="applyPreset('e1t')">✓ E1-t 全文核验</button>
   <button class="chip" onclick="applyPreset('micro')">★ 深层微图谱</button>
   <button class="chip" onclick="applyPreset('recent')">🚀 2024–2026 前沿</button>
@@ -435,12 +433,19 @@ def render(split=False):
     <div id="aboutZh">
       <p style="color:#5eead4;font-weight:600">以倕思之法，传人类思想薪火 · 「倕思」= TRIZ<sup>a</sup> + Ingenuity（百工巧思），「薪火」= Commons（人类知识公地），全称 TRIZ<sup>a</sup> Ingenuity Commons（简称 TIC）</p>
       <p>过去几年，刘文印带领团队基于 TRIZ 创新理论，研发了端到端的创新构思与开发平台 <b>倕思（TRIZ<sup>a</sup>，<a href="https://triza.cn" target="_blank">triza.cn</a>）</b>。在一系列真实科研与工程任务中，我们亲身验证了这套理论、方法和工具的有效性。如今，我们依托开放协作网络 <b>倕思网（TRIZ<sup>a</sup>Net）</b>，正式发起 <b>「倕思薪火」人类思想谱系计划（TIC）</b>，面向全球科研人员、工程师与高校师生招募志愿者，共同构建一份公开、可追溯、可核查的 <b>人类思想谱系交互全图</b>。</p>
-      <h3>三大使命与愿景</h3>
+      <h3>三大使命与愿景（并严守四大结构性陷阱防火墙）</h3>
       <ol>
-        <li><b>坚守纯净人类思想谱系与科学真理的洁净室（抗 GEO 污染圣土）</b>：在生成式引擎优化（GEO）、合成废料与学术造假持续污染公开知识体系的当下，借助 AI 提效与人类严格双盲复核，为全人类守护一块只增不改、可追责、可复算的科学真理基石与思想宝库。</li>
-        <li><b>后 AI 时代人机共创科学真理的开放实验台</b>：通过 Byline 过程溯源（区分独立见证 <code>E1-t</code> 与可摆拍自述 <code>E1-p</code>）与透明贡献率计量，实证探索人类科学家与多异构 AI Agent 协同演化的新范式（参见本项目的 <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">自指人机协作思想谱系交互图 v3.1 →</a>）。</li>
-        <li><b>下一代基座大模型与世界模型的理想高质量数据底座</b>：持续沉淀跨学科、严格时序因果（<code>src ≤ dst</code>）、经全文核验的机器优先 Parquet/CSR 思想谱系，为基座大模型、科研智能体与世界模型提供纯净、高信噪比的推理训练与评测基座。</li>
+        <li><b>坚守纯净人类思想谱系与科学真理的洁净室（抗 GEO 污染与静态标签漂移）</b>：在生成式引擎优化（GEO）、合成废料、静态空心引用（70.4%）与底层标识漂移（如癌症研究 MC38 细胞系不同来源株仅共享 35.3% 非同义突变）持续侵蚀科学根基的当下，借助 AI 提效与人类严格双盲复核，为全人类守护一块只增不改、直达底层原始证据的真理宝库。</li>
+        <li><b>后 AI 时代人机共创科学真理的开放实验台（反单队孤证、反自评泡沫、证伪同等加权）</b>：通过 Byline 过程溯源（区分独立见证 <code>E1-t</code> 与可摆拍自述 <code>E1-p</code>），正式将 <b>「阴性结果与严格证伪边（<code>falsification / negative_result</code>）」设为与正面验证同权甚至加权（<code>1.0×–1.5×</code>）</b>的功劳项与课程学分项，彻底消灭科研“只报喜不报忧”的发表偏倚；重点难题推行 <b>每题双盲两队独立交叉验证</b>，并仿照 <b>TRIZ 五级发明等级 × 朗道对数尺度（L1–L5）</b>以数量级区分问题、贡献与人才，严禁自封等级（参见本项目的 <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">自指人机协作思想谱系交互图 v3.1 →</a>）。</li>
+        <li><b>下一代基座大模型与世界模型的理想高质量数据底座（反商业闭源与零地缘排斥）</b>：永久 <code>CC BY-SA 4.0</code> / <code>Apache-2.0</code>、<b>全球零地缘政治排斥</b>，持续沉淀严格时序因果（<code>src ≤ dst</code>）的机器优先 Parquet/CSR 思想谱系，并定期向全球公开发布 <b>《TIC 年度跨学科 100 大科学猜想与博士开题悬赏榜》</b>，为科研人员与下一代世界模型提供纯净、高信噪比的推理基座。</li>
       </ol>
+      <h3>警惕并规避 AI 科研时代的四大结构性陷阱</h3>
+      <ul>
+        <li><b>陷阱 1｜商业垄断与地缘排斥</b>：拒绝闭源额度绑架与地域排除，坚持永久开源公地与双院分权（理事会筹资 vs STSC 独立学术裁决）。</li>
+        <li><b>陷阱 2｜“单队孤证”与发表偏倚</b>：坚持 <b>每题双盲两队独立交叉验证</b>，并对 <b>阴性结果与严格证伪边（<code>1.0×–1.5×</code>）</b>同等或加权计功，坚决避免虚夸。</li>
+        <li><b>陷阱 3｜不透明的“自评自封”泡沫</b>：拒绝黑箱自封高阶突破，采用 <b>TRIZ × 朗道对数尺度（L1–L5）</b> 绑定公开 <code>E1-t</code> 实证与历史时间窗口沉淀。</li>
+        <li><b>陷阱 4｜停留在静态表面与 GEO 噪声</b>：穿透静态被引数与目录标签，直达全文方法锚点、可执行代码沙箱与结构化数据湖仓（详见 <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md" target="_blank">贡献协议与量级规范 v1.2 →</a>）。</li>
+      </ul>
       <h3>你可以这样参与 TIC 共建</h3>
       <ol>
         <li><b>补全学科脉络（一键蜂群脚本）</b>：运行零依赖脚本 <code>scripts/tic_worker.py</code> 在九大学科均衡补全里程碑工作与上下游思想继承关系，支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>）。</li>
@@ -457,12 +462,19 @@ def render(split=False):
     <div id="aboutEn" style="display:none">
       <p style="color:#5eead4;font-weight:600">Passing the Torch of Human Ingenuity through TRIZ<sup>a</sup> · TRIZ<sup>a</sup> Ingenuity Commons (TIC; Chinese: 倕思薪火 — Chuisī fuses TRIZ<sup>a</sup> + Ingenuity; Xīnhuǒ embodies the open knowledge Commons)</p>
       <p>Over the past several years, Wenyin Liu and collaborators built <b>TRIZ<sup>a</sup> (<a href="https://triza.cn" target="_blank">triza.cn</a>)</b>, an end-to-end ideation and development platform grounded in TRIZ methodology. Built atop the open collaboration network <b>TRIZ<sup>a</sup>Net</b>, we launch <b>TRIZ<sup>a</sup> Ingenuity Commons (TIC)</b> and invite volunteers worldwide to co-build an open, auditable, interactive <b>Atlas of Human Thought Lineage</b>.</p>
-      <h3>Three Core Missions &amp; Vision</h3>
+      <h3>Three Core Missions &amp; Four Structural Anti-Trap Safeguards</h3>
       <ol>
-        <li><b>An Anti-GEO Sanctuary for Pure Human Thought &amp; Scientific Truth</b>: As generative engine optimization (GEO), synthetic sludge, and fabricated records pollute public knowledge, TIC pairs AI efficiency with strict human dual-blind verification to safeguard an append-only, auditable bedrock of verified scientific truth.</li>
-        <li><b>An Open Testbed for Post-AI Human–Machine Scientific Co-Creation</b>: Using Byline process provenance (distinguishing independently witnessed <code>E1-t</code> from performable <code>E1-p</code>) and exact multi-scale contribution shares, TIC turns human–multi-agent research itself into a reproducible science (explore our live <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Explorer v3.1 →</a>).</li>
-        <li><b>Ideal High-Purity Training &amp; Reasoning Data for Foundation &amp; World Models</b>: By continuously curating chronologically strict (<code>src ≤ dst</code>), full-text-audited Parquet/CSR lineage across nine disciplines, TIC supplies clean, high-signal causal reasoning data for next-generation foundation models and world models.</li>
+        <li><b>An Anti-GEO Sanctuary for Pure Human Thought &amp; Scientific Truth</b>: As GEO sludge, static hollow citations (70.4%), and underlying lineage drift (e.g., MC38 tumor cell-line sublines sharing only 35.3% non-synonymous variants) erode public science, TIC pairs AI efficiency with strict human dual-blind verification to safeguard an append-only bedrock anchored in primary evidence.</li>
+        <li><b>An Open Testbed for Post-AI Co-Creation (Anti-Hype, Equal/Bonus Falsification Credit, Dual-Team Verification)</b>: Using Byline process provenance (<code>E1-t</code> vs <code>E1-p</code>), TIC formally awards <b>equal or bonus weight (<code>1.0×–1.5×</code>) to rigorous negative results &amp; falsification edges (<code>falsification / negative_result</code>)</b> to eliminate positive-only publication bias, mandates <b>Dual-Team Independent Cross-Verification</b> on flagship conjectures, and adopts a <b>TRIZ × Landau Logarithmic Order-of-Magnitude Scale (L1–L5)</b> with strict bans on self-awarded tiers (<a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Explorer v3.1 →</a>).</li>
+        <li><b>High-Purity Data for Foundation &amp; World Models — With Zero Geopolitical Exclusion</b>: Permanently open (<code>CC BY-SA 4.0</code> / <code>Apache-2.0</code>) with <b>global non-exclusion</b>, TIC curates chronologically strict (<code>src ≤ dst</code>) Parquet/CSR lineage and publishes the open <b>Annual TIC Top-100 Cross-Disciplinary Conjectures &amp; PhD Thesis Bounty</b>.</li>
       </ol>
+      <h3>Four Structural Traps TIC Explicitly Guards Against</h3>
+      <ul>
+        <li><b>Trap 1 — Commercial Enclosure &amp; Geopolitical Exclusion</b>: Permanently open commons, zero geographic bans, strict separation between funding Council and independent STSC.</li>
+        <li><b>Trap 2 — Single-Team Echo &amp; Positive-Result Publication Bias</b>: <b>Dual-Team Independent Cross-Verification</b> per key conjecture plus <b>equal/bonus credit (<code>1.0×–1.5×</code>) for negative results &amp; falsification</b>.</li>
+        <li><b>Trap 3 — Self-Awarded Hype Ratings</b>: Grounded <b>TRIZ × Landau Logarithmic Scale (L1–L5)</b> requiring public <code>E1-t</code> evidence and time-tested reproducibility.</li>
+        <li><b>Trap 4 — Surface Metadata &amp; GEO Contamination</b>: Penetrating static labels down to full-text anchors, executable sandboxes, and columnar lakehouse provenance (<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md" target="_blank">Protocol v1.2 →</a>).</li>
+      </ul>
       <h3>How You Can Contribute</h3>
       <ol>
         <li><b>Curate Balanced Domain Lineage</b>: Run our zero-dependency worker <code>scripts/tic_worker.py</code> to expand landmarks across all nine disciplines with optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>).</li>
@@ -702,6 +714,67 @@ function renderResultsPanel() {{
   document.getElementById("inspector").innerHTML = tabHtml + items + tail;
 }}
 
+function canonicalDomain(d) {{
+  if (d === "Biology & Medicine") return "Biology & Med";
+  if (d === "Engineering & Hardware") return "Hardware";
+  return d || "Other";
+}}
+const DOMAIN_ICONS = {{
+  "Computing & AI": "🤖",
+  "Cybersecurity": "🛡️",
+  "World Models": "🌐",
+  "Biology & Med": "🧬",
+  "Physics": "⚛️",
+  "Math & GameTheory": "📐",
+  "Systems & Standards": "⚙️",
+  "Hardware": "🔌",
+  "Chemistry & Materials": "🧪"
+}};
+let nodeHeat = {{}};
+try {{ nodeHeat = JSON.parse(localStorage.getItem("tic_node_heat_v1") || "{{}}"); }} catch {{ nodeHeat = {{}}; }}
+function bumpNodeHeat(id, delta = 1) {{
+  if (!id) return;
+  nodeHeat[id] = (nodeHeat[id] || 0) + delta;
+  try {{ localStorage.setItem("tic_node_heat_v1", JSON.stringify(nodeHeat)); }} catch {{}}
+  renderDynamicQuickChips();
+}}
+function renderDynamicQuickChips() {{
+  const box = document.getElementById("dynamicTopDomains");
+  if (!box) return;
+  // Every node starts with base heat = 1 (cold start == node count), plus user click/drill heat!
+  const scoreByDom = new Map();
+  const countByDom = new Map();
+  ATLAS.nodes.forEach(n => {{
+    const cd = canonicalDomain(n.domain);
+    const h = 1 + (nodeHeat[n.id] || 0);
+    scoreByDom.set(cd, (scoreByDom.get(cd) || 0) + h);
+    countByDom.set(cd, (countByDom.get(cd) || 0) + 1);
+  }});
+  const top3 = Array.from(scoreByDom.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, 3);
+  box.innerHTML = top3.map(([dom, sc]) => {{
+    const icon = DOMAIN_ICONS[dom] || "📌";
+    const cnt = countByDom.get(dom) || 0;
+    const clicks = sc - cnt;
+    const tip = clicks > 0 ? `节点数 ${{cnt}} + 交互热度 ${{clicks}}（总热度 ${{sc}}）` : `按节点基础热度排序（当前 ${{cnt}} 节点；点击/下钻自动提升热度）`;
+    const safeDom = dom.replace(/'/g, "\\'");
+    return `<button class="chip" title="${{tip}}" onclick="applyDomainPreset('${{safeDom}}')">${{icon}} ${{dom}} (${{cnt}})</button>`;
+  }}).join("");
+}}
+window.applyDomainPreset = function(dom) {{
+  viewStack = [{{ mode: "macro", title: "宏观全景" }}];
+  document.getElementById("searchScope").value = "all";
+  document.getElementById("tierFilter").value = "ALL";
+  document.getElementById("sortBy").value = "cited_desc";
+  document.getElementById("onlyDrillable").checked = false;
+  document.getElementById("searchBox").value = "";
+  df.value = Array.from(df.options).some(o => o.value === dom) ? dom : "ALL";
+  inspectorMode = "results";
+  resetView();
+  onFilterChange();
+}};
+
 window.applyPreset = function(key) {{
   viewStack = [{{ mode: "macro", title: "宏观全景" }}];
   df.value = "ALL";
@@ -710,10 +783,7 @@ window.applyPreset = function(key) {{
   document.getElementById("sortBy").value = "cited_desc";
   document.getElementById("onlyDrillable").checked = false;
   document.getElementById("searchBox").value = "";
-  if (key === "wm") {{ df.value = "World Models"; document.getElementById("sortBy").value = "year_asc"; }}
-  else if (key === "ai_all") {{ df.value = "Computing & AI"; }}
-  else if (key === "phishing") {{ df.value = "Cybersecurity"; document.getElementById("searchBox").value = "phishing"; document.getElementById("sortBy").value = "year_asc"; }}
-  else if (key === "e1t") {{ document.getElementById("tierFilter").value = "E1T"; }}
+  if (key === "e1t") {{ document.getElementById("tierFilter").value = "E1T"; }}
   else if (key === "micro") {{ document.getElementById("tierFilter").value = "MICRO"; }}
   else if (key === "recent") {{ document.getElementById("searchScope").value = "year"; document.getElementById("searchBox").value = "2024-2026"; document.getElementById("sortBy").value = "cited_desc"; }}
   else if (key === "top5k") {{ document.getElementById("tierFilter").value = "HIGH_CITE"; document.getElementById("sortBy").value = "cited_desc"; }}
@@ -796,6 +866,7 @@ window.goBack = function() {{
 window.drillInto = function(id) {{
   const n = nodeById.get(id);
   if (!n) return;
+  bumpNodeHeat(id, 3);
   const kind = getNodeKind(n);
   if (kind === "leaf") return;
   if (kind === "micro") {{
@@ -1115,6 +1186,7 @@ window.selectNode = function(id) {{
   }}
 
   selectedNodeId = id;
+  bumpNodeHeat(id, 1);
   inspectorMode = "detail";
   const tabHtml = `<div class="tab-bar">
     <button class="tab-btn" onclick="switchTab('results')">📋 检索命中 (${{lastFilteredNodes.length}})</button>
@@ -1162,6 +1234,7 @@ document.getElementById("tierFilter").addEventListener("change", onFilterChange)
 document.getElementById("sortBy").addEventListener("change", onFilterChange);
 document.getElementById("onlyDrillable").addEventListener("change", onFilterChange);
 document.getElementById("searchBox").addEventListener("input", onFilterChange);
+renderDynamicQuickChips();
 resetView();
 render();
 renderResultsPanel();

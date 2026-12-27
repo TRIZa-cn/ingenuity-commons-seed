@@ -16,6 +16,13 @@ def build(target):
         files[name]=(root/name).read_bytes()
     snapshot="atlas/human_thought_atlas.json"
     graph=json.loads(files[snapshot])
+    from collections import Counter
+    import re
+    degree=Counter(e["target"] for e in graph["edges"])
+    expanded={i for i,v in degree.items() if v>=2}
+    for state in (root/"atlas/inbox").glob("*/.expanded_frontiers.json"):
+        expanded.update(i for i in json.loads(state.read_text()) if isinstance(i,str) and re.fullmatch(r"OA_W[0-9]+",i))
+    files["atlas/expanded_global.json"]=json.dumps(sorted(expanded)).encode()
     graph["stats"].update(totalNodes=len(graph["nodes"]),totalEdges=len(graph["edges"]))
     files[snapshot]=json.dumps(graph,ensure_ascii=False).encode()
     files["SHA256SUMS.txt"]="".join(f"{hashlib.sha256(data).hexdigest()}  {path}\n" for path,data in files.items()).encode()

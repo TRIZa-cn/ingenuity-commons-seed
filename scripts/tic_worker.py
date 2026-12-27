@@ -276,44 +276,37 @@ def run_one_batch(
         print(f"[SKIP] Domain {target_domain} already met quota ({domain_counts[target_domain]}).")
         return None, 0, 0
 
-    # Candidate frontiers: first try uncrawled extra seeds, then highest-cited unexpanded domain nodes
-    frontiers: list[dict] = []
-    for doi in EXTRA_SEEDS.get(target_domain, []):
-        if len(frontiers) >= seeds_per_round:
-            break
-        if doi in expanded_set:
-            continue
-        w = fetch_oa_work(doi, mailto=mailto)
-        time.sleep(0.35)
-        if w:
-            wid = "OA_" + w["id"].rsplit("/", 1)[-1]
-            if wid not in expanded_set:
-                frontiers.append(w)
-                expanded_set.add(doi)
-                expanded_set.add(wid)
-
-    if len(frontiers) < seeds_per_round:
-        dom_nodes = [
-            n for n in nodes_by_id.values()
-            if canonical_domain(n.get("domain")) == target_domain
-            and n["id"].startswith("OA_W")
-            and n["id"] not in expanded_set
-        ]
-        dom_nodes.sort(key=lambda n: int(n.get("cited_by_count") or 0), reverse=True)
-        for cand in dom_nodes:
-            if len(frontiers) >= seeds_per_round:
-                break
-            w = fetch_oa_work(cand["id"], mailto=mailto)
-            time.sleep(0.35)
-            if w:
-                expanded_set.add(cand["id"])
-            if w and w.get("referenced_works"):
-                frontiers.append(w)
-
+    from collections import Counter
+    degree = Counter(edge.split("->")[-1] for edge in existing_edges)
+    snapshot = REPO_ROOT / "atlas/expanded_global.json"
+    blocked = set(json.loads(snapshot.read_text())) if snapshot.exists() else set()
+    def rank(key):
+        return hashlib.sha256(f"{worker_id}:{key}".encode()).digest()
+    known = {str(n.get("doi")).lower().removeprefix("https://doi.org/"): n["id"]
+             for n in nodes_by_id.values() if n.get("doi")}
+    leaves = [i for i,n in nodes_by_id.items() if canonical_domain(n.get("domain"))==target_domain
+              and i.startswith("OA_W") and i not in blocked and i not in expanded_set and degree[i]<2]
+    seeds = [doi for doi in EXTRA_SEEDS.get(target_domain,[]) if doi not in expanded_set
+             and known.get(doi.lower()) not in nodes_by_id]
+    candidates = sorted(leaves,key=lambda i:(degree[i],rank(i)))+sorted(seeds,key=rank)
+    if target_domain in ("Hardware","Humanities, Education & Policy"):
+        min_cites=min(min_cites,50)
     new_nodes: dict[str, dict] = {}
     new_edges: list[dict] = []
-
-    for fw in frontiers:
+    start_requests = _budget.meter.requests
+    productive = 0
+    for key in candidates[:16]:
+        if productive >= seeds_per_round or _budget.meter.requests-start_requests>=52:
+            break
+        before = len(new_nodes)
+        fw = fetch_oa_work(key, mailto=mailto)
+        expanded_set.add(key)
+        if not fw:
+            continue
+        wid="OA_"+fw["id"].rsplit("/",1)[-1]
+        if wid in blocked or degree[wid]>=2 or (wid!=key and wid in expanded_set):
+            continue
+        expanded_set.add(wid)
         fnode = work_to_node(fw, target_domain, worker_id)
         if not fnode or (fnode["id"] not in nodes_by_id and fnode["cited_by_count"] < (30 if fnode["year"] >= 2023 else min_cites)):
             continue
@@ -328,6 +321,7 @@ def run_one_batch(
                 if (rn.get("year") or 9999) <= fnode["year"]:
                     fetched_refs.append(rn)
                 continue
+            if _budget.meter.requests-start_requests>=52:break
             rw = fetch_oa_work(rurl, mailto=mailto)
             time.sleep(0.30)
             if not rw:
@@ -361,6 +355,9 @@ def run_one_batch(
                     "evidence_tier": "E0_swarm_worker",
                     "submitted_by": worker_id,
                 })
+
+        if len(new_nodes)>before:
+            productive+=1
 
     if not new_nodes and not new_edges:
         print(f"[NOOP] {target_domain}: 0 new qualifying nodes/edges.")

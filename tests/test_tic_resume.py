@@ -43,11 +43,12 @@ class Resume(unittest.TestCase):
     def test_local_batch_reuse(self):
         seed=dict(id="https://openalex.org/W981342019",title="Fixture",publication_year=2010,cited_by_count=410,referenced_works=["https://openalex.org/W981342018"])
         ref=dict(id="https://openalex.org/W981342018",title="Reference",publication_year=2009,cited_by_count=410)
-        with tempfile.TemporaryDirectory() as d,patch.object(w,"REPO_ROOT",Path(d)),patch.object(w,"INBOX_ROOT",Path(d)),patch.object(w.time,"sleep"),patch.object(w,"fetch_oa_work",side_effect=[seed,ref,seed]) as f:
+        with tempfile.TemporaryDirectory() as d,patch.object(w,"REPO_ROOT",Path(d)),patch.object(w,"INBOX_ROOT",Path(d)),patch.object(w.time,"sleep"),patch.object(w,"fetch_oa_work",side_effect=[seed,ref]+[seed]*16) as f:
             args=("v-local","v-local","Chemistry & Materials",None,1,1,150)
             self.assertEqual(w.run_one_batch(*args,set())[1:],(2,1))
             self.assertEqual(w.run_one_batch(*args,set()),(None,0,0))
-            self.assertEqual(f.call_count,3)
+            self.assertGreaterEqual(f.call_count,3)
+            self.assertNotIn(ref["id"],[c.args[0] for c in f.call_args_list[2:]])
 
     def test_meter(self):
         from scripts.tic_budget import Meter

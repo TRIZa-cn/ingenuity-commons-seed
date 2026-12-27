@@ -70,3 +70,4 @@
 
 - **官方固化主干下载**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.1.zip`（官方整包 SHA-256 校验：`TIC-Worker-RC2.5.1.zip.sha256` = `e88fab7d5c89a02315851ee536e1417faeddecc2e2e6f3436afe95e4fb7ec571`）。
 - **零注册免审批起步**：解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），自动生成并本地持久化 `v-` 公开代号（`~/.tic-volunteer/profile.json`）并自动补齐 10 大学科中最薄弱支柱，无需向任何协调人提前申请；私密认领凭证留在 `~/.tic-volunteer/claims/`，供后续密码学自证归属、高校学分证明与跨设备归集使用。完整操作与 10 秒转发话术见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。
+- **算力采集分（`E0`）与高校课程学分（`E1-t`）严格隔离**：自动抓包产出（`E0_swarm_worker`）仅计开源算力与采集贡献分，**不得折算为任何高校课程成绩或学分**；高校学分与高阶学术信用严格限定于通过「隐式蜜罐（`≥80%/85%`）+ 双盲跨人一致性（`κ≥0.55/0.65`）+ 原文精确锚点与纠偏 + 课堂 3 分钟随机口头抽问」四重门禁的 `E1-t` 深度精读与证伪贡献。

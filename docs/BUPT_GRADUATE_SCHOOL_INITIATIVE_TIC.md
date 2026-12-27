@@ -76,9 +76,22 @@
 
 ---
 
+## 附：严守学分红线——`E0` 算力采集分与 `E1-t` 学术认知学分严格隔离（四重防 AI 敷衍门禁）
+
+为彻底杜绝学生“仅用脚本或 AI 跑 30 秒自动抓包就水学分”，本课程试点实行严格的**双账隔离与四重门禁**：
+1. **L0 算力采集分（`E0` 自动抓包）≠ 课程学分**：运行 `TIC-Worker-RC2.5.1.zip` 仅产出 `E0` 引文候选，计入开源算力/采集积分榜（用于开源致谢与优先任务池配额），**永远不折算高校课程学分（0 学分）**；
+2. **L1/L2 学术认知学分（`E1-t` 原文精读与纠偏，课程达标与高分唯一依据）**必须全部通过以下四道防 AI 敷衍铁闸：
+   - **① 隐藏金标准蜜罐**：随机混入专家锁定难判题与跨学科误归类样本，蜜罐命中率 `< 80%`（高阶学分置换线 `< 85%`）直接判无效；
+   - **② 双盲跨人一致性**：同题暗分 2–5 名学生独立盲标，要求 `κ ≥ 0.55`（高阶线 `κ ≥ 0.65`），分歧项靠原文锚点仲裁；
+   - **③ 强制原文精确锚点 + 纠偏动作**：须附原文具体章节/原句摘录（程序自动核对 PDF/JATS/ar5iv 原文存在性，封杀 AI 幻觉）并至少修正 1 处上游自动抓取瑕疵（如学科误归类、书评/重印年份错位）；
+   - **④ 课堂 3 分钟随机口头抽问**：任课教师当场抽取该生提交的 1 条 `E1-t` 核心方法边或 `Delta Card` 追问方法差异与反事实后果，答不上来则该项学分归零——把“防 AI 作弊”转化为“倒逼学生真读懂、能讲清”。
+
+---
+
 ## 附：研究生课程零门槛 30 秒实机启动包（RC2.5.1 · 免注册免审批）
 
 为让课堂试点“零安装门槛、零隐私风险、立即可跑”，我们已发布固化在主干的离线优先单轮启动包 **`TIC-Worker-RC2.5.1.zip`**：
 - **官方下载地址**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.1.zip`
 - **官方整包 SHA-256 校验**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.1.zip.sha256`（`e88fab7d5c89a02315851ee536e1417faeddecc2e2e6f3436afe95e4fb7ec571`）
-- **3 步课堂用法**：学生解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），即可自动生成本地持久化 `v-` 公开代号并产出对应学科 `E0` 引文候选，结合课程要求完成原文方法依赖/证伪人工核验，仅提交结果 ZIP、`TIC-SUBMIT` 行与精读记录（私密认领凭证留存本机 `~/.tic-volunteer/claims/`，用于期末自动核验签发电子贡献证明）。完整转发模板见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。
+- **在线演进脉络原型（课堂现场演示用）**：[网络空间安全百年星河 (`river-cyber.html`)](https://triza-cn.github.io/ingenuity-commons-seed/river-cyber.html)（国内镜像：`https://triza.cn/tic/atlas/river-cyber.html`） · [计算与 AI 星河 (`river.html`)](https://triza-cn.github.io/ingenuity-commons-seed/river.html)
+- **3 步课堂用法**：学生解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），即可自动生成本地持久化 `v-` 公开代号并产出对应学科 `E0` 引文候选，**再结合上方四重门禁完成原文精读纠偏与 `E1-t` 锚点核验**，提交结果 ZIP、`TIC-SUBMIT` 行与人工精读核验记录（私密认领凭证留存本机 `~/.tic-volunteer/claims/`，用于期末自动核验签发电子贡献证明）。完整转发模板见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。

@@ -194,13 +194,13 @@
         },
         {
           "axiom_id": "FP_HUM_02",
-          "name_zh": "科学技术的教育属性与教育—科技—人才一体化演化原理",
-          "name_en": "Intrinsic Educational Attribute of Science & Technology & Integrated Education–Tech–Talent Co-Evolution",
-          "statement_zh": "科学技术绝非外在于育人过程的被动工具，其在发现、证伪与工程化演化中天然内生塑造主体认知、锤炼批判思维与传承人类文明的教育属性；唯有把真实科研前沿、开放科学公地与拔尖人才培养融为一体（巴斯德象限与三螺旋协同），才能实现知识生产与人的全面发展的双向奔赴。",
-          "statement_en": "Science and technology are not merely external tools for schooling; their discovery, falsification, and engineering inherently cultivate human cognition, critical inquiry, and civilizational transmission—requiring integrated education–technology–talent co-evolution.",
-          "formal_invariant": "Education <-> Science_Technology <-> Talent (Co-Evolutionary Loop)",
-          "triz_tension": "标准化规模教学效率与高阶原创研究探索能力培养之矛盾",
-          "derivation_examples": ["杜威探究式学习与帕珀特建构主义", "巴斯德象限与大学—产业—政府三螺旋创新体系", "张凤、张飞龙《论科学技术的教育属性》（2025）与 TIC 研究生课程联合设计试点"]
+          "name_zh": "科学技术的教育属性一元论与三维动因演化原理",
+          "name_en": "Monist Educational Attribute of Science & Technology and Three-Dimensional Co-Evolution",
+          "statement_zh": "超越“科技与教育分属两大平行系统”的二元割裂，科学技术本身内生固有的教育属性（而非外在附带功能），伴随“知识的产生—筛选—检验—保留—沉淀”全过程，受主体交互（自育与他育）、知识流动（跨界融通与破除壁垒）、工具演进（去中心化协同）三维动因共同驱动；强化该属性须以有组织科研打破“等、靠、要”，破除部门体制壁垒，并以宽容失败、允许试错的机制防范技术异化与智能时代人的主体性危机。",
+          "statement_en": "Moving beyond science–education dualism, science and technology intrinsically embody an educational attribute across knowledge creation, filtering, verification, retention, and sedimentation—driven by actor interaction, cross-boundary knowledge flow, and tool evolution—requiring organized research, tolerance for falsification/failure, and institutional dismantling of departmental silos to prevent technological alienation.",
+          "formal_invariant": "Education_Attribute(SciTech) = f(Actor_Interaction, Knowledge_Flow, Tool_Evolution)",
+          "triz_tension": "短期显性科研产出评价内卷与长周期人的主体性培育/宽容试错之矛盾",
+          "derivation_examples": ["杜威探究学习与帕珀特建构主义", "巴斯德象限与大学—产业—政府三螺旋", "张凤、张飞龙《论科学技术的教育属性》（《教育研究》2025年第4期，pp. 32–44）", "TIC 有组织科研嵌入 10 校研究生课程与阴性证伪加权协议"]
         }
       ]
     },

@@ -1,6 +1,6 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-27T04:18:17Z",
+  "generated_utc": "2026-12-27T04:22:55Z",
   "counts": {
     "atlas_nodes": 2000,
     "atlas_edges": 2648,
@@ -17,9 +17,9 @@
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 103.11,
-    "duckdb_parquet_cross_domain_join_ms": 203.27,
-    "csr_full_graph_2hop_scan_ms": 89.07
+    "parse_raw_jsonl_shards_ms": 65.68,
+    "duckdb_parquet_cross_domain_join_ms": 46.47,
+    "csr_full_graph_2hop_scan_ms": 18.61
   },
   "top_cross_domain_bridges": [
     {
@@ -48,13 +48,13 @@
       "edges": 59
     },
     {
-      "src_domain": "Biology & Med",
-      "dst_domain": "World Models",
+      "src_domain": "World Models",
+      "dst_domain": "Biology & Med",
       "edges": 43
     },
     {
-      "src_domain": "World Models",
-      "dst_domain": "Biology & Med",
+      "src_domain": "Biology & Med",
+      "dst_domain": "World Models",
       "edges": 43
     },
     {
@@ -81,9 +81,9 @@
       "sha256": "0746b811c286ff05ffcceb840654b20b0cba29b58e21d76d5a2d3dadb4b8b59d"
     },
     "first_principles.parquet": {
-      "bytes": 13206,
-      "sha256": "1d934703164cb14d29b257700374e42a80c1bdf72aa67395ee5ca76de7f90e83"
+      "bytes": 13965,
+      "sha256": "046e62cb2c5854429916ea5b97eeaa91c7aced549c9017f8af17bd842a2ece63"
     }
   },
-  "merkle_root_sha256": "95a8a35b46498212bd11a1e39246ad35fd22992fdd1e52a8d2c59e4563e849e6"
+  "merkle_root_sha256": "b495a8022718592442e0a41e4d60aa233695f463423b65e12cb36f30714d3b64"
 }

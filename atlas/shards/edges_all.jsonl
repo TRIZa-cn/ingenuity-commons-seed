@@ -2473,3 +2473,15 @@
 {"source": "OA_W1993248778", "target": "OA_W3023478445", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W1993688167", "target": "OA_W3023478445", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W1965628368", "target": "OA_W2982169647", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W285749399", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2619609791", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2146747898", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2050729144", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2079843014", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2089419485", "target": "OA_W2230728100", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2049635189", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W1979040280", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2065022163", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2061401141", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W7065471721", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2031876963", "target": "OA_W285749399", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}

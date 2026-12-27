@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:14:30Z",
+  "generatedAt": "2026-12-27T16:24:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2154,
-    "totalEdges": 2825,
+    "totalNodes": 2166,
+    "totalEdges": 2837,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 444,
-    "completedRounds": 161,
-    "lastUpdatedAt": "2026-12-27T16:14:30Z"
+    "swarmNodes": 456,
+    "completedRounds": 162,
+    "lastUpdatedAt": "2026-12-27T16:24:53Z"
   },
   "nodes": [
     {
@@ -299,6 +299,20 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2033442452",
+      "title": "A law of comparative judgment.",
+      "year": 1927,
+      "domain": "Math & GameTheory",
+      "authors": "L. L. Thurstone",
+      "doi": "10.1037/h0070288",
+      "cited_by_count": 7034,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1927, cited=7,034) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2146747898",
@@ -941,6 +955,20 @@
       "summary": "Swarm-ingested landmark (1948, cited=20,412) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2053347727",
+      "title": "Foundations of Economic Analysis.",
+      "year": 1948,
+      "domain": "Math & GameTheory",
+      "authors": "George Joseph Stigler; Paul Anthony Samuelson",
+      "doi": "10.2307/2280713",
+      "cited_by_count": 973,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1948, cited=973) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4248990348",
       "title": "Inside front cover",
       "authors": "Unknown",
@@ -1434,6 +1462,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=293) via antig-thinkpad."
     },
     {
+      "id": "OA_W1985876015",
+      "title": "The theory of decision making.",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Ward Edwards",
+      "doi": "10.1037/h0053870",
+      "cited_by_count": 3555,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1954, cited=3,555) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2034328075",
       "title": "Nature of Prejudice",
       "authors": "Gordon Willard Allport",
@@ -1603,6 +1645,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Physics; cited_by=212); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2318064754",
+      "title": "Semiorders and a Theory of Utility Discrimination",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Robert Duncan Luce",
+      "doi": "10.2307/1905751",
+      "cited_by_count": 1191,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1956, cited=1,191) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4238874055",
@@ -2497,6 +2553,20 @@
       "summary": "Round-156 TopAncestor (Math & GameTheory; cited_by=10,170); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2054959741",
+      "title": "Measurement structures and linear inequalities",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Dana Scott",
+      "doi": "10.1016/0022-2496(64)90002-1",
+      "cited_by_count": 529,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=529) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2097415784",
       "title": "Principles of mathematical analysis",
       "authors": "Walter Rudin",
@@ -2511,6 +2581,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 35,
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=1,232); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2101713682",
+      "title": "Simultaneous conjoint measurement: A new type of fundamental measurement",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Robert Duncan Luce; John W. Tukey",
+      "doi": "10.1016/0022-2496(64)90015-x",
+      "cited_by_count": 2466,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=2,466) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2135830616",
@@ -6390,6 +6474,20 @@
       "summary": "Round-152 TopAncestor (Computing & AI; cited_by=21); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1597739853",
+      "title": "Vision: A Computational Investigation into the Human Representation and Processing of Visual Information",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": "David Marr",
+      "doi": null,
+      "cited_by_count": 6123,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1982, cited=6,123) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1733248925",
       "title": "Theory for the development of neuron selectivity: orientation specificity and binocular interaction in visual cortex",
       "authors": "Elie Bienenstock; Leon N. Cooper; PW Munro",
@@ -6993,6 +7091,20 @@
       "summary": "Round-95 TopDescendant (Computing & AI; OpenAlex cited_by=21,277); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2022735534",
+      "title": "The structure of images",
+      "year": 1984,
+      "domain": "Math & GameTheory",
+      "authors": "Jan J. Koenderink",
+      "doi": "10.1007/bf00336961",
+      "cited_by_count": 2974,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1984, cited=2,974) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2039853888",
       "title": "Protocol Verification via Projections",
       "authors": "Simon S. Lam; A. Udaya Shankar",
@@ -7171,6 +7283,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1985, cited=1,484) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2006500012",
+      "title": "Uncertainty relation for resolution in space, spatial frequency, and orientation optimized by two-dimensional visual cortical filters",
+      "year": 1985,
+      "domain": "Math & GameTheory",
+      "authors": "John G. Daugman",
+      "doi": "10.1364/josaa.2.001160",
+      "cited_by_count": 3660,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1985, cited=3,660) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2042492924",
@@ -9095,6 +9221,20 @@
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=698); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1627054999",
+      "title": "Two-dimensional signal and image processing",
+      "year": 1990,
+      "domain": "Math & GameTheory",
+      "authors": "Jae S. Lim",
+      "doi": null,
+      "cited_by_count": 2782,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=2,782) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1661326830",
       "title": "Why Aren't Operating Systems Getting Faster As Fast as Hardware?",
       "authors": "John K. Ousterhout",
@@ -9207,6 +9347,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 103,
       "summary": "Round-103 TopDescendant (Computing & AI; OpenAlex cited_by=9,963); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1996021349",
+      "title": "The wavelet transform, time-frequency localization and signal analysis",
+      "year": 1990,
+      "domain": "Math & GameTheory",
+      "authors": "Ingrid C. Daubechies",
+      "doi": "10.1109/18.57199",
+      "cited_by_count": 7418,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1990, cited=7,418) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2002934700",
@@ -9779,6 +9933,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1991, cited=1,289) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1991605728",
+      "title": "The design and use of steerable filters",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "authors": "William T. Freeman; Edward H. Adelson",
+      "doi": "10.1109/34.93808",
+      "cited_by_count": 3565,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1991, cited=3,565) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1993119139",
@@ -54248,6 +54416,90 @@
     {
       "source": "OA_W1523050803",
       "target": "OA_W1996633244",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033442452",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985876015",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101713682",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2318064754",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053347727",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054959741",
+      "target": "OA_W2034637506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996021349",
+      "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1597739853",
+      "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006500012",
+      "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991605728",
+      "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022735534",
+      "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1627054999",
+      "target": "OA_W2107790757",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

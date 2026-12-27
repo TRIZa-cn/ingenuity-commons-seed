@@ -30995,6 +30995,161 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1981, cited=330) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1979505044",
+      "title": "A dynamic model of process and product innovation",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "James M. Utterback",
+        "William J. Abernathy"
+      ],
+      "doi": "10.1016/0305-0483(75)90068-7",
+      "cited_by_count": 4853,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1975, cited=4,853) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1971782430",
+      "title": "The Simple Economics of Basic Scientific Research",
+      "year": 1959,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Richard R. Nelson"
+      ],
+      "doi": "10.1086/258177",
+      "cited_by_count": 3831,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1959, cited=3,831) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1650431508",
+      "title": "Strategy, structure, and economic performance",
+      "year": 1974,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Richard P. Rumelt"
+      ],
+      "doi": null,
+      "cited_by_count": 3567,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1974, cited=3,567) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W108335921",
+      "title": "Unemployment and Technical Innovation: A Study of Long Waves and Economic Development",
+      "year": 1982,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Christopher Freeman",
+        "John Clark",
+        "Luc L. G. Soete"
+      ],
+      "doi": null,
+      "cited_by_count": 1052,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1982, cited=1,052) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1521087868",
+      "title": "Basic Research and Productivity Increase in Manufacturing.",
+      "year": 1980,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Edwin Mansfield"
+      ],
+      "doi": null,
+      "cited_by_count": 621,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1980, cited=621) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1571620383",
+      "title": "Unmasking the face",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Paul Ekman",
+        "Wallace V. Friesen"
+      ],
+      "doi": null,
+      "cited_by_count": 3504,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1975, cited=3,504) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1891977032",
+      "title": "Cognitive therapy : basics and beyond",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Judith S. Beck"
+      ],
+      "doi": null,
+      "cited_by_count": 3235,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1995, cited=3,235) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1568683993",
+      "title": "The Anatomy of Disgust",
+      "year": 1997,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "William Ian Miller"
+      ],
+      "doi": "10.4159/9780674041066",
+      "cited_by_count": 1819,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1997, cited=1,819) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1515738417",
+      "title": "Empathy and its development",
+      "year": 1987,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Nancy Eisenberg",
+        "Janet Strayer"
+      ],
+      "doi": null,
+      "cited_by_count": 1126,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1987, cited=1,126) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1498862882",
+      "title": "Primitive Culture: Researches Into the Development of Mythology, Philosophy, Religion, Art, and Custom",
+      "year": 1974,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Edward Burnett Tylor"
+      ],
+      "doi": null,
+      "cited_by_count": 652,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1974, cited=652) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -49005,6 +49160,90 @@
     {
       "source": "OA_W1975737772",
       "target": "OA_W1535129021",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1535129021",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1979505044",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1971782430",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1650431508",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W108335921",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1521087868",
+      "target": "OA_W1990360714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1571620383",
+      "target": "OA_W2102770351",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1891977032",
+      "target": "OA_W2102770351",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1584371777",
+      "target": "OA_W2102770351",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1568683993",
+      "target": "OA_W2102770351",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1515738417",
+      "target": "OA_W2102770351",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1498862882",
+      "target": "OA_W2102770351",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

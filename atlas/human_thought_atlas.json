@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T22:14:20Z",
+  "generatedAt": "2026-12-27T22:24:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2470,
-    "totalEdges": 3192,
+    "totalNodes": 2473,
+    "totalEdges": 3195,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 760,
-    "completedRounds": 196,
-    "lastUpdatedAt": "2026-12-27T22:14:20Z"
+    "swarmNodes": 763,
+    "completedRounds": 197,
+    "lastUpdatedAt": "2026-12-27T22:24:33Z"
   },
   "nodes": [
     {
@@ -3373,6 +3373,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1965, cited=179) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W107400462",
+      "title": "Kalman Filtering Techniques",
+      "year": 1966,
+      "domain": "Systems & Standards",
+      "authors": "Harold W. Sorenson",
+      "doi": "10.1016/b978-1-4831-6716-9.50010-2",
+      "cited_by_count": 256,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=256) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1542915664",
@@ -19712,6 +19726,20 @@
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,407); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2137364005",
+      "title": "From informing to remembering: ubiquitous systems in interactive museums",
+      "year": 2002,
+      "domain": "Systems & Standards",
+      "authors": "Margaret M. Fleck; Marcos Frid; Tim Kindberg; Eamonn O’Brien-Strain; Rini Rajani",
+      "doi": "10.1109/mprv.2002.1012333",
+      "cited_by_count": 272,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=272) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2151464048",
       "title": "Initial sequencing and comparative analysis of the mouse genome",
       "authors": "Asif Chinwalla; Lisa L. Cook; Kimberly D. Delehaunty et al.",
@@ -20230,6 +20258,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=7,255); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2097419009",
+      "title": "A study of user experiences mediated by nomadic web content in a museum",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Sherry Hsi",
+      "doi": "10.1046/j.0266-4909.2003.jca_023.x",
+      "cited_by_count": 230,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (2003, cited=230) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2105055683",
@@ -61240,6 +61282,27 @@
     {
       "source": "OA_W2017600612",
       "target": "OA_W1983024748",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2137364005",
+      "target": "OA_W1969198541",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2097419009",
+      "target": "OA_W1969198541",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W107400462",
+      "target": "OA_W2140958645",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

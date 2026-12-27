@@ -2,15 +2,15 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T06:27:33Z",
+  "generatedAt": "2026-12-27T06:37:06Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2099,
-    "totalEdges": 2755,
+    "totalNodes": 2104,
+    "totalEdges": 2761,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "completedRounds": 156,
-    "lastUpdatedAt": "2026-12-27T06:27:33Z"
+    "lastUpdatedAt": "2026-12-27T06:37:06Z"
   },
   "nodes": [
     {
@@ -14341,6 +14341,23 @@
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=959); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1480376833",
+      "title": "The Elements of Statistical Learning",
+      "year": 2001,
+      "domain": "Physics",
+      "authors": [
+        "Trevor J. Hastie",
+        "Jerome H. Friedman",
+        "Robert John Tibshirani"
+      ],
+      "doi": "10.1007/978-0-387-21606-5",
+      "cited_by_count": 19477,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=19,477) via antig-thinkpad."
+    },
+    {
       "id": "OA_W1499934958",
       "title": "Universally composable security: a new paradigm for cryptographic protocols",
       "authors": "Ran Canetti",
@@ -14581,6 +14598,22 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 100,
       "summary": "Round-100 TopDescendant (Math & GameTheory; OpenAlex cited_by=3,321); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W200434350",
+      "title": "A Random Walks View of Spectral Segmentation.",
+      "year": 2001,
+      "domain": "Physics",
+      "authors": [
+        "Marina Meilă",
+        "Jianbo Shi"
+      ],
+      "doi": null,
+      "cited_by_count": 702,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=702) via antig-thinkpad."
     },
     {
       "id": "OA_W2004773897",
@@ -14854,6 +14887,23 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2001, cited=285) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W950991549",
+      "title": "Synchronization: A Universal Concept in Nonlinear Sciences",
+      "year": 2001,
+      "domain": "Physics",
+      "authors": [
+        "Arkady S. Pikovsky",
+        "Michael Rosenblum",
+        "Jürgen Kurths"
+      ],
+      "doi": "10.1017/cbo9780511755743",
+      "cited_by_count": 7641,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2001, cited=7,641) via antig-thinkpad."
     },
     {
       "id": "OA_W1513618424",
@@ -15986,6 +16036,21 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=21); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W193276431",
+      "title": "The Development of Social Network Analysis: A Study in the Sociology of Science",
+      "year": 2004,
+      "domain": "Physics",
+      "authors": [
+        "Linton C. Freeman"
+      ],
+      "doi": null,
+      "cited_by_count": 2353,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2004, cited=2,353) via antig-thinkpad."
     },
     {
       "id": "OA_W1964357740",
@@ -17482,6 +17547,21 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 HighImpactSeed (Math & GameTheory; cited_by=29,522); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W143174683",
+      "title": "Graph clustering",
+      "year": 2007,
+      "domain": "Physics",
+      "authors": [
+        "Satu Elisa Schaeffer"
+      ],
+      "doi": "10.1016/j.cosrev.2007.05.001",
+      "cited_by_count": 2541,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2007, cited=2,541) via antig-thinkpad."
     },
     {
       "id": "OA_W1523532434",
@@ -52937,6 +53017,48 @@
     {
       "source": "OA_W4247716835",
       "target": "OA_W1485300768",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1480376833",
+      "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W111157985",
+      "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W950991549",
+      "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W143174683",
+      "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W193276431",
+      "target": "OA_W2127048411",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W200434350",
+      "target": "OA_W2127048411",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

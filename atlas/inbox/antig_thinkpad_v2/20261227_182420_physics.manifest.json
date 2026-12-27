@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Physics",
+  "created_at_utc": "2026-12-27T18:24:20.416986+00:00",
+  "batch_file": "20261227_182420_physics.jsonl",
+  "batch_sha256": "240fdd3110f4855838aa79290d1bfc41c77d392a119773430d80992f5748b4c3",
+  "new_nodes": 10,
+  "new_edges": 11
+}

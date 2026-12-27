@@ -76,9 +76,9 @@
 
 ---
 
-## 附：研究生课程零门槛 30 秒实机启动包（RC2.4 · 免注册免审批）
+## 附：研究生课程零门槛 30 秒实机启动包（RC2.5 · 免注册免审批）
 
-为让课堂试点“零安装门槛、零隐私风险、立即可跑”，我们已发布固化在主干的离线优先单轮启动包 **`TIC-Worker-RC2.4.zip`**：
-- **官方下载地址**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip`
-- **官方整包 SHA-256 校验**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip.sha256`（`bd8329c6941e56d206efe99009e3ca9daee1775074169906136efeace5b65e69`）
+为让课堂试点“零安装门槛、零隐私风险、立即可跑”，我们已发布固化在主干的离线优先单轮启动包 **`TIC-Worker-RC2.5.zip`**：
+- **官方下载地址**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.zip`
+- **官方整包 SHA-256 校验**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.zip.sha256`（`a46a9dfed075118a6eb325204cdba96f9eee1b8f627a26768a55f8c9bf1900a6`）
 - **3 步课堂用法**：学生解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），即可自动生成本地持久化 `v-` 公开代号并产出对应学科 `E0` 引文候选，结合课程要求完成原文方法依赖/证伪人工核验，仅提交结果 ZIP、`TIC-SUBMIT` 行与精读记录（私密认领凭证留存本机 `~/.tic-volunteer/claims/`，用于期末自动核验签发电子贡献证明）。完整转发模板见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。

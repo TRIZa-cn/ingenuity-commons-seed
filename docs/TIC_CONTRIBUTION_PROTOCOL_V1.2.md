@@ -66,7 +66,7 @@
 
 ---
 
-## 五、外部志愿者零门槛接入与本地私密认领规范（RC2.4）
+## 五、外部志愿者零门槛接入与本地私密认领规范（RC2.5）
 
-- **官方固化主干下载**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.4.zip`（官方整包 SHA-256 校验：`TIC-Worker-RC2.4.zip.sha256` = `bd8329c6941e56d206efe99009e3ca9daee1775074169906136efeace5b65e69`）。
+- **官方固化主干下载**：`https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.5.zip`（官方整包 SHA-256 校验：`TIC-Worker-RC2.5.zip.sha256` = `a46a9dfed075118a6eb325204cdba96f9eee1b8f627a26768a55f8c9bf1900a6`）。
 - **零注册免审批起步**：解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），自动生成并本地持久化 `v-` 公开代号（`~/.tic-volunteer/profile.json`）并自动补齐 10 大学科中最薄弱支柱，无需向任何协调人提前申请；私密认领凭证留在 `~/.tic-volunteer/claims/`，供后续密码学自证归属、高校学分证明与跨设备归集使用。完整操作与 10 秒转发话术见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。

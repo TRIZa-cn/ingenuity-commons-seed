@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T15:27:23Z",
+  "generatedAt": "2026-12-27T15:34:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2130,
-    "totalEdges": 2791,
+    "totalNodes": 2137,
+    "totalEdges": 2799,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 420,
-    "completedRounds": 157,
-    "lastUpdatedAt": "2026-12-27T15:27:23Z"
+    "swarmNodes": 427,
+    "completedRounds": 158,
+    "lastUpdatedAt": "2026-12-27T15:34:26Z"
   },
   "nodes": [
     {
@@ -899,6 +899,20 @@
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=3,788); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2041404167",
+      "title": "A Mathematical Theory of Communication",
+      "year": 1948,
+      "domain": "Math & GameTheory",
+      "authors": "Claude E. Shannon",
+      "doi": "10.7551/mitpress/12274.003.0014",
+      "cited_by_count": 20412,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1948, cited=20,412) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4248990348",
       "title": "Inside front cover",
       "authors": "Unknown",
@@ -913,6 +927,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 HighImpactSeed (Hardware; cited_by=0); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1509016759",
+      "title": "A device for quantizing, grouping, and coding amplitude-modulated pulses",
+      "year": 1949,
+      "domain": "Math & GameTheory",
+      "authors": "L.G. Kraft",
+      "doi": null,
+      "cited_by_count": 402,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1949, cited=402) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2015278484",
@@ -2668,6 +2696,20 @@
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2125495920",
+      "title": "On the computational complexity of algorithms",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "Juris Hartmanis; Richard Edwin Stearns",
+      "doi": "10.1090/s0002-9947-1965-0170805-7",
+      "cited_by_count": 1320,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1965, cited=1,320) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2125796582",
       "title": "The prediction error of stationary Gaussian time series of unknown covariance",
       "authors": "L. Davisson",
@@ -3384,6 +3426,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=3,253) via antig-thinkpad."
     },
     {
+      "id": "OA_W1973452640",
+      "title": "Factoring polynomials over large finite fields",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Elwyn R. Berlekamp",
+      "doi": "10.1090/s0025-5718-1970-0276200-x",
+      "cited_by_count": 683,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=683) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975139933",
       "title": "Reversible and Irreversible Transformations in Black-Hole Physics",
       "year": 1970,
@@ -3570,6 +3626,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=1,606) via antig-thinkpad."
     },
     {
+      "id": "OA_W2069448237",
+      "title": "The fast Fourier transform in a finite field",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "John M. Pollard",
+      "doi": "10.1090/s0025-5718-1971-0301966-0",
+      "cited_by_count": 615,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=615) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2079199322",
       "title": "Comparison of Bayesian and regression approaches to the study of information processing in judgment",
       "year": 1971,
@@ -3599,6 +3669,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1971, cited=403) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2083368929",
+      "title": "Schnelle Multiplikation großer Zahlen",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Arnold Schönhage; Volker Strassen",
+      "doi": "10.1007/bf02242355",
+      "cited_by_count": 1555,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=1,555) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2119730958",
@@ -3679,6 +3763,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (Computing & AI; OpenAlex cited_by=6,033); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3157578321",
+      "title": "Class number, a theory of factorization, and genera",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Daniel Shanks",
+      "doi": "10.1090/pspum/020/0316385",
+      "cited_by_count": 663,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=663) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965571158",
@@ -53674,6 +53772,62 @@
     {
       "source": "OA_W160432691",
       "target": "OA_W2013587666",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041404167",
+      "target": "OA_W2060108852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1509016759",
+      "target": "OA_W2060108852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061171222",
+      "target": "OA_W2145964906",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083368929",
+      "target": "OA_W2145964906",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2125495920",
+      "target": "OA_W2145964906",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973452640",
+      "target": "OA_W2145964906",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3157578321",
+      "target": "OA_W2145964906",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069448237",
+      "target": "OA_W2145964906",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2751,3 +2751,5 @@
 {"source": "OA_W2052657903", "target": "OA_W1972675654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W2334930567", "target": "OA_W1972675654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
 {"source": "OA_W4234096190", "target": "OA_W1972675654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W2945636879", "target": "OA_W1485300768", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}
+{"source": "OA_W4247716835", "target": "OA_W1485300768", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad"}

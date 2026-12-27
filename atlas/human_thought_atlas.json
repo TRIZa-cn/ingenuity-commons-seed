@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:04:33Z",
+  "generatedAt": "2026-12-27T16:14:30Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2147,
-    "totalEdges": 2817,
+    "totalNodes": 2154,
+    "totalEdges": 2825,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 437,
-    "completedRounds": 160,
-    "lastUpdatedAt": "2026-12-27T16:04:33Z"
+    "swarmNodes": 444,
+    "completedRounds": 161,
+    "lastUpdatedAt": "2026-12-27T16:14:30Z"
   },
   "nodes": [
     {
@@ -554,6 +554,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1936, cited=1,241) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1523050803",
+      "title": "Introduction to the theory of Fourier integrals",
+      "year": 1937,
+      "domain": "Physics",
+      "authors": "Edward Charles Titchmarsh",
+      "doi": null,
+      "cited_by_count": 1482,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1937, cited=1,482) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013125835",
@@ -6532,6 +6546,20 @@
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=7,582); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2060809214",
+      "title": "Electronic properties of graphite: A unified theoretical study",
+      "year": 1982,
+      "domain": "Physics",
+      "authors": "Robert C. Tatar; S. Rabii",
+      "doi": "10.1103/physrevb.25.4126",
+      "cited_by_count": 438,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1982, cited=438) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2179731956",
       "title": "Simulating physics with computers",
       "authors": "Richard Phillips Feynman",
@@ -7462,6 +7490,20 @@
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=9,910); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2000661122",
+      "title": "Interatomic Forces in Scanning Tunneling Microscopy: Giant Corrugations of the Graphite Surface",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "José M. Soler; Arturo M. Baró; N. García; Heinrich Rohrer",
+      "doi": "10.1103/physrevlett.57.444",
+      "cited_by_count": 472,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=472) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008944526",
       "title": "Highly Transparent and Conducting Polypyrrole–Poly(vinyl alcohol) Composite Films Prepared by Gas State Polymerization",
       "year": 1986,
@@ -7587,6 +7629,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Math & GameTheory; cited_by=929); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2086422007",
+      "title": "Energy-Dependent State-Density Corrugation of a Graphite Surface as Seen by Scanning Tunneling Microscopy",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Gerd K. Binnig; Harald Fuchs; Ch. Gerber; Heinrich Rohrer; E. Stoll",
+      "doi": "10.1209/0295-5075/1/1/005",
+      "cited_by_count": 355,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=355) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2149706766",
@@ -7886,6 +7942,20 @@
       "summary": "Round-64 TopAncestor (World Models; OpenAlex cited_by=1,296); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2005383273",
+      "title": "Atomic resolution imaging of a nonconductor by atomic force microscopy",
+      "year": 1987,
+      "domain": "Physics",
+      "authors": "Thomas R. Albrecht; C. F. Quate",
+      "doi": "10.1063/1.339435",
+      "cited_by_count": 417,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1987, cited=417) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007431958",
       "title": "Generalization of back-propagation to recurrent neural networks",
       "authors": "Fernando J. Pineda",
@@ -7954,6 +8024,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=474) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2019905013",
+      "title": "An easily operable scanning tunneling microscope",
+      "year": 1987,
+      "domain": "Physics",
+      "authors": "K. Besocke",
+      "doi": "10.1016/0039-6028(87)90151-8",
+      "cited_by_count": 639,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1987, cited=639) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2025028380",
       "title": "Achievable cases in an asynchronous environment",
       "authors": "Hagit Attiya; Amotz Bar-Noy; Danny Dolev et al.",
@@ -8000,6 +8084,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=5,692); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2065452626",
+      "title": "Atomic force microscopy of liquid-covered surfaces: Atomic resolution images",
+      "year": 1987,
+      "domain": "Physics",
+      "authors": "Othmar Marti; B. Drake; Paul K. Hansma",
+      "doi": "10.1063/1.98374",
+      "cited_by_count": 382,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1987, cited=382) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2077188122",
@@ -54094,6 +54192,62 @@
     {
       "source": "OA_W2016185009",
       "target": "OA_W2005949326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019905013",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000661122",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060809214",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005383273",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065452626",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2086422007",
+      "target": "OA_W2032490333",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013125835",
+      "target": "OA_W1996633244",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1523050803",
+      "target": "OA_W1996633244",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

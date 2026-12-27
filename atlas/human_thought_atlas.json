@@ -30393,6 +30393,190 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2018, cited=112) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4211017739",
+      "title": "Machine behaviour",
+      "year": 2019,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Iyad Rahwan",
+        "Manuel Cebrián",
+        "Nick Obradovich",
+        "Josh C. Bongard",
+        "Jean‐François Bonnefon"
+      ],
+      "doi": "10.1038/s41586-019-1138-y",
+      "cited_by_count": 2486,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2019, cited=2,486) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1686065478",
+      "title": "Exposure to ideologically diverse news and opinion on Facebook",
+      "year": 2015,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Eytan Bakshy",
+        "Solomon Messing",
+        "Lada A. Adamic"
+      ],
+      "doi": "10.1126/science.aaa1160",
+      "cited_by_count": 4877,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2015, cited=4,877) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1656795039",
+      "title": "Every planar map is four colorable. Part I: Discharging",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Kenneth I. Appel",
+        "Wolfgang Haken"
+      ],
+      "doi": "10.1215/ijm/1256049011",
+      "cited_by_count": 1545,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1977, cited=1,545) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1738827650",
+      "title": "Robots that can adapt like animals",
+      "year": 2015,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Antoine Cully",
+        "Jeff Clune",
+        "Danesh Tarapore",
+        "Jean-Baptiste Mouret"
+      ],
+      "doi": "10.1038/nature14422",
+      "cited_by_count": 1439,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2015, cited=1,439) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1566410171",
+      "title": "Every planar map is four colorable. Part II: Reducibility",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Kenneth I. Appel",
+        "Wolfgang Haken",
+        "J. Koch"
+      ],
+      "doi": "10.1215/ijm/1256049012",
+      "cited_by_count": 1209,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1977, cited=1,209) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1648303880",
+      "title": "Automated Experiments on Ad Privacy Settings: A Tale of Opacity, Choice, and Discrimination",
+      "year": 2015,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Amit Jyoti Datta",
+        "Michael Carl Tschantz",
+        "Anupam Datta"
+      ],
+      "doi": "10.1515/popets-2015-0007",
+      "cited_by_count": 1157,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2015, cited=1,157) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1964157254",
+      "title": "The American Psychological Association",
+      "year": 1919,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Herbert Sidney Langfeld"
+      ],
+      "doi": "10.1126/science.49.1254.51",
+      "cited_by_count": 7078,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1919, cited=7,078) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2089652186",
+      "title": "Conceptual pacts and lexical choice in conversation.",
+      "year": 1996,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Susan E. Brennan",
+        "Herbert H. Clark"
+      ],
+      "doi": "10.1037/0278-7393.22.6.1482",
+      "cited_by_count": 1886,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1996, cited=1,886) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2048569019",
+      "title": "The Use of Newspaper Data in the Study of Collective Action",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Jennifer Earl",
+        "Andrew Martin",
+        "John D. McCarthy",
+        "Sarah A. Soule"
+      ],
+      "doi": "10.1146/annurev.soc.30.012703.110603",
+      "cited_by_count": 1339,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2004, cited=1,339) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2039207728",
+      "title": "Speaking while monitoring addressees for understanding",
+      "year": 2003,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Herbert H. Clark",
+        "Meredyth A. Krych"
+      ],
+      "doi": "10.1016/j.jml.2003.08.004",
+      "cited_by_count": 919,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2003, cited=919) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W36990396",
+      "title": "Contending Stories: Narrative in Social Movements",
+      "year": 1998,
+      "domain": "Humanities, Education & Policy",
+      "authors": [
+        "Francesca Polletta"
+      ],
+      "doi": "10.1023/a:1023332410633",
+      "cited_by_count": 511,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1998, cited=511) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -48165,6 +48349,83 @@
     {
       "source": "OA_W2883539206",
       "target": "OA_W2902634493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1673923490",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1686065478",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1656795039",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1738827650",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1566410171",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1648303880",
+      "target": "OA_W4211017739",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1964157254",
+      "target": "OA_W3133702157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2089652186",
+      "target": "OA_W3133702157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2048569019",
+      "target": "OA_W3133702157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2039207728",
+      "target": "OA_W3133702157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W36990396",
+      "target": "OA_W3133702157",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

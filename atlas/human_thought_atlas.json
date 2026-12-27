@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T19:24:29Z",
+  "generatedAt": "2026-12-27T19:34:41Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2325,
-    "totalEdges": 3018,
+    "totalNodes": 2336,
+    "totalEdges": 3030,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 615,
-    "completedRounds": 179,
-    "lastUpdatedAt": "2026-12-27T19:24:29Z"
+    "swarmNodes": 626,
+    "completedRounds": 180,
+    "lastUpdatedAt": "2026-12-27T19:34:41Z"
   },
   "nodes": [
     {
@@ -4113,6 +4113,20 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=9,303); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2049764332",
+      "title": "Concurrent control with “readers” and “writers”",
+      "year": 1971,
+      "domain": "Systems & Standards",
+      "authors": "P. J. Courtois; Frans Heymans; David Lorge Parnas",
+      "doi": "10.1145/362759.362813",
+      "cited_by_count": 624,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=624) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049889081",
       "title": "On-line identification of linear dynamic systems with applications to Kalman filtering",
       "authors": "R.К. Mehra",
@@ -4279,6 +4293,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopAncestor (World Models; OpenAlex cited_by=1,881); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2294580796",
+      "title": "System Deadlocks",
+      "year": 1971,
+      "domain": "Systems & Standards",
+      "authors": "E. G. Coffman; M. J. Elphick; Arie Shoshani",
+      "doi": "10.1145/356586.356588",
+      "cited_by_count": 1030,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=1,030) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2337392266",
@@ -4983,6 +5011,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=374) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2131791649",
+      "title": "Monitors: an operating system structuring concept",
+      "year": 1974,
+      "domain": "Systems & Standards",
+      "authors": "Tony Hoare",
+      "doi": "10.1145/355620.361161",
+      "cited_by_count": 1885,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1974, cited=1,885) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2132729131",
       "title": "Design of ion-implanted MOSFET's with very small physical dimensions",
       "authors": "Robert H. Dennard; Fritz H. Gaensslen; Hwa-Nien Yu et al.",
@@ -5107,6 +5149,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=3,504) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1970827137",
+      "title": "Granularity of locks in a shared data base",
+      "year": 1975,
+      "domain": "Systems & Standards",
+      "authors": "Jim Gray; Raymond A. Lorie; G. R. Putzolu",
+      "doi": "10.1145/1282480.1282513",
+      "cited_by_count": 211,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=211) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979505044",
@@ -5424,6 +5480,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,494); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2116436709",
+      "title": "System R: relational approach to database management",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "Morton M. Astrahan; Michael W. Blasgen; Donald D. Chamberlin; Kapali P. Eswaran; Jim Gray",
+      "doi": "10.1145/320455.320457",
+      "cited_by_count": 1250,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=1,250) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4252364404",
@@ -12494,6 +12564,20 @@
       "summary": "Round-122 TopAncestor (Hardware; cited_by=616); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2113751407",
+      "title": "Transactional memory: architectural support for lock-free data structures",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Maurice P. Herlihy; J. Eliot B. Moss",
+      "doi": "10.1145/165123.165164",
+      "cited_by_count": 1707,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=1,707) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2121304740",
       "title": "Conversion of light to electricity by cis-X2bis(2,2'-bipyridyl-4,4'-dicarboxylate)ruthenium(II) charge-transfer sensitizers (X = Cl-, Br-, I-, CN-, and SCN-) on nanocrystalline titanium dioxide electrodes",
       "year": 1993,
@@ -17206,6 +17290,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=2,204) via antig-thinkpad."
     },
     {
+      "id": "OA_W2099661831",
+      "title": "Speculative lock elision: enabling highly concurrent multithreaded execution",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "authors": "Ravi Rajwar; James R. Goodman",
+      "doi": null,
+      "cited_by_count": 466,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2001, cited=466) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2102770351",
       "title": "Negativity Bias, Negativity Dominance, and Contagion",
       "year": 2001,
@@ -18341,6 +18439,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopDescendant (World Models; OpenAlex cited_by=7,255); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2105055683",
+      "title": "Software transactional memory for dynamic-sized data structures",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Maurice P. Herlihy; Victor Luchangco; Mark Moir; William N. Scherer",
+      "doi": "10.1145/872035.872048",
+      "cited_by_count": 1119,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=1,119) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2110395205",
@@ -19653,6 +19765,20 @@
       "summary": "Round-90 TopDescendant (World Models; OpenAlex cited_by=701); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2099537990",
+      "title": "Unbounded Transactional Memory",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "C. Scott Ananian; Krste Asanović; Bradley Clair Kuszmaul; Charles E. Leiserson; Sean Lie",
+      "doi": "10.1109/hpca.2005.41",
+      "cited_by_count": 513,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=513) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2109097876",
       "title": "Algebra model and experiment for semantic link network",
       "authors": "Hai Zhuge; Yunchuan Sun; Ruixiang Jia et al.",
@@ -19922,6 +20048,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2006, cited=5,458) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1542975293",
+      "title": "Transactional Locking II",
+      "year": 2006,
+      "domain": "Systems & Standards",
+      "authors": "Dave Dice; Ori Shalev; Nir N. Shavit",
+      "doi": "10.1007/11864219_14",
+      "cited_by_count": 1012,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=1,012) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W160432691",
@@ -20283,6 +20423,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=1,803); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135430119",
+      "title": "Hybrid transactional memory",
+      "year": 2006,
+      "domain": "Systems & Standards",
+      "authors": "Peter Damron; Alexandra Fedorova; Yossi Lev; Victor Luchangco; Mark Moir",
+      "doi": "10.1145/1168857.1168900",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=443) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2136922672",
@@ -57993,6 +58147,90 @@
     {
       "source": "OA_W1981349122",
       "target": "OA_W2148416306",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2113751407",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105055683",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1542975293",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2099537990",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2099661831",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2135430119",
+      "target": "OA_W2100091242",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991199257",
+      "target": "OA_W18090057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131791649",
+      "target": "OA_W18090057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116436709",
+      "target": "OA_W18090057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2294580796",
+      "target": "OA_W18090057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049764332",
+      "target": "OA_W18090057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970827137",
+      "target": "OA_W18090057",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

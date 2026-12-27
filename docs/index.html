@@ -156,9 +156,7 @@
 </header>
 <div class="quick-bar">
   <span>快捷多视角：</span>
-  <button class="chip" onclick="applyPreset('wm')">🌐 World Models（AI专项）</button>
-  <button class="chip" onclick="applyPreset('ai_all')">🤖 Computing &amp; AI（含 World Models）</button>
-  <button class="chip" onclick="applyPreset('phishing')">🎣 钓鱼检测 Phishing</button>
+  <span id="dynamicTopDomains" style="display:inline-flex;gap:6px;align-items:center"></span>
   <button class="chip" onclick="applyPreset('e1t')">✓ E1-t 全文核验</button>
   <button class="chip" onclick="applyPreset('micro')">★ 深层微图谱</button>
   <button class="chip" onclick="applyPreset('recent')">🚀 2024–2026 前沿</button>
@@ -483,6 +481,67 @@ function renderResultsPanel() {
   document.getElementById("inspector").innerHTML = tabHtml + items + tail;
 }
 
+function canonicalDomain(d) {
+  if (d === "Biology & Medicine") return "Biology & Med";
+  if (d === "Engineering & Hardware") return "Hardware";
+  return d || "Other";
+}
+const DOMAIN_ICONS = {
+  "Computing & AI": "🤖",
+  "Cybersecurity": "🛡️",
+  "World Models": "🌐",
+  "Biology & Med": "🧬",
+  "Physics": "⚛️",
+  "Math & GameTheory": "📐",
+  "Systems & Standards": "⚙️",
+  "Hardware": "🔌",
+  "Chemistry & Materials": "🧪"
+};
+let nodeHeat = {};
+try { nodeHeat = JSON.parse(localStorage.getItem("tic_node_heat_v1") || "{}"); } catch { nodeHeat = {}; }
+function bumpNodeHeat(id, delta = 1) {
+  if (!id) return;
+  nodeHeat[id] = (nodeHeat[id] || 0) + delta;
+  try { localStorage.setItem("tic_node_heat_v1", JSON.stringify(nodeHeat)); } catch {}
+  renderDynamicQuickChips();
+}
+function renderDynamicQuickChips() {
+  const box = document.getElementById("dynamicTopDomains");
+  if (!box) return;
+  // Every node starts with base heat = 1 (cold start == node count), plus user click/drill heat!
+  const scoreByDom = new Map();
+  const countByDom = new Map();
+  ATLAS.nodes.forEach(n => {
+    const cd = canonicalDomain(n.domain);
+    const h = 1 + (nodeHeat[n.id] || 0);
+    scoreByDom.set(cd, (scoreByDom.get(cd) || 0) + h);
+    countByDom.set(cd, (countByDom.get(cd) || 0) + 1);
+  });
+  const top3 = Array.from(scoreByDom.entries())
+    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+    .slice(0, 3);
+  box.innerHTML = top3.map(([dom, sc]) => {
+    const icon = DOMAIN_ICONS[dom] || "📌";
+    const cnt = countByDom.get(dom) || 0;
+    const clicks = sc - cnt;
+    const tip = clicks > 0 ? `节点数 ${cnt} + 交互热度 ${clicks}（总热度 ${sc}）` : `按节点基础热度排序（当前 ${cnt} 节点；点击/下钻自动提升热度）`;
+    const safeDom = dom.replace(/'/g, "\'");
+    return `<button class="chip" title="${tip}" onclick="applyDomainPreset('${safeDom}')">${icon} ${dom} (${cnt})</button>`;
+  }).join("");
+}
+window.applyDomainPreset = function(dom) {
+  viewStack = [{ mode: "macro", title: "宏观全景" }];
+  document.getElementById("searchScope").value = "all";
+  document.getElementById("tierFilter").value = "ALL";
+  document.getElementById("sortBy").value = "cited_desc";
+  document.getElementById("onlyDrillable").checked = false;
+  document.getElementById("searchBox").value = "";
+  df.value = Array.from(df.options).some(o => o.value === dom) ? dom : "ALL";
+  inspectorMode = "results";
+  resetView();
+  onFilterChange();
+};
+
 window.applyPreset = function(key) {
   viewStack = [{ mode: "macro", title: "宏观全景" }];
   df.value = "ALL";
@@ -491,10 +550,7 @@ window.applyPreset = function(key) {
   document.getElementById("sortBy").value = "cited_desc";
   document.getElementById("onlyDrillable").checked = false;
   document.getElementById("searchBox").value = "";
-  if (key === "wm") { df.value = "World Models"; document.getElementById("sortBy").value = "year_asc"; }
-  else if (key === "ai_all") { df.value = "Computing & AI"; }
-  else if (key === "phishing") { df.value = "Cybersecurity"; document.getElementById("searchBox").value = "phishing"; document.getElementById("sortBy").value = "year_asc"; }
-  else if (key === "e1t") { document.getElementById("tierFilter").value = "E1T"; }
+  if (key === "e1t") { document.getElementById("tierFilter").value = "E1T"; }
   else if (key === "micro") { document.getElementById("tierFilter").value = "MICRO"; }
   else if (key === "recent") { document.getElementById("searchScope").value = "year"; document.getElementById("searchBox").value = "2024-2026"; document.getElementById("sortBy").value = "cited_desc"; }
   else if (key === "top5k") { document.getElementById("tierFilter").value = "HIGH_CITE"; document.getElementById("sortBy").value = "cited_desc"; }
@@ -577,6 +633,7 @@ window.goBack = function() {
 window.drillInto = function(id) {
   const n = nodeById.get(id);
   if (!n) return;
+  bumpNodeHeat(id, 3);
   const kind = getNodeKind(n);
   if (kind === "leaf") return;
   if (kind === "micro") {
@@ -886,6 +943,7 @@ window.selectNode = function(id) {
   }
 
   selectedNodeId = id;
+  bumpNodeHeat(id, 1);
   inspectorMode = "detail";
   const tabHtml = `<div class="tab-bar">
     <button class="tab-btn" onclick="switchTab('results')">📋 检索命中 (${lastFilteredNodes.length})</button>
@@ -933,6 +991,7 @@ document.getElementById("tierFilter").addEventListener("change", onFilterChange)
 document.getElementById("sortBy").addEventListener("change", onFilterChange);
 document.getElementById("onlyDrillable").addEventListener("change", onFilterChange);
 document.getElementById("searchBox").addEventListener("input", onFilterChange);
+renderDynamicQuickChips();
 resetView();
 render();
 renderResultsPanel();

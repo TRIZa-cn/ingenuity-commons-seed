@@ -33051,6 +33051,195 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1998, cited=2,225) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2011669849",
+      "title": "Hyperbolic systems of conservation laws II",
+      "year": 1957,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Peter D. Lax"
+      ],
+      "doi": "10.1002/cpa.3160100406",
+      "cited_by_count": 3175,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1957, cited=3,175) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2025739397",
+      "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "William W. Mullins",
+        "Robert F. Sekerka"
+      ],
+      "doi": "10.1063/1.1702607",
+      "cited_by_count": 2309,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1963, cited=2,309) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1992812527",
+      "title": "FIRST ORDER QUASILINEAR EQUATIONS IN SEVERAL INDEPENDENT VARIABLES",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Stanislav N. Kruzhkov"
+      ],
+      "doi": "10.1070/sm1970v010n02abeh002156",
+      "cited_by_count": 2098,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1970, cited=2,098) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1982999858",
+      "title": "Nonlinear analysis of hydrodynamic instability in laminar flames—I. Derivation of basic equations",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Gregory I. Sivashinsky"
+      ],
+      "doi": "10.1016/0094-5765(77)90096-0",
+      "cited_by_count": 1874,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1977, cited=1,874) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1553761880",
+      "title": "The heat equation shrinking convex plane curves",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Michael E. Gage",
+        "Richard S. Hamilton"
+      ],
+      "doi": "10.4310/jdg/1214439902",
+      "cited_by_count": 1410,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1986, cited=1,410) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1491650242",
+      "title": "Flow by mean curvature of convex surfaces into spheres",
+      "year": 1984,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Gerhard Huisken"
+      ],
+      "doi": "10.4310/jdg/1214438998",
+      "cited_by_count": 1396,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1984, cited=1,396) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1951724000",
+      "title": "Fitting Linear Mixed-Effects Models Using lme4",
+      "year": 2015,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Douglas M. Bates",
+        "Martin Maechler",
+        "Benjamin M. Bolker",
+        "Steve Walker"
+      ],
+      "doi": "10.18637/jss.v067.i01",
+      "cited_by_count": 108716,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2015, cited=108,716) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1981457167",
+      "title": "Data Analysis Using Regression and Multilevel/Hierarchical Models",
+      "year": 2006,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Andrew Gelman",
+        "Jennifer L. Hill"
+      ],
+      "doi": "10.1017/cbo9780511790942",
+      "cited_by_count": 13468,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2006, cited=13,468) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1517555081",
+      "title": "WinBUGS - A Bayesian modelling framework: Concepts, structure, and extensibility",
+      "year": 2000,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "David J. Lunn",
+        "Andrew Thomas",
+        "Nicky G. Best",
+        "David J. Spiegelhalter"
+      ],
+      "doi": "10.1023/a:1008929526011",
+      "cited_by_count": 6199,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2000, cited=6,199) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1536497620",
+      "title": "Prior distributions for variance parameters in hierarchical models (comment on article by Browne and Draper)",
+      "year": 2006,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Andrew Gelman"
+      ],
+      "doi": "10.1214/06-ba117a",
+      "cited_by_count": 5458,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2006, cited=5,458) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1966576448",
+      "title": "A Rasch Model for Partial Credit Scoring",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Geoff N Masters"
+      ],
+      "doi": "10.1007/bf02296272",
+      "cited_by_count": 4565,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1982, cited=4,565) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1840847274",
+      "title": "MCMC Using Hamiltonian Dynamics",
+      "year": 2011,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Radford M. Neal"
+      ],
+      "doi": "10.1201/9781003453420-2",
+      "cited_by_count": 3223,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (2011, cited=3,223) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -52069,6 +52258,90 @@
     {
       "source": "OA_W1923824182",
       "target": "OA_W2030867075",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2011669849",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2025739397",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1992812527",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1982999858",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1553761880",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1491650242",
+      "target": "OA_W1991113069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1951724000",
+      "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1981457167",
+      "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1517555081",
+      "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1536497620",
+      "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1966576448",
+      "target": "OA_W2749069611",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1840847274",
+      "target": "OA_W2749069611",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

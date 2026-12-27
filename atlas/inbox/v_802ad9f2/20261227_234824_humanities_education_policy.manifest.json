@@ -1,0 +1,13 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Humanities, Education & Policy",
+  "created_at_utc": "2026-12-27T23:48:24.462826+00:00",
+  "batch_file": "20261227_234824_humanities_education_policy.jsonl",
+  "batch_sha256": "6b3a32f8034574bcdfcabc83f53b9fe4993f1739fd033d0b1a80078d2056e3e8",
+  "new_nodes": 8,
+  "new_edges": 9,
+  "claim_commitment": "fcd7829a5cfebc7e59599a2a40a235900f48fc7c3362e9155681216315455a10",
+  "claim_scheme": "tic-claim-v1"
+}

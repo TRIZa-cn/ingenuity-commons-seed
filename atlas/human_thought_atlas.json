@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T18:04:25Z",
+  "generatedAt": "2026-12-27T18:14:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2247,
-    "totalEdges": 2930,
+    "totalNodes": 2259,
+    "totalEdges": 2945,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 537,
-    "completedRounds": 171,
-    "lastUpdatedAt": "2026-12-27T18:04:25Z"
+    "swarmNodes": 549,
+    "completedRounds": 172,
+    "lastUpdatedAt": "2026-12-27T18:14:56Z"
   },
   "nodes": [
     {
@@ -3150,6 +3150,20 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1999088588",
+      "title": "Mobility of Charge Carriers in Semiconducting Layer Structures",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "Roland Fivaz; Emmanuel Mooser",
+      "doi": "10.1103/physrev.163.743",
+      "cited_by_count": 661,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1967, cited=661) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029363644",
       "title": "Population Policy: Will Current Programs Succeed?",
       "year": 1967,
@@ -3437,6 +3451,20 @@
       "summary": "Round-146 TopAncestor (Biology & Med; cited_by=1,519); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2024230125",
+      "title": "The mechanisms of the decomposition of semiconductors by electrochemical oxidation and reduction",
+      "year": 1968,
+      "domain": "Chemistry & Materials",
+      "authors": "Heinz Gerischer; W. Mindt",
+      "doi": "10.1016/0013-4686(68)80060-x",
+      "cited_by_count": 279,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1968, cited=279) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024483577",
       "title": "Maximal recursive sequences with 3-valued recursive cross-correlation functions (Corresp.)",
       "authors": "R. Gold",
@@ -3606,6 +3634,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141,
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=10,611); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2034050716",
+      "title": "The transition metal dichalcogenides discussion and interpretation of the observed optical, electrical and structural properties",
+      "year": 1969,
+      "domain": "Chemistry & Materials",
+      "authors": "John A. Wilson; Abraham D. Yoffe",
+      "doi": "10.1080/00018736900101307",
+      "cited_by_count": 4654,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1969, cited=4,654) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2034637506",
@@ -4419,6 +4461,20 @@
       "summary": "Round-91 TopAncestor (Computing & AI; OpenAlex cited_by=10,011); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2053869524",
+      "title": "Band Structures of Transition-Metal-Dichalcogenide Layer Compounds",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "L. F. Mattheiss",
+      "doi": "10.1103/physrevb.8.3719",
+      "cited_by_count": 1501,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1973, cited=1,501) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2059652520",
       "title": "The 1973 Least-Squares Adjustment of the Fundamental Constants",
       "year": 1973,
@@ -4526,6 +4582,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1973, cited=3,857) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2316118417",
+      "title": "Band Structure of Mo S2 and Nb S2",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "R. V. Kasowski",
+      "doi": "10.1103/physrevlett.30.1175",
+      "cited_by_count": 196,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1973, cited=196) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W26149222",
@@ -4964,6 +5034,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=288) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2062082009",
+      "title": "Electrochemical photo and solar cells principles and some experiments",
+      "year": 1975,
+      "domain": "Chemistry & Materials",
+      "authors": "Heinz Gerischer",
+      "doi": "10.1016/s0022-0728(75)80359-7",
+      "cited_by_count": 607,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1975, cited=607) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2092784580",
@@ -6307,6 +6391,20 @@
       "summary": "Round-121 HighImpactSeed (Hardware; cited_by=268); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993020272",
+      "title": "Silicon-29 NMR study of the surface of silica gel by cross polarization and magic-angle spinning",
+      "year": 1980,
+      "domain": "Chemistry & Materials",
+      "authors": "Gary E. Maciel; Dean W. Sindorf",
+      "doi": "10.1021/ja00545a056",
+      "cited_by_count": 593,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1980, cited=593) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001076178",
       "title": "Special-Purpose Devices For Signal And Image Processing: An Opportunity In Very Large Scale Integration (VLSI)",
       "authors": "H. T. Kung",
@@ -7072,6 +7170,20 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,155); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1592463355",
+      "title": "The role of iron in the activation-inactivation of aconitase.",
+      "year": 1983,
+      "domain": "Chemistry & Materials",
+      "authors": "Mary Claire Kennedy; Mark H. Emptage; Jean‐Luc Dreyer; Helmut Beinert",
+      "doi": "10.1016/s0021-9258(17)44390-0",
+      "cited_by_count": 394,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=394) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1601422968",
       "title": "Theory of Electron Transfer Reactions: Insights and Hindsights",
       "year": 1983,
@@ -7233,6 +7345,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=397) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2015835796",
+      "title": "Three-iron clusters in iron-sulfur proteins",
+      "year": 1983,
+      "domain": "Chemistry & Materials",
+      "authors": "Helmut Beinert; Andrew J. Thomson",
+      "doi": "10.1016/0003-9861(83)90531-3",
+      "cited_by_count": 266,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=266) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022321113",
@@ -8959,6 +9085,20 @@
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=2,213); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W170992918",
+      "title": "Surface derivatization and isolation of semiconductor cluster molecules",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Michael L. Steigerwald; A. Paul Alivisatos; J Murray Gibson; Timothy D. Harris; Refik Kortan",
+      "doi": "10.1021/ja00218a008",
+      "cited_by_count": 828,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1988, cited=828) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1935421882",
       "title": "The Psychology of Self-Affirmation: Sustaining the Integrity of the Self",
       "authors": "Claude M. Steele",
@@ -9041,6 +9181,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=4,382) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1987082790",
+      "title": "A molecular sieve with eighteen-membered rings",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Mark E. Davis; Carlos Saldarriaga; Consuelo Montes; Juan M. Garcés; Cyrus Crowdert",
+      "doi": "10.1038/331698a0",
+      "cited_by_count": 801,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=801) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990433057",
@@ -10969,6 +11123,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 54,
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1975299796",
+      "title": "Zeolite and molecular sieve synthesis",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "Mark E. Davis; Raúl F. Lobo",
+      "doi": "10.1021/cm00022a005",
+      "cited_by_count": 1713,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1992, cited=1,713) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978416272",
@@ -56285,6 +56453,111 @@
     {
       "source": "OA_W2152065333",
       "target": "OA_W1648303880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975299796",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W170992918",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987082790",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993020272",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1592463355",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015835796",
+      "target": "OA_W1982784029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3023854223",
+      "target": "OA_W2057731465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978762857",
+      "target": "OA_W2057731465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997578749",
+      "target": "OA_W2057731465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034050716",
+      "target": "OA_W2040189193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053869524",
+      "target": "OA_W2040189193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999088588",
+      "target": "OA_W2040189193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062082009",
+      "target": "OA_W2040189193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024230125",
+      "target": "OA_W2040189193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2316118417",
+      "target": "OA_W2040189193",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

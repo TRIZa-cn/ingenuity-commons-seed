@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Chemistry & Materials",
+  "created_at_utc": "2026-12-27T18:14:56.530980+00:00",
+  "batch_file": "20261227_181456_chemistry_materials.jsonl",
+  "batch_sha256": "f137238e94e9c266f7ee425e9ec43f7b298713067b90b0a6a3bc611f7b6f6986",
+  "new_nodes": 12,
+  "new_edges": 15
+}

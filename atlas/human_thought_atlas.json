@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T21:04:08Z",
+  "generatedAt": "2026-12-27T21:14:23Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2412,
-    "totalEdges": 3121,
+    "totalNodes": 2420,
+    "totalEdges": 3133,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 702,
-    "completedRounds": 189,
-    "lastUpdatedAt": "2026-12-27T21:04:08Z"
+    "swarmNodes": 710,
+    "completedRounds": 190,
+    "lastUpdatedAt": "2026-12-27T21:14:23Z"
   },
   "nodes": [
     {
@@ -579,6 +579,20 @@
       "summary": "Round-11 high-impact landmark seed (Physics; cited_by=22,164); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2741582595",
+      "title": "Can Quantum-Mechanical Description of Physical Reality be Considered Complete?",
+      "year": 1935,
+      "domain": "Physics",
+      "authors": "Niels Henrik David Bohr",
+      "doi": "10.1103/physrev.48.696",
+      "cited_by_count": 2913,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1935, cited=2,913) via antig-thinkpad-v2."
+    },
+    {
       "id": "C_TURING_1936",
       "title": "On Computable Numbers (Turing Machine & Entscheidungsproblem)",
       "authors": "Alan M. Turing",
@@ -622,6 +636,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=19,191); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2035477763",
+      "title": "Note on the Quantum-Mechanical Theory of Measurement",
+      "year": 1936,
+      "domain": "Physics",
+      "authors": "Wendell H. Furry",
+      "doi": "10.1103/physrev.49.393",
+      "cited_by_count": 296,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1936, cited=296) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2092704235",
@@ -1660,6 +1688,20 @@
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=14,872); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W180622774",
+      "title": "Note on the Decay and Absorption of the θ0",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "A. Pais; Oreste Piccioni",
+      "doi": "10.1103/physrev.100.1487",
+      "cited_by_count": 235,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=235) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970533835",
       "title": "An Analysis of Perceptual Confusions Among Some English Consonants",
       "authors": "George Armitage Miller; Patricia E. Nicely",
@@ -1705,6 +1747,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1955, cited=176) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2226083361",
+      "title": "Behavior of Neutral Particles under Charge Conjugation",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "Murray Gell‐Mann; A. Pais",
+      "doi": "10.1103/physrev.97.1387",
+      "cited_by_count": 798,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=798) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965680834",
@@ -4170,6 +4226,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=2,098) via antig-thinkpad."
     },
     {
+      "id": "OA_W2060519194",
+      "title": "Acceleration and Trapping of Particles by Radiation Pressure",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "Arthur Ashkin",
+      "doi": "10.1103/physrevlett.24.156",
+      "cited_by_count": 6085,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=6,085) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2074231493",
       "title": "A general method applicable to the search for similarities in the amino acid sequence of two proteins",
       "authors": "Saul B. Needleman; Christian D. Wunsch",
@@ -6474,6 +6544,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=237) via antig-thinkpad."
     },
     {
+      "id": "OA_W2011012278",
+      "title": "Trapping of Atoms by Resonance Radiation Pressure",
+      "year": 1978,
+      "domain": "Physics",
+      "authors": "Arthur Ashkin",
+      "doi": "10.1103/physrevlett.40.729",
+      "cited_by_count": 799,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1978, cited=799) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047482026",
       "title": "The implementation of reliable distributed multiprocess systems",
       "authors": "Leslie Lamport",
@@ -7270,6 +7354,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=9,433) via antig-thinkpad."
     },
     {
+      "id": "OA_W2072118670",
+      "title": "Motion of atoms in a radiation trap",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "James P. Gordon; Arthur Ashkin",
+      "doi": "10.1103/physreva.21.1606",
+      "cited_by_count": 736,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=736) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2074545171",
       "title": "Percolation description of granular superconductors",
       "authors": "Guy Deutscher; O. Entin‐Wohlman; Shmuel Fishman et al.",
@@ -7330,6 +7428,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=9,401); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2109512117",
+      "title": "Applications of Laser Radiation Pressure",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "Arthur Ashkin",
+      "doi": "10.1126/science.210.4474.1081",
+      "cited_by_count": 715,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=715) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2140899734",
@@ -59932,6 +60044,90 @@
     {
       "source": "OA_W2151574092",
       "target": "OA_W1964671223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060519194",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003398166",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011012278",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2072118670",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095459601",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2109512117",
+      "target": "OA_W2053543037",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986407511",
+      "target": "OA_W1991574965",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2741582595",
+      "target": "OA_W1991574965",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2226728039",
+      "target": "OA_W1991574965",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2226083361",
+      "target": "OA_W1991574965",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035477763",
+      "target": "OA_W1991574965",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W180622774",
+      "target": "OA_W1991574965",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

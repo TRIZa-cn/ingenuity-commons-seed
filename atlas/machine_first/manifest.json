@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-27T04:22:55Z",
+  "generated_utc": "2026-12-27T04:27:23Z",
   "counts": {
-    "atlas_nodes": 2000,
-    "atlas_edges": 2648,
+    "atlas_nodes": 2008,
+    "atlas_edges": 2658,
     "p1_fulltext_edges": 6781,
-    "two_hop_paths_in_atlas": 8010
+    "two_hop_paths_in_atlas": 8031
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1492207,
-    "atlas_monolithic_json_bytes": 1839583,
-    "atlas_parquet_plus_csr_bytes": 156352,
-    "atlas_compression_ratio_vs_monolithic": 11.77,
+    "atlas_shards_jsonl_bytes": 1497209,
+    "atlas_monolithic_json_bytes": 1846064,
+    "atlas_parquet_plus_csr_bytes": 156996,
+    "atlas_compression_ratio_vs_monolithic": 11.76,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 65.68,
-    "duckdb_parquet_cross_domain_join_ms": 46.47,
-    "csr_full_graph_2hop_scan_ms": 18.61
+    "parse_raw_jsonl_shards_ms": 76.14,
+    "duckdb_parquet_cross_domain_join_ms": 59.63,
+    "csr_full_graph_2hop_scan_ms": 23.71
   },
   "top_cross_domain_bridges": [
     {
@@ -48,13 +48,13 @@
       "edges": 59
     },
     {
-      "src_domain": "World Models",
-      "dst_domain": "Biology & Med",
+      "src_domain": "Biology & Med",
+      "dst_domain": "World Models",
       "edges": 43
     },
     {
-      "src_domain": "Biology & Med",
-      "dst_domain": "World Models",
+      "src_domain": "World Models",
+      "dst_domain": "Biology & Med",
       "edges": 43
     },
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 105223,
-      "sha256": "a606238bdf536515f97510a0be04133770a160ec48abb8317045c6edc90fee35"
+      "bytes": 105607,
+      "sha256": "34b423ff33a7882db1ddb9e4363a3257667a73a0cf8c656ac0dc8ff9f7f41e1e"
     },
     "edges.parquet": {
-      "bytes": 34653,
-      "sha256": "b5de3f080d59da83a59d63fe970b526985f798d644caba7701205459997d5f91"
+      "bytes": 34812,
+      "sha256": "1a38aba2a99badda5f0f823e02509ed7ee3a58a4381c778f5ebeec2a3f443675"
     },
     "graph_csr.npz": {
-      "bytes": 16476,
-      "sha256": "08fd9424768d0e7789d0aca4008cf0c437025ad7afbd01753a4c632adb279fad"
+      "bytes": 16577,
+      "sha256": "ce1e60fa7569888ddea0d69dc617e8b0b3cc6b88dffa12e3a4f874a3070228aa"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "046e62cb2c5854429916ea5b97eeaa91c7aced549c9017f8af17bd842a2ece63"
     }
   },
-  "merkle_root_sha256": "b495a8022718592442e0a41e4d60aa233695f463423b65e12cb36f30714d3b64"
+  "merkle_root_sha256": "53019cb056e9e217fbcb49a30b1fb151609f0b546caa01edc88685e27e587c09"
 }

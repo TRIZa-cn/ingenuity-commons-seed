@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T18:34:53Z",
+  "generatedAt": "2026-12-27T18:44:14Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2281,
-    "totalEdges": 2968,
+    "totalNodes": 2289,
+    "totalEdges": 2977,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 571,
-    "completedRounds": 174,
-    "lastUpdatedAt": "2026-12-27T18:34:53Z"
+    "swarmNodes": 579,
+    "completedRounds": 175,
+    "lastUpdatedAt": "2026-12-27T18:44:14Z"
   },
   "nodes": [
     {
@@ -3132,6 +3132,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=1,252); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1986089318",
+      "title": "Oscillator Strengths of Ca II, Sr II, and Ba II",
+      "year": 1967,
+      "domain": "Hardware",
+      "authors": "Alan C. Gallagher",
+      "doi": "10.1103/physrev.157.24",
+      "cited_by_count": 249,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=249) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991133427",
@@ -6534,6 +6548,20 @@
       "summary": "Round-38 TopAncestor (Computing & AI; OpenAlex cited_by=9,401); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2140899734",
+      "title": "Double-resonance and optical-pumping experiments on electromagnetically confined, laser-cooled ions",
+      "year": 1980,
+      "domain": "Hardware",
+      "authors": "David J. Wineland; Jonas Bergquist; Wayne M. Itano; Robert E. Drullinger",
+      "doi": "10.1364/ol.5.000245",
+      "cited_by_count": 140,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=140) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2143462372",
       "title": "Parallel Prefix Computation",
       "authors": "Richard E. Ladner; Michael J. Fischer",
@@ -7848,6 +7876,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=1,511) via antig-thinkpad."
     },
     {
+      "id": "OA_W2056242268",
+      "title": "Possibility of Direct Observation of Quantum Jumps",
+      "year": 1985,
+      "domain": "Hardware",
+      "authors": "Richard J. Cook; Harry J. Kimble",
+      "doi": "10.1103/physrevlett.54.1023",
+      "cited_by_count": 358,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=358) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2058024693",
       "title": "The oxygen defect perovskite BaLa4Cu5O13.4, a metallic conductor",
       "authors": "C. Michel; Lahcen Er-Rakho; Bernard Raveau",
@@ -7892,6 +7934,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 91,
       "summary": "Round-91 TopAncestor (Cybersecurity; OpenAlex cited_by=21,457); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2093252103",
+      "title": "Doppler-free optical spectroscopy on the Ba^+ mono-ion oscillator",
+      "year": 1985,
+      "domain": "Hardware",
+      "authors": "G. R. Janik; Warren Nagourney; Hans G. Dehmelt",
+      "doi": "10.1364/josab.2.001251",
+      "cited_by_count": 143,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=143) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2095459601",
@@ -8174,6 +8230,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=171) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1993438123",
+      "title": "Continuous Stern-Gerlach effect: Principle and idealized apparatus",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Hans G. Dehmelt",
+      "doi": "10.1073/pnas.83.8.2291",
+      "cited_by_count": 145,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=145) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996652948",
       "title": "Motivational processes affecting learning.",
       "authors": "Carol Sorich Dweck",
@@ -8202,6 +8272,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=472) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006555881",
+      "title": "Single-Atom Laser Spectroscopy. Looking for Dark Periods in Fluorescence Light",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Claude N. Cohen-Tannoudji; Jean Dalibard",
+      "doi": "10.1209/0295-5075/1/9/004",
+      "cited_by_count": 286,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=286) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008944526",
@@ -9013,6 +9097,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=331) via antig-thinkpad."
     },
     {
+      "id": "OA_W1491853517",
+      "title": "Codes and cryptography",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Dominic J. A. Welsh",
+      "doi": null,
+      "cited_by_count": 233,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1988, cited=233) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1511715654",
       "title": "A cognitive theory of consciousness",
       "authors": "Bernard J. Baars",
@@ -9425,6 +9523,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=730) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2077132176",
+      "title": "How to differentiate between non-orthogonal states",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Asher Peres",
+      "doi": "10.1016/0375-9601(88)91034-1",
+      "cited_by_count": 851,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=851) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2100677568",
@@ -57027,6 +57139,69 @@
     {
       "source": "OA_W2155500238",
       "target": "OA_W2015574046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056242268",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006555881",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986089318",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993438123",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093252103",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2140899734",
+      "target": "OA_W1965378868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103819762",
+      "target": "OA_W1975139933",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077132176",
+      "target": "OA_W2025187617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1491853517",
+      "target": "OA_W2025187617",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

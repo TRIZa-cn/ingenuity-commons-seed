@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T19:54:36Z",
+  "generatedAt": "2026-12-27T20:04:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2351,
-    "totalEdges": 3049,
+    "totalNodes": 2359,
+    "totalEdges": 3061,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 641,
-    "completedRounds": 182,
-    "lastUpdatedAt": "2026-12-27T19:54:36Z"
+    "swarmNodes": 649,
+    "completedRounds": 183,
+    "lastUpdatedAt": "2026-12-27T20:04:26Z"
   },
   "nodes": [
     {
@@ -3195,6 +3195,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=47); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2013243898",
+      "title": "Constrained minimization methods",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "E. S. Levitin; Boris T. Polyak",
+      "doi": "10.1016/0041-5553(66)90114-5",
+      "cited_by_count": 1118,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1966, cited=1,118) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071249181",
@@ -8141,6 +8155,20 @@
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=3,892); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4213456951",
+      "title": "Summing Up: The Science of Reviewing Research",
+      "year": 1984,
+      "domain": "Math & GameTheory",
+      "authors": "Richard J. Light; David B. Pillemer",
+      "doi": "10.4159/9780674040243",
+      "cited_by_count": 2304,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1984, cited=2,304) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4253782845",
       "title": "Petri nets are good for protocols",
       "authors": "Jean-Pierre Courtiat; Jean-Michel Ayache; B. Algayres",
@@ -10313,6 +10341,20 @@
       "summary": "Round-124 TopAncestor (Hardware; cited_by=1,641); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2051434435",
+      "title": "On the limited memory BFGS method for large scale optimization",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "authors": "Dong C. Liu; Jorge M. Nocedal",
+      "doi": "10.1007/bf01589116",
+      "cited_by_count": 11510,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=11,510) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2061352573",
       "title": "Electroluminescence of doped organic thin films",
       "year": 1989,
@@ -10407,6 +10449,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 14,
       "summary": "Round-14 TopAncestor (Cybersecurity; OpenAlex cited_by=1,097); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2130844535",
+      "title": "Some numerical experiments with variable-storage quasi-Newton algorithms",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "authors": "Jean Charles Gilbert; Claude Lemaréchal",
+      "doi": "10.1007/bf01589113",
+      "cited_by_count": 910,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=910) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2137983211",
@@ -11825,6 +11881,20 @@
       "summary": "Round-54 TopAncestor (Biology & Med; OpenAlex cited_by=4,316); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1812598206",
+      "title": "Meta-analysis: State-of-the-Science",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": "Kay Dickersin; Jesse A. Berlin",
+      "doi": "10.1093/oxfordjournals.epirev.a036084",
+      "cited_by_count": 552,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1992, cited=552) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975299796",
       "title": "Zeolite and molecular sieve synthesis",
       "year": 1992,
@@ -12247,6 +12317,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 95,
       "summary": "Round-95 TopDescendant (Math & GameTheory; OpenAlex cited_by=20,179); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2320350515",
+      "title": "Cumulative Meta-Analysis of Therapeutic Trials for Myocardial Infarction",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": "Joseph Lau; Elliott Marshall Antman; Jeanette Jimenez-Silva; Bruce Kupelnick; Frederick C. Mosteller",
+      "doi": "10.1056/nejm199207233270406",
+      "cited_by_count": 1219,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1992, cited=1,219) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2537621164",
@@ -13047,6 +13131,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1994, cited=814) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2058839679",
+      "title": "Representations of quasi-Newton matrices and their use in limited memory methods",
+      "year": 1994,
+      "domain": "Math & GameTheory",
+      "authors": "Richard H. Byrd; Jorge M. Nocedal; Robert B. Schnabel",
+      "doi": "10.1007/bf01582063",
+      "cited_by_count": 907,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1994, cited=907) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2061394535",
@@ -14192,6 +14290,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopDescendant (Cybersecurity; OpenAlex cited_by=2,719); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2068484625",
+      "title": "Numerical Methods for Unconstrained Optimization and Nonlinear Equations",
+      "year": 1996,
+      "domain": "Math & GameTheory",
+      "authors": "John E. Dennis Jr.; Robert B. Schnabel",
+      "doi": "10.1137/1.9781611971200",
+      "cited_by_count": 3511,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1996, cited=3,511) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2069711632",
@@ -58574,6 +58686,90 @@
     {
       "source": "OA_W2083942832",
       "target": "OA_W2021878030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982070737",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4213456951",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4239525205",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2320350515",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980300818",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1812598206",
+      "target": "OA_W1541048963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051434435",
+      "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000359198",
+      "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068484625",
+      "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013243898",
+      "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2130844535",
+      "target": "OA_W2005126631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058839679",
+      "target": "OA_W2005126631",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

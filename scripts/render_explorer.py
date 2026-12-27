@@ -201,6 +201,13 @@ def load_micro_graphs():
 
 def render():
     atlas = json.load(open(ATLAS_JSON, "r", encoding="utf-8"))
+    from datetime import datetime, timezone
+    if __package__:
+        from .render_river import render as render_river
+    else:
+        from render_river import render as render_river
+    render_river(atlas, datetime.now(timezone.utc).date().isoformat(),
+                 os.path.join(os.path.dirname(OUT_HTML), "river.html"))
     enrich_contribution_shares(atlas)
     micro = load_micro_graphs()
     atlas_js = json.dumps(atlas, ensure_ascii=False)
@@ -333,6 +340,7 @@ def render():
     </div>
   </div>
   <div class="controls">
+    <a href="river.html" style="color:#52eccf">演进脉络</a>
     <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>
     <select id="searchScope" title="选择搜索视角">
       <option value="all">全部视角</option>

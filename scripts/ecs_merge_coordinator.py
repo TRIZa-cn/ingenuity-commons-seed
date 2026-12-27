@@ -35,16 +35,16 @@ LEDGER_PATH = ATLAS_DIR / "contributor_ledger.jsonl"
 PROCESSED_PATH = ATLAS_DIR / "inbox_processed.json"
 
 DOMAIN_QUOTAS = {
-    "Computing & AI": 1100,
-    "Cybersecurity": 1000,
-    "World Models": 950,
-    "Biology & Med": 1100,
-    "Physics": 1100,
-    "Math & GameTheory": 1000,
-    "Systems & Standards": 1000,
-    "Hardware": 1000,
-    "Chemistry & Materials": 950,
-    "Humanities, Education & Policy": 1000,
+    "Computing & AI": 1080,
+    "Cybersecurity": 980,
+    "World Models": 930,
+    "Biology & Med": 1080,
+    "Physics": 1080,
+    "Math & GameTheory": 980,
+    "Systems & Standards": 980,
+    "Hardware": 980,
+    "Chemistry & Materials": 930,
+    "Humanities, Education & Policy": 980,
 }
 
 
@@ -152,6 +152,12 @@ def main() -> None:
     if not args.apply or (not accepted_nodes and not accepted_edges):
         return
 
+    combined_nodes = [*atlas["nodes"], *accepted_nodes]
+    combined_edges = [*atlas["edges"], *accepted_edges]
+    node_map = {n["id"]: n for n in combined_nodes}
+    edge_map = {(e["source"], e["target"]): e for e in combined_edges}
+    if len(node_map) != len(combined_nodes) or len(edge_map) != len(combined_edges):
+        raise ValueError("Duplicate IDs or parallel edges require review before writing")
     # Append-only shard writes
     by_shard: dict[str, list[dict]] = defaultdict(list)
     for n in accepted_nodes:
@@ -166,9 +172,8 @@ def main() -> None:
             fh.write(json.dumps(e, ensure_ascii=False) + "\n")
 
     # Update monolithic snapshot & index & contributor ledger
-    atlas["nodes"].extend(accepted_nodes)
-    atlas["edges"].extend(accepted_edges)
-    ATLAS_JSON.write_text(json.dumps(atlas, ensure_ascii=False, indent=2), encoding="utf-8")
+    from crawl_round import rebuild_index
+    rebuild_index(node_map, edge_map, [{"round": atlas["stats"]["completedRounds"]}])
     PROCESSED_PATH.write_text(json.dumps(sorted(processed), indent=2) + "\n", encoding="utf-8")
     with LEDGER_PATH.open("a", encoding="utf-8") as fh:
         for entry in ledger_entries:
@@ -180,7 +185,7 @@ def main() -> None:
     subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=REPO_ROOT, check=True)
 
     if args.push:
-        subprocess.run(["git", "add", "atlas/", "docs/index.html"], cwd=REPO_ROOT, check=True)
+        subprocess.run(["git", "add", "atlas/", "docs/index.html", "docs/river.html"], cwd=REPO_ROOT, check=True)
         subprocess.run(
             ["git", "commit", "-m", f"data(swarm): merge +{len(accepted_nodes)} nodes / +{len(accepted_edges)} edges via ECS coordinator"],
             cwd=REPO_ROOT,

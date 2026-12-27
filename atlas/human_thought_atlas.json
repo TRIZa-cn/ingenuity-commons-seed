@@ -32373,6 +32373,111 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=632) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2032558547",
+      "title": "Information Theory and Statistical Mechanics",
+      "year": 1957,
+      "domain": "Hardware",
+      "authors": [
+        "Edwin T. Jaynes"
+      ],
+      "doi": "10.1103/physrev.106.620",
+      "cited_by_count": 16754,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1957, cited=16,754) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4252028749",
+      "title": "Information Theory and Statistical Mechanics. II",
+      "year": 1957,
+      "domain": "Hardware",
+      "authors": [
+        "Edwin T. Jaynes"
+      ],
+      "doi": "10.1103/physrev.108.171",
+      "cited_by_count": 4436,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1957, cited=4,436) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2103819762",
+      "title": "Global Structure of the Kerr Family of Gravitational Fields",
+      "year": 1968,
+      "domain": "Hardware",
+      "authors": [
+        "Brandon Carter"
+      ],
+      "doi": "10.1103/physrev.174.1559",
+      "cited_by_count": 3046,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1968, cited=3,046) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965571158",
+      "title": "Black holes and the second law",
+      "year": 1972,
+      "domain": "Hardware",
+      "authors": [
+        "Jacob D. Bekenstein"
+      ],
+      "doi": "10.1007/bf02757029",
+      "cited_by_count": 2354,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1972, cited=2,354) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2063613245",
+      "title": "Gravitational Radiation from Colliding Black Holes",
+      "year": 1971,
+      "domain": "Hardware",
+      "authors": [
+        "Stephen William Hawking"
+      ],
+      "doi": "10.1103/physrevlett.26.1344",
+      "cited_by_count": 1606,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1971, cited=1,606) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1975139933",
+      "title": "Reversible and Irreversible Transformations in Black-Hole Physics",
+      "year": 1970,
+      "domain": "Hardware",
+      "authors": [
+        "Demetrios Christodoulou"
+      ],
+      "doi": "10.1103/physrevlett.25.1596",
+      "cited_by_count": 963,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1970, cited=963) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2171582839",
+      "title": "Molecular Biology of the Gene",
+      "year": 1970,
+      "domain": "Hardware",
+      "authors": [
+        "James Dewey Watson"
+      ],
+      "doi": null,
+      "cited_by_count": 397,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1970, cited=397) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -51090,6 +51195,55 @@
     {
       "source": "OA_W2156273867",
       "target": "OA_W2045656233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2032558547",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W4252028749",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2103819762",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1965571158",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2063613245",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1975139933",
+      "target": "OA_W2146478425",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2171582839",
+      "target": "OA_W2105259569",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

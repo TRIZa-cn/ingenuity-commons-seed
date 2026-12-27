@@ -366,7 +366,7 @@ def render(split=False):
       <option value="degree_desc">按枢纽度数降序</option>
     </select>
     <label><input type="checkbox" id="onlyDrillable" /> 仅可下钻</label>
-    <button onclick="resetView()">复位全景</button>
+    <button onclick="resetView()" title="聚焦右侧 2026 最新前沿成果">聚焦 2026 前沿</button>
     <button class="cta-pill" onclick="openModal('aboutModal')">🔥 关于 TIC · 招募倡议</button>
     <button class="cta-pill" onclick="openModal('toolsModal')" style="background:linear-gradient(90deg,#4f46e5,#0284c7)!important">🧰 工具下载 &amp; 参与指南</button>
   </div>
@@ -383,7 +383,7 @@ def render(split=False):
   <button class="chip" onclick="applyPreset('clear')" style="color:#f87171">✕ 清空筛选</button>
 </div>
 <div id="breadcrumbBar">
-  <span id="crumbText">当前视图：<b>宏观全景</b>（双击 <b>◎ 双环圆</b> 下钻看前序贡献率；<b>◆ 虚线菱形</b> 为叶子终点）</span>
+  <span id="crumbText">当前视图：<b>宏观全景（默认聚焦右侧 2026 最新前沿）</b> ｜ 💡 <b>鼠标单击节点</b>查看详情与前序贡献率 · <b>双击 ◎ 双环圆</b>下钻看子节点谱系关系</span>
   <button id="backBtn" class="crumb-btn" style="display:none" onclick="goBack()">← 返回上一层</button>
 </div>
 <main>
@@ -407,8 +407,10 @@ def render(split=False):
         <span class="dot" style="background:#34d399"></span>Biology &amp; Med &nbsp;
         <span class="dot" style="background:#fbbf24"></span>Math &amp; GameTheory &nbsp;
         <span class="dot" style="background:#fb7185"></span>Systems &amp; Standards &nbsp;
-        <span class="dot" style="background:#94a3b8"></span>Hardware
+        <span class="dot" style="background:#94a3b8"></span>Hardware &nbsp;
+        <span class="dot" style="background:#f472b6"></span>Chemistry &amp; Materials
       </div>
+      <div style="margin-top:4px;color:#38bdf8;font-weight:600">💡 操作提示：鼠标单击节点 → 右侧查看详情与前序贡献率 ｜ 双击 ◎ 双环圆 → 下钻查看子节点谱系关系 ｜ 滚轮缩放 / 拖拽向左浏览历史</div>
     </div>
   </div>
   <aside id="inspector">
@@ -537,7 +539,7 @@ const DOMAIN_COLORS = {{
   "Systems & Standards": "#fb7185",
   "Engineering & Hardware": "#94a3b8",
   "Hardware": "#94a3b8",
-  "Chemistry & Materials": "#fb923c"
+  "Chemistry & Materials": "#f472b6"
 }};
 
 const nodeById = new Map();
@@ -760,15 +762,26 @@ for (const type of ['pointerup','pointercancel']) svg.addEventListener(type, e =
 function applyTf() {{ const g = document.getElementById("viewport"); if (g) g.setAttribute("transform", `translate(${{tx}},${{ty}}) scale(${{scale}})`); }}
 function resetView() {{
   const cur = viewStack[viewStack.length - 1];
-  if (cur.mode === "macro") {{ tx = 40; ty = 20; scale = 0.62; }}
-  else {{ tx = 30; ty = 30; scale = 0.85; }}
+  const cw = (wrap && wrap.clientWidth) ? wrap.clientWidth : 1040;
+  if (cur.mode === "macro") {{
+    // Default focus on the 2026 frontier on the right edge (x=2560, label edge ~2820)
+    scale = cw < 760 ? 0.54 : 0.72;
+    tx = Math.round(cw - 2820 * scale - 20);
+    ty = 16;
+  }} else {{
+    tx = 30; ty = 30; scale = 0.85;
+  }}
   applyTf();
 }}
 
 function updateBreadcrumb() {{
   const bar = document.getElementById("crumbText");
   const back = document.getElementById("backBtn");
-  bar.innerHTML = "当前位置：" + viewStack.map((v, i) => i === viewStack.length - 1 ? `<b style="color:#38bdf8">${{v.title}}</b>` : v.title).join(" › ");
+  const trail = viewStack.map((v, i) => i === viewStack.length - 1 ? `<b style="color:#38bdf8">${{v.title}}</b>` : v.title).join(" › ");
+  const hint = viewStack.length === 1
+    ? ` <span style="color:#94a3b8">｜ 💡 <b style="color:#e2e8f0">鼠标单击节点</b>看右侧详情 · <b style="color:#e2e8f0">双击 ◎ 双环圆</b>下钻子节点谱系（默认聚焦右侧 2026 前沿，左拖看历史）</span>`
+    : ` <span style="color:#94a3b8">｜ 💡 单击子节点看详情 · 双击 ◎ 继续下钻 · 点右侧按钮返回上一层</span>`;
+  bar.innerHTML = "当前位置：" + trail + hint;
   back.style.display = viewStack.length > 1 ? "inline-block" : "none";
 }}
 
@@ -825,7 +838,11 @@ function renderMacro() {{
   const visSet = new Set(visNodes.map(n => n.id));
   const visEdges = ATLAS.edges.filter(e => visSet.has(e.source) && visSet.has(e.target));
 
-  const domList = Array.from(new Set(visNodes.map(n => n.domain))).sort();
+  const DOMAIN_PRIORITY = ["World Models", "Computing & AI", "Cybersecurity", "Biology & Med", "Physics", "Math & GameTheory", "Systems & Standards", "Hardware", "Chemistry & Materials"];
+  const domList = Array.from(new Set(visNodes.map(n => n.domain))).sort((a, b) => {{
+    const ia = DOMAIN_PRIORITY.indexOf(a), ib = DOMAIN_PRIORITY.indexOf(b);
+    return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b);
+  }});
   const years = visNodes.map(n => n.year || 1980);
   const maxY = Math.max(2026, ...years);
   const laneCount = new Map();
@@ -843,9 +860,10 @@ function renderMacro() {{
   lastMacroPos = pos;
 
   let out = `<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 1 L 10 5 L 0 9 z" fill="#64748b"/></marker></defs><g id="viewport" transform="translate(${{tx}},${{ty}}) scale(${{scale}})">`;
-  [1900,1940,1960,1980,1995,2005,2012,2018,2024].forEach(yr => {{
+  [1900,1940,1960,1980,1995,2005,2012,2018,2024,2026].forEach(yr => {{
     const gx = 160 + ((yr - 1900) / Math.max(1, (maxY - 1900))) * 2400;
-    out += `<line x1="${{gx}}" y1="25" x2="${{gx}}" y2="${{Math.max(1400, domList.length*300)}}" stroke="#1e293b" stroke-dasharray="4,4"/><text x="${{gx+4}}" y="40" fill="#475569" font-size="13">${{yr}}</text>`;
+    const isFrontier = yr === 2026;
+    out += `<line x1="${{gx}}" y1="25" x2="${{gx}}" y2="${{Math.max(1400, domList.length*300)}}" stroke="${{isFrontier ? '#38bdf8' : '#1e293b'}}" stroke-width="${{isFrontier ? 1.8 : 1}}" stroke-dasharray="4,4" opacity="${{isFrontier ? 0.75 : 1}}"/><text x="${{gx+4}}" y="40" fill="${{isFrontier ? '#38bdf8' : '#475569'}}" font-size="13" font-weight="${{isFrontier ? 700 : 400}}">${{isFrontier ? '2026 前沿' : yr}}</text>`;
   }});
   visEdges.forEach(e => {{
     const a = pos.get(e.source), b = pos.get(e.target);
@@ -1144,8 +1162,10 @@ document.getElementById("tierFilter").addEventListener("change", onFilterChange)
 document.getElementById("sortBy").addEventListener("change", onFilterChange);
 document.getElementById("onlyDrillable").addEventListener("change", onFilterChange);
 document.getElementById("searchBox").addEventListener("input", onFilterChange);
+resetView();
 render();
 renderResultsPanel();
+window.addEventListener("resize", () => {{ if (viewStack.length === 1) resetView(); }});
 Object.assign(window, {{resetView,zoomCenter}});
 }}
 loadAtlas().catch(() => {{

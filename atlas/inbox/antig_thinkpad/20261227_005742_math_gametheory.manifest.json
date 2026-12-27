@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad",
+  "contributor": "Wenyin Liu",
+  "domain": "Math & GameTheory",
+  "created_at_utc": "2026-12-27T00:57:42.917662+00:00",
+  "batch_file": "20261227_005742_math_gametheory.jsonl",
+  "batch_sha256": "51efac68e3aaefc4166a021b88bc85acfd996aa67c167d937c3fbced51809bce",
+  "new_nodes": 1,
+  "new_edges": 0
+}

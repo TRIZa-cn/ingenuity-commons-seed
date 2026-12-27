@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-27T04:37:15Z",
+  "generated_utc": "2026-12-27T04:46:54Z",
   "counts": {
-    "atlas_nodes": 2013,
-    "atlas_edges": 2664,
+    "atlas_nodes": 2022,
+    "atlas_edges": 2674,
     "p1_fulltext_edges": 6781,
-    "two_hop_paths_in_atlas": 8040
+    "two_hop_paths_in_atlas": 8050
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 1500068,
-    "atlas_monolithic_json_bytes": 1849749,
-    "atlas_parquet_plus_csr_bytes": 157323,
-    "atlas_compression_ratio_vs_monolithic": 11.76,
+    "atlas_shards_jsonl_bytes": 1505359,
+    "atlas_monolithic_json_bytes": 1856527,
+    "atlas_parquet_plus_csr_bytes": 158005,
+    "atlas_compression_ratio_vs_monolithic": 11.75,
     "p1_json_bytes": 4961037,
     "p1_parquet_bytes": 91140,
     "p1_compression_ratio": 54.43
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 85.2,
-    "duckdb_parquet_cross_domain_join_ms": 40.65,
-    "csr_full_graph_2hop_scan_ms": 15.46
+    "parse_raw_jsonl_shards_ms": 69.99,
+    "duckdb_parquet_cross_domain_join_ms": 55.43,
+    "csr_full_graph_2hop_scan_ms": 24.84
   },
   "top_cross_domain_bridges": [
     {
@@ -65,16 +65,16 @@
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 105870,
-      "sha256": "96b7e901a5bd0a29f9ead626b0eee3aa9e256d4ba50aabbc1b6de131b5e7a63c"
+      "bytes": 106310,
+      "sha256": "b2d0274994931d14cc3d8580f6336a9380c06dbb361dba04aff9b925e2a97282"
     },
     "edges.parquet": {
-      "bytes": 34864,
-      "sha256": "afcdeb799deff1c8d4262b0904553c246e579c01eeebfaf5625b34436a7c963e"
+      "bytes": 35011,
+      "sha256": "4965b99a8fca995ad8cba3e3732b3502333d3b65ea967ce3a901311394a3dfa2"
     },
     "graph_csr.npz": {
-      "bytes": 16589,
-      "sha256": "8d076e7db80a89d704f6441e21a53fce23a683e76650122dc1b03b1f44c67631"
+      "bytes": 16684,
+      "sha256": "f1557aba16bdd96a7c3a6e89623e02c0ed30b4de7c60360f32b2aa4da487f963"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
@@ -85,5 +85,5 @@
       "sha256": "046e62cb2c5854429916ea5b97eeaa91c7aced549c9017f8af17bd842a2ece63"
     }
   },
-  "merkle_root_sha256": "e6ca8d2036a66a6d6fd81b0c7b5e7b5f45ac5956ac53566d1211774c78674595"
+  "merkle_root_sha256": "5d3f65de67cb3b5b952773666743f65145221a045439e81dc464d74a15e84bed"
 }

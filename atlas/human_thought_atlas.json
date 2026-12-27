@@ -32232,6 +32232,147 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1980, cited=434) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1991113069",
+      "title": "Fronts propagating with curvature-dependent speed: Algorithms based on Hamilton-Jacobi formulations",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Stanley Osher",
+        "James A. Sethian"
+      ],
+      "doi": "10.1016/0021-9991(88)90002-2",
+      "cited_by_count": 16662,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1988, cited=16,662) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2005140191",
+      "title": "A Technique for the Numerical Solution of Certain Integral Equations of the First Kind",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "David L. Phillips"
+      ],
+      "doi": "10.1145/321105.321114",
+      "cited_by_count": 2369,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1962, cited=2,369) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2146052399",
+      "title": "Image Selective Smoothing and Edge Detection by Nonlinear Diffusion. II",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Luis Álvarez",
+        "Pierre‐Louis Lions",
+        "Jean‐Michel Morel"
+      ],
+      "doi": "10.1137/0729052",
+      "cited_by_count": 1488,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1992, cited=1,488) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2040623864",
+      "title": "On the Numerical Solution of Fredholm Integral Equations of the First Kind by the Inversion of the Linear System Produced by Quadrature",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Sean A. Twomey"
+      ],
+      "doi": "10.1145/321150.321157",
+      "cited_by_count": 1065,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2057220024",
+      "title": "Feature-Oriented Image Enhancement Using Shock Filters",
+      "year": 1990,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Stanley Osher",
+        "L. Rudin"
+      ],
+      "doi": "10.1137/0727053",
+      "cited_by_count": 863,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1990, cited=863) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2078403926",
+      "title": "Restoring with Maximum Likelihood and Maximum Entropy",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "B. Roy Frieden"
+      ],
+      "doi": "10.1364/josa.62.000511",
+      "cited_by_count": 751,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1972, cited=751) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2159080219",
+      "title": "Probabilistic Reasoning in Intelligent Systems: Networks of Plausible Inference",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Judea Pearl"
+      ],
+      "doi": null,
+      "cited_by_count": 7800,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1988, cited=7,800) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1533179050",
+      "title": "Statistical Methods for Research Workers",
+      "year": 1945,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Ronald Aylmer Fisher"
+      ],
+      "doi": "10.1093/ajcp/15.11.552b",
+      "cited_by_count": 2359,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1945, cited=2,359) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2156273867",
+      "title": "Bayesian Inference in Statistical Analysis.",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": [
+        "Joseph Born Kadane",
+        "George E. P. Box",
+        "George C. Tiao"
+      ],
+      "doi": "10.2307/2285412",
+      "cited_by_count": 632,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad",
+      "summary": "Swarm-ingested landmark (1975, cited=632) via antig-thinkpad."
     }
   ],
   "edges": [
@@ -50879,6 +51020,76 @@
     {
       "source": "OA_W1494994700",
       "target": "OA_W2148132004",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1991113069",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2005140191",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2146052399",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2040623864",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2057220024",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2078403926",
+      "target": "OA_W2103559027",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2159080219",
+      "target": "OA_W2045656233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W1533179050",
+      "target": "OA_W2045656233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2126163471",
+      "target": "OA_W2045656233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad"
+    },
+    {
+      "source": "OA_W2156273867",
+      "target": "OA_W2045656233",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad"

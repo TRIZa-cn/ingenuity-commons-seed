@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:54:26Z",
+  "generatedAt": "2026-12-27T17:04:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2193,
-    "totalEdges": 2870,
+    "totalNodes": 2205,
+    "totalEdges": 2882,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 483,
-    "completedRounds": 165,
-    "lastUpdatedAt": "2026-12-27T16:54:26Z"
+    "swarmNodes": 495,
+    "completedRounds": 166,
+    "lastUpdatedAt": "2026-12-27T17:04:37Z"
   },
   "nodes": [
     {
@@ -269,6 +269,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1925, cited=3,763) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1884836326",
+      "title": "Der stetige Übergang von der Mikro- zur Makromechanik",
+      "year": 1926,
+      "domain": "Hardware",
+      "authors": "Erwin Schr�dinger",
+      "doi": "10.1007/bf01507634",
+      "cited_by_count": 1719,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1926, cited=1,719) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1997102776",
@@ -2397,6 +2411,20 @@
       "summary": "Round-135 TopAncestor (Computing & AI; cited_by=1,170); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1963811960",
+      "title": "Comparison of quantum and semiclassical radiation theories with application to the beam maser",
+      "year": 1963,
+      "domain": "Hardware",
+      "authors": "Edwin T. Jaynes; Frederick W. Cummings",
+      "doi": "10.1109/proc.1963.1664",
+      "cited_by_count": 6792,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=6,792) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2025739397",
       "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
       "year": 1963,
@@ -3169,6 +3197,20 @@
       "evidence_tier": "E1-t_curated_landmark",
       "cited_by_count": 11200,
       "summary": "Identifies cumulative prestige distortion in scientific recognition, directly foreshadowing static E0 citation-prior bias."
+    },
+    {
+      "id": "OA_W1613274888",
+      "title": "Radiofrequency Spectroscopy of Stored Ions I: Storage",
+      "year": 1968,
+      "domain": "Hardware",
+      "authors": "Hans G. Dehmelt",
+      "doi": "10.1016/s0065-2199(08)60170-0",
+      "cited_by_count": 882,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=882) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1831475266",
@@ -7630,6 +7672,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1986, cited=2,259) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965378868",
+      "title": "Shelved optical electron amplifier: Observation of quantum jumps",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Warren Nagourney; Jon C. Sandberg; Hans G. Dehmelt",
+      "doi": "10.1103/physrevlett.56.2797",
+      "cited_by_count": 1167,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=1,167) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965632157",
@@ -13762,6 +13818,20 @@
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=5,582); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2047184273",
+      "title": "Quantum Coherence with a Single Cooper Pair",
+      "year": 1998,
+      "domain": "Hardware",
+      "authors": "Vincent Bouchiat; Denis Vion; Philippe Joyez; Daniel Estève; Michel H. Devoret",
+      "doi": "10.1238/physica.topical.076a00165",
+      "cited_by_count": 826,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1998, cited=826) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2062021443",
       "title": "How popular is your paper? An empirical study of the citation distribution",
       "authors": "Sidney Redner",
@@ -14238,6 +14308,20 @@
       "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=423); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1586616006",
+      "title": "Coherent control of macroscopic quantum states in a single-Cooper-pair box",
+      "year": 1999,
+      "domain": "Hardware",
+      "authors": "Yasunobu Nakamura; Yu. A. Pashkin; J. S. Tsai",
+      "doi": "10.1038/19718",
+      "cited_by_count": 3348,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1999, cited=3,348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1659541576",
       "title": "Accessibility of information on the web",
       "authors": "Steve Lawrence; Clyde Lee Giles",
@@ -14706,6 +14790,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=6,199) via antig-thinkpad."
     },
     {
+      "id": "OA_W1520777249",
+      "title": "Preparing pure photon number states of the radiation field",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Benjamin T. H. Varcoe; S. Brattke; M. Weidinger; Herbert Walther",
+      "doi": "10.1038/35001526",
+      "cited_by_count": 442,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2000, cited=442) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1521656879",
       "title": "Laminar sources of synaptic input to cortical inhibitory interneurons and pyramidal neurons",
       "authors": "Jami L. M. Dantzker; Edward M. Callaway",
@@ -14784,6 +14882,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 124,
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,659); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1607705556",
+      "title": "Experimental entanglement of four particles",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Charles A. Sackett; David Kielpinski; B. E. King; Christopher Langer; V. Meyer",
+      "doi": "10.1038/35005011",
+      "cited_by_count": 1685,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2000, cited=1,685) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1608762409",
@@ -16173,6 +16285,20 @@
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=5,061); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2047606184",
+      "title": "Rabi Oscillations in a Large Josephson-Junction Qubit",
+      "year": 2002,
+      "domain": "Hardware",
+      "authors": "John M. Martinis; Sae Woo Nam; José Aumentado; Cristian Urbina",
+      "doi": "10.1103/physrevlett.89.117901",
+      "cited_by_count": 1290,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2002, cited=1,290) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2054584570",
       "title": "Brewer's conjecture and the feasibility of consistent, available, partition-tolerant web services",
       "authors": "Seth Lewis Gilbert; Nancy Lynch",
@@ -16672,6 +16798,20 @@
       "summary": "Round-23 TopAncestor (Computing & AI; OpenAlex cited_by=46,000); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1966700487",
+      "title": "Coherent Quantum Dynamics of a Superconducting Flux Qubit",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Irinel Chiorescu; Yasunobu Nakamura; C. J. P. M. Harmans; Johan E. Mooij",
+      "doi": "10.1126/science.1081045",
+      "cited_by_count": 1494,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=1,494) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980269624",
       "title": "The nuclear RNase III Drosha initiates microRNA processing",
       "authors": "Yoontae Lee; Chiyoung Ahn; Jinju Han et al.",
@@ -16769,6 +16909,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2003, cited=919) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2046251754",
+      "title": "Quantum oscillations in two coupled charge qubits",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Yu. A. Pashkin; Tsuyoshi Yamamoto; Oleg V. Astafiev; Yasunobu Nakamura; Dmitri V. Averin",
+      "doi": "10.1038/nature01365",
+      "cited_by_count": 834,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=834) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2054325787",
@@ -17196,6 +17350,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 144,
       "summary": "Round-144 TopAncestor (Cybersecurity; cited_by=4,641); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969587259",
+      "title": "Coherent dynamics of a flux qubit coupled to a harmonic oscillator",
+      "year": 2004,
+      "domain": "Hardware",
+      "authors": "Irinel Chiorescu; Patrice Bertet; Kouichi Semba; Yasunobu Nakamura; C. J. P. M. Harmans",
+      "doi": "10.1038/nature02831",
+      "cited_by_count": 876,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2004, cited=876) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976878409",
@@ -55109,6 +55277,90 @@
     {
       "source": "OA_W1589576271",
       "target": "OA_W2022678927",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963811960",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1884836326",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1607705556",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965378868",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1613274888",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1520777249",
+      "target": "OA_W1995672555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1586616006",
+      "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966700487",
+      "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047606184",
+      "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969587259",
+      "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046251754",
+      "target": "OA_W1965628368",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047184273",
+      "target": "OA_W1965628368",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

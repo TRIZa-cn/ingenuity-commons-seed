@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T18:44:14Z",
+  "generatedAt": "2026-12-27T18:54:24Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2289,
-    "totalEdges": 2977,
+    "totalNodes": 2299,
+    "totalEdges": 2987,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 579,
-    "completedRounds": 175,
-    "lastUpdatedAt": "2026-12-27T18:44:14Z"
+    "swarmNodes": 589,
+    "completedRounds": 176,
+    "lastUpdatedAt": "2026-12-27T18:54:24Z"
   },
   "nodes": [
     {
@@ -43,6 +43,20 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W105291018",
+      "title": "XL. On contour and slope lines",
+      "year": 1859,
+      "domain": "Math & GameTheory",
+      "authors": "Arthur Cayley",
+      "doi": "10.1080/14786445908642760",
+      "cited_by_count": 166,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1859, cited=166) via antig-thinkpad-v2."
+    },
+    {
       "id": "P_MAXWELL_1865",
       "title": "A Dynamical Theory of the Electromagnetic Field",
       "authors": "James Clerk Maxwell",
@@ -55,6 +69,20 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W2793167574",
+      "title": "L. On hills and dales: To the editors of the Philosophical Magazine and Journal",
+      "year": 1870,
+      "domain": "Math & GameTheory",
+      "authors": "James Clerk Maxwell",
+      "doi": "10.1080/14786447008640422",
+      "cited_by_count": 266,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Environmental Science",
+      "summary": "Swarm-ingested landmark (1870, cited=266) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2751379301",
@@ -1042,6 +1070,20 @@
       "summary": "Swarm-ingested landmark (1949, cited=1,315) via antig-thinkpad."
     },
     {
+      "id": "OA_W2034767804",
+      "title": "Note on the Consistency of the Maximum Likelihood Estimate",
+      "year": 1949,
+      "domain": "Math & GameTheory",
+      "authors": "Abraham Wald",
+      "doi": "10.1214/aoms/1177729952",
+      "cited_by_count": 1312,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1949, cited=1,312) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2109394932",
       "title": "Communication Theory of Secrecy Systems",
       "authors": "Claude E. Shannon",
@@ -1472,6 +1514,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Physics; cited_by=115); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3211966597",
+      "title": "On some asymptotic properties of maximum likelihood estimates and related Bayes estimates",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "Lucien M. Le Cam",
+      "doi": null,
+      "cited_by_count": 353,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1953, cited=353) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3216115334",
@@ -2072,6 +2128,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=770) via antig-thinkpad."
     },
     {
+      "id": "OA_W1967228187",
+      "title": "Rejection of Outliers",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "Francis John Anscombe; Irwin Guttman",
+      "doi": "10.1080/00401706.1960.10489888",
+      "cited_by_count": 673,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=673) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1969503686",
       "title": "Growth, Structure, and Properties of Graphite Whiskers",
       "year": 1960,
@@ -2148,6 +2218,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=42,135); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W3044681081",
+      "title": "A survey of sampling from contaminated distributions",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "John W. Tukey",
+      "doi": null,
+      "cited_by_count": 1177,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=1,177) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1642453095",
@@ -2510,6 +2594,34 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2148347826",
+      "title": "Estimates of Location Based on Rank Tests",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "J. L. Hodges; Erich L. Lehmann",
+      "doi": "10.1214/aoms/1177704172",
+      "cited_by_count": 1573,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=1,573) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2798461040",
+      "title": "Probability theory",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Michel Loève",
+      "doi": null,
+      "cited_by_count": 2542,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=2,542) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1526146785",
@@ -6451,6 +6563,20 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=243); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2003370853",
+      "title": "Theory of edge detection",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "David Marr; Ellen C. Hildreth",
+      "doi": "10.1098/rspb.1980.0020",
+      "cited_by_count": 8012,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=8,012) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2012257195",
       "title": "Industrial applications of fuzzy logic control",
       "authors": "P. Martin Larsen",
@@ -6720,6 +6846,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1981, cited=2,459) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2036259465",
+      "title": "Segmentation and Estimation of Image Region Properties through Cooperative Hierarchial Computation",
+      "year": 1981,
+      "domain": "Math & GameTheory",
+      "authors": "Peter J. Burt; Tsai-Hong Hong; Azriel Rosenfeld",
+      "doi": "10.1109/tsmc.1981.4308619",
+      "cited_by_count": 357,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=357) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040598998",
@@ -57202,6 +57342,76 @@
     {
       "source": "OA_W1491853517",
       "target": "OA_W2025187617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2798461040",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148347826",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034767804",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3044681081",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967228187",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3211966597",
+      "target": "OA_W2046033161",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003370853",
+      "target": "OA_W2022735534",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036259465",
+      "target": "OA_W2022735534",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2793167574",
+      "target": "OA_W2022735534",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W105291018",
+      "target": "OA_W2022735534",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

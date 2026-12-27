@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-27T16:24:53Z",
+  "generatedAt": "2026-12-27T16:34:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2166,
-    "totalEdges": 2837,
+    "totalNodes": 2173,
+    "totalEdges": 2847,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 456,
-    "completedRounds": 162,
-    "lastUpdatedAt": "2026-12-27T16:24:53Z"
+    "swarmNodes": 463,
+    "completedRounds": 163,
+    "lastUpdatedAt": "2026-12-27T16:34:35Z"
   },
   "nodes": [
     {
@@ -5717,6 +5717,20 @@
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=722); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2072703702",
+      "title": "Solitons in Polyacetylene",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "W. P. Su; J. R. Schrieffer; Alan J. Heeger",
+      "doi": "10.1103/physrevlett.42.1698",
+      "cited_by_count": 8014,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1979, cited=8,014) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2110765100",
       "title": "A Majority consensus approach to concurrency control for multiple copy databases",
       "authors": "Robert H. Thomas",
@@ -8212,6 +8226,20 @@
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=5,692); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2064120330",
+      "title": "Polarons and bipolarons on a conducting polymer in solution",
+      "year": 1987,
+      "domain": "Chemistry & Materials",
+      "authors": "M. Nowak; Soonil D.D.V. Rughooputh; Shinji Hotta; Alan J. Heeger",
+      "doi": "10.1021/ma00171a013",
+      "cited_by_count": 192,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1987, cited=192) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2065452626",
       "title": "Atomic force microscopy of liquid-covered surfaces: Atomic resolution images",
       "year": 1987,
@@ -8632,6 +8660,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=795) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2029875668",
+      "title": "New semiconductor device physics in polymer diodes and transistors",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "J. H. Burroughes; Carole A. Jones; Richard Henry Friend",
+      "doi": "10.1038/335137a0",
+      "cited_by_count": 824,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1988, cited=824) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2046084401",
@@ -9363,6 +9405,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=7,418) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1997578749",
+      "title": "Exciton versus band description of the absorption and luminescence spectra in poly(p-phenylenevinylene)",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": "U. Rauscher; Heinz Bässler; Donal D. C. Bradley; Manfred Hennecke",
+      "doi": "10.1103/physrevb.42.9830",
+      "cited_by_count": 418,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=418) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2002934700",
       "title": "An empirical study of the reliability of UNIX utilities",
       "authors": "Barton P. Miller; Lars Fredriksen; Bryan So",
@@ -10015,6 +10071,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=49,557) via antig-thinkpad."
     },
     {
+      "id": "OA_W2025308916",
+      "title": "Enhanced order and electronic delocalization in conjugated polymers oriented by gel processing in polyethylene",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "Thomas W. Hagler; Khashayer Pakbaz; K. F. Voss; Alan J. Heeger",
+      "doi": "10.1103/physrevb.44.8652",
+      "cited_by_count": 471,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=471) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2038055588",
       "title": "Conducting films of C60 and C70 by alkali-metal doping",
       "year": 1991,
@@ -10471,6 +10541,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=707); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2037527248",
+      "title": "Polaron-pair generation in poly(phenylene vinylenes)",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "E. L. Frankevich; A. A. Lymarev; I. Sokolik; Frank E. Karasz; Sylke Blumstengel",
+      "doi": "10.1103/physrevb.46.9320",
+      "cited_by_count": 383,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1992, cited=383) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050334794",
       "title": "Rapid solution of problems by quantum computation",
       "year": 1992,
@@ -10837,6 +10921,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135,
       "summary": "Round-135 TopAncestor (Hardware; cited_by=793); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1978049536",
+      "title": "Femtosecond energy relaxation in π-conjugated polymers",
+      "year": 1993,
+      "domain": "Chemistry & Materials",
+      "authors": "Roland Kersting; Uli Lemmer; Rainer F. Mahrt; Karl Leo; H. Kurz",
+      "doi": "10.1103/physrevlett.70.3820",
+      "cited_by_count": 486,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=486) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978553093",
@@ -54500,6 +54598,76 @@
     {
       "source": "OA_W1627054999",
       "target": "OA_W2107790757",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978762857",
+      "target": "OA_W2085535888",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029875668",
+      "target": "OA_W2085535888",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022321113",
+      "target": "OA_W2085535888",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2064120330",
+      "target": "OA_W2085535888",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2072703702",
+      "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978762857",
+      "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978049536",
+      "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025308916",
+      "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997578749",
+      "target": "OA_W2016185009",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037527248",
+      "target": "OA_W2016185009",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

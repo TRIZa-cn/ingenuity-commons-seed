@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T04:19:37Z",
+  "generatedAt": "2026-12-28T04:29:55Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2751,
-    "totalEdges": 3516,
+    "totalNodes": 2759,
+    "totalEdges": 3528,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1041,
-    "completedRounds": 229,
-    "lastUpdatedAt": "2026-12-28T04:19:37Z"
+    "swarmNodes": 1049,
+    "completedRounds": 230,
+    "lastUpdatedAt": "2026-12-28T04:29:55Z"
   },
   "nodes": [
     {
@@ -2106,6 +2106,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=3,555) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2024143736",
+      "title": "Theory of the Effect of Spin-Orbit Coupling on Magnetic Resonance in Some Semiconductors",
+      "year": 1954,
+      "domain": "Physics",
+      "authors": "Robert James Elliott",
+      "doi": "10.1103/physrev.96.266",
+      "cited_by_count": 2407,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=2,407) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2032231305",
       "title": "Methods of Theoretical Physics",
       "year": 1954,
@@ -3179,6 +3193,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 148,
       "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=1,163); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1995112015",
+      "title": "Gravitational waves in general relativity, VII. Waves from axi-symmetric isolated system",
+      "year": 1962,
+      "domain": "Physics",
+      "authors": "Hermann Bondi; M. G. J. Van Der Burg; A. W. K. Metzner",
+      "doi": "10.1098/rspa.1962.0161",
+      "cited_by_count": 3181,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=3,181) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1996647346",
@@ -7846,6 +7874,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1976, cited=296) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2993857240",
+      "title": "Spin relaxation of electrons due to scattering by holes",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "G. L. Bir; A. G. Aronov; Grigory E. Pikus",
+      "doi": null,
+      "cited_by_count": 428,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=428) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4252364404",
@@ -18022,6 +18064,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=1,067) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2060133815",
+      "title": "Spin-Polarized Transport",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Gary A. Prinz",
+      "doi": "10.1063/1.881459",
+      "cited_by_count": 897,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=897) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2065297540",
       "title": "Flatness and defect of non-linear systems: introductory theory and examples",
       "authors": "Michel Fliess; Jean Lévine; Philippe Martin et al.",
@@ -18241,6 +18297,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 HighImpactSeed (Computing & AI; OpenAlex cited_by=77,292); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4239873278",
+      "title": "Quantum Computation",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "David Peter Divincenzo",
+      "doi": "10.1126/science.270.5234.255",
+      "cited_by_count": 2194,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=2,194) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1544515183",
@@ -19279,6 +19349,20 @@
       "summary": "Round-92 TopAncestor (Math & GameTheory; OpenAlex cited_by=4,350); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2006616502",
+      "title": "Room-Temperature Spin Memory in Two-Dimensional Electron Gases",
+      "year": 1997,
+      "domain": "Physics",
+      "authors": "James M. Kikkawa; I. P. Smorchkova; Nitin Samarth; David D. Awschalom",
+      "doi": "10.1126/science.277.5330.1284",
+      "cited_by_count": 620,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1997, cited=620) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2010478558",
       "title": "ROOT — An object oriented data analysis framework",
       "authors": "R. Brun; Fons Rademakers",
@@ -19407,6 +19491,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=141,763); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2081427442",
+      "title": "Optical spin resonance and transverse spin relaxation in magnetic semiconductor quantum wells",
+      "year": 1997,
+      "domain": "Physics",
+      "authors": "Scott A. Crooker; David D. Awschalom; Jeremy J. Baumberg; Frank S. Flack; Nitin Samarth",
+      "doi": "10.1103/physrevb.56.7574",
+      "cited_by_count": 377,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1997, cited=377) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2102096768",
@@ -24211,6 +24309,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=981); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1977139016",
+      "title": "Evolutions in 3D numerical relativity using fixed mesh refinement",
+      "year": 2004,
+      "domain": "Physics",
+      "authors": "Erik Schnetter; Scott H. Hawley; Ian Hawke",
+      "doi": "10.1088/0264-9381/21/6/014",
+      "cited_by_count": 773,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2004, cited=773) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979862336",
@@ -67442,6 +67554,90 @@
     {
       "source": "OA_W1581527321",
       "target": "OA_W2163178194",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024143736",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4239873278",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060133815",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006616502",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2993857240",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081427442",
+      "target": "OA_W1975329089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995112015",
+      "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989170879",
+      "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997367763",
+      "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971068715",
+      "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975139933",
+      "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977139016",
+      "target": "OA_W2016260496",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

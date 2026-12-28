@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:54:42Z",
+  "generatedAt": "2026-12-28T22:04:24Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3197,
-    "totalEdges": 4104,
+    "totalNodes": 3207,
+    "totalEdges": 4116,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1455,
-    "completedRounds": 280,
-    "lastUpdatedAt": "2026-12-28T21:54:42Z"
+    "swarmNodes": 1465,
+    "completedRounds": 281,
+    "lastUpdatedAt": "2026-12-28T22:04:24Z"
   },
   "nodes": [
     {
@@ -1286,6 +1286,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=5,249); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2031882613",
+      "title": "On Pre-Breakdown Phenomena in Insulators and Electronic Semi-Conductors",
+      "year": 1938,
+      "domain": "Hardware",
+      "authors": "J. Frenkel",
+      "doi": "10.1103/physrev.54.647",
+      "cited_by_count": 2516,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1938, cited=2,516) via antig-thinkpad-v2."
     },
     {
       "id": "HS_KOYRE_1939",
@@ -15562,6 +15576,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=197) via antig-thinkpad."
     },
     {
+      "id": "OA_W2010120233",
+      "title": "Macromolecular electronic device: Field-effect transistor with a polythiophene thin film",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Akira Tsumura; Hiroshi Koezuka; Torahiko Ando",
+      "doi": "10.1063/1.97417",
+      "cited_by_count": 1677,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1986, cited=1,677) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2010526455",
       "title": "Computing with Neural Circuits: A Model",
       "authors": "John J. Hopfield; David W. Tank",
@@ -21921,6 +21949,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=677) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1994179563",
+      "title": "All-Polymer Field-Effect Transistor Realized by Printing Techniques",
+      "year": 1994,
+      "domain": "Hardware",
+      "authors": "Françis Garnier; Ryad Hajlaoui; Abderrahim Yassar; Pratima Srivastava",
+      "doi": "10.1126/science.265.5179.1684",
+      "cited_by_count": 1602,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1994, cited=1,602) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994688157",
       "title": "The B7 and CD28 receptor families",
       "authors": "Carl H. June; Jeffrey A. Bluestone; Lee Marshall Nadler et al.",
@@ -22751,6 +22793,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1995, cited=3,487) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2011874881",
+      "title": "Organic Transistors: Two-Dimensional Transport and Improved Electrical Characteristics",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Ananth Dodabalapur; Luisa Torsi; Howard Edan Katz",
+      "doi": "10.1126/science.268.5208.270",
+      "cited_by_count": 1122,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1995, cited=1,122) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2011932878",
@@ -23623,6 +23679,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1996, cited=2,991) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2014657621",
+      "title": "Soluble and processable regioregular poly(3-hexylthiophene) for thin film field-effect transistor applications with high mobility",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Zhenan Bao; Ananth Dodabalapur; Andrew J. Lovinger",
+      "doi": "10.1063/1.117834",
+      "cited_by_count": 1981,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=1,981) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030441548",
@@ -29093,6 +29163,20 @@
       "summary": "Swarm-ingested landmark (2003, cited=1,494) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1966726960",
+      "title": "Conversion of an Atomic Fermi Gas to a Long-Lived Molecular Bose Gas",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Kevin E. Strecker; Guthrie B. Partridge; Randall G. Hulet",
+      "doi": "10.1103/physrevlett.91.080406",
+      "cited_by_count": 708,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=708) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1968548012",
       "title": "Doped organic semiconductors: Physics and application in light emitting diodes",
       "year": 2003,
@@ -29105,6 +29189,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (2003, cited=520) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1978413990",
+      "title": "Pure Gas of Optically Trapped Molecules Created from Fermionic Atoms",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Selim Jochim; M. Bartenstein; A. Altmeyer; G. Hendl; Cheng Chin",
+      "doi": "10.1103/physrevlett.91.240402",
+      "cited_by_count": 446,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=446) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980269624",
@@ -29157,6 +29255,20 @@
       "summary": "Swarm-ingested landmark (2003, cited=3,497) via antig-thinkpad."
     },
     {
+      "id": "OA_W1999452252",
+      "title": "Creation of ultracold molecules from a Fermi gas of atoms",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Cindy A. Regal; Christopher Ticknor; John L. Bohn; Deborah S. Jin",
+      "doi": "10.1038/nature01738",
+      "cited_by_count": 993,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=993) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000929246",
       "title": "A high-affinity conformation of Hsp90 confers tumour selectivity on Hsp90 inhibitors",
       "year": 2003,
@@ -29190,6 +29302,20 @@
       "summary": "Swarm-ingested landmark (2003, cited=3,601) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2011515960",
+      "title": "Superfluid Fermi Gases with Large Scattering Length",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Joseph Allen Carlson; S.-Y. Chang; Vijay R. Pandharipande; Kevin E. Schmidt",
+      "doi": "10.1103/physrevlett.91.050401",
+      "cited_by_count": 665,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=665) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027683591",
       "title": "A fast apparent horizon finder for three-dimensional Cartesian grids in numerical relativity",
       "year": 2003,
@@ -29202,6 +29328,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2003, cited=430) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2033456643",
+      "title": "Emergence of a molecular Bose–Einstein condensate from a Fermi gas",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Markus Greiner; Cindy A. Regal; Deborah S. Jin",
+      "doi": "10.1038/nature02199",
+      "cited_by_count": 1755,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=1,755) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2039207728",
@@ -77706,6 +77846,90 @@
     {
       "source": "OA_W2080100102",
       "target": "OA_W2103318667",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1667480103",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033456643",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999452252",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966726960",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011515960",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978413990",
+      "target": "OA_W1965344878",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031882613",
+      "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014657621",
+      "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010120233",
+      "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994179563",
+      "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011874881",
+      "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029875668",
+      "target": "OA_W1999665858",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:24:45Z",
+  "generatedAt": "2026-12-28T21:34:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3170,
-    "totalEdges": 4073,
+    "totalNodes": 3176,
+    "totalEdges": 4081,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1428,
-    "completedRounds": 277,
-    "lastUpdatedAt": "2026-12-28T21:24:45Z"
+    "swarmNodes": 1434,
+    "completedRounds": 278,
+    "lastUpdatedAt": "2026-12-28T21:34:28Z"
   },
   "nodes": [
     {
@@ -83,6 +83,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Environmental Science",
       "summary": "Swarm-ingested landmark (1870, cited=266) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2335389215",
+      "title": "Die Theorie der regulären graphs",
+      "year": 1891,
+      "domain": "World Models",
+      "authors": "Julius Petersen",
+      "doi": "10.1007/bf02392606",
+      "cited_by_count": 1059,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1891, cited=1,059) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2751379301",
@@ -2828,6 +2842,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=489) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1978460546",
+      "title": "Pattern recognition and modern computers",
+      "year": 1955,
+      "domain": "World Models",
+      "authors": "Oliver G. Selfridge",
+      "doi": "10.1145/1455292.1455310",
+      "cited_by_count": 197,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1955, cited=197) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1984839087",
       "title": "Motion of Electrons and Holes in Perturbed Periodic Fields",
       "year": 1955,
@@ -2986,6 +3014,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125,
       "summary": "Round-125 TopAncestor (Physics; cited_by=181); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1982485672",
+      "title": "The quantitative study of shape and pattern perception.",
+      "year": 1956,
+      "domain": "World Models",
+      "authors": "Fred Attneave; Malcolm D. Arnoult",
+      "doi": "10.1037/h0044049",
+      "cited_by_count": 748,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=748) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021030805",
@@ -4825,6 +4867,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1964, cited=370) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1982931780",
+      "title": "Apictorial Jigsaw Puzzles: The Computer Solution of a Problem in Pattern Recognition",
+      "year": 1964,
+      "domain": "World Models",
+      "authors": "Herbert Freeman; Lena Mariann Garder",
+      "doi": "10.1109/pgec.1964.263781",
+      "cited_by_count": 297,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1964, cited=297) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1985710990",
@@ -6952,6 +7008,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=1,476) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1972885239",
+      "title": "Scene analysis using regions",
+      "year": 1970,
+      "domain": "World Models",
+      "authors": "Claude R Brice; Claude L. Fennema",
+      "doi": "10.1016/0004-3702(70)90008-1",
+      "cited_by_count": 465,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=465) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973452640",
       "title": "Factoring polynomials over large finite fields",
       "year": 1970,
@@ -6979,6 +7049,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1970, cited=963) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1976678415",
+      "title": "Connectivity in Digital Pictures",
+      "year": 1970,
+      "domain": "World Models",
+      "authors": "Azriel Rosenfeld",
+      "doi": "10.1145/321556.321570",
+      "cited_by_count": 745,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=745) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980001854",
@@ -77111,6 +77195,62 @@
     {
       "source": "OA_W2056353558",
       "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2346505350",
+      "target": "OA_W2482127302",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2335389215",
+      "target": "OA_W2053050060",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968245656",
+      "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982485672",
+      "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976678415",
+      "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972885239",
+      "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982931780",
+      "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978460546",
+      "target": "OA_W2003938193",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

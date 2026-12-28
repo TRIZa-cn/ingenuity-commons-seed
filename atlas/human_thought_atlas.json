@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T22:44:44Z",
+  "generatedAt": "2026-12-28T22:54:10Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3236,
-    "totalEdges": 4157,
+    "totalNodes": 3241,
+    "totalEdges": 4164,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1494,
-    "completedRounds": 285,
-    "lastUpdatedAt": "2026-12-28T22:44:44Z"
+    "swarmNodes": 1499,
+    "completedRounds": 286,
+    "lastUpdatedAt": "2026-12-28T22:54:10Z"
   },
   "nodes": [
     {
@@ -304,6 +304,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1921, cited=7,157) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1982976258",
+      "title": "Tables of the Incomplete Gamma-Function",
+      "year": 1922,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Karl Pearson",
+      "doi": "10.1038/110669c0",
+      "cited_by_count": 145,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1922, cited=145) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032610528",
@@ -3857,6 +3871,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=8,849) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2106147539",
+      "title": "Maximum utilization of the life table method in analyzing survival",
+      "year": 1958,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Sidney J. Cutler; Fred Ederer",
+      "doi": "10.1016/0021-9681(58)90126-7",
+      "cited_by_count": 2997,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1958, cited=2,997) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4206928837",
       "title": "Design of a Self-Optimizing Control System",
       "year": 1958,
@@ -6921,6 +6949,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=155) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2009647387",
+      "title": "Exercise stress testing in evaluation of patients with ischemic heart disease",
+      "year": 1969,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert A. Bruce; Tom R. Hornsten",
+      "doi": "10.1016/0033-0620(69)90027-9",
+      "cited_by_count": 656,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=656) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2016874644",
       "title": "Patent Statistics as a Measure of Technical Change",
       "year": 1969,
@@ -9531,6 +9573,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=236) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2082770241",
+      "title": "Graded Exercise Stress Tests in Angiographically Documented Coronary Artery Disease",
+      "year": 1974,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Alan G. Bartel; Victor S. Behar; Robert H. Peter; Edward S. Orgain; Yihong Kong",
+      "doi": "10.1161/01.cir.49.2.348",
+      "cited_by_count": 259,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1974, cited=259) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2085772207",
       "title": "Access control in a relational data base management system by query modification",
       "year": 1974,
@@ -10055,6 +10111,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1975, cited=782) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2046322505",
+      "title": "Limitations of the Electrocardiographic Response to Exercise in Predicting Coronary-Artery Disease",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Jeffrey S. Borer; John F. Brensike; David R. Redwood; Samuel B. Itscoitz; Eugene R. Passamani",
+      "doi": "10.1056/nejm197508212930801",
+      "cited_by_count": 312,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1975, cited=312) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2062082009",
@@ -78623,6 +78693,55 @@
     {
       "source": "OA_W2068336593",
       "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982976258",
+      "target": "OA_W2056353558",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2106147539",
+      "target": "OA_W2023084233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009647387",
+      "target": "OA_W2023084233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027173184",
+      "target": "OA_W2023084233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046322505",
+      "target": "OA_W2023084233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082770241",
+      "target": "OA_W2023084233",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009949319",
+      "target": "OA_W2023084233",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

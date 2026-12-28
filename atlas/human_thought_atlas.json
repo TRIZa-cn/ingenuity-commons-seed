@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T04:49:47Z",
+  "generatedAt": "2026-12-28T04:59:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2775,
-    "totalEdges": 3547,
+    "totalNodes": 2786,
+    "totalEdges": 3559,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1065,
-    "completedRounds": 232,
-    "lastUpdatedAt": "2026-12-28T04:49:47Z"
+    "swarmNodes": 1076,
+    "completedRounds": 233,
+    "lastUpdatedAt": "2026-12-28T04:59:49Z"
   },
   "nodes": [
     {
@@ -5207,6 +5207,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=449) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2081208417",
+      "title": "Under what conditions can a glass be formed?",
+      "year": 1969,
+      "domain": "Hardware",
+      "authors": "David Turnbull",
+      "doi": "10.1080/00107516908204405",
+      "cited_by_count": 2498,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1969, cited=2,498) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2088028416",
       "title": "Scientific Research and the Innovative Process",
       "year": 1969,
@@ -6443,6 +6457,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1972, cited=6,434) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2144694924",
+      "title": "Laser writing and erasing on chalcogenide films",
+      "year": 1972,
+      "domain": "Hardware",
+      "authors": "Robert J. von Gutfeld; P. K. Chaudhari",
+      "doi": "10.1063/1.1660990",
+      "cited_by_count": 94,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=94) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2335888987",
@@ -7698,6 +7726,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=6,172) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1976798199",
+      "title": "Studies of amorphous Ge–Se–Te alloys (I): Preparation and calorimetric observations",
+      "year": 1976,
+      "domain": "Hardware",
+      "authors": "Donald J. Sarrach; J. P. de Neufville; W. L. Haworth",
+      "doi": "10.1016/0022-3093(76)90057-0",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1976, cited=180) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1982070737",
       "title": "Primary, Secondary, and Meta-Analysis of Research",
       "year": 1976,
@@ -8923,6 +8965,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1979, cited=1,623) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1981365988",
+      "title": "On the structure of simple inorganic amorphous solids",
+      "year": 1979,
+      "domain": "Hardware",
+      "authors": "Philip H. Gaskell",
+      "doi": "10.1088/0022-3719/12/21/004",
+      "cited_by_count": 108,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1979, cited=108) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991461030",
@@ -11588,6 +11644,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 91,
       "summary": "Round-91 TopAncestor (Cybersecurity; OpenAlex cited_by=21,457); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2090892039",
+      "title": "Reversibility and stability of tellurium alloys for optical data storage applications",
+      "year": 1985,
+      "domain": "Hardware",
+      "authors": "M. Chen; Kurt A. Rubin; V. Marrello; U. G. Gerber; Victor B. Jipson",
+      "doi": "10.1063/1.95491",
+      "cited_by_count": 84,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1985, cited=84) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2093252103",
@@ -19868,6 +19938,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=1,605) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1528492376",
+      "title": "A Pulse-Coded Communications Infrastructure for Neuromorphic Systems",
+      "year": 1998,
+      "domain": "Hardware",
+      "authors": "Stephen R. Deiss; Rodney J. Douglas; Adrian M. Whatley",
+      "doi": "10.7551/mitpress/5704.003.0011",
+      "cited_by_count": 184,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1998, cited=184) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1546345004",
       "title": "Doing a literature review : releasing the social science research imagination",
       "year": 1998,
@@ -21329,6 +21413,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=1,158); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1489333352",
+      "title": "Synaptic plasticity: taming the beast",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Larry F. Abbott; Sacha B. Nelson",
+      "doi": "10.1038/81453",
+      "cited_by_count": 2690,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (2000, cited=2,690) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1493217831",
@@ -29026,6 +29124,20 @@
       "summary": "Round-127 TopAncestor (Computing & AI; cited_by=2,771); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2018904782",
+      "title": "Neuromorphic sensory systems",
+      "year": 2010,
+      "domain": "Hardware",
+      "authors": "Shih‐Chii Liu; Tobi Delbrück",
+      "doi": "10.1016/j.conb.2010.03.007",
+      "cited_by_count": 413,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2010, cited=413) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2028802049",
       "title": "Phase-Change Technology and the Future of Main Memory",
       "year": 2010,
@@ -29609,6 +29721,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 29,
       "summary": "Round-29 TopAncestor (Cybersecurity; OpenAlex cited_by=1,154); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1993882792",
+      "title": "Acoustic Modeling Using Deep Belief Networks",
+      "year": 2011,
+      "domain": "Hardware",
+      "authors": "Abdelrahman Mohamed; George E. Dahl; Geoffrey E. Hinton",
+      "doi": "10.1109/tasl.2011.2109382",
+      "cited_by_count": 1989,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2011, cited=1,989) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1994788755",
@@ -30419,6 +30545,20 @@
       "summary": "Round-105 TopAncestor (Computing & AI; OpenAlex cited_by=619); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2022508996",
+      "title": "Learning Hierarchical Features for Scene Labeling",
+      "year": 2012,
+      "domain": "Hardware",
+      "authors": "Clément Farabet; Camille Couprie; Laurent Alain Najman; Yann LeCun",
+      "doi": "10.1109/tpami.2012.231",
+      "cited_by_count": 3094,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=3,094) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026892459",
       "title": "The Social Internet of Things (SIoT) – When social networks meet the Internet of Things: Concept, architecture and network characterization",
       "authors": "Luigi Atzori; Antonio Iera; Giacomo Morabito et al.",
@@ -31056,6 +31196,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 153,
       "summary": "Round-153 TopAncestor (Computing & AI; cited_by=877); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2008008156",
+      "title": "Real-time classification and sensor fusion with a spiking deep belief network",
+      "year": 2013,
+      "domain": "Hardware",
+      "authors": "Peter O'Connor; Daniel Neil; Shih‐Chii Liu; Tobi Delbrück; Michael Pfeiffer",
+      "doi": "10.3389/fnins.2013.00178",
+      "cited_by_count": 491,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2013, cited=491) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013932252",
@@ -67995,6 +68149,90 @@
     {
       "source": "OA_W1985408831",
       "target": "OA_W2057631921",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022508996",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1489333352",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993882792",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008008156",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018904782",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1528492376",
+      "target": "OA_W1975398991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081208417",
+      "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071801565",
+      "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976798199",
+      "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981365988",
+      "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144694924",
+      "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090892039",
+      "target": "OA_W2003132088",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

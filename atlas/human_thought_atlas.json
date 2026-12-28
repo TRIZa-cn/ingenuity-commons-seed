@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T09:20:25Z",
+  "generatedAt": "2026-12-28T09:29:59Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3011,
-    "totalEdges": 3867,
+    "totalNodes": 3019,
+    "totalEdges": 3879,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1269,
-    "completedRounds": 258,
-    "lastUpdatedAt": "2026-12-28T09:20:25Z"
+    "swarmNodes": 1277,
+    "completedRounds": 259,
+    "lastUpdatedAt": "2026-12-28T09:29:59Z"
   },
   "nodes": [
     {
@@ -5656,6 +5656,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=4,719) via antig-thinkpad."
     },
     {
+      "id": "OA_W982953202",
+      "title": "[7] Mitochondrial respiratory control and the polarographic measurement of ADP : O ratios",
+      "year": 1967,
+      "domain": "Hardware",
+      "authors": "Ronald W. Estabrook",
+      "doi": "10.1016/0076-6879(67)10010-4",
+      "cited_by_count": 1900,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1967, cited=1,900) via antig-thinkpad-v2."
+    },
+    {
       "id": "H_HARDIN_1968",
       "title": "The Tragedy of the Commons",
       "authors": "Garrett Hardin",
@@ -7450,6 +7464,20 @@
       "summary": "Round-49 TopAncestor (Biology & Med; OpenAlex cited_by=12,650); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1991655565",
+      "title": "The Fluid Mosaic Model of the Structure of Cell Membranes",
+      "year": 1972,
+      "domain": "Hardware",
+      "authors": "Sherwin J. Singer; Garth L. Nicolson",
+      "doi": "10.1126/science.175.4023.720",
+      "cited_by_count": 11730,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1972, cited=11,730) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991792649",
       "title": "Chemical Bonding of a Molecular Transition-Metal Ion in a Crystalline Environment",
       "year": 1972,
@@ -8728,6 +8756,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1975, cited=211) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1974789605",
+      "title": "Formation of N-nitroso compounds: Chemistry, kinetics, and in vivo occurrence",
+      "year": 1975,
+      "domain": "Hardware",
+      "authors": "Sidney S. Mirvish",
+      "doi": "10.1016/0041-008x(75)90255-0",
+      "cited_by_count": 909,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1975, cited=909) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979505044",
@@ -16092,6 +16134,20 @@
       "summary": "Round-16 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,014); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1973097909",
+      "title": "Multidrug Resistance in Cancer",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Norbert Kartner; Victor Wei Teik Ling",
+      "doi": "10.1038/scientificamerican0389-44",
+      "cited_by_count": 172,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1989, cited=172) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1978463699",
       "title": "A comparison of statistical methods for combining event rates from clinical trials",
       "year": 1989,
@@ -20131,6 +20187,20 @@
       "summary": "Round-40 TopAncestor (World Models; OpenAlex cited_by=9,706); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3378789",
+      "title": "Chronic active hepatitis in mice caused by Helicobacter hepaticus.",
+      "year": 1994,
+      "domain": "Hardware",
+      "authors": "Jerrold Michael Ward; Miriam R. Anver; Diana C. Haines; R E Benveniste",
+      "doi": null,
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1994, cited=232) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4239779753",
       "title": "TCP Vegas: new techniques for congestion detection and avoidance",
       "year": 1994,
@@ -20328,6 +20398,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1995, cited=790) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1974958661",
+      "title": "Identifying chemical carcinogens and assessing potential risk in short-term bioassays using transgenic mouse models.",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Raymond W. Tennant; John Edgar French; Judson W. Spalding",
+      "doi": "10.1289/ehp.95103942",
+      "cited_by_count": 270,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=270) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975825463",
@@ -20967,6 +21051,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1995, cited=454) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W34239198",
+      "title": "Learning algorithms for classification: A comparison on handwritten digit recognition",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Yann LeCun; L. D. Jackel; Léon Bottou; Corinna Cortes; John S. Denker",
+      "doi": null,
+      "cited_by_count": 710,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=710) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4231127907",
@@ -29874,6 +29972,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,792); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2110798204",
+      "title": "Greedy Layer-Wise Training of Deep Networks",
+      "year": 2007,
+      "domain": "Hardware",
+      "authors": "Yoshua Bengio; Pascal Lamblin; Dan Popovici; Hugo Larochelle",
+      "doi": "10.7551/mitpress/7503.003.0024",
+      "cited_by_count": 5565,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=5,565) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2110835349",
@@ -73443,6 +73555,90 @@
     {
       "source": "OA_W1975624378",
       "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991655565",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W982953202",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974789605",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974958661",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3378789",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973097909",
+      "target": "OA_W32163819",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W613766092",
+      "target": "OA_W2141125852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103212315",
+      "target": "OA_W2141125852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2110798204",
+      "target": "OA_W2141125852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1573503290",
+      "target": "OA_W2141125852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1523493493",
+      "target": "OA_W2141125852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W34239198",
+      "target": "OA_W2141125852",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

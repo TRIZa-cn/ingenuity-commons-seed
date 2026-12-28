@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:29:49Z",
+  "generatedAt": "2026-12-28T03:40:05Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2707,
-    "totalEdges": 3468,
+    "totalNodes": 2718,
+    "totalEdges": 3480,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 997,
-    "completedRounds": 224,
-    "lastUpdatedAt": "2026-12-28T03:29:49Z"
+    "swarmNodes": 1008,
+    "completedRounds": 225,
+    "lastUpdatedAt": "2026-12-28T03:40:05Z"
   },
   "nodes": [
     {
@@ -2627,6 +2627,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=3,831) via antig-thinkpad."
     },
     {
+      "id": "OA_W1986982278",
+      "title": "Studies in Molecular Dynamics. I. General Method",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "Berni J. Alder; T. E. Wainwright",
+      "doi": "10.1063/1.1730376",
+      "cited_by_count": 3547,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1959, cited=3,547) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2133087726",
       "title": "Linear Recurring Sequences",
       "authors": "Neal Zierler",
@@ -3280,6 +3294,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2108729336",
+      "title": "MACHINE PERCEPTION OF THREE-DIMENSIONAL SOLIDS,",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Lawrence G. Roberts",
+      "doi": null,
+      "cited_by_count": 1473,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1963, cited=1,473) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2148347826",
@@ -5469,6 +5497,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=633) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2019831869",
+      "title": "Computer determination of the constituent structure of biological images",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Russell A. Kirsch",
+      "doi": "10.1016/0010-4809(71)90034-6",
+      "cited_by_count": 735,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=735) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2023616637",
       "title": "Optical Levitation by Radiation Pressure",
       "year": 1971,
@@ -5481,6 +5523,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1971, cited=965) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2028750032",
+      "title": "An Operator Which Locates Edges in Digitized Pictures",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Manfred H. Hueckel",
+      "doi": "10.1145/321623.321635",
+      "cited_by_count": 484,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=484) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2036265926",
@@ -5944,6 +6000,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 8,
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=6,096); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2021511865",
+      "title": "Automatic boundary detection of the left ventricle from cineangiograms",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "C. K. Chow; T. Kaneko",
+      "doi": "10.1016/0010-4809(72)90070-5",
+      "cited_by_count": 493,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=493) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022123012",
@@ -7526,6 +7596,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=776) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W7009114117",
+      "title": "Digital picture processing",
+      "year": 1976,
+      "domain": "Math & GameTheory",
+      "authors": "Rosenfeld, Azriel; Avinash C. Kak",
+      "doi": null,
+      "cited_by_count": 1162,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=1,162) via antig-thinkpad-v2."
+    },
+    {
       "id": "S_DIFFIE_1976",
       "title": "New Directions in Cryptography (Public-Key Cryptography)",
       "authors": "Whitfield Diffie; Martin Hellman",
@@ -7744,6 +7828,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,601); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2014197416",
+      "title": "Edge detection by compass gradient masks",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Güner S. Robinson",
+      "doi": "10.1016/s0146-664x(77)80024-5",
+      "cited_by_count": 304,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1977, cited=304) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2023299380",
@@ -15369,6 +15467,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=12,507) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1983628095",
+      "title": "Simulated Tempering: A New Monte Carlo Scheme",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": "Enzo Marinari; Giorgio Parisi",
+      "doi": "10.1209/0295-5075/19/6/002",
+      "cited_by_count": 2171,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1992, cited=2,171) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001154320",
       "title": "Flexible light-emitting diodes made from soluble conducting polymers",
       "year": 1992,
@@ -17953,6 +18065,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 132,
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=2,210); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1983452151",
+      "title": "Exponential Convergence of Langevin Distributions and Their Discrete Approximations",
+      "year": 1996,
+      "domain": "Math & GameTheory",
+      "authors": "Gareth O. Roberts; Richard L. Tweedie",
+      "doi": "10.2307/3318418",
+      "cited_by_count": 1807,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1996, cited=1,807) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1985690171",
@@ -21518,6 +21644,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=389) via antig-thinkpad."
     },
     {
+      "id": "OA_W1513873506",
+      "title": "Annealed importance sampling",
+      "year": 2001,
+      "domain": "Math & GameTheory",
+      "authors": "Radford M. Neal",
+      "doi": "10.1023/a:1008923215028",
+      "cited_by_count": 1911,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (2001, cited=1,911) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1540007258",
       "title": "Soft Margins for AdaBoost",
       "authors": "Gunnar Rätsch; Takashi Onoda; K. Robert Müller",
@@ -24291,6 +24431,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopAncestor (Computing & AI; OpenAlex cited_by=1,246); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1746819321",
+      "title": "Gaussian Processes for Machine Learning",
+      "year": 2005,
+      "domain": "Math & GameTheory",
+      "authors": "Carl Edward Rasmussen; Christopher K. I. Williams",
+      "doi": "10.7551/mitpress/3206.001.0001",
+      "cited_by_count": 30040,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=30,040) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1875695870",
@@ -66490,6 +66644,90 @@
     {
       "source": "OA_W1544636356",
       "target": "OA_W2007391198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108729336",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7009114117",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019831869",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021511865",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028750032",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014197416",
+      "target": "OA_W2013573118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1746819321",
+      "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1567512734",
+      "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986982278",
+      "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983628095",
+      "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1513873506",
+      "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983452151",
+      "target": "OA_W1840847274",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:10:26Z",
+  "generatedAt": "2026-12-28T03:20:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2686,
-    "totalEdges": 3444,
+    "totalNodes": 2696,
+    "totalEdges": 3456,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 976,
-    "completedRounds": 222,
-    "lastUpdatedAt": "2026-12-28T03:10:26Z"
+    "swarmNodes": 986,
+    "completedRounds": 223,
+    "lastUpdatedAt": "2026-12-28T03:20:04Z"
   },
   "nodes": [
     {
@@ -7442,6 +7442,20 @@
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,494); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2103953153",
+      "title": "A Discipline of Programming",
+      "year": 1976,
+      "domain": "Systems & Standards",
+      "authors": "Edsger W. Dijkstra",
+      "doi": null,
+      "cited_by_count": 4622,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=4,622) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2116436709",
       "title": "System R: relational approach to database management",
       "year": 1976,
@@ -9015,6 +9029,20 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2013173096",
+      "title": "Termination detection for diffusing computations",
+      "year": 1980,
+      "domain": "Systems & Standards",
+      "authors": "Edsger W. Dijkstra; Carel S. Schölten",
+      "doi": "10.1016/0020-0190(80)90021-6",
+      "cited_by_count": 793,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=793) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013573118",
       "title": "Edge and region analysis for digital image data",
       "year": 1980,
@@ -9802,6 +9830,20 @@
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,762); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2013892304",
+      "title": "Echo Algorithms: Depth Parallel Operations on General Graphs",
+      "year": 1982,
+      "domain": "Systems & Standards",
+      "authors": "Ernest Chang",
+      "doi": "10.1109/tse.1982.235573",
+      "cited_by_count": 282,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=282) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2014306526",
       "title": "Experimental Test of Bell's Inequalities Using Time- Varying Analyzers",
       "authors": "Alain Aspect; Jean Dalibard; Gérard Roger",
@@ -10211,6 +10253,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=91) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2005774723",
+      "title": "Derivation of a termination detection algorithm for distributed computations",
+      "year": 1983,
+      "domain": "Systems & Standards",
+      "authors": "Edsger W. Dijkstra; Wim H. J. Feijen; A. J. M. van Gasteren",
+      "doi": "10.1016/0020-0190(83)90092-3",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2009428216",
       "title": "Maintaining the time in a distributed system",
       "authors": "Keith Marzullo; Susan S. Owicki",
@@ -10274,6 +10330,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=622) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2023408771",
+      "title": "Distributed deadlock detection",
+      "year": 1983,
+      "domain": "Systems & Standards",
+      "authors": "K. Mani Chandy; Jayadev Misra; Laura M. Haas",
+      "doi": "10.1145/357360.357365",
+      "cited_by_count": 458,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=458) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2024060531",
@@ -11058,6 +11128,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,530); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2131053137",
+      "title": "Distributed snapshots: determining global states of distributed systems",
+      "year": 1985,
+      "domain": "Systems & Standards",
+      "authors": "K. Mani Chandy; Leslie Lamport",
+      "doi": "10.1145/214451.214456",
+      "cited_by_count": 3034,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=3,034) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2144639741",
@@ -13118,6 +13202,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=7,800) via antig-thinkpad."
     },
     {
+      "id": "OA_W4231918747",
+      "title": "Congestion avoidance and control",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "Van L. Jacobson",
+      "doi": "10.1145/52324.52356",
+      "cited_by_count": 3813,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=3,813) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4248578633",
       "title": "A case for redundant arrays of inexpensive disks (RAID)",
       "authors": "David A. Patterson; Garth A. Gibson; Randy Howard Katz",
@@ -13450,6 +13548,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1989, cited=3,292) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2073440460",
+      "title": "Analysis and simulation of a fair queueing algorithm",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "Alan J. Demers; Srinivasan Keshav; Scott J. Shenker",
+      "doi": "10.1145/75246.75248",
+      "cited_by_count": 1981,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=1,981) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2073787051",
@@ -16322,6 +16434,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=838) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2158733823",
+      "title": "Random early detection gateways for congestion avoidance",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Sally Floyd; Van L. Jacobson",
+      "doi": "10.1109/90.251892",
+      "cited_by_count": 6920,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=6,920) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W267114332",
       "title": "The Comparative Method",
       "year": 1993,
@@ -17425,6 +17551,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1995, cited=11,997) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2098375698",
+      "title": "Link-sharing and resource management models for packet networks",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Sally Floyd; Van L. Jacobson",
+      "doi": "10.1109/90.413212",
+      "cited_by_count": 1080,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=1,080) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2101789093",
@@ -66028,6 +66168,90 @@
     {
       "source": "OA_W1964583968",
       "target": "OA_W2070716620",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995875735",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158733823",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4231918747",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073440460",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090331681",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098375698",
+      "target": "OA_W2101838603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103953153",
+      "target": "OA_W2154004999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131053137",
+      "target": "OA_W2154004999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013173096",
+      "target": "OA_W2154004999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023408771",
+      "target": "OA_W2154004999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005774723",
+      "target": "OA_W2154004999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013892304",
+      "target": "OA_W2154004999",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

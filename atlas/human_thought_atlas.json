@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T01:39:40Z",
+  "generatedAt": "2026-12-28T01:49:43Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2598,
-    "totalEdges": 3344,
+    "totalNodes": 2610,
+    "totalEdges": 3356,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 888,
-    "completedRounds": 213,
-    "lastUpdatedAt": "2026-12-28T01:39:40Z"
+    "swarmNodes": 900,
+    "completedRounds": 214,
+    "lastUpdatedAt": "2026-12-28T01:49:43Z"
   },
   "nodes": [
     {
@@ -4991,6 +4991,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=432) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1968245656",
+      "title": "Edge and Curve Detection for Visual Scene Analysis",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Azriel Rosenfeld; M. Thurston",
+      "doi": "10.1109/t-c.1971.223290",
+      "cited_by_count": 897,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=897) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1976624377",
       "title": "Belief in the law of small numbers.",
       "year": 1971,
@@ -6646,6 +6660,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=288) via antig-thinkpad."
     },
     {
+      "id": "OA_W2033266778",
+      "title": "A hierarchical data structure for picture processing",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": "Steven L. Tanimoto; Theodoros E Pavlidis",
+      "doi": "10.1016/s0146-664x(75)80003-7",
+      "cited_by_count": 559,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=559) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2062082009",
       "title": "Electrochemical photo and solar cells principles and some experiments",
       "year": 1975,
@@ -6814,6 +6842,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=758); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1592576206",
+      "title": "The Common Structure of Statistical Models of Truncation, Sample Selection and Limited Dependent Variables and a Simple Estimator for Such Models",
+      "year": 1976,
+      "domain": "Math & GameTheory",
+      "authors": "James J. Heckman",
+      "doi": null,
+      "cited_by_count": 6172,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1976, cited=6,172) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982070737",
@@ -7008,6 +7050,20 @@
       "cited_by_count": 18073,
       "openalex_id": "https://openalex.org/W2156186849",
       "ref_count": 11
+    },
+    {
+      "id": "OA_W1530383550",
+      "title": "Structural Pattern Recognition",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Theodosios Pavlidis",
+      "doi": "10.1007/978-3-642-88304-0",
+      "cited_by_count": 1156,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1977, cited=1,156) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1555806226",
@@ -7354,6 +7410,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=2,764); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7028756869",
+      "title": "Fractals: form, chance and dimension",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Benoît B. Mandelbrot",
+      "doi": null,
+      "cited_by_count": 3088,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1977, cited=3,088) via antig-thinkpad-v2."
     },
     {
       "id": "H_VYGOTSKY_1978",
@@ -8371,6 +8441,20 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2013573118",
+      "title": "Edge and region analysis for digital image data",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "Robert M. Haralick",
+      "doi": "10.1016/0146-664x(80)90004-0",
+      "cited_by_count": 228,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=228) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053170335",
       "title": "Gravitation, gauge theories and differential geometry",
       "year": 1980,
@@ -8835,6 +8919,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=1,006) via antig-thinkpad."
     },
     {
+      "id": "OA_W2074163268",
+      "title": "Fast filter transform for image processing",
+      "year": 1981,
+      "domain": "Math & GameTheory",
+      "authors": "Peter J. Burt",
+      "doi": "10.1016/0146-664x(81)90092-7",
+      "cited_by_count": 673,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=673) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2085261163",
       "title": "Random sample consensus: a paradigm for model fitting with applications to image analysis and automated cartography",
       "authors": "Martin A. Fischler; Robert C. Bolles",
@@ -9190,6 +9288,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141,
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=7,582); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2055214654",
+      "title": "An Investigation of the Robustness of the Tobit Estimator to Non-Normality",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": "Abbas Arabmazar; Peter Schmidt",
+      "doi": "10.2307/1912776",
+      "cited_by_count": 360,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1982, cited=360) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060809214",
@@ -9950,6 +10062,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 TopAncestor (Physics; cited_by=1,579); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2058701836",
+      "title": "Consistent Sets of Estimates for Regressions with Errors in All Variables",
+      "year": 1984,
+      "domain": "Math & GameTheory",
+      "authors": "Steven Klepper; Edward E. Leamer",
+      "doi": "10.2307/1911466",
+      "cited_by_count": 405,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1984, cited=405) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2083130939",
@@ -12227,6 +12353,34 @@
       "summary": "Swarm-ingested landmark (1988, cited=851) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2078658856",
+      "title": "Root-N-Consistent Semiparametric Regression",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Peter M. Robinson",
+      "doi": "10.2307/1912705",
+      "cited_by_count": 3124,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1988, cited=3,124) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2085217482",
+      "title": "Identification of Binary Response Models",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Charles F. Manski",
+      "doi": "10.1080/01621459.1988.10478655",
+      "cited_by_count": 362,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1988, cited=362) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2100677568",
       "title": "Learning to Predict by the Methods of Temporal Differences",
       "authors": "Richard S. Sutton",
@@ -12530,6 +12684,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1989, cited=1,425) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2014940670",
+      "title": "Choosing among Alternative Nonexperimental Methods for Estimating the Impact of Social Programs: The Case of Manpower Training",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "authors": "James J. Heckman; V. Joseph Hotz",
+      "doi": "10.1080/01621459.1989.10478848",
+      "cited_by_count": 1319,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=1,319) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2016589492",
@@ -64096,6 +64264,90 @@
     {
       "source": "OA_W2017197542",
       "target": "OA_W2346505350",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1592576206",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078658856",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014940670",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058701836",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085217482",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055214654",
+      "target": "OA_W1574539612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7028756869",
+      "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1530383550",
+      "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968245656",
+      "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074163268",
+      "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033266778",
+      "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013573118",
+      "target": "OA_W2036259465",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

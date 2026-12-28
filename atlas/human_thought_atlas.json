@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T14:28:44Z",
+  "generatedAt": "2026-12-28T14:34:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3071,
-    "totalEdges": 3949,
+    "totalNodes": 3081,
+    "totalEdges": 3959,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1329,
-    "completedRounds": 265,
-    "lastUpdatedAt": "2026-12-28T14:28:44Z"
+    "swarmNodes": 1339,
+    "completedRounds": 266,
+    "lastUpdatedAt": "2026-12-28T14:34:37Z"
   },
   "nodes": [
     {
@@ -1023,6 +1023,20 @@
       "summary": "Swarm-ingested landmark (1937, cited=1,482) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1995696119",
+      "title": "The Structure of Electronic Excitation Levels in Insulating Crystals",
+      "year": 1937,
+      "domain": "Chemistry & Materials",
+      "authors": "Gregory H. Wannier",
+      "doi": "10.1103/physrev.52.191",
+      "cited_by_count": 2996,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1937, cited=2,996) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2060310070",
       "title": "Wave Functions in a Periodic Potential",
       "year": 1937,
@@ -1679,6 +1693,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1949, cited=402) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2005751635",
+      "title": "Electrons in Perturbed Periodic Lattices",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "J. C. Slater",
+      "doi": "10.1103/physrev.76.1592",
+      "cited_by_count": 368,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1949, cited=368) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2015278484",
@@ -2504,6 +2532,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=1,702) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2062254317",
+      "title": "Electrical Properties of Silicon Containing Arsenic and Boron",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "François Morin; J. P. Maita",
+      "doi": "10.1103/physrev.96.28",
+      "cited_by_count": 1148,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1954, cited=1,148) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2063938814",
       "title": "Theory of Donor and Acceptor States in Silicon and Germanium",
       "year": 1954,
@@ -2558,6 +2600,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1954, cited=761) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4241967703",
+      "title": "Wave Functions for Impurity Levels",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "G. F. Koster; J. C. Slater",
+      "doi": "10.1103/physrev.95.1167",
+      "cited_by_count": 893,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1954, cited=893) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W180622774",
@@ -23537,6 +23593,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=1,533) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1975795717",
+      "title": "Bright organic electroluminescent devices having a metal-doped electron-injecting layer",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": "Junji Kido; Toshio Matsumoto",
+      "doi": "10.1063/1.122612",
+      "cited_by_count": 668,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1998, cited=668) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975846642",
       "title": "Boosting the margin: a new explanation for the effectiveness of voting methods",
       "authors": "Peter L. Bartlett; Yoav Freund; Wee Sun Lee et al.",
@@ -23632,6 +23702,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=490) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008283894",
+      "title": "Low voltage organic light emitting diodes featuring doped phthalocyanine as hole transport material",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": "Jan Blochwitz; Martin Pfeiffer; Torsten Fritz; Karl Leo",
+      "doi": "10.1063/1.121982",
+      "cited_by_count": 597,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1998, cited=597) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2011208902",
       "title": "Entanglement of Formation of an Arbitrary State of Two Qubits",
       "year": 1998,
@@ -23692,6 +23776,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 9,
       "summary": "Round-9 high-impact landmark seed (Engineering & Hardware; cited_by=5,582); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2027763631",
+      "title": "Controlled doping of phthalocyanine layers by cosublimation with acceptor molecules: A systematic Seebeck and conductivity study",
+      "year": 1998,
+      "domain": "Chemistry & Materials",
+      "authors": "Martin Pfeiffer; André Beyer; Torsten Fritz; Karl Leo",
+      "doi": "10.1063/1.122718",
+      "cited_by_count": 364,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1998, cited=364) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2035413341",
@@ -24330,6 +24428,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=17,948); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969849763",
+      "title": "Energy Level Alignment and Interfacial Electronic Structures at Organic/Metal and Organic/Organic Interfaces",
+      "year": 1999,
+      "domain": "Chemistry & Materials",
+      "authors": "Hisao Ishii; Kiyoshi Sugiyama; Eisuke Ito; Kazuhiko Seki",
+      "doi": "10.1002/(sici)1521-4095(199906)11:8<605::aid-adma605>3.0.co;2-q",
+      "cited_by_count": 3398,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1999, cited=3,398) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977670750",
@@ -25275,6 +25387,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=1,021) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1994653827",
+      "title": "Density functional theory study of the geometric structure and energetics of triphenylamine-based hole-transporting molecules",
+      "year": 2000,
+      "domain": "Chemistry & Materials",
+      "authors": "Massimo Malagoli; Jean‐Luc Brédas",
+      "doi": "10.1016/s0009-2614(00)00757-0",
+      "cited_by_count": 515,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2000, cited=515) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1998065025",
       "title": "Entanglement and quantum computation with ions in thermal motion",
       "year": 2000,
@@ -26147,6 +26273,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 144,
       "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,938); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2019039785",
+      "title": "Device physics of organic light-emitting diodes based on molecular materials",
+      "year": 2001,
+      "domain": "Chemistry & Materials",
+      "authors": "Wolfgang Brütting; Stefan Berleb; Anton G. Mückl",
+      "doi": "10.1016/s1566-1199(01)00009-x",
+      "cited_by_count": 756,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2001, cited=756) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021085547",
@@ -74857,6 +74997,76 @@
     {
       "source": "OA_W2017290750",
       "target": "OA_W2110798204",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995696119",
+      "target": "OA_W2063938814",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062254317",
+      "target": "OA_W2063938814",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4241967703",
+      "target": "OA_W2063938814",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005751635",
+      "target": "OA_W2063938814",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969849763",
+      "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019039785",
+      "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975795717",
+      "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008283894",
+      "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994653827",
+      "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027763631",
+      "target": "OA_W2089686892",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

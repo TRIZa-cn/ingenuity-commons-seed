@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T01:49:43Z",
+  "generatedAt": "2026-12-28T01:59:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2610,
-    "totalEdges": 3356,
+    "totalNodes": 2620,
+    "totalEdges": 3368,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 900,
-    "completedRounds": 214,
-    "lastUpdatedAt": "2026-12-28T01:49:43Z"
+    "swarmNodes": 910,
+    "completedRounds": 215,
+    "lastUpdatedAt": "2026-12-28T01:59:53Z"
   },
   "nodes": [
     {
@@ -12162,6 +12162,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=2,332) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2017977879",
+      "title": "Locally Weighted Regression: An Approach to Regression Analysis by Local Fitting",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "William S. Cleveland; Susan J. Devlin",
+      "doi": "10.1080/01621459.1988.10478639",
+      "cited_by_count": 6669,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1988, cited=6,669) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029875668",
       "title": "New semiconductor device physics in polymer diodes and transistors",
       "year": 1988,
@@ -13590,6 +13604,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=648) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2116142303",
+      "title": "A scheme for real-time channel establishment in wide-area networks",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "D. Ferrari; D.C. Verma",
+      "doi": "10.1109/49.53013",
+      "cited_by_count": 1112,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=1,112) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2138484437",
       "title": "Identification and control of dynamical systems using neural networks",
       "authors": "Kumpati S. Narendra; K. Parthasarathy",
@@ -14468,6 +14496,20 @@
       "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=343); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1625504505",
+      "title": "An analysis of Bayesian classifiers",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Pat Langley; Wayne Iba; Kevin Thompson",
+      "doi": null,
+      "cited_by_count": 1528,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=1,528) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1628017834",
       "title": "Evaluating the Accuracy of Sampling-Based Approaches to the Calculation of Posterior Moments",
       "year": 1992,
@@ -14850,6 +14892,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1992, cited=18,395) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2104820473",
+      "title": "Supporting real-time applications in an Integrated Services Packet Network: architecture and mechanism",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "David D. Clark; Scott J. Shenker; Lixia Zhang",
+      "doi": "10.1145/144179.144199",
+      "cited_by_count": 833,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=833) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2107790757",
@@ -15513,6 +15569,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=1,828) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2090331681",
+      "title": "RSVP: a new resource ReSerVation Protocol",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Lixia Zhang; S. Deering; Deborah L. Estrin; Scott J. Shenker; Daniel Zappala",
+      "doi": "10.1109/65.238150",
+      "cited_by_count": 1524,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=1,524) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2092755522",
       "title": "The visible differences predictor: an algorithm for the assessment of image fidelity",
       "authors": "Scott J. Daly",
@@ -15677,6 +15747,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=1,834) via antig-thinkpad."
     },
     {
+      "id": "OA_W1520252399",
+      "title": "An Introduction to Computational Learning Theory",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Michael J. Kearns; Umesh V. Vazirani",
+      "doi": "10.7551/mitpress/3897.001.0001",
+      "cited_by_count": 2062,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=2,062) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1541048963",
       "title": "Systematic Reviews: Rationale for systematic reviews",
       "year": 1994,
@@ -15785,6 +15869,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1994, cited=2,656) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1970131865",
+      "title": "TCP and explicit congestion notification",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Sally Floyd",
+      "doi": "10.1145/205511.205512",
+      "cited_by_count": 1148,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=1,148) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981349122",
@@ -17045,6 +17143,20 @@
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=2,210); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1985690171",
+      "title": "The expectation-maximization algorithm",
+      "year": 1996,
+      "domain": "Systems & Standards",
+      "authors": "Todd K. Moon",
+      "doi": "10.1109/79.543975",
+      "cited_by_count": 3785,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=3,785) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1986215651",
       "title": "Assessing the quality of reports of randomized clinical trials: Is blinding necessary?",
       "year": 1996,
@@ -17335,6 +17447,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1996, cited=249) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2101838603",
+      "title": "Receiver-driven layered multicast",
+      "year": 1996,
+      "domain": "Systems & Standards",
+      "authors": "Steven McCanne; Van L. Jacobson; Martin Vetterli",
+      "doi": "10.1145/248156.248168",
+      "cited_by_count": 903,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=903) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2107726111",
@@ -18306,6 +18432,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1998, cited=2,225) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1924689489",
+      "title": "Naive (Bayes) at forty: The independence assumption in information retrieval",
+      "year": 1998,
+      "domain": "Systems & Standards",
+      "authors": "David D. Lewis",
+      "doi": "10.1007/bfb0026666",
+      "cited_by_count": 2614,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1998, cited=2,614) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975846642",
@@ -64348,6 +64488,90 @@
     {
       "source": "OA_W2013573118",
       "target": "OA_W2036259465",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017977879",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1512098439",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985690171",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1924689489",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1520252399",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1625504505",
+      "target": "OA_W2109722477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W238861864",
+      "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090331681",
+      "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970131865",
+      "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116142303",
+      "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101838603",
+      "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2104820473",
+      "target": "OA_W1999497459",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

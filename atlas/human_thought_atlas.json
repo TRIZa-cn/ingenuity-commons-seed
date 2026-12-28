@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T02:41:30Z",
+  "generatedAt": "2026-12-28T02:50:01Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2654,
-    "totalEdges": 3412,
+    "totalNodes": 2666,
+    "totalEdges": 3424,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 944,
-    "completedRounds": 219,
-    "lastUpdatedAt": "2026-12-28T02:41:30Z"
+    "swarmNodes": 956,
+    "completedRounds": 220,
+    "lastUpdatedAt": "2026-12-28T02:50:01Z"
   },
   "nodes": [
     {
@@ -3134,6 +3134,20 @@
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=3,498); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1519425272",
+      "title": "The Amino Acid Sequence of Egg White Lysozyme",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Robert E. Canfield",
+      "doi": "10.1016/s0021-9258(18)67888-3",
+      "cited_by_count": 816,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1963, cited=816) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1546171873",
       "title": "Little Science, Big Science",
       "year": 1963,
@@ -3266,6 +3280,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1963, cited=1,573) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2396159587",
+      "title": "The Sequence of Amino Acid Residues in Bovine Pancreatic Ribonuclease: Revisions and Confirmations",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Derek G. Smyth; William H. Stein; Stanford Moore",
+      "doi": "10.1016/s0021-9258(19)83984-4",
+      "cited_by_count": 621,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1963, cited=621) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2798461040",
@@ -3688,6 +3716,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=322) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1997898533",
+      "title": "Amino-Acid Sequence of Sperm Whale Myoglobin",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "authors": "Allen B. Edmundson",
+      "doi": "10.1038/205883a0",
+      "cited_by_count": 423,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1965, cited=423) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013823004",
       "title": "Randomized Response: A Survey Technique for Eliminating Evasive Answer Bias",
       "authors": "Stanley Leon Warner",
@@ -3893,6 +3935,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=612) via antig-thinkpad."
     },
     {
+      "id": "OA_W4299735549",
+      "title": "Evolving Genes and Proteins",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "authors": "",
+      "doi": "10.1016/c2013-0-11981-2",
+      "cited_by_count": 208,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1965, cited=208) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W626101837",
       "title": "Foundations of plasma dynamics",
       "year": 1965,
@@ -3949,6 +4005,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1966, cited=13,144) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1967627390",
+      "title": "An improved method of testing for evolutionary homology",
+      "year": 1966,
+      "domain": "Biology & Med",
+      "authors": "Walter M. Fitch",
+      "doi": "10.1016/s0022-2836(66)80258-9",
+      "cited_by_count": 347,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1966, cited=347) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1969703606",
@@ -4154,6 +4224,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1967, cited=249) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1990030779",
+      "title": "Fine Structure of RNA Codewords Recognized by Bacterial, Amphibian, and Mammalian Transfer RNA",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "Richard E. Marshall; C. Thomas Caskey; Marshall W. Nirenberg",
+      "doi": "10.1126/science.155.3764.820",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1967, cited=157) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991133427",
@@ -17147,6 +17231,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=2,692) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2111149452",
+      "title": "The number needed to treat: a clinically useful measure of treatment effect",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Richard J. Cook; David L. Sackett",
+      "doi": "10.1136/bmj.310.6977.452",
+      "cited_by_count": 1943,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1995, cited=1,943) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2117260615",
       "title": "Managing update conflicts in Bayou, a weakly connected replicated storage system",
       "authors": "Doug Terry; Marvin M. Theimer; Karin Petersen et al.",
@@ -22995,6 +23093,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=981); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1979862336",
+      "title": "Mutations in VKORC1 cause warfarin resistance and multiple coagulation factor deficiency type 2",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "authors": "Simone Rost; Andreas Fregin; Vytautas Ivaškevičius; Ernst Conzelmann; Konstanze Hörtnagel",
+      "doi": "10.1038/nature02214",
+      "cited_by_count": 1293,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Nursing",
+      "summary": "Swarm-ingested landmark (2004, cited=1,293) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981723834",
       "title": "Robust model predictive control of constrained linear systems with bounded disturbances",
       "authors": "D.Q. Mayne; Maria Marta Seron; Saša V. Raković",
@@ -23183,6 +23295,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 136,
       "summary": "Round-136 HighImpactSeed (Physics; cited_by=75,342); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2104488513",
+      "title": "A polymorphism in the VKORC1 gene is associated with an interindividual variability in the dose-anticoagulant effect of warfarin",
+      "year": 2004,
+      "domain": "Biology & Med",
+      "authors": "Giovanna D’Andrea; Rosa D’Ambrosio; Pasquale Di Perna; Massimiliano Chetta; Rosa Santacroce",
+      "doi": "10.1182/blood-2004-06-2111",
+      "cited_by_count": 787,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (2004, cited=787) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2104692292",
@@ -23938,6 +24064,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 154,
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=680); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2043674997",
+      "title": "Effect of VKORC1 Haplotypes on Transcriptional Regulation and Warfarin Dose",
+      "year": 2005,
+      "domain": "Biology & Med",
+      "authors": "Michael John Rieder; Alex P. Reiner; Brian F. Gage; Deborah A. Nickerson; Charles S. Eby",
+      "doi": "10.1056/nejmoa044503",
+      "cited_by_count": 1543,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (2005, cited=1,543) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060704337",
@@ -25203,6 +25343,20 @@
       "summary": "Swarm-ingested landmark (2007, cited=1,524) via antig-thinkpad."
     },
     {
+      "id": "OA_W2098699324",
+      "title": "Medication Use Leading to Emergency Department Visits for Adverse Drug Events in Older Adults",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "authors": "Daniel S. Budnitz; Nadine Shehab; Scott R. Kegler; Chesley L. Richards Jr.",
+      "doi": "10.7326/0003-4819-147-11-200712040-00006",
+      "cited_by_count": 709,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2007, cited=709) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2100729338",
       "title": "Authentic materials and authenticity in foreign language learning",
       "authors": "Alexander Gilmore",
@@ -25639,6 +25793,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=6,015); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1977280638",
+      "title": "CYP4F2 genetic variant alters required warfarin dose",
+      "year": 2008,
+      "domain": "Biology & Med",
+      "authors": "Michael D. Caldwell; Tarif A. Awad; Julie A. Johnson; Brian F. Gage; Mat Falkowski",
+      "doi": "10.1182/blood-2007-11-122010",
+      "cited_by_count": 548,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (2008, cited=548) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979308046",
@@ -65356,6 +65524,90 @@
     {
       "source": "OA_W2074159779",
       "target": "OA_W2071264748",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1519425272",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2396159587",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997898533",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967627390",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4299735549",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990030779",
+      "target": "OA_W2074231493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111149452",
+      "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043674997",
+      "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979862336",
+      "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2104488513",
+      "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098699324",
+      "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977280638",
+      "target": "OA_W1515782956",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

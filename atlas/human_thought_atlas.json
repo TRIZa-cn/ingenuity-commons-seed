@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T01:59:53Z",
+  "generatedAt": "2026-12-28T02:10:14Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2620,
-    "totalEdges": 3368,
+    "totalNodes": 2627,
+    "totalEdges": 3380,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 910,
-    "completedRounds": 215,
-    "lastUpdatedAt": "2026-12-28T01:59:53Z"
+    "swarmNodes": 917,
+    "completedRounds": 216,
+    "lastUpdatedAt": "2026-12-28T02:10:14Z"
   },
   "nodes": [
     {
@@ -16341,6 +16341,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=2,314) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1984627351",
+      "title": "Adiabatic Cooling of Cesium to 700 nK in an Optical Lattice",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Anders Kastberg; William D. Phillips; Steven L. Rolston; R. J. C. Spreeuw; Poul S. Jessen",
+      "doi": "10.1103/physrevlett.74.1542",
+      "cited_by_count": 324,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=324) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1985536898",
       "title": "Gravitational waves from inspiraling compact binaries: Parameter estimation using second-post-Newtonian waveforms",
       "year": 1995,
@@ -18133,6 +18147,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,690); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W655715115",
+      "title": "Electric-Dipole Polarizabilities of Atoms, Molecules, and Clusters",
+      "year": 1997,
+      "domain": "Hardware",
+      "authors": "Keith D. Bonin; Vitaly V. Kresin",
+      "doi": "10.1142/2962",
+      "cited_by_count": 526,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1997, cited=526) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W84902225",
@@ -21893,6 +21921,20 @@
       "summary": "Round-23 TopAncestor (Computing & AI; OpenAlex cited_by=46,000); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1965664846",
+      "title": "Coherent Transport of Neutral Atoms in Spin-Dependent Optical Lattice Potentials",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Olaf Mandel; Markus Greiner; Artur Widera; Tim Rom; Theodor W. Hänsch",
+      "doi": "10.1103/physrevlett.91.010407",
+      "cited_by_count": 582,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=582) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966700487",
       "title": "Coherent Quantum Dynamics of a Superconducting Flux Qubit",
       "year": 2003,
@@ -23173,6 +23215,20 @@
       "summary": "Round-42 TopAncestor (Computing & AI; OpenAlex cited_by=1,246); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1875695870",
+      "title": "Fermionic Atoms in a Three Dimensional Optical Lattice: Observing Fermi Surfaces, Dynamics, and Interactions",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "Michael Köhl; Henning Moritz; Thilo Stöferle; Kenneth Günter; Tilman Esslinger",
+      "doi": "10.1103/physrevlett.94.080403",
+      "cited_by_count": 822,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2005, cited=822) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1964327662",
       "title": "PHOTOS Monte Carlo: a precision tool for QED correctionsin Z and W decays",
       "year": 2005,
@@ -23220,6 +23276,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (2005, cited=259) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1973464533",
+      "title": "Controlled Single-Photon Emission from a Single Trapped Two-Level Atom",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "Benoît Darquié; Matthew P. A. Jones; Jos Dingjan; Jérôme Beugnon; Silvia Bergamini",
+      "doi": "10.1126/science.1113394",
+      "cited_by_count": 340,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2005, cited=340) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978337436",
@@ -27965,6 +28035,20 @@
       "summary": "Round-49 TopDescendant (Biology & Med; OpenAlex cited_by=10,739); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W753012316",
+      "title": "Torch7: A Matlab-like Environment for Machine Learning",
+      "year": 2011,
+      "domain": "Hardware",
+      "authors": "Ronan Collobert; Koray Kavukcuoglu; Clément Farabet",
+      "doi": null,
+      "cited_by_count": 1616,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2011, cited=1,616) via antig-thinkpad-v2."
+    },
+    {
       "id": "B_CRISPR_2012",
       "title": "A Programmable Dual-RNA-Guided DNA Endonuclease (CRISPR-Cas9)",
       "authors": "M. Jinek; E. Charpentier; J. Doudna et al.",
@@ -29463,6 +29547,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2014, cited=3,813) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1598866093",
+      "title": "One weird trick for parallelizing convolutional neural networks",
+      "year": 2014,
+      "domain": "Hardware",
+      "authors": "Alex Krizhevsky",
+      "doi": "10.48550/arxiv.1404.5997",
+      "cited_by_count": 1637,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2014, cited=1,637) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1667652561",
@@ -64572,6 +64670,90 @@
     {
       "source": "OA_W2104820473",
       "target": "OA_W1999497459",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1686810756",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487583988",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1591801644",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1667652561",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1598866093",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W753012316",
+      "target": "OA_W2384495648",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007391198",
+      "target": "OA_W2013013942",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1875695870",
+      "target": "OA_W2013013942",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965664846",
+      "target": "OA_W2013013942",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W655715115",
+      "target": "OA_W2013013942",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973464533",
+      "target": "OA_W2013013942",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984627351",
+      "target": "OA_W2013013942",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

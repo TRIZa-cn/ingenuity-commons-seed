@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T04:10:05Z",
+  "generatedAt": "2026-12-28T04:19:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2743,
-    "totalEdges": 3505,
+    "totalNodes": 2751,
+    "totalEdges": 3516,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1033,
-    "completedRounds": 228,
-    "lastUpdatedAt": "2026-12-28T04:10:05Z"
+    "swarmNodes": 1041,
+    "completedRounds": 229,
+    "lastUpdatedAt": "2026-12-28T04:19:37Z"
   },
   "nodes": [
     {
@@ -5207,6 +5207,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=687) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2144717132",
+      "title": "A Mobile Automaton: An Application of Artificial Intelligence Techniques",
+      "year": 1969,
+      "domain": "World Models",
+      "authors": "Nils J. Nilsson",
+      "doi": "10.21236/ada459660",
+      "cited_by_count": 526,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1969, cited=526) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2145821613",
       "title": "BCPL: a tool for compiler writing and system programming",
       "authors": "Martin Richards",
@@ -7748,6 +7762,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=210) via antig-thinkpad."
     },
     {
+      "id": "OA_W2058662585",
+      "title": "Nesting two-dimensional shapes in rectangular modules",
+      "year": 1976,
+      "domain": "World Models",
+      "authors": "Michael Adamowicz; Antonio Albano",
+      "doi": "10.1016/0010-4485(76)90006-3",
+      "cited_by_count": 238,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1976, cited=238) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2101773087",
       "title": "Modern Wiener-Hopf design of optimal controllers--Part II: The multivariable case",
       "authors": "Dante C. Youla; H. Jabr; J. Bongiorno",
@@ -7923,6 +7951,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1977, cited=1,209) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1581527321",
+      "title": "Collision Detection and Avoidance in Computer Controlled Manipulators",
+      "year": 1977,
+      "domain": "World Models",
+      "authors": "Shriram Mahabal Udupa",
+      "doi": "10.7907/2e18-0e29",
+      "cited_by_count": 220,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=220) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1656795039",
@@ -8825,6 +8867,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1979, cited=1,623) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1991461030",
+      "title": "Interference detection among solids and surfaces",
+      "year": 1979,
+      "domain": "World Models",
+      "authors": "John W. Boyse",
+      "doi": "10.1145/359046.359048",
+      "cited_by_count": 301,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1979, cited=301) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2011039300",
@@ -11331,6 +11387,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=1,484) via antig-thinkpad."
     },
     {
+      "id": "OA_W2002695800",
+      "title": "Internal model control. 2. Design procedure for multivariable systems",
+      "year": 1985,
+      "domain": "World Models",
+      "authors": "Carlos E. García; Manfred Morari",
+      "doi": "10.1021/i200029a043",
+      "cited_by_count": 411,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1985, cited=411) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2003398166",
       "title": "Three-dimensional viscous confinement and cooling of atoms by resonance radiation pressure",
       "year": 1985,
@@ -12245,6 +12315,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (World Models; OpenAlex cited_by=1,374); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1587506498",
+      "title": "Robust Model Predictive Control",
+      "year": 1987,
+      "domain": "World Models",
+      "authors": "Peter J. Campo; Manfred Morari",
+      "doi": null,
+      "cited_by_count": 587,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1987, cited=587) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1593907479",
@@ -13788,6 +13872,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1989, cited=698) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1981407883",
+      "title": "Properties of generalized predictive control",
+      "year": 1989,
+      "domain": "World Models",
+      "authors": "D.W. Clarke; Coorous Mohtadi",
+      "doi": "10.1016/0005-1098(89)90053-8",
+      "cited_by_count": 723,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1989, cited=723) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982362492",
@@ -16413,6 +16511,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Physics; cited_by=1,124); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1988918758",
+      "title": "The stability of constrained receding horizon control",
+      "year": 1993,
+      "domain": "World Models",
+      "authors": "James B. Rawlings; Kenneth R. Muske",
+      "doi": "10.1109/9.241565",
+      "cited_by_count": 1194,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=1,194) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990239471",
@@ -67253,6 +67365,83 @@
     {
       "source": "OA_W2039030743",
       "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988718129",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989757707",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988918758",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981407883",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1587506498",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002695800",
+      "target": "OA_W1976410223",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969483458",
+      "target": "OA_W2163178194",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144717132",
+      "target": "OA_W2163178194",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991461030",
+      "target": "OA_W2163178194",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058662585",
+      "target": "OA_W2163178194",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1581527321",
+      "target": "OA_W2163178194",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

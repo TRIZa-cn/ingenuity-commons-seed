@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:40:05Z",
+  "generatedAt": "2026-12-28T03:49:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2718,
-    "totalEdges": 3480,
+    "totalNodes": 2728,
+    "totalEdges": 3490,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1008,
-    "completedRounds": 225,
-    "lastUpdatedAt": "2026-12-28T03:40:05Z"
+    "swarmNodes": 1018,
+    "completedRounds": 226,
+    "lastUpdatedAt": "2026-12-28T03:49:35Z"
   },
   "nodes": [
     {
@@ -234,6 +234,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 7,
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=15); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2001676859",
+      "title": "Die Berechnung optischer und elektrostatischer Gitterpotentiale",
+      "year": 1921,
+      "domain": "Chemistry & Materials",
+      "authors": "P. P. Ewald",
+      "doi": "10.1002/andp.19213690304",
+      "cited_by_count": 7157,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1921, cited=7,157) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032610528",
@@ -542,6 +556,62 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1931, cited=1,672) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1996895697",
+      "title": "Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "John Hasbrouck Van Vleck",
+      "doi": "10.1103/physrev.41.208",
+      "cited_by_count": 537,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1932, cited=537) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1998994494",
+      "title": "The Two-Minima Problem and the Ammonia Molecule",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "David M. Dennison; George Eugène Uhlenbeck",
+      "doi": "10.1103/physrev.41.313",
+      "cited_by_count": 261,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1932, cited=261) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2014836828",
+      "title": "Influence of Crystalline Fields on the Susceptibilities of Salts of Paramagnetic Ions. II. The Iron Group, Especially Ni, Cr and Co",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Schlapp; William George Penney",
+      "doi": "10.1103/physrev.42.666",
+      "cited_by_count": 259,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1932, cited=259) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2082520075",
+      "title": "On the Vibrations of Polyatomic Molecules",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "N. Rosen; Philip Μ. Morse",
+      "doi": "10.1103/physrev.42.210",
+      "cited_by_count": 701,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1932, cited=701) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030255224",
@@ -864,6 +934,20 @@
       "summary": "Swarm-ingested landmark (1937, cited=474) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2011220821",
+      "title": "An Improved Calculation of the Energies of Metallic Li and Na",
+      "year": 1938,
+      "domain": "Chemistry & Materials",
+      "authors": "J. Bardeen",
+      "doi": "10.1063/1.1750270",
+      "cited_by_count": 220,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1938, cited=220) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013125835",
       "title": "The conductivity of thin metallic films according to the electron theory of metals",
       "year": 1938,
@@ -920,6 +1004,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1939, cited=582) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2027642442",
+      "title": "A New Method for Calculating Wave Functions in Crystals",
+      "year": 1940,
+      "domain": "Chemistry & Materials",
+      "authors": "Conyers Herring",
+      "doi": "10.1103/physrev.57.1169",
+      "cited_by_count": 721,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1940, cited=721) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2084312524",
@@ -1197,6 +1295,34 @@
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2078900571",
+      "title": "A Method for Obtaining Electronic Eigenfunctions and Eigenvalues in Solids with An Application to Sodium",
+      "year": 1947,
+      "domain": "Chemistry & Materials",
+      "authors": "Fred C. von der Lage; Hans Albrecht Bethe",
+      "doi": "10.1103/physrev.71.612",
+      "cited_by_count": 578,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1947, cited=578) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2090838661",
+      "title": "On the calculation of the energy of a Bloch wave in a metal",
+      "year": 1947,
+      "domain": "Chemistry & Materials",
+      "authors": "Jan Korringa",
+      "doi": "10.1016/0031-8914(47)90013-x",
+      "cited_by_count": 1796,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1947, cited=1,796) via antig-thinkpad-v2."
+    },
+    {
       "id": "C_SHANNON_1948",
       "title": "A Mathematical Theory of Communication (Information Theory)",
       "authors": "Claude E. Shannon",
@@ -1406,6 +1532,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=11,672); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2947596026",
+      "title": "Quantum mechanics",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "Leonard I. Schiff",
+      "doi": null,
+      "cited_by_count": 1021,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1949, cited=1,021) via antig-thinkpad-v2."
     },
     {
       "id": "M_NASH_1950",
@@ -66728,6 +66868,76 @@
     {
       "source": "OA_W1983452151",
       "target": "OA_W1840847274",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001676859",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090838661",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2947596026",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027642442",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078900571",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011220821",
+      "target": "OA_W1971821930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082520075",
+      "target": "OA_W2124995301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996895697",
+      "target": "OA_W2124995301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998994494",
+      "target": "OA_W2124995301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014836828",
+      "target": "OA_W2124995301",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

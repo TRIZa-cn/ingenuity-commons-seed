@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T08:00:02Z",
+  "generatedAt": "2026-12-28T08:10:03Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2954,
-    "totalEdges": 3784,
+    "totalNodes": 2961,
+    "totalEdges": 3793,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1212,
-    "completedRounds": 250,
-    "lastUpdatedAt": "2026-12-28T08:00:02Z"
+    "swarmNodes": 1219,
+    "completedRounds": 251,
+    "lastUpdatedAt": "2026-12-28T08:10:03Z"
   },
   "nodes": [
     {
@@ -821,6 +821,20 @@
       "summary": "Swarm-ingested landmark (1935, cited=3,978) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1980778096",
+      "title": "The Thomas-Fermi Method for Metals",
+      "year": 1935,
+      "domain": "Physics",
+      "authors": "J. C. Slater; Harry M. Krutter",
+      "doi": "10.1103/physrev.47.559",
+      "cited_by_count": 184,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1935, cited=184) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1984760308",
       "title": "Supraleitung und diamagnetismus",
       "authors": "F. London; Heinz London",
@@ -1143,6 +1157,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1940, cited=721) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1990315750",
+      "title": "On the Dislocation Theory of Plastic Deformation",
+      "year": 1941,
+      "domain": "Physics",
+      "authors": "James S. Koehler",
+      "doi": "10.1103/physrev.60.397",
+      "cited_by_count": 212,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1941, cited=212) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2084312524",
@@ -2420,6 +2448,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=2,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1976064050",
+      "title": "XCIV. Scattering of electrons and holes by charged donors and acceptors in semiconductors",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "R. Dingle",
+      "doi": "10.1080/14786440808561235",
+      "cited_by_count": 489,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1955, cited=489) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1985332128",
@@ -14248,6 +14290,20 @@
       "summary": "Round-143 TopAncestor (Systems & Standards; cited_by=83); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2026737684",
+      "title": "The stability of the fullerenes Cn, with n = 24, 28, 32, 36, 50, 60 and 70",
+      "year": 1987,
+      "domain": "Physics",
+      "authors": "Harold Walter Kroto",
+      "doi": "10.1038/329529a0",
+      "cited_by_count": 1756,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1987, cited=1,756) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027471022",
       "title": "How to play ANY mental game",
       "authors": "Oded Goldreich; Silvio Micali; Avi Wigderson",
@@ -18081,6 +18137,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=4,648) via antig-thinkpad."
     },
     {
+      "id": "OA_W2063509416",
+      "title": "Large-scale synthesis of carbon nanotubes",
+      "year": 1992,
+      "domain": "Physics",
+      "authors": "Thomas W. Ebbesen; Pulickel Madhavapanicker Ajayan",
+      "doi": "10.1038/358220a0",
+      "cited_by_count": 3789,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1992, cited=3,789) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2065247513",
       "title": "Chemical tuning of electroluminescent copolymers to improve emission efficiencies and allow patterning",
       "year": 1992,
@@ -18100,6 +18170,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=793) via antig-thinkpad."
     },
     {
+      "id": "OA_W2067058956",
+      "title": "New one-dimensional conductors: Graphitic microtubules",
+      "year": 1992,
+      "domain": "Physics",
+      "authors": "Noriaki Hamada; Shin‐ichi Sawada; Atsushi Oshiyama",
+      "doi": "10.1103/physrevlett.68.1579",
+      "cited_by_count": 4097,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1992, cited=4,097) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2068267143",
       "title": "Realization of a blue‐light‐emitting device using poly(p‐phenylene)",
       "year": 1992,
@@ -18116,6 +18200,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1992, cited=1,121) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2071709099",
+      "title": "Are fullerene tubules metallic?",
+      "year": 1992,
+      "domain": "Physics",
+      "authors": "John W. Mintmire; Brett I. Dunlap; Carter T White",
+      "doi": "10.1103/physrevlett.68.631",
+      "cited_by_count": 2582,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1992, cited=2,582) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2081938726",
@@ -72064,6 +72162,69 @@
     {
       "source": "OA_W2085819719",
       "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018858346",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W11476871",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067058956",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063509416",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071709099",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026737684",
+      "target": "OA_W2009222800",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976064050",
+      "target": "OA_W2031876963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990315750",
+      "target": "OA_W2031876963",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980778096",
+      "target": "OA_W2031876963",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

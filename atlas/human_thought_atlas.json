@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T07:29:47Z",
+  "generatedAt": "2026-12-28T07:39:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2932,
-    "totalEdges": 3760,
+    "totalNodes": 2943,
+    "totalEdges": 3772,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1190,
-    "completedRounds": 248,
-    "lastUpdatedAt": "2026-12-28T07:29:47Z"
+    "swarmNodes": 1201,
+    "completedRounds": 249,
+    "lastUpdatedAt": "2026-12-28T07:39:49Z"
   },
   "nodes": [
     {
@@ -2168,6 +2168,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=293) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2212384750",
+      "title": "DISCHARGE PATTERNS AND FUNCTIONAL ORGANIZATION OF MAMMALIAN RETINA",
+      "year": 1953,
+      "domain": "Biology & Med",
+      "authors": "Stephen William Kuffler",
+      "doi": "10.1152/jn.1953.16.1.37",
+      "cited_by_count": 3110,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1953, cited=3,110) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2323950924",
       "title": "The λ -Transition in Liquid Helium",
       "authors": "Richard Phillips Feynman",
@@ -2776,6 +2790,34 @@
       "summary": "Swarm-ingested landmark (1957, cited=257) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2034108404",
+      "title": "MAINTAINED ACTIVITY IN THE CAT'S RETINA IN LIGHT AND DARKNESS",
+      "year": 1957,
+      "domain": "Biology & Med",
+      "authors": "Stephen William Kuffler; Richard L. Fitzhugh; Horace Basil Barlow",
+      "doi": "10.1085/jgp.40.5.683",
+      "cited_by_count": 312,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1957, cited=312) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2037316494",
+      "title": "Tungsten Microelectrode for Recording from Single Units",
+      "year": 1957,
+      "domain": "Biology & Med",
+      "authors": "David Hunter Hubel",
+      "doi": "10.1126/science.125.3247.549",
+      "cited_by_count": 957,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1957, cited=957) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037783424",
       "title": "Simple reaction time as a function of time uncertainty.",
       "authors": "Edmund T. Klemmer",
@@ -3031,6 +3073,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=5,863) via antig-thinkpad."
     },
     {
+      "id": "OA_W2086487914",
+      "title": "Electric Responses from the Isolated Retinas of Fishes",
+      "year": 1958,
+      "domain": "Biology & Med",
+      "authors": "Edward F. MacNichol; Gunnar Svaetichin",
+      "doi": "10.1016/0002-9394(58)90053-9",
+      "cited_by_count": 293,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1958, cited=293) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7006091237",
       "title": "Studies In Linear And Non-Linear Programming",
       "year": 1958,
@@ -3130,6 +3186,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1959, cited=3,547) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2103212315",
+      "title": "Receptive fields of single neurones in the cat's striate cortex",
+      "year": 1959,
+      "domain": "Biology & Med",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1113/jphysiol.1959.sp006308",
+      "cited_by_count": 6052,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1959, cited=6,052) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2133087726",
@@ -3248,6 +3318,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1960, cited=840) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2010554296",
+      "title": "Single unit activity in lateral geniculate body and optic tract of unrestrained cats",
+      "year": 1960,
+      "domain": "Biology & Med",
+      "authors": "David Hunter Hubel",
+      "doi": "10.1113/jphysiol.1960.sp006375",
+      "cited_by_count": 432,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1960, cited=432) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032938251",
@@ -14682,6 +14766,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=16,662) via antig-thinkpad."
     },
     {
+      "id": "OA_W1992160731",
+      "title": "Inhibition of pluripotential embryonic stem cell differentiation by purified polypeptides",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Austin G Smith; John K. Heath; Deborah D. Donaldson; Gordon G. Wong; Jean‐François Moreau",
+      "doi": "10.1038/336688a0",
+      "cited_by_count": 2307,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=2,307) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2005373714",
       "title": "Scale and performance in a distributed file system",
       "authors": "John Harrison Howard; Michael L. Kazar; Sherri G. Menees et al.",
@@ -15986,6 +16084,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=776) via antig-thinkpad."
     },
     {
+      "id": "OA_W1979981202",
+      "title": "A POU-domain transcription factor in early stem cells and germ cells of the mammalian embryo",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Mitchell Howard Rosner; M Viganò; Keiko Ozato; Paula M. Timmons; Francoise Poirie",
+      "doi": "10.1038/345686a0",
+      "cited_by_count": 1086,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=1,086) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990517717",
       "title": "The self-organizing map",
       "authors": "Teuvo Kohonen",
@@ -16044,6 +16156,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=1,693); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2004211510",
+      "title": "A novel octamer binding transcription factor is differentially expressed in mouse embryonic cells",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Koji Okamoto; Hitoshi Okazawa; Akihiko Okuda; Masaharu Sakai; Masami Muramatsu",
+      "doi": "10.1016/0092-8674(90)90597-8",
+      "cited_by_count": 840,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=840) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2010939995",
@@ -16108,6 +16234,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=1,067); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2023116564",
+      "title": "New type of POU domain in germ line-specific protein Oct-4",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Hans Robert Schöler; Siegfried Ruppert; Noriaki Suzuki; Kamal Chowdhury; Peter Gruß",
+      "doi": "10.1038/344435a0",
+      "cited_by_count": 864,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=864) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032735854",
@@ -21855,6 +21995,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1998, cited=1,359) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1975751233",
+      "title": "Promotion of Trophoblast Stem Cell Proliferation by FGF4",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Satoshi Tanaka; Tilo Kunath; Anna‐Katerina Hadjantonakis; András Nagy; Janet Rossant",
+      "doi": "10.1126/science.282.5396.2072",
+      "cited_by_count": 1533,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=1,533) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975846642",
@@ -71588,6 +71742,90 @@
     {
       "source": "OA_W2060453713",
       "target": "OA_W2144946856",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103212315",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2212384750",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037316494",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010554296",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034108404",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2086487914",
+      "target": "OA_W2111624873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981088384",
+      "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992160731",
+      "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975751233",
+      "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979981202",
+      "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023116564",
+      "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004211510",
+      "target": "OA_W1608762409",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

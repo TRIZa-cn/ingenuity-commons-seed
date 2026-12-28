@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:49:35Z",
+  "generatedAt": "2026-12-28T03:59:18Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2728,
-    "totalEdges": 3490,
+    "totalNodes": 2731,
+    "totalEdges": 3493,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1018,
-    "completedRounds": 226,
-    "lastUpdatedAt": "2026-12-28T03:49:35Z"
+    "swarmNodes": 1021,
+    "completedRounds": 227,
+    "lastUpdatedAt": "2026-12-28T03:59:18Z"
   },
   "nodes": [
     {
@@ -4821,6 +4821,20 @@
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=855); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2011361905",
+      "title": "Psychology and information",
+      "year": 1968,
+      "domain": "Humanities, Education & Policy",
+      "authors": "George Armitage Miller",
+      "doi": "10.1002/asi.5090190315",
+      "cited_by_count": 79,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1968, cited=79) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2016638271",
       "title": "Kinetics of renaturation of DNA",
       "authors": "James G. Wetmur; Norman Davidson",
@@ -6709,6 +6723,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 65,
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,720); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2162178863",
+      "title": "Critical comments on the programming language Pascal",
+      "year": 1973,
+      "domain": "Humanities, Education & Policy",
+      "authors": "A. N. Habermann",
+      "doi": "10.1007/bf00288652",
+      "cited_by_count": 134,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1973, cited=134) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2259472751",
@@ -10228,6 +10256,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 133,
       "summary": "Round-133 HighImpactSeed (Physics; cited_by=12,016); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2341767296",
+      "title": "Form management",
+      "year": 1982,
+      "domain": "Humanities, Education & Policy",
+      "authors": "D. Tsichritzis",
+      "doi": "10.1145/358557.358578",
+      "cited_by_count": 174,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1982, cited=174) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3137092842",
@@ -66938,6 +66980,27 @@
     {
       "source": "OA_W2014836828",
       "target": "OA_W2124995301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2162178863",
+      "target": "OA_W2611598995",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2341767296",
+      "target": "OA_W2156492599",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011361905",
+      "target": "OA_W2156492599",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

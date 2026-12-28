@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T15:15:00Z",
+  "generatedAt": "2026-12-28T15:24:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3112,
-    "totalEdges": 4000,
+    "totalNodes": 3118,
+    "totalEdges": 4011,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1370,
-    "completedRounds": 270,
-    "lastUpdatedAt": "2026-12-28T15:15:00Z"
+    "swarmNodes": 1376,
+    "completedRounds": 271,
+    "lastUpdatedAt": "2026-12-28T15:24:40Z"
   },
   "nodes": [
     {
@@ -3507,6 +3507,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=479) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1487432464",
+      "title": "A controller to overcome dead time",
+      "year": 1959,
+      "domain": "World Models",
+      "authors": "O. J. M. Smith",
+      "doi": null,
+      "cited_by_count": 1623,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1959, cited=1,623) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1553548964",
       "title": "Studies of polaron motion",
       "year": 1959,
@@ -4583,6 +4597,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1963, cited=469) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W7053169766",
+      "title": "Synthesis of feedback systems",
+      "year": 1963,
+      "domain": "World Models",
+      "authors": "Isaac M. Horowitz",
+      "doi": null,
+      "cited_by_count": 1165,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=1,165) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W97187038",
@@ -7742,6 +7770,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=396) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1975537977",
+      "title": "Stabilization of constraints and integrals of motion in dynamical systems",
+      "year": 1972,
+      "domain": "World Models",
+      "authors": "Joachim W. Baumgarte",
+      "doi": "10.1016/0045-7825(72)90018-7",
+      "cited_by_count": 1869,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=1,869) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990451873",
       "title": "Levels of processing: A framework for memory research",
       "authors": "Fergus I. M. Craik; Robert S. Lockhart",
@@ -10463,6 +10505,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1597009130",
+      "title": "Kinematic geometry of mechanisms",
+      "year": 1978,
+      "domain": "World Models",
+      "authors": "Kenneth H. Hunt",
+      "doi": null,
+      "cited_by_count": 1796,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1978, cited=1,796) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1608662179",
       "title": "Sensory Mechanisms of the Spinal Cord",
       "year": 1978,
@@ -11487,6 +11543,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1980, cited=183) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1966552874",
+      "title": "On-Line Computational Scheme for Mechanical Manipulators",
+      "year": 1980,
+      "domain": "World Models",
+      "authors": "J.Y.S. Luh; M. W. Walker; Richard P. Paul",
+      "doi": "10.1115/1.3149599",
+      "cited_by_count": 1825,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1980, cited=1,825) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1970759640",
@@ -15821,6 +15891,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1987, cited=331) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W639693478",
+      "title": "Robot Dynamics Algorithms",
+      "year": 1987,
+      "domain": "World Models",
+      "authors": "Roy Featherstone",
+      "doi": "10.1007/978-0-387-74315-8",
+      "cited_by_count": 936,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1987, cited=936) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1491853517",
@@ -75788,6 +75872,83 @@
     {
       "source": "OA_W2149473197",
       "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487432464",
+      "target": "OA_W2074159779",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7053169766",
+      "target": "OA_W2074159779",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1536997931",
+      "target": "OA_W2074159779",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014556244",
+      "target": "OA_W2074159779",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3113130260",
+      "target": "OA_W2119359259",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1564897360",
+      "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975537977",
+      "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966552874",
+      "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1597009130",
+      "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W639693478",
+      "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978413780",
+      "target": "OA_W618254468",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

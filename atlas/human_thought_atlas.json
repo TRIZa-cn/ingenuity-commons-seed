@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:34:28Z",
+  "generatedAt": "2026-12-28T21:44:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3176,
-    "totalEdges": 4081,
+    "totalNodes": 3187,
+    "totalEdges": 4092,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1434,
-    "completedRounds": 278,
-    "lastUpdatedAt": "2026-12-28T21:34:28Z"
+    "swarmNodes": 1445,
+    "completedRounds": 279,
+    "lastUpdatedAt": "2026-12-28T21:44:35Z"
   },
   "nodes": [
     {
@@ -466,6 +466,20 @@
       "summary": "Swarm-ingested landmark (1927, cited=7,034) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2100227747",
+      "title": "The evaluation of Gibbs' phase-integral for imperfect gases",
+      "year": 1927,
+      "domain": "Math & GameTheory",
+      "authors": "H. D. Ursell",
+      "doi": "10.1017/s0305004100011191",
+      "cited_by_count": 356,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1927, cited=356) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2146747898",
       "title": "The calculation of atomic fields",
       "year": 1927,
@@ -667,6 +681,20 @@
       "summary": "Swarm-ingested landmark (1931, cited=1,482) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1987152439",
+      "title": "The Equation of State of a Non-ideal Einstein-Bose or Fermi-Dirac Gas",
+      "year": 1932,
+      "domain": "Math & GameTheory",
+      "authors": "George Eugène Uhlenbeck; Leon Gropper",
+      "doi": "10.1103/physrev.41.79",
+      "cited_by_count": 171,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1932, cited=171) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996895697",
       "title": "Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group",
       "year": 1932,
@@ -737,6 +765,20 @@
       "summary": "Swarm-ingested landmark (1932, cited=165) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3165898261",
+      "title": "On the Quantum Correction For Thermodynamic Equilibrium",
+      "year": 1932,
+      "domain": "Math & GameTheory",
+      "authors": "Eugene Paul Wigner",
+      "doi": "10.1103/physrev.40.749",
+      "cited_by_count": 11417,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1932, cited=11,417) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W569283484",
       "title": "Le problème de Cauchy et les équations aux dérivées partielles linéaires hyperboliques",
       "year": 1932,
@@ -749,6 +791,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1932, cited=527) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1990044269",
+      "title": "Quantum Statistics of Almost Classical Assemblies",
+      "year": 1933,
+      "domain": "Math & GameTheory",
+      "authors": "John G. Kirkwood",
+      "doi": "10.1103/physrev.44.31",
+      "cited_by_count": 998,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1933, cited=998) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030255224",
@@ -765,6 +821,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1933, cited=2,081) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2053843075",
+      "title": "Theories of Concentrated Electrolytes.",
+      "year": 1933,
+      "domain": "Math & GameTheory",
+      "authors": "Lars Onsager",
+      "doi": "10.1021/cr60044a006",
+      "cited_by_count": 343,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1933, cited=343) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071128523",
@@ -6994,6 +7064,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=949) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1554127422",
+      "title": "Deep vein thrombosis of the leg. Is there a \"high risk\" group?",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Vijay V. Kakkar; C T Howe; Andrew N Nicolaides; J. T. G. Renney; Maxine Clarke",
+      "doi": "10.1016/s0002-9610(70)80023-x",
+      "cited_by_count": 520,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1970, cited=520) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1574514837",
       "title": "Optimal Control Theory",
       "year": 1970,
@@ -8062,6 +8146,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1972, cited=1,869) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1982511301",
+      "title": "Acute Respiratory Failure in the Adult",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "Henning Pontoppidan; Bennie Geffin; Edward Lowenstein",
+      "doi": "10.1056/nejm197210052871404",
+      "cited_by_count": 352,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1972, cited=352) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990451873",
@@ -11398,6 +11496,20 @@
       "summary": "Swarm-ingested landmark (1979, cited=445) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1977523857",
+      "title": "Variations in mortality by weight among 750,000 men and women",
+      "year": 1979,
+      "domain": "Math & GameTheory",
+      "authors": "Edward A. Lew; Lawrence Garfinkel",
+      "doi": "10.1016/0021-9681(79)90119-x",
+      "cited_by_count": 1280,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1979, cited=1,280) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981365988",
       "title": "On the structure of simple inorganic amorphous solids",
       "year": 1979,
@@ -12062,6 +12174,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=228) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2021919623",
+      "title": "Excessive Mortality and Causes of Death in Morbidly Obese Men",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "Ernst J. Drenick; G S Bale; F Seltzer; D R Johnson",
+      "doi": "10.1001/jama.1980.03300310031018",
+      "cited_by_count": 455,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1980, cited=455) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053170335",
       "title": "Gravitation, gauge theories and differential geometry",
       "year": 1980,
@@ -12393,6 +12519,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=2,744); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971751462",
+      "title": "Obesity and cardiac function.",
+      "year": 1981,
+      "domain": "Math & GameTheory",
+      "authors": "Oreste DE DIVITIIS; Sergio Fazio; Marta Petitto; G Maddalena; Franco Contaldo",
+      "doi": "10.1161/01.cir.64.3.477",
+      "cited_by_count": 426,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1981, cited=426) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975737772",
@@ -12968,6 +13108,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1982, cited=24,600) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1986346567",
+      "title": "Infection and diabetes: The case for glucose control",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": "Elliot J. Rayfield; Mark J. Ault; Gerald T. Keusch; Milton J. Brothers; Charles Nechemias",
+      "doi": "10.1016/0002-9343(82)90511-3",
+      "cited_by_count": 705,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1982, cited=705) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1988718129",
@@ -77251,6 +77405,83 @@
     {
       "source": "OA_W1978460546",
       "target": "OA_W2003938193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977523857",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986346567",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1554127422",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021919623",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971751462",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982511301",
+      "target": "OA_W1981262703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3165898261",
+      "target": "OA_W1970973025",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990044269",
+      "target": "OA_W1970973025",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2100227747",
+      "target": "OA_W1970973025",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053843075",
+      "target": "OA_W1970973025",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987152439",
+      "target": "OA_W1970973025",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

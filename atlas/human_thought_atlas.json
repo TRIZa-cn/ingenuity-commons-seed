@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:01:50Z",
+  "generatedAt": "2026-12-28T21:04:24Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3143,
-    "totalEdges": 4043,
+    "totalNodes": 3151,
+    "totalEdges": 4052,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1401,
-    "completedRounds": 274,
-    "lastUpdatedAt": "2026-12-28T21:01:50Z"
+    "swarmNodes": 1409,
+    "completedRounds": 275,
+    "lastUpdatedAt": "2026-12-28T21:04:24Z"
   },
   "nodes": [
     {
@@ -569,6 +569,20 @@
       "summary": "Swarm-ingested landmark (1930, cited=1,082) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1996552354",
+      "title": "Einige Dispersionsfrequenzen der Alkalihalogenidkristalle im Schumanngebiet",
+      "year": 1930,
+      "domain": "Chemistry & Materials",
+      "authors": "Rudolf Hilsch; Robert Wichard Pohl",
+      "doi": "10.1007/bf01339647",
+      "cited_by_count": 187,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=187) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2134344701",
       "title": "Note on Exchange Phenomena in the Thomas Atom",
       "year": 1930,
@@ -625,6 +639,20 @@
       "summary": "Swarm-ingested landmark (1931, cited=1,672) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2023957325",
+      "title": "On the Transformation of light into Heat in Solids. I",
+      "year": 1931,
+      "domain": "Chemistry & Materials",
+      "authors": "J. Frenkel",
+      "doi": "10.1103/physrev.37.17",
+      "cited_by_count": 1482,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1931, cited=1,482) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996895697",
       "title": "Theory of the Variations in Paramagnetic Anisotropy Among Different Salts of the Iron Group",
       "year": 1932,
@@ -679,6 +707,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1932, cited=701) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2087234980",
+      "title": "Zur Theorie der Absorptionsspektren fester Körper",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "R. Peierls",
+      "doi": "10.1002/andp.19324050803",
+      "cited_by_count": 165,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1932, cited=165) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W569283484",
@@ -14179,6 +14221,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=3,660) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2007823215",
+      "title": "Electrically Conductive Metallomacrocyclic Assemblies",
+      "year": 1985,
+      "domain": "Chemistry & Materials",
+      "authors": "Tobin Jay Marks",
+      "doi": "10.1126/science.227.4689.881",
+      "cited_by_count": 332,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1985, cited=332) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013545053",
       "title": "B Lineage—Specific Interactions of an Immunoglobulin Enhancer with Cellular Factors in Vivo",
       "year": 1985,
@@ -26143,6 +26199,20 @@
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=954); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993392258",
+      "title": "Organic materials for electronic and optoelectronic devices",
+      "year": 2000,
+      "domain": "Chemistry & Materials",
+      "authors": "Yasuhiko Shirota",
+      "doi": "10.1039/a908130e",
+      "cited_by_count": 1842,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2000, cited=1,842) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994557753",
       "title": "Spin Hall Effect in the Presence of Spin Diffusion",
       "year": 2000,
@@ -27013,6 +27083,20 @@
       "summary": "Round-100 TopDescendant (Math & GameTheory; OpenAlex cited_by=3,321); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2004235775",
+      "title": "Controlledp-type doping of polycrystalline and amorphous organic layers: Self-consistent description of conductivity and field-effect mobility by a microscopic percolation model",
+      "year": 2001,
+      "domain": "Chemistry & Materials",
+      "authors": "Bert Maennig; Martin Pfeiffer; A. Nollau; Xin Xiang Zhou; Karl Leo",
+      "doi": "10.1103/physrevb.64.195208",
+      "cited_by_count": 274,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2001, cited=274) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W200434350",
       "title": "A Random Walks View of Spectral Segmentation.",
       "year": 2001,
@@ -27043,6 +27127,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 144,
       "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,938); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2007767168",
+      "title": "Interface electronic structure of organic semiconductors with controlled doping levels",
+      "year": 2001,
+      "domain": "Chemistry & Materials",
+      "authors": "Jan Blochwitz; Torsten Fritz; Martin Pfeiffer; Karl Leo; Dana M. Alloway",
+      "doi": "10.1016/s1566-1199(01)00016-7",
+      "cited_by_count": 335,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2001, cited=335) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2019039785",
@@ -27601,6 +27699,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 154,
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=1,057); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2006319447",
+      "title": "Low-voltage organic electroluminescent devices using pin structures",
+      "year": 2002,
+      "domain": "Chemistry & Materials",
+      "authors": "Jingsong Huang; Martin Pfeiffer; Ansgar G. Werner; Jan Blochwitz; Karl Leo",
+      "doi": "10.1063/1.1432110",
+      "cited_by_count": 407,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2002, cited=407) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007391198",
@@ -76523,6 +76635,69 @@
     {
       "source": "OA_W1978864750",
       "target": "OA_W1975825463",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023957325",
+      "target": "OA_W1995696119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996552354",
+      "target": "OA_W1995696119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087234980",
+      "target": "OA_W1995696119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993392258",
+      "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975795717",
+      "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006319447",
+      "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007767168",
+      "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007823215",
+      "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004235775",
+      "target": "OA_W1968548012",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

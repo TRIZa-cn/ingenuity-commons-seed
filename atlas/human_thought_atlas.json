@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T06:19:58Z",
+  "generatedAt": "2026-12-28T06:30:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2846,
-    "totalEdges": 3637,
+    "totalNodes": 2855,
+    "totalEdges": 3649,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1136,
-    "completedRounds": 241,
-    "lastUpdatedAt": "2026-12-28T06:19:58Z"
+    "swarmNodes": 1145,
+    "completedRounds": 242,
+    "lastUpdatedAt": "2026-12-28T06:30:00Z"
   },
   "nodes": [
     {
@@ -783,6 +783,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1934, cited=628) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1970973025",
+      "title": "Statistical Mechanics of Fluid Mixtures",
+      "year": 1935,
+      "domain": "Math & GameTheory",
+      "authors": "John G. Kirkwood",
+      "doi": "10.1063/1.1749657",
+      "cited_by_count": 3978,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1935, cited=3,978) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1984760308",
@@ -2131,6 +2145,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1953, cited=1,309) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1625910593",
+      "title": "High-Temperature Equation of State by a Perturbation Method. I. Nonpolar Gases",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Robert W. Zwanzig",
+      "doi": "10.1063/1.1740409",
+      "cited_by_count": 3530,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1954, cited=3,530) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1969285894",
@@ -6411,6 +6439,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=1,597) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1590167836",
+      "title": "On the random-cluster model",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "C.M. Fortuin; Piet Kasteleyn",
+      "doi": "10.1016/0031-8914(72)90045-6",
+      "cited_by_count": 2111,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=2,111) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1675757446",
       "title": "Energy Bands for KNi F3 , SrTi O3 , KMo O3 , and KTa O3",
       "year": 1972,
@@ -8210,6 +8252,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=238) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2061832930",
+      "title": "Percolation and cluster distribution. I. Cluster multiple labeling technique and critical concentration algorithm",
+      "year": 1976,
+      "domain": "Math & GameTheory",
+      "authors": "Joseph Hoshen; Raoul Kopelman",
+      "doi": "10.1103/physrevb.14.3438",
+      "cited_by_count": 2250,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=2,250) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2101773087",
       "title": "Modern Wiener-Hopf design of optimal controllers--Part II: The multivariable case",
       "authors": "Dante C. Youla; H. Jabr; J. Bongiorno",
@@ -8366,6 +8422,20 @@
       "cited_by_count": 18073,
       "openalex_id": "https://openalex.org/W2156186849",
       "ref_count": 11
+    },
+    {
+      "id": "OA_W1514415888",
+      "title": "Combinatorial Algorithms: Theory and Practice",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Edward M. Reingold; Jürg Nievergelt; Narsingh Deo",
+      "doi": null,
+      "cited_by_count": 770,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1977, cited=770) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1530383550",
@@ -10763,6 +10833,20 @@
       "summary": "Round-151 TopAncestor (Physics; cited_by=111); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1965511886",
+      "title": "The Potts model",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": "Fa Yueh Wu",
+      "doi": "10.1103/revmodphys.54.235",
+      "cited_by_count": 4257,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1982, cited=4,257) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965780828",
       "title": "Electrogenerated chemiluminescence. 41. Electrogenerated chemiluminescence and chemiluminescence of the Ru(2,21 - bpy)32+-S2O82- system in acetonitrile-water solutions",
       "year": 1982,
@@ -11765,6 +11849,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=2,418) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2017196167",
+      "title": "A unified formulation of the constant temperature molecular dynamics methods",
+      "year": 1984,
+      "domain": "Math & GameTheory",
+      "authors": "Shūichi Nosé",
+      "doi": "10.1063/1.447334",
+      "cited_by_count": 21210,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1984, cited=21,210) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2020999234",
       "title": "Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images",
       "authors": "Stuart Geman; Donald Geman",
@@ -12040,6 +12138,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1985, cited=3,006) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1991794210",
+      "title": "Canonical dynamics: Equilibrium phase-space distributions",
+      "year": 1985,
+      "domain": "Math & GameTheory",
+      "authors": "William Graham Hoover",
+      "doi": "10.1103/physreva.31.1695",
+      "cited_by_count": 26258,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=26,258) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1999349670",
@@ -14399,6 +14511,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 4,
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=12,158); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2131404542",
+      "title": "The pivot algorithm: A highly efficient Monte Carlo method for the self-avoiding walk",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Neal Madras; Alan D. Sokal",
+      "doi": "10.1007/bf01022990",
+      "cited_by_count": 1115,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=1,115) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2148905283",
@@ -69619,6 +69745,90 @@
     {
       "source": "OA_W2006424742",
       "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965511886",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037139490",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061832930",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1590167836",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131404542",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1514415888",
+      "target": "OA_W2023502716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056760934",
+      "target": "OA_W2040008731",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991794210",
+      "target": "OA_W2040008731",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017196167",
+      "target": "OA_W2040008731",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993177346",
+      "target": "OA_W2040008731",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970973025",
+      "target": "OA_W2040008731",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1625910593",
+      "target": "OA_W2040008731",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

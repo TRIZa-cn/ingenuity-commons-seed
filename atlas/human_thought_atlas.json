@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T05:49:42Z",
+  "generatedAt": "2026-12-28T05:59:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2826,
-    "totalEdges": 3609,
+    "totalNodes": 2832,
+    "totalEdges": 3619,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1116,
-    "completedRounds": 238,
-    "lastUpdatedAt": "2026-12-28T05:49:42Z"
+    "swarmNodes": 1122,
+    "completedRounds": 239,
+    "lastUpdatedAt": "2026-12-28T05:59:46Z"
   },
   "nodes": [
     {
@@ -7794,6 +7794,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=559) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2038996007",
+      "title": "Singlet exciton energy transfer in organic solids",
+      "year": 1975,
+      "domain": "Chemistry & Materials",
+      "authors": "Richard C. Powell; Z. G. Soos",
+      "doi": "10.1016/0022-2313(75)90077-0",
+      "cited_by_count": 435,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1975, cited=435) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2039030743",
       "title": "The contribution of inhibitory mechanisms to the receptive field properties of neurones in the striate cortex of the cat.",
       "year": 1975,
@@ -10273,6 +10287,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=282) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2002321281",
+      "title": "The infrared spectrum of interstellar dust: Surface functional groups on carbon",
+      "year": 1981,
+      "domain": "Chemistry & Materials",
+      "authors": "W. W. Duley; D. A. Williams",
+      "doi": "10.1093/mnras/196.2.269",
+      "cited_by_count": 476,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=476) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2004065653",
       "title": "Phthalocyanine organic solar cells: Indium/x-metal free phthalocyanine Schottky barriers",
       "year": 1981,
@@ -11595,6 +11623,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1984, cited=3,565) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2005456343",
+      "title": "The near-infrared continuum emission of visual reflection nebulae",
+      "year": 1984,
+      "domain": "Chemistry & Materials",
+      "authors": "Kris Sellgren",
+      "doi": "10.1086/161733",
+      "cited_by_count": 607,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=607) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008791564",
@@ -12969,6 +13011,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=994) via antig-thinkpad."
     },
     {
+      "id": "OA_W1980525158",
+      "title": "Interstellar diamonds in meteorites",
+      "year": 1987,
+      "domain": "Chemistry & Materials",
+      "authors": "Roy S. Lewis; Tang Ming; John F. Wacker; Edward Anders; Eric B. Steel",
+      "doi": "10.1038/326160a0",
+      "cited_by_count": 811,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1987, cited=811) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981903823",
       "title": "Model Selection and Akaike's Information Criterion (AIC): The General Theory and its Analytical Extensions",
       "authors": "Hamparsum Bozdogan",
@@ -13817,6 +13873,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=411) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1985412529",
+      "title": "Organic Electroluminescent Device with a Three-Layer Structure",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Chihaya Adachi; Shizuo Tokito; Tetsuo Tsutsui; Shōgo Saito",
+      "doi": "10.1143/jjap.27.l713",
+      "cited_by_count": 296,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1988, cited=296) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1987082790",
       "title": "A molecular sieve with eighteen-membered rings",
       "year": 1988,
@@ -13910,6 +13980,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1988, cited=2,332) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2015197255",
+      "title": "Electroluminescence in Organic Films with Three-Layer Structure",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Chihaya Adachi; Shizuo Tokito; Tetsuo Tsutsui; Shōgo Saito",
+      "doi": "10.1143/jjap.27.l269",
+      "cited_by_count": 467,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1988, cited=467) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017977879",
@@ -69143,6 +69227,76 @@
     {
       "source": "OA_W2092931793",
       "target": "OA_W2121044470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W11476871",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980525158",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005456343",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969921866",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002321281",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984745062",
+      "target": "OA_W2067964664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W2061352573",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015197255",
+      "target": "OA_W2061352573",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038996007",
+      "target": "OA_W2061352573",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985412529",
+      "target": "OA_W2061352573",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

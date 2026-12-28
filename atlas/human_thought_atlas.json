@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T08:49:35Z",
+  "generatedAt": "2026-12-28T08:59:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2988,
-    "totalEdges": 3829,
+    "totalNodes": 2998,
+    "totalEdges": 3841,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1246,
-    "completedRounds": 255,
-    "lastUpdatedAt": "2026-12-28T08:49:35Z"
+    "swarmNodes": 1256,
+    "completedRounds": 256,
+    "lastUpdatedAt": "2026-12-28T08:59:49Z"
   },
   "nodes": [
     {
@@ -5331,6 +5331,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=333) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1894661456",
+      "title": "Origin of Testicular Teratomas From Primordial Germ Cells in Mice 2",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "Leroy C. Stevens",
+      "doi": "10.1093/jnci/38.4.549",
+      "cited_by_count": 361,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1967, cited=361) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1972318568",
       "title": "Computer Control of a Paper Machine—an Application of Linear Stochastic Control Theory",
       "year": 1967,
@@ -8602,6 +8616,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=3,504) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1964116721",
+      "title": "Teratocarcinomas as a model system for the study of embryogenesis and neoplasia",
+      "year": 1975,
+      "domain": "Biology & Med",
+      "authors": "Gail R. Martin",
+      "doi": "10.1016/0092-8674(75)90098-7",
+      "cited_by_count": 398,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1975, cited=398) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1964473349",
@@ -12731,6 +12759,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=402) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1540826485",
+      "title": "Pluripotent embryonal carcinoma clones derived from the human teratocarcinoma cell line Tera-2. Differentiation in vivo and in vitro.",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Peter W. Andrews; Ivan Damjanov; Daniela Simón; George S. Banting; Cathleen R. Carlin",
+      "doi": null,
+      "cited_by_count": 648,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=648) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1592591612",
       "title": "An electronic structural model for the emitting MLCT excited states of Ru(bpy)32+ and Os(bpy)32+",
       "year": 1984,
@@ -13662,6 +13704,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=697) via antig-thinkpad."
     },
     {
+      "id": "OA_W1966870518",
+      "title": "Bifunctional messenger RNAs in eukaryotes",
+      "year": 1986,
+      "domain": "Biology & Med",
+      "authors": "Marilyn Kozak",
+      "doi": "10.1016/0092-8674(86)90609-4",
+      "cited_by_count": 430,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1986, cited=430) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1969035154",
       "title": "Evaporative cooling of magnetically trapped and compressed spin-polarized hydrogen",
       "year": 1986,
@@ -14260,6 +14316,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=285); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1977025966",
+      "title": "Expression of the proto-oncogene int-1 is restricted to specific neural cells in the developing mouse embryo",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "David G. Wilkinson; Juliet A. Bailes; Andrew P. McMahon",
+      "doi": "10.1016/0092-8674(87)90664-7",
+      "cited_by_count": 610,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=610) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980300818",
@@ -15057,6 +15127,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=1,934) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1970132032",
+      "title": "A tissue-specific transcription factor containing a homeodomain specifies a pituitary phenotype",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Holly A. Ingraham; Ruoping Chen; Harry J. Mangalam; Harry P. Elsholtz; Sarah E. Flynn",
+      "doi": "10.1016/0092-8674(88)90038-4",
+      "cited_by_count": 1066,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=1,066) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970393749",
       "title": "Ru(II) polypyridine complexes: photophysics, photochemistry, eletrochemistry, and chemiluminescence",
       "year": 1988,
@@ -15139,6 +15223,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=4,382) via antig-thinkpad."
     },
     {
+      "id": "OA_W1979423222",
+      "title": "The POU domain: a large conserved region in the mammalian pit-1, oct-1, oct-2, and Caenorhabditis elegans unc-86 gene products.",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Winship Herr; Richard A. Sturm; Roger G. Clerc; Lynn M. Corcoran; David Baltimore",
+      "doi": "10.1101/gad.2.12a.1513",
+      "cited_by_count": 838,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=838) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983024748",
       "title": "Feature detection in human vision: a phase-dependent energy model",
       "year": 1988,
@@ -15179,6 +15277,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1988, cited=296) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1986503880",
+      "title": "The B-cell-specific Oct-2 protein contains POU box- and homeo box-type domains.",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Roger G. Clerc; Lynn M. Corcoran; Jonathan H. LeBowitz; David Baltimore; Phillip A. Sharp",
+      "doi": "10.1101/gad.2.12a.1570",
+      "cited_by_count": 454,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=454) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1987082790",
@@ -15240,6 +15352,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1988, cited=2,307) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1997317042",
+      "title": "A cloned octamer transcription factor stimulates transcription from lymphoid–specific promoters in non–B cells",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Michael M. Müller; Siegfried Ruppert; Walter Schaffner; Patrick Matthias",
+      "doi": "10.1038/336544a0",
+      "cited_by_count": 471,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=471) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005373714",
@@ -16290,6 +16416,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=1,703); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W233481338",
+      "title": "Octamer binding proteins confer transcriptional activity in early mouse embryogenesis.",
+      "year": 1989,
+      "domain": "Biology & Med",
+      "authors": "Hans Robert Schöler; Rudi Balling; Antonis K. Hatzopoulos; N. Suzuki; Peter Gruß",
+      "doi": "10.1002/j.1460-2075.1989.tb08393.x",
+      "cited_by_count": 381,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1989, cited=381) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W40005850",
@@ -72855,6 +72995,90 @@
     {
       "source": "OA_W2078824085",
       "target": "OA_W2031158625",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979423222",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1540826485",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977025966",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964116721",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W233481338",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1894661456",
+      "target": "OA_W1979981202",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970132032",
+      "target": "OA_W2023116564",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004211510",
+      "target": "OA_W2023116564",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979423222",
+      "target": "OA_W2023116564",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997317042",
+      "target": "OA_W2023116564",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986503880",
+      "target": "OA_W2023116564",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966870518",
+      "target": "OA_W2023116564",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

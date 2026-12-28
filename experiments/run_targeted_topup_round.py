@@ -316,8 +316,9 @@ def main():
 
     pushed = False
     if args.iter % 2 == 0 or args.iter == 8 or rec["p1_after"] >= 800:
+        subprocess.run([sys.executable, "scripts/check_pages_pair.py", "--stage"], cwd=REPO, check=True)
         subprocess.run(
-            ["git", "add", "atlas/", "docs/index.html",
+            ["git", "add", "atlas/",
              "experiments/cish_p0_p1_p2/p1_cross_ecosystem_results.json",
              "experiments/cish_p0_p1_p2/targeted_topup_20261226_log.jsonl"],
             cwd=str(REPO),

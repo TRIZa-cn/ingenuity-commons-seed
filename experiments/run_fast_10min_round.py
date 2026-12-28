@@ -94,8 +94,9 @@ def main():
 
     pushed = False
     if args.iter % 3 == 0 or args.iter == 18:
+        subprocess.run([sys.executable, "scripts/check_pages_pair.py", "--stage"], cwd=REPO, check=True)
         subprocess.run(
-            ["git", "add", "atlas/", "docs/index.html",
+            ["git", "add", "atlas/",
              "experiments/cish_p0_p1_p2/p1_cross_ecosystem_results.json",
              "experiments/cish_p0_p1_p2/fast10m_20261226_log.jsonl",
              "experiments/run_fast_10min_round.py"],

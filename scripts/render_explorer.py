@@ -221,11 +221,27 @@ def render(split=False):
     if split:
         atlas['microGraphs'] = micro
     atlas_js = json.dumps(atlas, ensure_ascii=False, separators=(",",":")).replace("<", "\\u003c")
+    backup = ""
     if split:
         data = atlas_js.encode("utf8")
         revision = hashlib.sha256(data).hexdigest()[:16]
         Path(OUT_HTML).with_name("atlas_data.json").write_bytes(data)
-        atlas_js = f'await fetch("atlas_data.json?v={revision}").then(r => {{if (!r.ok) throw Error("Atlas"); return r.json()}})'
+        backup = '<script id="atlas-backup" type="application/json">' + atlas_js + '</script>'
+        atlas_js = f"""await (async () => {{
+          const local = () => JSON.parse(document.getElementById("atlas-backup").textContent);
+          if (location.protocol === 'file:' || !globalThis.crypto?.subtle) return local();
+          try {{
+            const response = await fetch("atlas_data.json?v={revision}", {{signal: AbortSignal.timeout(6500)}});
+            if (!response.ok) throw Error("HTTP " + response.status);
+            const bytes = await response.arrayBuffer();
+            const sha = new Uint8Array(await crypto.subtle.digest("SHA-256", bytes));
+            if (Array.from(sha, n => n.toString(16).padStart(2,"0")).join("") !== "{hashlib.sha256(data).hexdigest()}") throw Error("Revision mismatch");
+            return JSON.parse(new TextDecoder().decode(bytes));
+          }} catch (error) {{
+            console.warn("Using matching embedded atlas", error.name);
+            return local();
+          }}
+        }})()"""
     micro_js = 'ATLAS.microGraphs' if split else json.dumps(micro, ensure_ascii=False)
 
     html = f"""<!DOCTYPE html>
@@ -556,6 +572,7 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
     <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>尚未发表的科研工作可按 <code>triza.ingenuity.placeholder_commitment.v1</code> 仅提交含 SHA-256 <code>commitmentDigest</code> 的承诺占位（不暴露正文，详见 <code>VOLUNTEER-CONTRIBUTION-GUIDE.md</code>），待正式公开后再追加补全节点与边。</p>
   </div>
 </div>
+{backup}
 <script>
 async function loadAtlas() {{
 const ATLAS = {atlas_js};

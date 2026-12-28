@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T00:19:39Z",
+  "generatedAt": "2026-12-28T00:29:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2551,
-    "totalEdges": 3290,
+    "totalNodes": 2555,
+    "totalEdges": 3297,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 841,
-    "completedRounds": 207,
-    "lastUpdatedAt": "2026-12-28T00:19:39Z"
+    "swarmNodes": 845,
+    "completedRounds": 208,
+    "lastUpdatedAt": "2026-12-28T00:29:37Z"
   },
   "nodes": [
     {
@@ -7128,6 +7128,20 @@
       "summary": "Introduces the Zone of Proximal Development and socially mediated tool-assisted cognition, directly informing human-AI collaborative learning."
     },
     {
+      "id": "OA_W1491554624",
+      "title": "Patterns of Industrial Innovation",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William J. Abernathy; James M. Utterback",
+      "doi": null,
+      "cited_by_count": 4301,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1978, cited=4,301) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1492106702",
       "title": "Model predictive heuristic control",
       "authors": "J. Richalet; A. Rault; J.L. Testud et al.",
@@ -11036,6 +11050,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=4,295); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2042349004",
+      "title": "Science in Action",
+      "year": 1987,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Bruno Latour",
+      "doi": null,
+      "cited_by_count": 9933,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1987, cited=9,933) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2045870530",
@@ -15934,6 +15962,20 @@
       "summary": "Round-98 TopAncestor (Math & GameTheory; OpenAlex cited_by=16,749); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2048002078",
+      "title": "The New production of knowledge: the dynamics of science and research in contemporary societies",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Michael Christopher Gibbons",
+      "doi": "10.5860/choice.32-4463",
+      "cited_by_count": 2461,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1995, cited=2,461) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049910836",
       "title": "Causal Diagrams for Empirical Research",
       "authors": "Judea Pearl",
@@ -15948,6 +15990,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 HighImpactSeed (Math & GameTheory; cited_by=3,170); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2058723611",
+      "title": "Best evidence synthesis: An intelligent alternative to meta-analysis",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert E. Slavin",
+      "doi": "10.1016/0895-4356(94)00097-a",
+      "cited_by_count": 1067,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1995, cited=1,067) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2065297540",
@@ -63060,6 +63116,55 @@
     {
       "source": "OA_W2027860007",
       "target": "OA_W2150291840",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042349004",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1535129021",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1491554624",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048002078",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1927338452",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1900061039",
+      "target": "OA_W1758624913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058723611",
+      "target": "OA_W1966015622",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

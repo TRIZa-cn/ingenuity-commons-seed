@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T00:55:41Z",
+  "generatedAt": "2026-12-28T01:10:19Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2566,
-    "totalEdges": 3309,
+    "totalNodes": 2574,
+    "totalEdges": 3318,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 856,
-    "completedRounds": 209,
-    "lastUpdatedAt": "2026-12-28T00:55:41Z"
+    "swarmNodes": 864,
+    "completedRounds": 210,
+    "lastUpdatedAt": "2026-12-28T01:10:19Z"
   },
   "nodes": [
     {
@@ -1043,6 +1043,20 @@
       "summary": "Swarm-ingested landmark (1945, cited=2,359) via antig-thinkpad."
     },
     {
+      "id": "OA_W1600066860",
+      "title": "Network analysis and feedback amplifier design",
+      "year": 1945,
+      "domain": "Chemistry & Materials",
+      "authors": "H. W. Bode",
+      "doi": null,
+      "cited_by_count": 3324,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1945, cited=3,324) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2088860967",
       "title": "The Measurement of Thermal Radiation at Microwave Frequencies",
       "year": 1946,
@@ -1826,6 +1840,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 51,
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=14,872); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2054316210",
+      "title": "On the Absorption Spectra of Complex Ions II",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "Yukito Tanabe; Satoru Sugano",
+      "doi": "10.1143/jpsj.9.766",
+      "cited_by_count": 1702,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1954, cited=1,702) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W180622774",
@@ -3043,6 +3071,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=2,309) via antig-thinkpad."
     },
     {
+      "id": "OA_W2025969085",
+      "title": "Optical Properties of Semiconductors",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "H. R. Philipp; H. Ehrenreich",
+      "doi": "10.1103/physrev.129.1550",
+      "cited_by_count": 1131,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1963, cited=1,131) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2040623864",
       "title": "On the Numerical Solution of Fredholm Integral Equations of the First Kind by the Inversion of the Linear System Produced by Quadrature",
       "year": 1963,
@@ -3206,6 +3248,20 @@
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,961); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2011942938",
+      "title": "Photoemission Studies of Copper and Silver: Experiment",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Carl N. Berglund; W. E. Spicer",
+      "doi": "10.1103/physrev.136.a1044",
+      "cited_by_count": 481,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1964, cited=481) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2030841140",
       "title": "van der Waals Volumes and Radii",
       "year": 1964,
@@ -3279,6 +3335,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 156,
       "summary": "Round-156 TopAncestor (Math & GameTheory; cited_by=10,170); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2048531892",
+      "title": "Photoemission Studies of Copper and Silver: Theory",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Carl N. Berglund; W. E. Spicer",
+      "doi": "10.1103/physrev.136.a1030",
+      "cited_by_count": 1161,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1964, cited=1,161) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2054959741",
@@ -3450,6 +3520,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 39,
       "summary": "Round-39 TopAncestor (Math & GameTheory; OpenAlex cited_by=4,099); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2048303474",
+      "title": "Dielectric Properties of Cobalt Oxide, Nickel Oxide, and Their Mixed Crystals",
+      "year": 1965,
+      "domain": "Chemistry & Materials",
+      "authors": "K. V. Rao; Alexander Smakula",
+      "doi": "10.1063/1.1714397",
+      "cited_by_count": 521,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1965, cited=521) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050729144",
@@ -11933,6 +12017,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=730) via antig-thinkpad."
     },
     {
+      "id": "OA_W2076581609",
+      "title": "VPI-5: The first molecular sieve with pores larger than 10 Ångstroms",
+      "year": 1988,
+      "domain": "Chemistry & Materials",
+      "authors": "Mark E. Davis; Carlos Saldarriaga; Consuelo Montes; Juan M. Garcés; Cyrus E. Crowder",
+      "doi": "10.1016/s0144-2449(88)80172-6",
+      "cited_by_count": 201,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=201) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2077132176",
       "title": "How to differentiate between non-orthogonal states",
       "year": 1988,
@@ -12176,6 +12274,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1989, cited=4,324) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1967792685",
+      "title": "Physicochemical properties of VPI-5",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": "Mark E. Davis; Consuelo Montes; Paul E. Hathaway; Juan P. Arhancet; Dennis L. Hasha",
+      "doi": "10.1021/ja00193a024",
+      "cited_by_count": 234,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1989, cited=234) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967977241",
@@ -63403,6 +63515,69 @@
     {
       "source": "OA_W4252721808",
       "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1600066860",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054316210",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048531892",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025969085",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048303474",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011942938",
+      "target": "OA_W1980001854",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987082790",
+      "target": "OA_W2055405437",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967792685",
+      "target": "OA_W2055405437",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076581609",
+      "target": "OA_W2055405437",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

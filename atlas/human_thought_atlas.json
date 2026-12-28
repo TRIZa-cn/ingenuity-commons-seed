@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T06:10:18Z",
+  "generatedAt": "2026-12-28T06:19:58Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2838,
-    "totalEdges": 3627,
+    "totalNodes": 2846,
+    "totalEdges": 3637,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1128,
-    "completedRounds": 240,
-    "lastUpdatedAt": "2026-12-28T06:10:18Z"
+    "swarmNodes": 1136,
+    "completedRounds": 241,
+    "lastUpdatedAt": "2026-12-28T06:19:58Z"
   },
   "nodes": [
     {
@@ -3116,6 +3116,20 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=42,135); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2111624873",
+      "title": "Receptive fields of optic nerve fibres in the spider monkey",
+      "year": 1960,
+      "domain": "Biology & Med",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1113/jphysiol.1960.sp006596",
+      "cited_by_count": 420,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1960, cited=420) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2143101939",
       "title": "The Gradient Projection Method for Nonlinear Programming. Part I. Linear Constraints",
       "year": 1960,
@@ -3543,6 +3557,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1963, cited=1,280) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1839558765",
+      "title": "EFFECTS OF VISUAL DEPRIVATION ON MORPHOLOGY AND PHYSIOLOGY OF CELLS IN THE CAT'S LATERAL GENICULATE BODY",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Torsten Nils Wiesel; David Hunter Hubel",
+      "doi": "10.1152/jn.1963.26.6.978",
+      "cited_by_count": 1500,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1963, cited=1,500) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1870538900",
@@ -5266,6 +5294,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=10,309) via antig-thinkpad."
     },
     {
+      "id": "OA_W1539416494",
+      "title": "The Theory of Cognitive Dissonance: A Current Perspective",
+      "year": 1969,
+      "domain": "Biology & Med",
+      "authors": "Elliot Aronson",
+      "doi": "10.1016/s0065-2601(08)60075-1",
+      "cited_by_count": 1142,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1969, cited=1,142) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1586172726",
       "title": "Estiation theory and applications",
       "year": 1969,
@@ -6903,6 +6945,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Math & GameTheory; OpenAlex cited_by=7,627); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971882196",
+      "title": "The self-concept revisited: Or a theory of a theory.",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "Seymour J. Epstein",
+      "doi": "10.1037/h0034679",
+      "cited_by_count": 1920,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1973, cited=1,920) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980054641",
@@ -8994,6 +9050,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=984) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2029487046",
+      "title": "Learned helplessness in humans: Critique and reformulation.",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "authors": "Lyn Y. Abramson; Martin E. P. Seligman; John D. Teasdale",
+      "doi": "10.1037/0021-843x.87.1.49",
+      "cited_by_count": 9503,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1978, cited=9,503) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047482026",
       "title": "The implementation of reliable distributed multiprocess systems",
       "authors": "Leslie Lamport",
@@ -10738,6 +10808,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=2,203) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1982210139",
+      "title": "Self-efficacy mechanism in human agency.",
+      "year": 1982,
+      "domain": "Biology & Med",
+      "authors": "Albert Bandura",
+      "doi": "10.1037/0003-066x.37.2.122",
+      "cited_by_count": 24600,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1982, cited=24,600) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1988718129",
       "title": "Internal model control. A unifying review and some new results",
       "authors": "Carlos E. García; Manfred Morari",
@@ -11080,6 +11164,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=251) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1971749549",
+      "title": "Adjustment to threatening events: A theory of cognitive adaptation.",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Shelley E. Taylor",
+      "doi": "10.1037/0003-066x.38.11.1161",
+      "cited_by_count": 3940,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1983, cited=3,940) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978636515",
@@ -11637,6 +11735,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1984, cited=607) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006424742",
+      "title": "Causes and effects of causal attribution.",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Reid Hastie",
+      "doi": "10.1037/0022-3514.46.1.44",
+      "cited_by_count": 788,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1984, cited=788) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008791564",
@@ -69437,6 +69549,76 @@
     {
       "source": "OA_W1996174552",
       "target": "OA_W1970131865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116360511",
+      "target": "OA_W1757333299",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1870538900",
+      "target": "OA_W1757333299",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1839558765",
+      "target": "OA_W1757333299",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111624873",
+      "target": "OA_W1757333299",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982210139",
+      "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029487046",
+      "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971749549",
+      "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971882196",
+      "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1539416494",
+      "target": "OA_W1935421882",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006424742",
+      "target": "OA_W1935421882",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

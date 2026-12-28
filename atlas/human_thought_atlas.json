@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T08:29:32Z",
+  "generatedAt": "2026-12-28T08:41:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2976,
-    "totalEdges": 3814,
+    "totalNodes": 2985,
+    "totalEdges": 3826,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1234,
+    "swarmNodes": 1243,
     "completedRounds": 253,
-    "lastUpdatedAt": "2026-12-28T08:29:32Z"
+    "lastUpdatedAt": "2026-12-28T08:41:04Z"
   },
   "nodes": [
     {
@@ -23671,6 +23671,20 @@
       "summary": "Models knowledge-based innovation as an evolutionary Triple Helix of co-evolving universities, industry, and public governance."
     },
     {
+      "id": "OA_W134049450",
+      "title": "Experts recommend minimum nurse staffing standards for nursing facilities in the United States",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Charlene A. Harrington; Christine Tassone Kovner; Mathy D. Mezey; Jeanie Schmit Kayser-Jones; Sarah Greene Burger",
+      "doi": "10.1093/geront/40.1.5",
+      "cited_by_count": 290,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2000, cited=290) via v-1c26c444."
+    },
+    {
       "id": "OA_W1485280399",
       "title": "Curvelets: A Surprisingly Effective Nonadaptive Representation for Objects with Edges",
       "authors": "Emmanuel J. Candès; David L. Donoho",
@@ -24019,6 +24033,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=224) via antig-thinkpad."
     },
     {
+      "id": "OA_W1972852676",
+      "title": "Beyond ‘unloving care’: linking human resource management and patient care quality in nursing homes",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Susan Eaton",
+      "doi": "10.1080/095851900339774",
+      "cited_by_count": 267,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2000, cited=267) via v-1c26c444."
+    },
+    {
       "id": "OA_W1973308526",
       "title": "PARAMESH: A parallel adaptive mesh refinement community toolkit",
       "year": 2000,
@@ -24047,6 +24075,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=10,462); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979423827",
+      "title": "Meta-analysis of Observational Studies in Epidemiology A Proposal for Reporting",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Donna Fox Stroup; J A Berlin; S C Morton; Ingram Olkin; G. David Williamson",
+      "doi": "10.1001/jama.283.15.2008",
+      "cited_by_count": 21899,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2000, cited=21,899) via v-1c26c444."
     },
     {
       "id": "OA_W1980516378",
@@ -24751,6 +24793,20 @@
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=6,138); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1566135517",
+      "title": "Modeling the Shape of the Scene: A Holistic Representation of the Spatial Envelope",
+      "year": 2001,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Aude Oliva; Antonio B. Torralba",
+      "doi": "10.1023/a:1011139631724",
+      "cited_by_count": 7257,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2001, cited=7,257) via v-1c26c444."
+    },
+    {
       "id": "OA_W1603307924",
       "title": "The brainweb: Phase synchronization and large-scale integration",
       "authors": "Francisco J. Varela; J.-P. Lachaux; Eugenio Rodríguez et al.",
@@ -25301,6 +25357,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2001, cited=7,641) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1510384301",
+      "title": "An Introduction to Quality Assurance in Health Care",
+      "year": 2002,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Avedis Donabedian",
+      "doi": "10.1093/oso/9780195158090.001.0001",
+      "cited_by_count": 1919,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2002, cited=1,919) via v-1c26c444."
     },
     {
       "id": "OA_W1513618424",
@@ -26073,6 +26143,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopAncestor (Cybersecurity; OpenAlex cited_by=488); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1591420938",
+      "title": "Nursing roles and levels of practice: a framework for differentiating between elementary, specialist and advancing nursing practice",
+      "year": 2003,
+      "domain": "Humanities, Education & Policy",
+      "authors": "William M. Daly; Ros Carnwell",
+      "doi": "10.1046/j.1365-2702.2003.00690.x",
+      "cited_by_count": 333,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Health Professions",
+      "summary": "Swarm-ingested landmark (2003, cited=333) via v-1c26c444."
     },
     {
       "id": "OA_W159524162",
@@ -29678,6 +29762,20 @@
       "summary": "Swarm-ingested landmark (2007, cited=1,207) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W611810312",
+      "title": "Synthesizing Qualitative and Quantitative Health Research: A Guide to Methods",
+      "year": 2007,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Catherine J. Pope; Nicholas Mays; Jennie Popay",
+      "doi": null,
+      "cited_by_count": 686,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2007, cited=686) via v-1c26c444."
+    },
+    {
       "id": "OA_W6907659760",
       "title": "Scan Primitives for GPU Computing",
       "authors": "Shubhabrata Sengupta; Harris, Mark; Zhang, Yao et al.",
@@ -30649,6 +30747,20 @@
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=1,029); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2031489346",
+      "title": "The Pascal Visual Object Classes (VOC) Challenge",
+      "year": 2009,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Mark Everingham; Luc Van Gool; Christopher K. I. Williams; John Michael Winn; Andrew Zisserman",
+      "doi": "10.1007/s11263-009-0275-4",
+      "cited_by_count": 24156,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2009, cited=24,156) via v-1c26c444."
+    },
+    {
       "id": "OA_W2031533839",
       "title": "Fully homomorphic encryption using ideal lattices",
       "authors": "Craig Gentry",
@@ -31539,6 +31651,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 127,
       "summary": "Round-127 TopAncestor (Computing & AI; cited_by=2,771); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2017814585",
+      "title": "SUN database: Large-scale scene recognition from abbey to zoo",
+      "year": 2010,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Jianxiong Xiao; James H. Hays; Krista A. Ehinger; Aude Oliva; Antonio B. Torralba",
+      "doi": "10.1109/cvpr.2010.5539970",
+      "cited_by_count": 4940,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=4,940) via v-1c26c444."
     },
     {
       "id": "OA_W2018904782",
@@ -72585,6 +72711,90 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979423827",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W1510384301",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W611810312",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W1591420938",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W134049450",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W1972852676",
+      "target": "OA_W1978876197",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W2108598243",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W2031489346",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W1566135517",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W2017814585",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W2110764733",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W2120419212",
+      "target": "OA_W2031342017",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-1c26c444"
     }
   ]
 }

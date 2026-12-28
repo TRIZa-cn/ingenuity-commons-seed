@@ -1,25 +1,25 @@
 {
   "schema": "triza.tic.machine_first_manifest.v1",
-  "generated_utc": "2026-12-28T07:03:55Z",
+  "generated_utc": "2026-12-28T08:41:06Z",
   "counts": {
-    "atlas_nodes": 2907,
-    "atlas_edges": 3728,
+    "atlas_nodes": 2985,
+    "atlas_edges": 3826,
     "p1_fulltext_edges": 6781,
-    "two_hop_paths_in_atlas": 9325
+    "two_hop_paths_in_atlas": 9446
   },
   "compression_vs_json": {
-    "atlas_shards_jsonl_bytes": 2070291,
-    "atlas_monolithic_json_bytes": 2559502,
-    "atlas_parquet_plus_csr_bytes": 223102,
-    "atlas_compression_ratio_vs_monolithic": 11.47,
-    "p1_json_bytes": 4961037,
+    "atlas_shards_jsonl_bytes": 2116135,
+    "atlas_monolithic_json_bytes": 2549715,
+    "atlas_parquet_plus_csr_bytes": 226519,
+    "atlas_compression_ratio_vs_monolithic": 11.26,
+    "p1_json_bytes": 4809432,
     "p1_parquet_bytes": 91140,
-    "p1_compression_ratio": 54.43
+    "p1_compression_ratio": 52.77
   },
   "latency_benchmarks_ms": {
-    "parse_raw_jsonl_shards_ms": 59.39,
-    "duckdb_parquet_cross_domain_join_ms": 113.01,
-    "csr_full_graph_2hop_scan_ms": 25.86
+    "parse_raw_jsonl_shards_ms": 62.05,
+    "duckdb_parquet_cross_domain_join_ms": 28.48,
+    "csr_full_graph_2hop_scan_ms": 9.04
   },
   "top_cross_domain_bridges": [
     {
@@ -60,30 +60,26 @@
     {
       "src_domain": "Computing & AI",
       "dst_domain": "Hardware",
-      "edges": 27
+      "edges": 29
     }
   ],
   "artifacts": {
     "nodes.parquet": {
-      "bytes": 150279,
-      "sha256": "733c280be093d35dfbe9ba719f202cecd53c85b20966d0ba6cb7a1930f32d55d"
+      "bytes": 153991,
+      "sha256": "44eed7383b9b1e977b10705ba2b22e6b96f75820c5e896a870d820d3f8ca095d"
     },
     "edges.parquet": {
-      "bytes": 49126,
-      "sha256": "dd5b42ee02eaa1a7c8ec031b6f63f3ea418bf17ada76ab4d2e8b53e6b0c55dc7"
+      "bytes": 50337,
+      "sha256": "5413396d36feadca7d8c9b09c47cf55b8445fed42450acce9ae0926249742ced"
     },
     "graph_csr.npz": {
-      "bytes": 23697,
-      "sha256": "27e32e42de0016b40f8c6f03cc035bc2a4d8c9378b50193d35b0151b89830bcb"
+      "bytes": 22191,
+      "sha256": "f0b9e021e864ffc691f7eef2a755bdda2b706b65bd3a0db206f26d9a16c027a3"
     },
     "p1_audit_edges.parquet": {
       "bytes": 91140,
       "sha256": "0746b811c286ff05ffcceb840654b20b0cba29b58e21d76d5a2d3dadb4b8b59d"
-    },
-    "first_principles.parquet": {
-      "bytes": 13965,
-      "sha256": "046e62cb2c5854429916ea5b97eeaa91c7aced549c9017f8af17bd842a2ece63"
     }
   },
-  "merkle_root_sha256": "e89c8920c6f599c5efb80828fe18aa1cae077b4af04b533f62314f95f7163b26"
+  "merkle_root_sha256": "72393ec36170a3cdcc3ae81812296c3bf9e91b812ff9f14fb5e34695ef754dbc"
 }

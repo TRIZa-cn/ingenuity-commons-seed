@@ -7,10 +7,12 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ('docs/index.html','docs/atlas_data.json','docs/river.html','docs/river-cyber.html')
+PAGES = ('docs/explorer.html','docs/atlas_data.json','docs/river.html','docs/river-cyber.html','docs/index.html')
 
 
 def check(read):
+    if read('docs/index.html') != read('docs/river.html') or b'href="explorer.html"' not in read('docs/index.html'):
+        raise ValueError('The homepage must be the current river with its deep analysis link')
     page = read(PAGES[0]).decode()
     raw = read(PAGES[1])
     digest = hashlib.sha256(raw).hexdigest()

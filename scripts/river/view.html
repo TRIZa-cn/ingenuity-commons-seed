@@ -1,5 +1,8 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>倕思薪火 · 演进脉络</title><style>html,body{margin:0;background:#080f1d} #tic-app .tic{min-height:680px;height:100dvh;border-radius:0} @media(max-width:650px){#tic-app .tic{min-height:740px}}</style></head><body>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>倕思薪火 · 演进脉络</title><style>html,body{margin:0;background:#080f1d} #tic-app .tic{min-height:680px;height:100dvh;border-radius:0} @media(max-width:650px){#tic-app .tic{min-height:740px}}.tic .tc-deep{color:var(--aqua,#64eada);min-height:36px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+@media(max-width:670px){.tic .tc-modelabel{display:none}.tic .tc-tools{margin-left:auto}.tic .tc-tools .tc-deep{font-size:12px;padding-inline:6px}.tic .tc-tools .tc-cy{display:none}}
+@media(max-width:370px){.tic .tc-brand small{display:none}.tic .tc-tools{gap:1px}.tic .tc-head{gap:3px}}
+</style></head><body>
 <style>
 .tic, .tic *{box-sizing:border-box}
 .tic{container-type:inline-size;--fg:#edf3ff;--weak:#93a6c1;--faint:#788ca6;--mint:#5de3cf;--line:#203044;--pad:clamp(20px,2.55vw,56px);position:relative;isolation:isolate;height:660px;display:flex;flex-direction:column;overflow:hidden;background:#080f1d;color:var(--fg);font:14px/1.45 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;text-align:left;letter-spacing:0;border-radius:12px;color-scheme:dark;font-variant-numeric:tabular-nums}
@@ -181,6 +184,9 @@
 @media(max-width:460px){.tic .tc-modelabel{display:none}.tic .tc-tools{margin-left:auto}}
 @media(prefers-reduced-motion:reduce){.tic *{transition:none!important}}
 
+.tic .tc-deep{color:var(--aqua,#64eada);min-height:36px;display:inline-flex;align-items:center;text-decoration:none;white-space:nowrap}
+@media(max-width:670px){.tic .tc-modelabel{display:none}.tic .tc-tools{margin-left:auto}.tic .tc-tools .tc-deep{font-size:12px;padding-inline:6px}.tic .tc-tools .tc-cy{display:none}}
+@media(max-width:370px){.tic .tc-brand small{display:none}.tic .tc-tools{gap:1px}.tic .tc-head{gap:3px}}
 </style>
 <main id="tic-app"><section  aria-label="论文路线图"><div class="tic" data-mode="0"></div></section></main>
 <script>
@@ -250,7 +256,7 @@ function setup(el,init){
  const cut=()=>Math.round(el.getBoundingClientRect().width);
  el.innerHTML=`<header class="tc-head"><div class="tc-brand">${mark}<div><strong>倕思薪火</strong><small>INGENUITY COMMONS</small></div></div>
 <div class="tc-modelabel">${icon(icons[mode],18)}${modes[mode]}</div>
- <div class="tc-tools"><a class="soft" href="river-cyber.html">安全星河</a>${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
+ <div class="tc-tools"><a class="soft tc-deep" href="explorer.html">深度谱系分析</a><a class="soft tc-cy" href="river-cyber.html">安全星河</a>${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
  <div class="tc-top"></div><div class="tc-area"></div><div class="tc-lower"></div>
  <footer class="tc-foot"></footer><div class="tc-popup" hidden></div><div class="tc-shade" hidden></div><aside class="tc-panel" hidden aria-label="文献资料"></aside><div class="tc-tip" hidden></div>`;
  const area=Q('.tc-area'),top=Q('.tc-top'),lower=Q('.tc-lower'),pop=Q('.tc-popup'),panel=Q('.tc-panel'),shade=Q('.tc-shade'),tipBox=Q('.tc-tip');

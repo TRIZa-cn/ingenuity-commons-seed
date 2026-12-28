@@ -9,7 +9,7 @@ import unittest
 class ExplorerAssets(unittest.TestCase):
     def test_split_explorer_snapshot(self):
         root = Path(__file__).resolve().parents[1]
-        page = (root / "docs/index.html").read_text(encoding="utf-8")
+        page = (root / "docs/explorer.html").read_text(encoding="utf-8")
         if 'fetch("atlas_data.json' not in page:
             self.assertIn("const ATLAS = {", page)
             return

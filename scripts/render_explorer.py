@@ -33,7 +33,7 @@ REPO_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ATLAS_JSON = os.path.join(REPO_ROOT, "atlas", "human_thought_atlas.json")
 AMEND_DIR = os.path.join(REPO_ROOT, "atlas", "amendments")
 MICRO_DIR = os.path.join(REPO_ROOT, "atlas", "micro_graphs")
-OUT_HTML = os.path.join(REPO_ROOT, "docs", "index.html")
+OUT_HTML = os.path.join(REPO_ROOT, "docs", "explorer.html")
 
 STOPWORDS = {
     "a", "an", "the", "of", "in", "on", "for", "to", "and", "or", "with", "by",
@@ -216,6 +216,9 @@ def render(split=False):
         from render_river_cyber import render as render_cyber
     render_cyber(atlas, datetime.now(timezone.utc).date().isoformat(),
                  os.path.join(os.path.dirname(OUT_HTML), "river-cyber.html"))
+    # The default homepage and the explicit river URL use the exact same snapshot.
+    folder = Path(OUT_HTML).parent
+    (folder / "index.html").write_bytes((folder / "river.html").read_bytes())
     enrich_contribution_shares(atlas)
     micro = load_micro_graphs()
     if split:
@@ -373,7 +376,7 @@ def render(split=False):
   <div class="controls">
     <a href="river-cyber.html" style="color:#0f766e">安全星河</a>
     <a href="https://triza.cn/tic/" style="color:#0f766e">任务认领</a>
-    <a href="river.html" style="display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;background:linear-gradient(90deg,#0f766e,#0284c7);color:#fff;font-size:12px;font-weight:600;text-decoration:none;box-shadow:0 0 12px rgba(82,236,207,0.35)" title="切换安淇设计的「人类思想的历史长河 · 演进脉络」星河视图">🌌 演进脉络（星河视图）</a>
+    <a href="index.html" style="display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;background:linear-gradient(90deg,#0f766e,#0284c7);color:#fff;font-size:12px;font-weight:600;text-decoration:none;box-shadow:0 0 12px rgba(82,236,207,0.35)" title="切换安淇设计的「人类思想的历史长河 · 演进脉络」星河视图">🌌 演进脉络（首页）</a>
     <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>
     <select id="searchScope" title="选择搜索视角">
       <option value="all">全部视角</option>

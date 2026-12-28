@@ -21,4 +21,4 @@ jobs:
       - name: Rebuild with all metadata amendments and compare the serialized snapshot
         run: |
           python -B scripts/render_explorer.py --split
-          git diff --exit-code --stat -- docs/atlas_data.json docs/index.html
+          git diff --exit-code --stat -- docs/atlas_data.json docs/index.html docs/explorer.html docs/river.html

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T22:14:27Z",
+  "generatedAt": "2026-12-28T22:24:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3214,
-    "totalEdges": 4123,
+    "totalNodes": 3221,
+    "totalEdges": 4135,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1472,
-    "completedRounds": 282,
-    "lastUpdatedAt": "2026-12-28T22:14:27Z"
+    "swarmNodes": 1479,
+    "completedRounds": 283,
+    "lastUpdatedAt": "2026-12-28T22:24:28Z"
   },
   "nodes": [
     {
@@ -3956,6 +3956,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1959, cited=3,547) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2040156526",
+      "title": "Large Molecules in Carbon Vapor",
+      "year": 1959,
+      "domain": "Physics",
+      "authors": "Kenneth S. Pitzer; Enrico Clementi",
+      "doi": "10.1021/ja01526a010",
+      "cited_by_count": 467,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1959, cited=467) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2054191565",
@@ -17418,6 +17432,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=824) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2033822300",
+      "title": "Photophysics of buckminsterfullerene and other carbon cluster ions",
+      "year": 1988,
+      "domain": "Physics",
+      "authors": "Sean C. O’Brien; J. R. Heath; Robert F. Curl; R. E. Smalley",
+      "doi": "10.1063/1.454640",
+      "cited_by_count": 560,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=560) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2040251389",
       "title": "The framework topology of zeolite beta",
       "year": 1988,
@@ -19588,6 +19616,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=30,356) via antig-thinkpad."
     },
     {
+      "id": "OA_W1983382833",
+      "title": "Molecular Self-Assembly and Nanochemistry: a Chemical Strategy for the Synthesis of Nanostructures",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "George M. Whitesides; John P. Mathias; Christopher T. Seto",
+      "doi": "10.1126/science.1962191",
+      "cited_by_count": 4243,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1991, cited=4,243) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1984186949",
       "title": "Emotion And Adaptation",
       "authors": "Richard S. Lazarus",
@@ -19929,6 +19971,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=2,378) via antig-thinkpad."
     },
     {
+      "id": "OA_W2057937320",
+      "title": "Fullerenes with metals inside",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "Yan Chai; Ting Guo; Changming Jin; Robert E. Haufler; L. P. F. Chibante",
+      "doi": "10.1021/j100173a002",
+      "cited_by_count": 1429,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1991, cited=1,429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2059342964",
       "title": "Impact of the vertical SOI 'DELTA' structure on planar device technology",
       "authors": "Digh Hisamoto; T. Kaga; E. Takeda",
@@ -20127,6 +20183,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1991, cited=374) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4245104830",
+      "title": "Gas Discharge Physics",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "Yu. P. Raǐzer",
+      "doi": "10.1007/978-3-642-61247-3",
+      "cited_by_count": 5288,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=5,288) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W603131179",
@@ -21267,6 +21337,20 @@
       "summary": "Round-128 TopAncestor (Physics; cited_by=1,124); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1987044546",
+      "title": "Bénard Cells and Taylor Vortices",
+      "year": 1993,
+      "domain": "Physics",
+      "authors": "E. L. Koschmieder",
+      "doi": null,
+      "cited_by_count": 758,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=758) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1988918758",
       "title": "The stability of constrained receding horizon control",
       "year": 1993,
@@ -22185,6 +22269,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1994, cited=411) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2056931374",
+      "title": "Purification of nanotubes",
+      "year": 1994,
+      "domain": "Physics",
+      "authors": "Thomas W. Ebbesen; Pulickel Madhavapanicker Ajayan; Hidefumi Hiura; Katsumi Tanigaki",
+      "doi": "10.1038/367519a0",
+      "cited_by_count": 564,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1994, cited=564) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2057631921",
@@ -78077,6 +78175,90 @@
     {
       "source": "OA_W2158240273",
       "target": "OA_W1976678415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018858346",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4245104830",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063509416",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057937320",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987044546",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056931374",
+      "target": "OA_W1978864750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018858346",
+      "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W11476871",
+      "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983382833",
+      "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033822300",
+      "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969921866",
+      "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040156526",
+      "target": "OA_W2065424643",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

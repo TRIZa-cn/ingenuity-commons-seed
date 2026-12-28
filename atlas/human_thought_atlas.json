@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T02:50:01Z",
+  "generatedAt": "2026-12-28T03:01:09Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2666,
-    "totalEdges": 3424,
+    "totalNodes": 2675,
+    "totalEdges": 3433,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 956,
-    "completedRounds": 220,
-    "lastUpdatedAt": "2026-12-28T02:50:01Z"
+    "swarmNodes": 965,
+    "completedRounds": 221,
+    "lastUpdatedAt": "2026-12-28T03:01:09Z"
   },
   "nodes": [
     {
@@ -2401,6 +2401,20 @@
       "summary": "Round-48 TopAncestor (Computing & AI; OpenAlex cited_by=618); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2069736034",
+      "title": "The Measurement of Meaning",
+      "year": 1957,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Charles Egerton Osgood; George J. Suci; Percy H. Tannenbaum",
+      "doi": null,
+      "cited_by_count": 12045,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1957, cited=12,045) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2226728039",
       "title": "Discussion of Experimental Proof for the Paradox of Einstein, Rosen, and Podolsky",
       "authors": "David Böhm; Yakir Aharonov",
@@ -4459,6 +4473,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=748) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1602667807",
+      "title": "Automatic information organization and retrieval",
+      "year": 1968,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gerard Salton",
+      "doi": null,
+      "cited_by_count": 1151,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1968, cited=1,151) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1613274888",
       "title": "Radiofrequency Spectroscopy of Stored Ions I: Storage",
       "year": 1968,
@@ -4549,6 +4577,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (Computing & AI; OpenAlex cited_by=17,314); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979346010",
+      "title": "Computer Evaluation of Indexing and Text Processing",
+      "year": 1968,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gerard Salton; Michael E. Lesk",
+      "doi": "10.1145/321439.321441",
+      "cited_by_count": 659,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1968, cited=659) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1985607989",
@@ -5559,6 +5601,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1971, cited=286) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2107668593",
+      "title": "Automatic keyword classification for information retrieval",
+      "year": 1971,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Karen Spärck Jones",
+      "doi": null,
+      "cited_by_count": 343,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=343) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2119730958",
@@ -7772,6 +7828,20 @@
       "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=8,812); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2440755",
+      "title": "Principles of Compiler Design",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Alfred V. Aho; Jeffrey David Ullman",
+      "doi": null,
+      "cited_by_count": 302,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1977, cited=302) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4235903336",
       "title": "In search of useful theory of innovation",
       "year": 1977,
@@ -8125,6 +8195,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 HighImpactSeed (Cybersecurity; OpenAlex cited_by=2,743); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2611598995",
+      "title": "The C Programming Language",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Brian W. Kernighan; Dennis M. Ritchie",
+      "doi": null,
+      "cited_by_count": 2153,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=2,153) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3137220996",
@@ -9814,6 +9898,20 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=1,709); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W112089985",
+      "title": "Designing for usability---key principles and what designers think",
+      "year": 1983,
+      "domain": "Humanities, Education & Policy",
+      "authors": "John D. Gould; Clayton Lewis",
+      "doi": "10.1145/800045.801579",
+      "cited_by_count": 2497,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=2,497) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1583833196",
       "title": "Neuronlike adaptive elements that can solve difficult learning control problems",
       "authors": "Andrew G. Barto; Richard S. Sutton; Charles W. Anderson",
@@ -10228,6 +10326,20 @@
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,389); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2156492599",
+      "title": "How do people organize their desks? Implications for the design of office information systems",
+      "year": 1983,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Thomas W. Malone",
+      "doi": "10.1145/357423.357430",
+      "cited_by_count": 1020,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1983, cited=1,020) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W50190571",
       "title": "The evaluation of text editors: methodology and empirical results.",
       "year": 1983,
@@ -10334,6 +10446,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,993); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969152782",
+      "title": "An iterative design methodology for user-friendly natural language office information applications",
+      "year": 1984,
+      "domain": "Humanities, Education & Policy",
+      "authors": "John F. Kelley",
+      "doi": "10.1145/357417.357420",
+      "cited_by_count": 978,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=978) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990360714",
@@ -65608,6 +65734,69 @@
     {
       "source": "OA_W1977280638",
       "target": "OA_W1515782956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1602667807",
+      "target": "OA_W2144211451",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979346010",
+      "target": "OA_W2144211451",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2107668593",
+      "target": "OA_W2144211451",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069736034",
+      "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W112089985",
+      "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2611598995",
+      "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2156492599",
+      "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969152782",
+      "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2440755",
+      "target": "OA_W2051279338",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

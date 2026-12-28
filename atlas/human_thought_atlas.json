@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T07:10:04Z",
+  "generatedAt": "2026-12-28T07:20:01Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2916,
-    "totalEdges": 3739,
+    "totalNodes": 2925,
+    "totalEdges": 3749,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1174,
-    "completedRounds": 246,
-    "lastUpdatedAt": "2026-12-28T07:10:04Z"
+    "swarmNodes": 1183,
+    "completedRounds": 247,
+    "lastUpdatedAt": "2026-12-28T07:20:01Z"
   },
   "nodes": [
     {
@@ -2671,6 +2671,20 @@
       "summary": "Swarm-ingested landmark (1957, cited=1,870) via antig-thinkpad."
     },
     {
+      "id": "OA_W1988562867",
+      "title": "Theoretical Treatment of the Kinetics of Diffusion-Limited Reactions",
+      "year": 1957,
+      "domain": "Chemistry & Materials",
+      "authors": "Thomas R. Waite",
+      "doi": "10.1103/physrev.107.463",
+      "cited_by_count": 956,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1957, cited=956) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2002188998",
       "title": "Nuclear Relaxation in Superconducting Aluminum",
       "authors": "L. Charles Hebel; Charles P. Slichter",
@@ -2975,6 +2989,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=479) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1553548964",
+      "title": "Studies of polaron motion",
+      "year": 1959,
+      "domain": "Chemistry & Materials",
+      "authors": "Theodore D. Holstein",
+      "doi": "10.1016/0003-4916(59)90003-x",
+      "cited_by_count": 3198,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1959, cited=3,198) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1697596806",
       "title": "Identity and the life cycle: Selected papers.",
       "authors": "Erik Homburger Erikson",
@@ -3003,6 +3031,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1959, cited=1,210) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1970868308",
+      "title": "Studies of polaron motion",
+      "year": 1959,
+      "domain": "Chemistry & Materials",
+      "authors": "Theodore D. Holstein",
+      "doi": "10.1016/0003-4916(59)90002-8",
+      "cited_by_count": 3818,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1959, cited=3,818) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971782430",
@@ -4291,6 +4333,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=786) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1989941945",
+      "title": "Random Walks on Lattices. II",
+      "year": 1965,
+      "domain": "Chemistry & Materials",
+      "authors": "Elliott W. Montroll; George H. Weiss",
+      "doi": "10.1063/1.1704269",
+      "cited_by_count": 3239,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=3,239) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1997898533",
       "title": "Amino-Acid Sequence of Sperm Whale Myoglobin",
       "year": 1965,
@@ -4319,6 +4375,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 39,
       "summary": "Round-39 TopAncestor (Math & GameTheory; OpenAlex cited_by=4,099); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2033084214",
+      "title": "Recombination Radiation in Anthracene Crystals",
+      "year": 1965,
+      "domain": "Chemistry & Materials",
+      "authors": "W. Helfrich; W. G. Schneider",
+      "doi": "10.1103/physrevlett.14.229",
+      "cited_by_count": 846,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1965, cited=846) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2048303474",
@@ -4885,6 +4955,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=8,668); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1991333116",
+      "title": "Effects of Diffusion on Energy Transfer by Resonance",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "Mario Yokota; Osamu Tanimoto",
+      "doi": "10.1143/jpsj.22.779",
+      "cited_by_count": 796,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=796) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1999088588",
@@ -6760,6 +6844,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 148,
       "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=102); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1974453056",
+      "title": "The coupled coherent and incoherent motion of excitons and its influence on the line shape of optical absorption",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "Hermann Haken; Peter Reineker",
+      "doi": "10.1007/bf01400230",
+      "cited_by_count": 396,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=396) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990451873",
@@ -11254,6 +11352,20 @@
       "summary": "Round-122 HighImpactSeed (Hardware; cited_by=2,542); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2031158625",
+      "title": "Purification and characterization of phthalocyanines",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "Hans J. Wagner; Rafik O. Loutfy; Cheng-Kuo Hsiao",
+      "doi": "10.1007/bf00644652",
+      "cited_by_count": 236,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1982, cited=236) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037807652",
       "title": "Quantized Hall Conductance in a Two-Dimensional Periodic Potential",
       "year": 1982,
@@ -11310,6 +11422,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1982, cited=438) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2066208051",
+      "title": "Electrical conduction and low voltage blue electroluminescence in vacuum-deposited organic films",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "P.S. Vincett; W.A. Barlow; Richard A. Hann; G.G. Roberts",
+      "doi": "10.1016/0040-6090(82)90509-0",
+      "cited_by_count": 260,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1982, cited=260) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2075979955",
@@ -71217,6 +71343,76 @@
     {
       "source": "OA_W2179246790",
       "target": "OA_W2085772207",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970868308",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989941945",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1553548964",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988562867",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991333116",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974453056",
+      "target": "OA_W2038996007",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W2015197255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033084214",
+      "target": "OA_W2015197255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2066208051",
+      "target": "OA_W2015197255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031158625",
+      "target": "OA_W2015197255",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T22:34:29Z",
+  "generatedAt": "2026-12-28T22:44:44Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3230,
-    "totalEdges": 4145,
+    "totalNodes": 3236,
+    "totalEdges": 4157,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1488,
-    "completedRounds": 284,
-    "lastUpdatedAt": "2026-12-28T22:34:29Z"
+    "swarmNodes": 1494,
+    "completedRounds": 285,
+    "lastUpdatedAt": "2026-12-28T22:44:44Z"
   },
   "nodes": [
     {
@@ -791,6 +791,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1932, cited=527) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1986508321",
+      "title": "Zur Theorie des Diamagnetismus von Leitungselektronen",
+      "year": 1933,
+      "domain": "Chemistry & Materials",
+      "authors": "R. Peierls",
+      "doi": "10.1007/bf01342591",
+      "cited_by_count": 1809,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1933, cited=1,809) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990044269",
@@ -2738,6 +2752,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1954, cited=2,095) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1980366548",
+      "title": "Hall Effect in Ferromagnetics",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Karplus; J. M. Luttinger",
+      "doi": "10.1103/physrev.95.1154",
+      "cited_by_count": 2125,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=2,125) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980516134",
@@ -13608,6 +13636,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=1,223) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2087152379",
+      "title": "Photophysics, photochemistry and solar energy conversion with tris(bipyridyl)ruthenium(II) and its analogues",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "Kuppuswamy Kalyanasundaram",
+      "doi": "10.1016/0010-8545(82)85003-0",
+      "cited_by_count": 2360,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1982, cited=2,360) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2105816471",
       "title": "Data Flow Program Graphs",
       "year": 1982,
@@ -20974,6 +21016,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=1,121) via antig-thinkpad."
     },
     {
+      "id": "OA_W2068336593",
+      "title": "Spectroscopy of conduction band electrons in transparent metal oxide semiconductor films: optical determination of the flatband potential of colloidal titanium dioxide films",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "Guido Rothenberger; Donald J. Fitzmaurice; Michaël Grätzel",
+      "doi": "10.1021/j100193a062",
+      "cited_by_count": 617,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Energy",
+      "summary": "Swarm-ingested landmark (1992, cited=617) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2071709099",
       "title": "Are fullerene tubules metallic?",
       "year": 1992,
@@ -21792,6 +21848,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopAncestor (Cybersecurity; OpenAlex cited_by=1,232); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2079806904",
+      "title": "Photochemistry on nonreactive and reactive (semiconductor) surfaces",
+      "year": 1993,
+      "domain": "Chemistry & Materials",
+      "authors": "Prashant V. Kamat",
+      "doi": "10.1021/cr00017a013",
+      "cited_by_count": 1918,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Energy",
+      "summary": "Swarm-ingested landmark (1993, cited=1,918) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082904789",
@@ -23297,6 +23367,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1995, cited=1,121) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2055069556",
+      "title": "Light-Induced Redox Reactions in Nanocrystalline Systems",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": "Anders Hagfeldt; Michaël Grätzel",
+      "doi": "10.1021/cr00033a003",
+      "cited_by_count": 6003,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1995, cited=6,003) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058723611",
@@ -78455,6 +78539,90 @@
     {
       "source": "OA_W1978932379",
       "target": "OA_W2096597645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995696119",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024143736",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980366548",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986508321",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2947596026",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991328494",
+      "target": "OA_W1984839087",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980216394",
+      "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055069556",
+      "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087152379",
+      "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079806904",
+      "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019323854",
+      "target": "OA_W2065845770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068336593",
+      "target": "OA_W2065845770",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T04:29:55Z",
+  "generatedAt": "2026-12-28T04:39:45Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2759,
-    "totalEdges": 3528,
+    "totalNodes": 2768,
+    "totalEdges": 3539,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1049,
-    "completedRounds": 230,
-    "lastUpdatedAt": "2026-12-28T04:29:55Z"
+    "swarmNodes": 1058,
+    "completedRounds": 231,
+    "lastUpdatedAt": "2026-12-28T04:39:45Z"
   },
   "nodes": [
     {
@@ -14454,6 +14454,20 @@
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,741); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1973948212",
+      "title": "Applied logistic regression",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "David W. Hosmer; Stanley A. Lemeshow; Sturdivant, Rodney X.",
+      "doi": "10.5860/choice.27-3338",
+      "cited_by_count": 6276,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1990, cited=6,276) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1974219338",
       "title": "Blue light-emitting organic electroluminescent devices",
       "year": 1990,
@@ -19728,6 +19742,20 @@
       "summary": "Round-40 TopAncestor (Computing & AI; OpenAlex cited_by=17,543); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1524761913",
+      "title": "The Case against Accuracy Estimation for Comparing Induction Algorithms",
+      "year": 1998,
+      "domain": "Systems & Standards",
+      "authors": "Foster John Provost; Tom E. Fawcett; Ron Kohavi",
+      "doi": null,
+      "cited_by_count": 1262,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1998, cited=1,262) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1526432046",
       "title": "Covalently functionalized nanotubes as nanometre- sized probes in chemistry and biology",
       "year": 1998,
@@ -20695,6 +20723,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1999, cited=9,611) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1854214752",
+      "title": "The PageRank Citation Ranking : Bringing Order to the Web",
+      "year": 1999,
+      "domain": "Systems & Standards",
+      "authors": "Lawrence M. Page; Sergey Brin; Rajeev Motwani; Terry A. Winograd",
+      "doi": null,
+      "cited_by_count": 11591,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1999, cited=11,591) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965304117",
@@ -24220,6 +24262,20 @@
       "summary": "Swarm-ingested landmark (2004, cited=580) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W192036632",
+      "title": "Client-Side Defense Against Web-Based Identity Theft.",
+      "year": 2004,
+      "domain": "Systems & Standards",
+      "authors": "Neil Chou; Robert Ledesma; Yuka Teraguchi; John C. Mitchell",
+      "doi": null,
+      "cited_by_count": 493,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=493) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W193276431",
       "title": "The Development of Social Network Analysis: A Study in the Sociology of Science",
       "year": 2004,
@@ -25174,6 +25230,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2005, cited=441) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2009028038",
+      "title": "How BPEL and SOA are changing Web services development",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "J. Pasley",
+      "doi": "10.1109/mic.2005.56",
+      "cited_by_count": 177,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=177) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2009976704",
@@ -26801,6 +26871,20 @@
       "summary": "Auto-crawled Round-6 foundational ancestor (Biology & Medicine; cited_by=2,254); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2124095017",
+      "title": "Counterfeit or substandard antimicrobial drugs: a review of the scientific evidence",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Theodoros Kelesidis; Iosif Kelesidis; Petros I. Rafailidis; Matthew E. Falagas",
+      "doi": "10.1093/jac/dkm109",
+      "cited_by_count": 307,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2007, cited=307) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2125165932",
       "title": "Failure trends in a large disk drive population",
       "authors": "Eduardo Pinheiro; Wolf-Dietrich Weber; Luiz André Barroso",
@@ -27001,6 +27085,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=7,738); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2170780561",
+      "title": "IPv6 over Low-Power Wireless Personal Area Networks (6LoWPANs): Overview, Assumptions, Problem Statement, and Goals",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Nandakishore Kushalnagar; G. Montenegro; C. Schumacher",
+      "doi": "10.17487/rfc4919",
+      "cited_by_count": 1207,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2007, cited=1,207) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W6907659760",
@@ -27692,6 +27790,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=847); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W57065274",
+      "title": "SMART SEMANTIC MIDDLEWARE FOR THE INTERNET OF THINGS",
+      "year": 2008,
+      "domain": "Systems & Standards",
+      "authors": "Artem Katasonov; Olena Kaykova; Oleksiy Khriyenko; Sergiy Nikitin; Vagan Y. Terziyan",
+      "doi": "10.5220/0001489001690178",
+      "cited_by_count": 219,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=219) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W618254468",
@@ -28913,6 +29025,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 132,
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=6,422); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2105103777",
+      "title": "The Internet of Things: A survey",
+      "year": 2010,
+      "domain": "Systems & Standards",
+      "authors": "Luigi Atzori; Antonio Iera; Giacomo Morabito",
+      "doi": "10.1016/j.comnet.2010.05.010",
+      "cited_by_count": 19976,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=19,976) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2107338474",
@@ -67638,6 +67764,83 @@
     {
       "source": "OA_W1977139016",
       "target": "OA_W2016260496",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105103777",
+      "target": "OA_W1972012147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2170780561",
+      "target": "OA_W1972012147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2124095017",
+      "target": "OA_W1972012147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W57065274",
+      "target": "OA_W1972012147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009028038",
+      "target": "OA_W1972012147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1854214752",
+      "target": "OA_W2053774863",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973948212",
+      "target": "OA_W2053774863",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131906261",
+      "target": "OA_W2053774863",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1524761913",
+      "target": "OA_W2053774863",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010608681",
+      "target": "OA_W2053774863",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W192036632",
+      "target": "OA_W2053774863",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

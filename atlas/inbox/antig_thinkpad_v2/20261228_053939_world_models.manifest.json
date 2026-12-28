@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "World Models",
+  "created_at_utc": "2026-12-28T05:39:39.755561+00:00",
+  "batch_file": "20261228_053939_world_models.jsonl",
+  "batch_sha256": "9dd207f96ce8b23b4ae810d1479b04b1fd3836a756cabaedd692fedf074811ce",
+  "new_nodes": 9,
+  "new_edges": 11
+}

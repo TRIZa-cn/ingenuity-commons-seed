@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T05:29:41Z",
+  "generatedAt": "2026-12-28T05:39:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2807,
-    "totalEdges": 3588,
+    "totalNodes": 2816,
+    "totalEdges": 3599,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1097,
-    "completedRounds": 236,
-    "lastUpdatedAt": "2026-12-28T05:29:41Z"
+    "swarmNodes": 1106,
+    "completedRounds": 237,
+    "lastUpdatedAt": "2026-12-28T05:39:40Z"
   },
   "nodes": [
     {
@@ -3239,6 +3239,20 @@
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=138); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2144946856",
+      "title": "A Linear Programming Approach to the Cutting-Stock Problem",
+      "year": 1961,
+      "domain": "World Models",
+      "authors": "Paul C. Gilmore; Ralph E. Gomory",
+      "doi": "10.1287/opre.9.6.849",
+      "cited_by_count": 2491,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1961, cited=2,491) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2148086252",
       "title": "INTERNATIONAL TRADE AND TECHNICAL CHANGE",
       "year": 1961,
@@ -3602,6 +3616,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2085478109",
+      "title": "A Linear Programming Approach to the Cutting Stock Problem—Part II",
+      "year": 1963,
+      "domain": "World Models",
+      "authors": "Paul C. Gilmore; Ralph E. Gomory",
+      "doi": "10.1287/opre.11.6.863",
+      "cited_by_count": 1468,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=1,468) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2108729336",
@@ -4252,6 +4280,20 @@
       "summary": "Round-148 TopAncestor (Computing & AI; cited_by=76); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2153774705",
+      "title": "Multistage Cutting Stock Problems of Two and More Dimensions",
+      "year": 1965,
+      "domain": "World Models",
+      "authors": "Paul C. Gilmore; Ralph E. Gomory",
+      "doi": "10.1287/opre.13.1.94",
+      "cited_by_count": 1010,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1965, cited=1,010) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2230728100",
       "title": "Self-Consistent Equations Including Exchange and Correlation Effects",
       "year": 1965,
@@ -4427,6 +4469,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1966, cited=1,118) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2021328726",
+      "title": "The Theory and Computation of Knapsack Functions",
+      "year": 1966,
+      "domain": "World Models",
+      "authors": "Paul C. Gilmore; Ralph E. Gomory",
+      "doi": "10.1287/opre.14.6.1045",
+      "cited_by_count": 721,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1966, cited=721) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2056820938",
@@ -7263,6 +7319,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=825) via antig-thinkpad."
     },
     {
+      "id": "OA_W2003938193",
+      "title": "Computer Processing of Line-Drawing Images",
+      "year": 1974,
+      "domain": "World Models",
+      "authors": "Herbert Freeman",
+      "doi": "10.1145/356625.356627",
+      "cited_by_count": 1575,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1974, cited=1,575) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2014556244",
       "title": "A survey of model reference adaptive techniques—Theory and applications",
       "year": 1974,
@@ -8510,6 +8580,20 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=8,907); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2064349031",
+      "title": "A modified quadratic cost problem and feedback stabilization of a linear system",
+      "year": 1977,
+      "domain": "World Models",
+      "authors": "Wook-Hyun Kwon; Allan E. Pearson",
+      "doi": "10.1109/tac.1977.1101619",
+      "cited_by_count": 426,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=426) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2074159779",
       "title": "Some interpretations of the self-tuning controller",
       "year": 1977,
@@ -9570,6 +9654,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=545); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W161168623",
+      "title": "Dynamic matrix control¿A computer control algorithm",
+      "year": 1980,
+      "domain": "World Models",
+      "authors": "C. R. Cutler; Brian L. Ramaker",
+      "doi": null,
+      "cited_by_count": 1286,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1980, cited=1,286) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1674145689",
@@ -15333,6 +15431,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=3,592) via antig-thinkpad."
     },
     {
+      "id": "OA_W2567137345",
+      "title": "Receding horizon control of nonlinear systems",
+      "year": 1990,
+      "domain": "World Models",
+      "authors": "D.Q. Mayne; Hannah H. Michalska",
+      "doi": "10.1109/9.57020",
+      "cited_by_count": 1060,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=1,060) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3023854223",
       "title": "Light-emitting diodes based on conjugated polymers",
       "year": 1990,
@@ -15350,6 +15462,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1990, cited=13,050) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4213416190",
+      "title": "Mathematical Control Theory",
+      "year": 1990,
+      "domain": "World Models",
+      "authors": "Eduardo D. Sontag",
+      "doi": "10.1007/978-1-4684-0374-9",
+      "cited_by_count": 597,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=597) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4233654598",
@@ -68730,6 +68856,83 @@
     {
       "source": "OA_W1965452645",
       "target": "OA_W2053170335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1492106702",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988718129",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W161168623",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2567137345",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4213416190",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2064349031",
+      "target": "OA_W1988918758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144946856",
+      "target": "OA_W2058662585",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003938193",
+      "target": "OA_W2058662585",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085478109",
+      "target": "OA_W2058662585",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2153774705",
+      "target": "OA_W2058662585",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021328726",
+      "target": "OA_W2058662585",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

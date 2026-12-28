@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T07:39:49Z",
+  "generatedAt": "2026-12-28T08:00:02Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2943,
-    "totalEdges": 3772,
+    "totalNodes": 2954,
+    "totalEdges": 3784,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1201,
-    "completedRounds": 249,
-    "lastUpdatedAt": "2026-12-28T07:39:49Z"
+    "swarmNodes": 1212,
+    "completedRounds": 250,
+    "lastUpdatedAt": "2026-12-28T08:00:02Z"
   },
   "nodes": [
     {
@@ -2227,6 +2227,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=1,309) via antig-thinkpad."
     },
     {
+      "id": "OA_W7033318409",
+      "title": "Principles of polymer chemistry",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "Paul J. Flory",
+      "doi": null,
+      "cited_by_count": 18508,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1953, cited=18,508) via antig-thinkpad-v2."
+    },
+    {
       "id": "HS_HEIDEGGER_1954",
       "title": "Die Frage nach der Technik (The Question Concerning Technology)",
       "authors": "Martin Heidegger",
@@ -2667,6 +2681,20 @@
       "cited_by_count": 4850,
       "doi": null,
       "summary": "Classic intellectual history tracing the cosmological shift from Aristotle/Ptolemy to Copernicus, Galileo, Descartes, and Newton."
+    },
+    {
+      "id": "OA_W1610677200",
+      "title": "Percolation processes: I. Crystals and mazes",
+      "year": 1957,
+      "domain": "Math & GameTheory",
+      "authors": "Simon Broadbent; J. M. Hammersley",
+      "doi": "10.1017/s0305004100032680",
+      "cited_by_count": 2844,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1957, cited=2,844) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979040280",
@@ -3588,6 +3616,20 @@
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=9,683); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2032411420",
+      "title": "Some Cluster Size and Percolation Problems",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Michael Ellis Fisher; John W. Essam",
+      "doi": "10.1063/1.1703745",
+      "cited_by_count": 607,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1961, cited=607) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2068933160",
       "title": "A New Treatment of Bose-Chaudhuri Codes",
       "authors": "Harold F. Mattson; Gustave Solomon",
@@ -4011,6 +4053,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
     },
     {
+      "id": "OA_W2041685353",
+      "title": "Percolation Processes and Related Topics",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "H. L. Frisch; J. M. Hammersley",
+      "doi": "10.1137/0111066",
+      "cited_by_count": 320,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=320) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2085478109",
       "title": "A Linear Programming Approach to the Cutting Stock Problem—Part II",
       "year": 1963,
@@ -4023,6 +4079,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1963, cited=1,468) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2085819719",
+      "title": "Some Exact Critical Percolation Probabilities for Bond and Site Problems in Two Dimensions",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "M F Sykes; John W. Essam",
+      "doi": "10.1103/physrevlett.10.3",
+      "cited_by_count": 209,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=209) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2108729336",
@@ -4213,6 +4283,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1964, cited=481) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2014208555",
+      "title": "Monte Carlo Methods",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "J. M. Hammersley; David C. Handscomb",
+      "doi": "10.1007/978-94-009-5819-7",
+      "cited_by_count": 3341,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1964, cited=3,341) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030841140",
@@ -8282,6 +8366,34 @@
       "summary": "Swarm-ingested landmark (1975, cited=3,504) via antig-thinkpad."
     },
     {
+      "id": "OA_W1964473349",
+      "title": "Renormalization-Group Approach to Percolation Problems",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": "A. Brooks Harris; Tom C. Lubensky; William K. Holcomb; Chandan Dasgupta",
+      "doi": "10.1103/physrevlett.35.327",
+      "cited_by_count": 264,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=264) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1967084746",
+      "title": "Theory of spin glasses",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": "Sam F Edwards; Philip Warren Anderson",
+      "doi": "10.1088/0305-4608/5/5/017",
+      "cited_by_count": 4902,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=4,902) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970827137",
       "title": "Granularity of locks in a shared data base",
       "year": 1975,
@@ -8657,6 +8769,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1976, cited=6,172) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1601156856",
+      "title": "Blume-Emery-Griffiths-Potts model in two dimensions: Phase diagram and critical properties from a position-space renormalization group",
+      "year": 1976,
+      "domain": "Math & GameTheory",
+      "authors": "A. Nihat Berker; Michael Wortis",
+      "doi": "10.1103/physrevb.14.4946",
+      "cited_by_count": 409,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=409) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976798199",
@@ -9585,6 +9711,20 @@
       "summary": "Round-152 TopAncestor (Systems & Standards; cited_by=113); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967133435",
+      "title": "Classification of continuous order-disorder transitions in adsorbed monolayers",
+      "year": 1978,
+      "domain": "Math & GameTheory",
+      "authors": "Eytan Domany; M. Schick; James S. Walker; Robert B. Griffiths",
+      "doi": "10.1103/physrevb.18.2209",
+      "cited_by_count": 261,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1978, cited=261) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973203087",
       "title": "The mechanism of threshold switching in amorphous alloys",
       "year": 1978,
@@ -10024,6 +10164,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1979, cited=1,623) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1975084455",
+      "title": "First- and Second-Order Phase Transitions in Potts Models: Renormalization-Group Solution",
+      "year": 1979,
+      "domain": "Math & GameTheory",
+      "authors": "Bernard Nienhuis; A. Nihat Berker; Eberhard K. Riedel; M. Schick",
+      "doi": "10.1103/physrevlett.43.737",
+      "cited_by_count": 445,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1979, cited=445) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981365988",
@@ -71826,6 +71980,90 @@
     {
       "source": "OA_W2004211510",
       "target": "OA_W1608762409",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967084746",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1590167836",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975084455",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601156856",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964473349",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967133435",
+      "target": "OA_W1965511886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7033318409",
+      "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014208555",
+      "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1610677200",
+      "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032411420",
+      "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041685353",
+      "target": "OA_W2061832930",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085819719",
+      "target": "OA_W2061832930",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

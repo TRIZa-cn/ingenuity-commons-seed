@@ -1,0 +1,138 @@
+{
+  "as_of": "2026-12-28",
+  "macro_nodes": 32,
+  "micro_subnodes": 93,
+  "edges": 54,
+  "equal_node_shares": [
+    {
+      "name": "antig",
+      "role": "ai_tool",
+      "pct": 34.76
+    },
+    {
+      "name": "刘文印 (PI)",
+      "role": "human_author",
+      "pct": 30.96
+    },
+    {
+      "name": "dev71*",
+      "role": "ai_tool",
+      "pct": 9.7
+    },
+    {
+      "name": "codex/8642",
+      "role": "ai_tool",
+      "pct": 9.1
+    },
+    {
+      "name": "宁安淇",
+      "role": "human_collab",
+      "pct": 4.06
+    },
+    {
+      "name": "cursor",
+      "role": "ai_tool",
+      "pct": 3.74
+    },
+    {
+      "name": "wb",
+      "role": "ai_tool",
+      "pct": 2.92
+    },
+    {
+      "name": "dev1*",
+      "role": "ai_tool",
+      "pct": 2.34
+    },
+    {
+      "name": "黄熠恒",
+      "role": "human_collab",
+      "pct": 1.21
+    },
+    {
+      "name": "王凯",
+      "role": "human_collab",
+      "pct": 0.47
+    },
+    {
+      "name": "外部志愿者 (v-1c26c444)",
+      "role": "human_collab",
+      "pct": 0.43
+    },
+    {
+      "name": "kaiwen-codex",
+      "role": "ai_tool",
+      "pct": 0.31
+    }
+  ],
+  "impact_weighted_shares": [
+    {
+      "name": "刘文印 (PI)",
+      "role": "human_author",
+      "pct": 42.89
+    },
+    {
+      "name": "antig",
+      "role": "ai_tool",
+      "pct": 19.9
+    },
+    {
+      "name": "codex/8642",
+      "role": "ai_tool",
+      "pct": 16.38
+    },
+    {
+      "name": "dev71*",
+      "role": "ai_tool",
+      "pct": 5.59
+    },
+    {
+      "name": "cursor",
+      "role": "ai_tool",
+      "pct": 4.32
+    },
+    {
+      "name": "dev1*",
+      "role": "ai_tool",
+      "pct": 3.66
+    },
+    {
+      "name": "wb",
+      "role": "ai_tool",
+      "pct": 2.96
+    },
+    {
+      "name": "宁安淇",
+      "role": "human_collab",
+      "pct": 2.39
+    },
+    {
+      "name": "黄熠恒",
+      "role": "human_collab",
+      "pct": 1.23
+    },
+    {
+      "name": "王凯",
+      "role": "human_collab",
+      "pct": 0.36
+    },
+    {
+      "name": "kaiwen-codex",
+      "role": "ai_tool",
+      "pct": 0.24
+    },
+    {
+      "name": "外部志愿者 (v-1c26c444)",
+      "role": "human_collab",
+      "pct": 0.07
+    }
+  ],
+  "human_vs_ai_equal": {
+    "AI 协作智能体 (AI Agents)": 62.87,
+    "人类贡献者 (Human)": 37.13
+  },
+  "human_vs_ai_weighted": {
+    "人类贡献者 (Human)": 46.94,
+    "AI 协作智能体 (AI Agents)": 53.05
+  }
+}

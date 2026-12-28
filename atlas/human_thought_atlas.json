@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T15:04:51Z",
+  "generatedAt": "2026-12-28T15:15:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3104,
-    "totalEdges": 3985,
+    "totalNodes": 3112,
+    "totalEdges": 4000,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1362,
-    "completedRounds": 269,
-    "lastUpdatedAt": "2026-12-28T15:04:51Z"
+    "swarmNodes": 1370,
+    "completedRounds": 270,
+    "lastUpdatedAt": "2026-12-28T15:15:00Z"
   },
   "nodes": [
     {
@@ -6924,6 +6924,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1970, cited=474) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2039804807",
+      "title": "The nucleus of a multiprogramming system",
+      "year": 1970,
+      "domain": "Systems & Standards",
+      "authors": "Per Brinch Hansen",
+      "doi": "10.1145/362258.362278",
+      "cited_by_count": 404,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=404) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060519194",
@@ -14592,6 +14606,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=348) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W19830081",
+      "title": "Mach: A New Kernel Foundation for UNIX Development.",
+      "year": 1986,
+      "domain": "Systems & Standards",
+      "authors": "M. J. Accetta; R. Baron; William J. Bolosky; David B. Golub; Richard F. Rashid",
+      "doi": null,
+      "cited_by_count": 1121,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=1,121) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993438123",
       "title": "Continuous Stern-Gerlach effect: Principle and idealized apparatus",
       "year": 1986,
@@ -21920,6 +21948,34 @@
       "summary": "Swarm-ingested landmark (1995, cited=11,997) via antig-thinkpad."
     },
     {
+      "id": "OA_W2083469471",
+      "title": "Extensibility safety and performance in the SPIN operating system",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Brian N. Bershad; Stefan Savage; Przemysław Pardyak; Emin Gün Sirer; Marc E. Fiuczynski",
+      "doi": "10.1145/224056.224077",
+      "cited_by_count": 1033,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=1,033) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2092911542",
+      "title": "Software transactional memory",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Nir N. Shavit; Dan Touitou",
+      "doi": "10.1145/224964.224987",
+      "cited_by_count": 1330,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=1,330) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2098375698",
       "title": "Link-sharing and resource management models for packet networks",
       "year": 1995,
@@ -22368,6 +22424,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135,
       "summary": "Round-135 TopAncestor (Hardware; cited_by=1,687); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1980491540",
+      "title": "Toward real microkernels",
+      "year": 1996,
+      "domain": "Systems & Standards",
+      "authors": "Jochen Liedtke",
+      "doi": "10.1145/234215.234473",
+      "cited_by_count": 244,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=244) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981617416",
@@ -27392,6 +27462,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=11,563); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2106192381",
+      "title": "Isabelle/HOL: A Proof Assistant for Higher-Order Logic",
+      "year": 2002,
+      "domain": "Systems & Standards",
+      "authors": "Tobias Nipkow; Markus Wenzel; Lawrence Charles Paulson",
+      "doi": null,
+      "cited_by_count": 2515,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=2,515) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2114579022",
       "title": "Practical byzantine fault tolerance and proactive recovery",
       "authors": "Miguel Castro; Barbara H. Liskov",
@@ -30515,6 +30599,20 @@
       "summary": "Round-91 TopDescendant (Cybersecurity; OpenAlex cited_by=1,793); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2149473197",
+      "title": "LogTM: Log-based Transactional Memory",
+      "year": 2006,
+      "domain": "Systems & Standards",
+      "authors": "Kevin Ezra Moore; Jayaram Bobba; Michelle J. Moravan; M.D. Hill; D.A. Wood",
+      "doi": "10.1109/hpca.2006.1598134",
+      "cited_by_count": 726,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=726) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2162915993",
       "title": "Beyond Bags of Features: Spatial Pyramid Matching for Recognizing Natural Scene Categories",
       "authors": "Svetlana Lazebnik; Cordelia Schmid; Jean Ponce",
@@ -30877,6 +30975,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 92,
       "summary": "Round-92 TopAncestor (Systems & Standards; OpenAlex cited_by=49,054); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2029224396",
+      "title": "SecVisor: a tiny hypervisor to provide lifetime kernel code integrity for commodity OSes",
+      "year": 2007,
+      "domain": "Systems & Standards",
+      "authors": "Arvind Seshadri; Mark Luk; Ning Qu; Adrian Perrig",
+      "doi": "10.1145/1294261.1294294",
+      "cited_by_count": 675,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=675) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2034963261",
@@ -75571,6 +75683,111 @@
     {
       "source": "OA_W1634412711",
       "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2106192381",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W19830081",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083469471",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029224396",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039804807",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980491540",
+      "target": "OA_W2136310957",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W937455145",
+      "target": "OA_W2131624837",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049764332",
+      "target": "OA_W2335888987",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039804807",
+      "target": "OA_W2335888987",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2145021036",
+      "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2113751407",
+      "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2092911542",
+      "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105055683",
+      "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1542975293",
+      "target": "OA_W2135430119",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2149473197",
+      "target": "OA_W2135430119",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

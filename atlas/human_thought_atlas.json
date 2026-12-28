@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:01:09Z",
+  "generatedAt": "2026-12-28T03:10:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2675,
-    "totalEdges": 3433,
+    "totalNodes": 2686,
+    "totalEdges": 3444,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 965,
-    "completedRounds": 221,
-    "lastUpdatedAt": "2026-12-28T03:01:09Z"
+    "swarmNodes": 976,
+    "completedRounds": 222,
+    "lastUpdatedAt": "2026-12-28T03:10:26Z"
   },
   "nodes": [
     {
@@ -4196,6 +4196,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=264) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1641408109",
+      "title": "Band structure and optical properties of graphite and of the layer compounds GaS and GaSe",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "F. Bassani; Giuseppe Pastori Parravicini",
+      "doi": "10.1007/bf02710685",
+      "cited_by_count": 333,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1967, cited=333) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1972318568",
       "title": "Computer Control of a Paper Machine—an Application of Linear Stochastic Control Theory",
       "year": 1967,
@@ -5312,6 +5326,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=9,782) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W306576653",
+      "title": "Optical constants of solids by electron spectroscopy",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "J. Scott Daniels; C. v. Festenberg; Heinz Raether; K. Zeppenfeld",
+      "doi": "10.1007/bfb0045980",
+      "cited_by_count": 350,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1970, cited=350) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4243797702",
       "title": "Statistical predictor identification",
       "year": 1970,
@@ -5353,6 +5381,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1970, cited=228) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1964443486",
+      "title": "Current-induced spin orientation of electrons in semiconductors",
+      "year": 1971,
+      "domain": "Physics",
+      "authors": "Mikhail I. Dyakonov; V. I. Perel",
+      "doi": "10.1016/0375-9601(71)90196-4",
+      "cited_by_count": 1949,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1971, cited=1,949) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1966831164",
@@ -7874,6 +7916,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=2,764); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W570635935",
+      "title": "Preparation and Crystal Growth of Materials with Layered Structures",
+      "year": 1977,
+      "domain": "Physics",
+      "authors": "R. M. A. Lieth",
+      "doi": "10.1007/978-94-017-2750-1",
+      "cited_by_count": 183,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1977, cited=183) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7028756869",
       "title": "Fractals: form, chance and dimension",
       "year": 1977,
@@ -8379,6 +8435,20 @@
       "summary": "Swarm-ingested landmark (1979, cited=1,167) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1964159295",
+      "title": "Fermi-Level Lowering and the Core Exciton Spectrum of Intercalated Graphite",
+      "year": 1979,
+      "domain": "Physics",
+      "authors": "E. J. Melé; John J. Ritsko",
+      "doi": "10.1103/physrevlett.43.68",
+      "cited_by_count": 218,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1979, cited=218) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1971711898",
       "title": "A Model of Innovation, Technology Transfer, and the World Distribution of Income",
       "year": 1979,
@@ -8818,6 +8888,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1980, cited=669) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1964583968",
+      "title": "Electrical conductivity of a graphite layer",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "L. Pietronero; S. Strässler; H. R. Zeller; M. J. Rice",
+      "doi": "10.1103/physrevb.22.904",
+      "cited_by_count": 183,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=183) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1970759640",
@@ -18317,6 +18401,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=753); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1623047895",
+      "title": "Gate Control of Spin-Orbit Interaction in an Inverted I n0.53 G a0.47 As/I n0.52 A l0.48 As Heterostructure",
+      "year": 1997,
+      "domain": "Physics",
+      "authors": "Junsaku Nitta; Tatsushi Akazaki; Hideaki Takayanagi; T. Enoki",
+      "doi": "10.1103/physrevlett.78.1335",
+      "cited_by_count": 2563,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1997, cited=2,563) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1660562555",
       "title": "Handbook of applied cryptography",
       "authors": "Alfred Menezes; Paul C. van Oorschot; Scott A. Vanstone et al.",
@@ -19064,6 +19162,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=2,614) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1975329089",
+      "title": "Resonant Spin Amplification in n -Type GaAs",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": "James M. Kikkawa; David D. Awschalom",
+      "doi": "10.1103/physrevlett.80.4313",
+      "cited_by_count": 1359,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1998, cited=1,359) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975846642",
       "title": "Boosting the margin: a new explanation for the effectiveness of voting methods",
       "authors": "Peter L. Bartlett; Yoav Freund; Wee Sun Lee et al.",
@@ -19759,6 +19871,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=9,611) via antig-thinkpad."
     },
     {
+      "id": "OA_W1965304117",
+      "title": "Spin Hall Effect",
+      "year": 1999,
+      "domain": "Physics",
+      "authors": "Jorge E. Hirsch",
+      "doi": "10.1103/physrevlett.83.1834",
+      "cited_by_count": 3709,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1999, cited=3,709) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965574139",
       "title": "Whence Consumer Loyalty?",
       "authors": "Richard L. Oliver",
@@ -19840,6 +19966,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 145,
       "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=298); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2007646873",
+      "title": "The fractional quantum Hall effect",
+      "year": 1999,
+      "domain": "Physics",
+      "authors": "Horst L. Stormer; Daniel C. Tsui; Arthur C. Gossard",
+      "doi": "10.1103/revmodphys.71.s298",
+      "cited_by_count": 645,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1999, cited=645) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008620264",
@@ -20565,6 +20705,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=954); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1994557753",
+      "title": "Spin Hall Effect in the Presence of Spin Diffusion",
+      "year": 2000,
+      "domain": "Physics",
+      "authors": "Shufeng Zhang",
+      "doi": "10.1103/physrevlett.85.393",
+      "cited_by_count": 1021,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2000, cited=1,021) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001141328",
@@ -65797,6 +65951,83 @@
     {
       "source": "OA_W2440755",
       "target": "OA_W2051279338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965304117",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1623047895",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964443486",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975329089",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994557753",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007646873",
+      "target": "OA_W1641250615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W306576653",
+      "target": "OA_W2070716620",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1641408109",
+      "target": "OA_W2070716620",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964159295",
+      "target": "OA_W2070716620",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W570635935",
+      "target": "OA_W2070716620",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964583968",
+      "target": "OA_W2070716620",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

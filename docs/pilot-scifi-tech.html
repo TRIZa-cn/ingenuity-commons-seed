@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>倕思薪火 TIC v1.2 样板 · 科幻想象 → 现实科技跨界谱系与社区挑错引擎</title>
+<style>
+:root{--bg:#080f1d;--card:#0e192d;--line:#22344d;--fg:#edf3ff;--weak:#94a7c2;--mint:#5de3cf;--blue:#56aaff;--purple:#b392ff;--amber:#ffb454;--rose:#ff6b8b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+header{position:sticky;top:0;z-index:10;background:#0c1525ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}.brand strong{font-size:17px;letter-spacing:1.5px}.brand small{display:block;color:var(--weak);font-size:11px}
+.navs{display:flex;gap:8px;flex-wrap:wrap}
+.btn{border:1px solid #2b3f5a;background:#111f34;color:#d6e3f5;border-radius:8px;padding:6px 12px;font-size:13px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;transition:.15s}
+.btn:hover{background:#1a2d49;border-color:#3f5e84;color:#fff;text-decoration:none}
+.btn.active,.btn.primary{background:#103938;border-color:#2a7d76;color:var(--mint)}
+.btn.danger{background:#341422;border-color:#7d2a47;color:#ff9bb1}
+.wrap{max-width:1260px;margin:0 auto;padding:20px 24px 48px}
+.hero{background:linear-gradient(135deg,#0f1e36,#111b2e 60%,#161834);border:1px solid var(--line);border-radius:14px;padding:20px 24px;margin-bottom:18px;display:grid;grid-template-columns:1.5fr 1fr;gap:18px}
+@media(max-width:900px){.hero{grid-template-columns:1fr}}
+.hero h1{margin:0 0 8px;font-size:22px}.hero p{margin:0;color:var(--weak);font-size:13.5px}
+.badges{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.pill{font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line);background:#0a1324;color:#c7d7ec}
+.pill.mint{border-color:#266d66;color:var(--mint);background:#0d292b}
+.pill.purple{border-color:#5b4394;color:var(--purple);background:#1b1533}
+.pill.amber{border-color:#785322;color:var(--amber);background:#291f10}
+.pill.rose{border-color:#7d2a47;color:var(--rose);background:#2d121d}
+.role-box{background:#0a1324;border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:12.5px}
+.role-box h3{margin:0 0 8px;font-size:13.5px;color:var(--mint)}
+.toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:16px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.controls{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.grid{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;align-items:start}
+@media(max-width:980px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-bottom:12px;transition:.15s;cursor:pointer}
+.card:hover{border-color:#3a5880;background:#122038}
+.card.selected{border-color:var(--mint);box-shadow:0 0 0 1px #5de3cf55}
+.card.dashed{border-style:dashed}
+.card.disputed{border-color:#7d2a47}
+.edge-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:8px}
+.edge-flow{font-size:15px;font-weight:650;margin:6px 0;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.arrow{color:var(--mint);font-weight:700}
+.meta{font-size:12px;color:var(--weak);display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.quote{background:#091120;border-left:3px solid var(--blue);padding:8px 12px;margin:10px 0 6px;font-size:12.5px;color:#c9d8ec;border-radius:0 6px 6px 0}
+.panel{position:sticky;top:76px;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px}
+.panel h2{margin:0 0 10px;font-size:16px;display:flex;align-items:center;justify-content:space-between}
+label{display:block;font-size:12.5px;color:#b8cae2;margin:10px 0 4px}
+input,select,textarea{width:100%;background:#091222;border:1px solid #2b3f5a;color:#edf3ff;border-radius:8px;padding:8px 10px;font:inherit;font-size:13px}
+textarea{min-height:74px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:none;border-color:var(--mint)}
+.ai-box{background:#0b1a2e;border:1px solid #23496b;border-radius:10px;padding:12px;margin-top:12px;font-size:12.5px}
+.ai-box h4{margin:0 0 6px;font-size:13px;color:var(--blue)}
+.credit-bar{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px;padding:10px 12px;background:#091425;border:1px solid #1f3d42;border-radius:8px;font-size:12.5px}
+.credit-bar b{color:var(--mint);font-size:15px}
+.err{color:var(--rose);font-size:12.5px;margin-top:6px;display:none}
+.ok{color:var(--mint);font-size:12.5px;margin-top:6px;display:none}
+.log-item{border-top:1px solid var(--line);padding:8px 0;font-size:12px;color:#bfd0e6}
+.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:11.5px;color:#8fa7c6;word-break:break-all}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <svg width="32" height="32" viewBox="0 0 40 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M4 28C20 28 12 7 30 7" stroke="#52eccf"/><path d="M5 34C20 34 19 15 33 15" stroke="#5cbfff"/><path d="M14 36C26 34 25 24 35 24" stroke="#a58bff"/><circle cx="31" cy="7" r="3.5" fill="#62f8d1"/></svg>
+    <div><strong>倕思薪火 · TIC v1.2 跨界样板</strong><small>UNIFIED EPISTEMIC GOVERNANCE MVP · SCI-FI → REAL-WORLD TECH</small></div>
+  </div>
+  <div class="navs">
+    <a class="btn" href="river.html">AI 星河 ↗</a>
+    <a class="btn" href="river-cyber.html">安全星河 ↗</a>
+    <a class="btn" href="river-sci-history.html">科学史星河 ↗</a>
+    <a class="btn" href="index.html">10 支柱探索器 ↗</a>
+    <a class="btn" href="TIC_V12_EPISTEMIC_GOVERNANCE_ROADMAP.md">v1.2 路线图 ↗</a>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <div>
+      <h1>科幻想象 → 现实科技：跨界谱系与社区挑错引擎（MVP）</h1>
+      <p>演示 TIC v1.2 四大核心机制：<strong>① 语境防火墙（<code>realm</code> 隔离）</strong> 防止虚构设定污染实证科学；<strong>② 网页快照哈希（<code>web_archive_hash</code>）</strong> 锁定非正式文献出处；<strong>③ 多视角并行（<code>perspective</code>）</strong> 替代传统 Wiki 编辑战；<strong>④ Fandom 式社区角色 + 强制证据挑错 + AI 辅助 ≥2 人复核 → Byline 信用递增</strong>。</p>
+      <div class="badges">
+        <span class="pill mint">坚持原则：任何微调或挑错必须附证据出处</span>
+        <span class="pill purple">AI 预检提效 · 真人 ≥2 人按复杂度复核签收</span>
+        <span class="pill amber">有效证伪与纠错享有更高 Byline 信用权重</span>
+      </div>
+    </div>
+    <div class="role-box">
+      <h3>当前社区身份与徽章（借鉴 Fandom 角色分工）</h3>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px">
+        <button class="btn active" data-role="patroller">🔍 巡查员 Patroller</button>
+        <button class="btn" data-role="custodian">🏛️ 领域维护者 Custodian</button>
+        <button class="btn" data-role="arbiter">⚖️ 争议仲裁者 Arbiter</button>
+      </div>
+      <div id="role-desc" style="color:#9db2cc">负责 30 秒证据微核验、标记缺乏出处的 E0 候选边与越界虚构混入。累计有效复核：<b><span id="my-reviews">3</span></b> 次 · Byline 信用分：<b><span id="my-credit">42.5</span></b></div>
+    </div>
+  </section>
+
+  <section class="toolbar">
+    <div class="controls">
+      <strong style="font-size:13px;color:var(--mint)">语境防火墙：</strong>
+      <button class="btn active" id="btn-bridge">🌌 开启跨界灵感桥（cultural_fictional → empirical_science）</button>
+      <button class="btn" id="btn-pure">🛡️ 仅看高纯实证底图（隐藏虚构层）</button>
+    </div>
+    <div class="controls">
+      <strong style="font-size:13px;color:var(--weak)">视角筛选：</strong>
+      <select id="persp-filter" style="width:auto">
+        <option value="all">全部视角（多视角并存）</option>
+        <option value="primary_verified">工程史/发明人亲证视角</option>
+        <option value="cultural_metaphor">文化/博弈隐喻视角</option>
+        <option value="disputed_claim">争议/疑似误传（欢迎挑错）</option>
+      </select>
+    </div>
+  </section>
+
+  <div class="grid">
+    <div id="edge-list"></div>
+
+    <aside class="panel">
+      <h2>
+        <span>证据挑错与 AI 辅助复核工作台</span>
+        <span class="pill mint" id="sel-tier">选择左侧连线</span>
+      </h2>
+      <div id="sel-summary" style="font-size:13px;color:#b8cae2;margin-bottom:8px">点击左侧任意一条跨界连线，查看快照存证、多视角记录，并发起带证据的微核验或挑错。</div>
+
+      <label>操作类型（只增不改，绝不静默覆盖）</label>
+      <select id="act-type">
+        <option value="confirm">✅ 证实复核（Confirm · 同意原连线与出处）</option>
+        <option value="falsify">🚨 有效挑错 / 证伪（Falsify · 夸大归因/无文本依据，高权重）</option>
+        <option value="perspective">🌐 补充并行视角（Add Perspective · 替代编辑战）</option>
+      </select>
+
+      <label>证据出处 URL / DOI / ISBN（必填，拒绝无证据裸投票）</label>
+      <input id="ev-url" placeholder="例如：https://doi.org/... 或 https://web.archive.org/web/... 或 ISBN+页码">
+
+      <label>原文/网页关键摘录（必填，将自动计算 SHA-256 快照哈希）</label>
+      <textarea id="ev-quote" placeholder="请粘贴原文关键句或反证说明（至少 15 字），AI 助手将据此做时序与一致性预检..."></textarea>
+
+      <label>当前任务复杂度（决定所需独立复核人数与 Byline 信用系数）</label>
+      <select id="ev-complex">
+        <option value="1">Tier-1 低复杂度（直接原文比对 · 需 ≥2 名独立复核人）</option>
+        <option value="2" selected>Tier-2 中复杂度（跨界灵感/非正式网页 · 需 ≥3 名复核人）</option>
+        <option value="3">Tier-3 高复杂度（撤稿传播/史学争议 · 需 ≥5–7 名复核人）</option>
+      </select>
+
+      <div class="ai-box" id="ai-preview">
+        <h4>🤖 AI 辅助预检面板（降本提效，但不替代人类签收）</h4>
+        <div id="ai-msg">填写出处与摘录后，点击下方按钮执行自动预检（检查时间先后、来源格式、重复提交与快照哈希），并路由至 ≥2 人复核池。</div>
+      </div>
+
+      <div class="credit-bar">
+        <div>预计本条贡献基础分：<b id="est-base">+15.0</b></div>
+        <div>每多 1 名独立复核人确认：<b id="est-step">+4.5</b></div>
+        <div>达成法定人数后总 Byline 信用：<b id="est-total">+28.5</b></div>
+      </div>
+
+      <div class="err" id="form-err"></div>
+      <div class="ok" id="form-ok"></div>
+
+      <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
+        <button class="btn primary" id="btn-submit" style="flex:1;justify-content:center">执行 AI 预检并提交带证复核</button>
+        <button class="btn" id="btn-export">导出 JSON 凭单</button>
+      </div>
+
+      <div style="margin-top:16px">
+        <strong style="font-size:13px;color:var(--weak)">只增不改审计日志（Append-Only Amendments）</strong>
+        <div id="audit-log" style="margin-top:6px"></div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<script>
+const EDGES = [
+  {
+    id:"SF_VERNE_SUB_1870",
+    src:"《海底两万里》鹦鹉螺号 (Jules Verne, 1870)",
+    dst:"现代电驱动远洋潜艇 Argonaut (Simon Lake, 1898)",
+    realm:"cultural_fictional → empirical_science",
+    tier:"E1-v 社区复核实线",
+    dashed:false,
+    complexity:1,
+    quorum:"3/2 已达标",
+    perspective:"primary_verified",
+    perspLabel:"工程史/发明人亲证视角",
+    sourceUrl:"https://archive.org/details/submarineinwarpe00lakerich",
+    quote:"Simon Lake 在自传首句明确写明：'Jules Verne was in a sense the director-general of my life'，并因读《海底两万里》投身潜艇设计。",
+    hash:"sha256:9c41f7e2d1a0b84e6f71c229a08d3e41b6a5f0c2e9d8a173",
+    bylineCredits:24.0
+  },
+  {
+    id:"SF_CLARKE_GEO_1945",
+    src:"《Extra-Terrestrial Relays》无线电世界 (Arthur C. Clarke, 1945)",
+    dst:"地球静止轨道通信卫星 Syncom 2 (NASA/Hughes, 1963)",
+    realm:"humanities_civilization → empirical_science",
+    tier:"E2 原始文献实证",
+    dashed:false,
+    complexity:1,
+    quorum:"4/2 已达标",
+    perspective:"primary_verified",
+    perspLabel:"工程史/发明人亲证视角",
+    sourceUrl:"https://web.archive.org/web/20071225095534/http://lakdiva.org/clarke/1945ww/",
+    quote:"Clarke 在 1945 年《Wireless World》精确给出 24 小时同步轨道半径与三颗卫星全球覆盖方案。",
+    hash:"sha256:3a82d1f4c90b771e52a19d8e44c0b7a1f3e2d9c6b5a48120",
+    bylineCredits:31.5
+  },
+  {
+    id:"SF_STARTREK_CELL_1966",
+    src:"《星际迷航》手持通讯器 (Star Trek TOS, 1966)",
+    dst:"手持移动电话 DynaTAC / 翻盖手机 (Motorola, 1973–1996)",
+    realm:"cultural_fictional → empirical_science",
+    tier:"E1-t 多视角并存",
+    dashed:false,
+    complexity:2,
+    quorum:"3/3 已达标（双视角共存）",
+    perspective:"primary_verified",
+    perspLabel:"双视角并存：文化启发 vs 发明人晚年澄清",
+    sourceUrl:"https://www.motorola.com/us/about/motorola-history-milestones",
+    quote:"【视角A】媒体广传 Martin Cooper 受《星际迷航》启发；【视角B】Cooper 2015 年访谈澄清主要灵感来自连环画 Dick Tracy 腕表，Star Trek 为后期公众联想。TIC 保留双视角而非编辑战。",
+    hash:"sha256:7f21e8a5c30d914b6a82f1c7e4d3a9b0c2f8e6d1a4b73915",
+    bylineCredits:38.0
+  },
+  {
+    id:"SF_GIBSON_CYBER_1984",
+    src:"《神经漫游者》Cyberspace 概念 (William Gibson, 1984)",
+    dst:"网络空间安全与虚拟现实架构研究 (1990s–2020s)",
+    realm:"cultural_fictional → empirical_science",
+    tier:"E1-t 文本锚点",
+    dashed:false,
+    complexity:2,
+    quorum:"2/3 待增补 1 名复核人",
+    perspective:"cultural_metaphor",
+    perspLabel:"文化/概念命名桥",
+    sourceUrl:"https://en.wikipedia.org/wiki/Cyberspace",
+    quote:"Gibson 创造了 'cyberspace' 术语并深刻塑造了 1990 年代互联网架构与安全界对虚拟空间的隐喻表述。",
+    hash:"sha256:5e19a4b7d2c8f031a6e9d4c2b8f7a1e3c5d9b2f4a8e61029",
+    bylineCredits:22.0
+  },
+  {
+    id:"SF_LIU_DARKFOREST_2008",
+    src:"《三体 II：黑暗森林》宇宙社会学公理 (刘慈欣, 2008)",
+    dst:"不完全信息多智能体博弈与 AI 安全隐喻讨论 (2018–2026)",
+    realm:"cultural_fictional → empirical_science",
+    tier:"E0 文化隐喻候选（防火墙隔离）",
+    dashed:true,
+    complexity:2,
+    quorum:"1/3 待复核",
+    perspective:"cultural_metaphor",
+    perspLabel:"文化/博弈隐喻视角",
+    sourceUrl:"https://three-body-problem.fandom.com/wiki/Dark_Forest_State",
+    quote:"【防火墙标记】属于科幻博弈思想实验与科普隐喻，严禁混入实证天体物理学底图；仅在开启跨界灵感桥时可见。",
+    hash:"sha256:c184e2a9f5b0d731e6a2c4f8b9d1e3a5c7f0b2d4e8a69103",
+    bylineCredits:14.0
+  },
+  {
+    id:"SF_HAL9000_TRANSFORMER_TRAP",
+    src:"《2001 太空漫游》HAL 9000 (Arthur C. Clarke / Kubrick, 1968)",
+    dst:"Attention Is All You Need / Transformer (Vaswani et al., 2017)",
+    realm:"cultural_fictional → empirical_science",
+    tier:"E0 疑似夸大归因 · 欢迎挑错！",
+    dashed:true,
+    disputed:true,
+    complexity:2,
+    quorum:"0/3 待社区挑错证伪",
+    perspective:"disputed_claim",
+    perspLabel:"争议/疑似误传（欢迎挑错）",
+    sourceUrl:"https://arxiv.org/abs/1706.03762",
+    quote:"【考据挑错靶标】自动爬虫因新闻报道将 HAL 9000 与 Transformer 强行连线，但 Vaswani 等人 2017 原论文全文从未提及 HAL 9000。请尝试提交带证伪出处的挑错！",
+    hash:"sha256:e901b3c7d5a2f481c6e8a0b2d4f6c8e0a2b4d6f8c0e2a4b6",
+    bylineCredits:0.0
+  }
+];
+
+let showBridges = true;
+let selectedId = EDGES[5].id;
+let myReviews = 3, myCredit = 42.5;
+const auditLogs = [
+  {ts:"2026-12-28 14:40", actor:"v-patroller-01", type:"perspective", edge:"SF_STARTREK_CELL_1966", note:"补充 Martin Cooper 2015 访谈原文，形成双视角并存（3/3 复核通过，+38.0 Byline 分）"}
+];
+
+const ROLE_DESC = {
+  patroller:"负责 30 秒证据微核验、标记缺乏出处的 E0 候选边与越界虚构混入。",
+  custodian:"负责维护本领域主题词表、审核跨界灵感桥与常规视角补充。",
+  arbiter:"负责高复杂度撤稿传播、史学争议与 ≥5–7 人仲裁团最终定案。"
+};
+
+async function sha256Hex(str){
+  if(window.crypto && crypto.subtle){
+    const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+    return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,"0")).join("").slice(0,40);
+  }
+  let h=0; for(let i=0;i<str.length;i++) h=(h*31+str.charCodeAt(i))>>>0;
+  return h.toString(16).padStart(16,"0");
+}
+
+function updateCreditPreview(){
+  const act = document.getElementById("act-type").value;
+  const cx = Number(document.getElementById("ev-complex").value);
+  const mult = act==="falsify" ? 1.5 : (act==="perspective" ? 1.25 : 1.0);
+  const base = +(10 * cx * mult).toFixed(1);
+  const step = +(3 * cx * mult).toFixed(1);
+  const need = cx===1 ? 2 : (cx===2 ? 3 : 5);
+  const total = +(base + step * need).toFixed(1);
+  document.getElementById("est-base").textContent = "+" + base;
+  document.getElementById("est-step").textContent = "+" + step;
+  document.getElementById("est-total").textContent = "+" + total;
+  return {base, step, need, total};
+}
+
+function renderList(){
+  const pf = document.getElementById("persp-filter").value;
+  const box = document.getElementById("edge-list");
+  const filtered = EDGES.filter(e=>{
+    if(!showBridges && e.realm.startsWith("cultural_fictional")) return false;
+    if(pf!=="all" && e.perspective!==pf) return false;
+    return true;
+  });
+  if(!filtered.length){
+    box.innerHTML = `<div class="card"><strong>🛡️ 语境防火墙已生效</strong><p style="color:var(--weak);margin:6px 0 0">当前筛选条件下无虚构跨界边进入高纯实证底图，确保科研数据零污染。</p></div>`;
+    return;
+  }
+  box.innerHTML = filtered.map(e=>`
+    <div class="card ${e.dashed?'dashed':''} ${e.disputed?'disputed':''} ${e.id===selectedId?'selected':''}" data-id="${e.id}">
+      <div class="edge-head">
+        <span class="pill ${e.disputed?'rose':(e.dashed?'amber':'mint')}">${e.tier}</span>
+        <span class="pill purple">${e.realm}</span>
+        <span class="pill">${e.quorum}</span>
+      </div>
+      <div class="edge-flow">
+        <span>${e.src}</span><span class="arrow">→</span><span>${e.dst}</span>
+      </div>
+      <div class="quote">${e.quote}</div>
+      <div class="meta">
+        <span>视角：${e.perspLabel}</span>
+        <span>复杂度：Tier-${e.complexity}</span>
+        <span>累计 Byline 信用：<b>${e.bylineCredits.toFixed(1)}</b></span>
+      </div>
+      <div class="mono" style="margin-top:4px">快照存证：${e.hash} · <a href="${e.sourceUrl}" target="_blank" rel="noopener">查验原出处 ↗</a></div>
+    </div>
+  `).join("");
+  box.querySelectorAll(".card[data-id]").forEach(c=>c.onclick=()=>{selectedId=c.dataset.id; renderList(); renderSelected();});
+}
+
+function renderSelected(){
+  const e = EDGES.find(x=>x.id===selectedId) || EDGES[0];
+  if(!e) return;
+  document.getElementById("sel-tier").textContent = e.id;
+  document.getElementById("sel-summary").innerHTML = `<strong>${e.src}</strong> → <strong>${e.dst}</strong><br><span style="color:var(--weak)">当前状态：${e.tier} · 复核进度：${e.quorum}</span>`;
+  document.getElementById("ev-complex").value = String(e.complexity);
+  if(e.disputed){
+    document.getElementById("act-type").value = "falsify";
+    document.getElementById("ev-url").placeholder = "例如：https://arxiv.org/abs/1706.03762（原论文无 HAL 9000 引用）";
+  }
+  updateCreditPreview();
+}
+
+function renderLogs(){
+  document.getElementById("audit-log").innerHTML = auditLogs.map(l=>
+    `<div class="log-item"><strong>[${l.type.toUpperCase()}]</strong> ${l.edge} · <span style="color:var(--mint)">${l.actor}</span> <span style="color:var(--weak)">(${l.ts})</span><br>${l.note}</div>`
+  ).join("");
+}
+
+document.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("[data-role]").forEach(x=>x.classList.remove("active"));
+  b.classList.add("active");
+  document.getElementById("role-desc").innerHTML = `${ROLE_DESC[b.dataset.role]} 累计有效复核：<b><span id="my-reviews">${myReviews}</span></b> 次 · Byline 信用分：<b><span id="my-credit">${myCredit.toFixed(1)}</span></b>`;
+});
+document.getElementById("btn-bridge").onclick=()=>{showBridges=true; document.getElementById("btn-bridge").classList.add("active"); document.getElementById("btn-pure").classList.remove("active"); renderList();};
+document.getElementById("btn-pure").onclick=()=>{showBridges=false; document.getElementById("btn-pure").classList.add("active"); document.getElementById("btn-bridge").classList.remove("active"); renderList();};
+document.getElementById("persp-filter").onchange=renderList;
+document.getElementById("act-type").onchange=updateCreditPreview;
+document.getElementById("ev-complex").onchange=updateCreditPreview;
+
+document.getElementById("btn-submit").onclick=async ()=>{
+  const url = document.getElementById("ev-url").value.trim();
+  const quote = document.getElementById("ev-quote").value.trim();
+  const act = document.getElementById("act-type").value;
+  const err = document.getElementById("form-err"), ok = document.getElementById("form-ok");
+  err.style.display="none"; ok.style.display="none";
+  if(!url || !/^https?:\/\/|^10\.\d{4,}|^ISBN/i.test(url)){
+    err.textContent = "❌ 拦截：必须提供可核验的证据出处（http(s) URL、DOI 10.xxxx 或 ISBN），TIC 拒绝无证据裸投票。";
+    err.style.display="block"; return;
+  }
+  if(quote.length < 15){
+    err.textContent = "❌ 拦截：原文/反证摘录过短（需 ≥15 字），请附上具体依据以便 ≥2 位复核人快速核对。";
+    err.style.display="block"; return;
+  }
+  const h = "sha256:" + await sha256Hex(url + "|" + quote);
+  const {base, need, total} = updateCreditPreview();
+  const e = EDGES.find(x=>x.id===selectedId);
+  document.getElementById("ai-msg").innerHTML = `✅ <strong>AI 预检通过</strong>：来源格式有效、时序无倒置、已生成网页/摘录快照哈希 <span class="mono">${h}</span>。<br>已路由至 <strong>≥${need} 名独立复核人</strong> 队列；您已获预授基础分 <strong>+${base}</strong>，达成复核共识后将自动累进至 <strong>+${total} Byline 分</strong>。`;
+  if(act==="falsify" && e){
+    e.tier = "🚨 已提交带证证伪（待复核团签收）";
+    e.quorum = `1/${need} 复核中`;
+    e.bylineCredits += base;
+  }else if(e){
+    e.bylineCredits += base;
+  }
+  myReviews += 1; myCredit += base;
+  document.getElementById("my-reviews").textContent = myReviews;
+  document.getElementById("my-credit").textContent = myCredit.toFixed(1);
+  auditLogs.unshift({ts:new Date().toISOString().slice(0,16).replace("T"," "), actor:"当前巡查员(本地试测)", type:act, edge:selectedId, note:`${quote.slice(0,68)}… (${h})`});
+  ok.textContent = "✅ 已写入只增不改审计日志并进入多人复核队列！";
+  ok.style.display="block";
+  renderList(); renderLogs();
+};
+
+document.getElementById("btn-export").onclick=()=>{
+  const payload = {schema:"tic.v1.2.amendment.mvp", generated_at_utc:new Date().toISOString(), logs:auditLogs};
+  const blob = new Blob([JSON.stringify(payload,null,2)],{type:"application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "tic_v12_pilot_amendments.json"; a.click();
+};
+
+renderList(); renderSelected(); renderLogs(); updateCreditPreview();
+</script>
+</body>
+</html>

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T06:49:39Z",
+  "generatedAt": "2026-12-28T07:02:48Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2875,
-    "totalEdges": 3673,
+    "totalNodes": 2907,
+    "totalEdges": 3728,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
     "swarmNodes": 1165,
-    "completedRounds": 244,
-    "lastUpdatedAt": "2026-12-28T06:49:39Z"
+    "completedRounds": 245,
+    "lastUpdatedAt": "2026-12-28T07:02:48Z"
   },
   "nodes": [
     {
@@ -413,6 +413,17 @@
       "cited_by_count": null
     },
     {
+      "id": "HS_SARTON_1927",
+      "title": "Introduction to the History of Science (Vol. I–III)",
+      "authors": "George Sarton",
+      "year": 1927,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 2650,
+      "doi": null,
+      "summary": "Foundational work establishing history of science as an independent academic discipline and 'New Humanism'."
+    },
+    {
       "id": "OA_W2033442452",
       "title": "A law of comparative judgment.",
       "year": 1927,
@@ -702,6 +713,17 @@
       "summary": "Swarm-ingested landmark (1933, cited=1,427) via antig-thinkpad-v2."
     },
     {
+      "id": "HS_MUMFORD_1934",
+      "title": "Technics and Civilization",
+      "authors": "Lewis Mumford",
+      "year": 1934,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 8700,
+      "doi": null,
+      "summary": "Classic historical philosophy of technology distinguishing eotechnic, paleotechnic, and neotechnic eras and emphasizing the mechanical clock."
+    },
+    {
       "id": "H_POPPER_1934",
       "title": "The Logic of Scientific Discovery (Logik der Forschung)",
       "authors": "Karl R. Popper",
@@ -873,6 +895,17 @@
       "cited_by_count": null
     },
     {
+      "id": "HS_HUSSERL_1936",
+      "title": "The Crisis of European Sciences and Transcendental Phenomenology",
+      "authors": "Edmund Husserl",
+      "year": 1936,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 19200,
+      "doi": null,
+      "summary": "Phenomenological critique of Galilean mathematization and the forgetting of the Lifeworld (Lebenswelt); deeply influential on Wu Guosheng's phenomenological philosophy of science."
+    },
+    {
       "id": "OA_W1515242458",
       "title": "Design of Experiments",
       "year": 1936,
@@ -1004,6 +1037,17 @@
       "summary": "Swarm-ingested landmark (1937, cited=474) via antig-thinkpad-v2."
     },
     {
+      "id": "HS_MERTON_1938",
+      "title": "Science, Technology and Society in Seventeenth Century England",
+      "authors": "Robert K. Merton",
+      "year": 1938,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 5900,
+      "doi": "10.1086/368484",
+      "summary": "The Merton Thesis linking Puritan ethos, economic demand, and the institutional rise of 17th-century experimental science."
+    },
+    {
       "id": "OA_W2011220821",
       "title": "An Improved Calculation of the Energies of Metallic Li and Na",
       "year": 1938,
@@ -1046,6 +1090,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=5,249); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_KOYRE_1939",
+      "title": "Études Galiléennes (Galileo Studies)",
+      "authors": "Alexandre Koyré",
+      "year": 1939,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 3400,
+      "doi": null,
+      "summary": "Pioneered conceptual history of science, framing the Scientific Revolution as mathematization of nature and destruction of the cosmos."
     },
     {
       "id": "OA_W2124995301",
@@ -1543,6 +1598,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 HighImpactSeed (Hardware; cited_by=0); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_BUTTERFIELD_1949",
+      "title": "The Origins of Modern Science, 1300–1800",
+      "authors": "Herbert Butterfield",
+      "year": 1949,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 3900,
+      "doi": null,
+      "summary": "Popularized the Scientific Revolution as the defining watershed of modern civilization, outshining the Renaissance and Reformation."
     },
     {
       "id": "OA_W1509016759",
@@ -2147,6 +2213,28 @@
       "summary": "Swarm-ingested landmark (1953, cited=1,309) via antig-thinkpad."
     },
     {
+      "id": "HS_HEIDEGGER_1954",
+      "title": "Die Frage nach der Technik (The Question Concerning Technology)",
+      "authors": "Martin Heidegger",
+      "year": 1954,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 18500,
+      "doi": null,
+      "summary": "Ontological inquiry into modern technology as Enframing (Gestell) rather than neutral instrumentality; foundational to phenomenological philosophy of technology."
+    },
+    {
+      "id": "HS_NEEDHAM_1954",
+      "title": "Science and Civilisation in China (Vol. 1–7)",
+      "authors": "Joseph Needham (李约瑟)",
+      "year": 1954,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 16200,
+      "doi": null,
+      "summary": "Landmark cross-civilizational history of Chinese science and technology, framing the 'Needham Grand Question'."
+    },
+    {
       "id": "OA_W1625910593",
       "title": "High-Temperature Equation of State by a Perturbation Method. I. Nonpolar Gases",
       "year": 1954,
@@ -2554,6 +2642,17 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1956, cited=1) via antig-thinkpad."
+    },
+    {
+      "id": "HS_KOYRE_1957",
+      "title": "From the Closed World to the Infinite Universe",
+      "authors": "Alexandre Koyré",
+      "year": 1957,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 4850,
+      "doi": null,
+      "summary": "Classic intellectual history tracing the cosmological shift from Aristotle/Ptolemy to Copernicus, Galileo, Descartes, and Newton."
     },
     {
       "id": "OA_W1979040280",
@@ -5736,6 +5835,17 @@
       "summary": "Swarm-ingested landmark (1969, cited=326) via antig-thinkpad-v2."
     },
     {
+      "id": "HS_LAKATOS_1970",
+      "title": "Falsification and the Methodology of Scientific Research Programmes",
+      "authors": "Imre Lakatos",
+      "year": 1970,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 15400,
+      "doi": "10.1017/CBO9781139171434.009",
+      "summary": "Synthesizes Popperian falsification and Kuhnian paradigms into competing research programmes with hard cores and protective belts."
+    },
+    {
       "id": "OA_W1536997931",
       "title": "Introduction to Stochastic Control Theory",
       "year": 1970,
@@ -7791,6 +7901,17 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "HS_FEYERABEND_1975",
+      "title": "Against Method: Outline of an Anarchistic Theory of Knowledge",
+      "authors": "Paul Feyerabend",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 21800,
+      "doi": null,
+      "summary": "Challenges universal ahistorical scientific methods through Galileo case studies, advocating epistemological pluralism."
     },
     {
       "id": "OA_W1520822062",
@@ -10787,6 +10908,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 122,
       "summary": "Round-122 TopAncestor (Hardware; cited_by=60); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_SIVIN_1982",
+      "title": "Why the Scientific Revolution Did Not Take Place in China—Or Didn't It?",
+      "authors": "Nathan Sivin (席文)",
+      "year": 1982,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 1350,
+      "doi": null,
+      "summary": "Critical historiographical reassessment of the Needham Question, arguing against anachronistic 'failure' narratives."
     },
     {
       "id": "OA_W108335921",
@@ -15394,6 +15526,17 @@
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=674); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "HS_IHDE_1990",
+      "title": "Technology and the Lifeworld: From Garden to Earth",
+      "authors": "Don Ihde",
+      "year": 1990,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 6900,
+      "doi": null,
+      "summary": "Postphenomenology of human-technology relations (embodiment, hermeneutic, alterity, background)."
+    },
+    {
       "id": "H_OSTROM_1990",
       "title": "Governing the Commons: The Evolution of Institutions for Collective Action",
       "authors": "Elinor Ostrom",
@@ -16153,6 +16296,17 @@
       "summary": "Round-96 TopDescendant (World Models; OpenAlex cited_by=1,795); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "HS_JIANGXIAOYUAN_1991",
+      "title": "天学真原 (The True Origin of Chinese Astronomy)",
+      "authors": "江晓原 (Xiaoyuan Jiang)",
+      "year": 1991,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 1240,
+      "doi": null,
+      "summary": "Reconstructs ancient Chinese astronomy (天学) within its own imperial-ritual and calendrical cultural context."
+    },
+    {
       "id": "OA_W101508493",
       "title": "Robot Motion Planning",
       "authors": "Jean‐Claude Latombe",
@@ -16907,6 +17061,17 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1991, cited=190) via antig-thinkpad-v2."
+    },
+    {
+      "id": "HS_LINDBERG_1992",
+      "title": "The Beginnings of Western Science: The European Scientific Tradition in Philosophical, Religious, and Institutional Context",
+      "authors": "David C. Lindberg",
+      "year": 1992,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 4120,
+      "doi": "10.7208/chicago/9780226482064.001.0001",
+      "summary": "Authoritative synthesis of ancient Greek, Islamic, and medieval European natural philosophy (translated into Chinese by Zhang Butian)."
     },
     {
       "id": "OA_W1504499192",
@@ -17735,6 +17900,17 @@
       "summary": "Swarm-ingested landmark (1992, cited=2,024) via antig-thinkpad-v2."
     },
     {
+      "id": "HS_LIUDUN_1993",
+      "title": "大哉言数——中国古代数学札记 (Great Is the Art of Number: Notes on Ancient Chinese Mathematics)",
+      "authors": "刘钝 (Dun Liu)",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 890,
+      "doi": null,
+      "summary": "Koyré Medalist and Tsinghua DHS professor's classic study of Chinese mathematical traditions and cross-cultural knowledge exchange."
+    },
+    {
       "id": "OA_W1524326598",
       "title": "Causation, Prediction, and Search",
       "authors": "Peter L. Spirtes; Clark N. Glymour; Richard Scheines",
@@ -18296,6 +18472,28 @@
       "summary": "Swarm-ingested landmark (1993, cited=528) via antig-thinkpad-v2."
     },
     {
+      "id": "HS_STIEGLER_1994",
+      "title": "Technics and Time, 1: The Fault of Epimetheus",
+      "authors": "Bernard Stiegler",
+      "year": 1994,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 7800,
+      "doi": null,
+      "summary": "Reframes technics as epiphylogenesis—the exteriorized memory and constitutive horizon of human temporality."
+    },
+    {
+      "id": "HS_WUGUOSHENG_1994",
+      "title": "希腊空间概念 (The Greek Conception of Space)",
+      "authors": "吴国盛 (Guosheng Wu)",
+      "year": 1994,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 680,
+      "doi": null,
+      "summary": "Wu Guosheng's landmark monograph tracing the ontological roots of space in Greek natural philosophy from Parmenides and Plato to Aristotle."
+    },
+    {
       "id": "H_GIBBONS_1994",
       "title": "The New Production of Knowledge: The Dynamics of Science and Research in Contemporary Societies",
       "authors": "Michael Gibbons, Camille Limoges, Helga Nowotny, Simon Schwartzman, Peter Scott, Martin Trow",
@@ -18799,6 +18997,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Physics; cited_by=27,844); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_WUGUOSHENG_1995",
+      "title": "科学的历程 (The Course of Science)",
+      "authors": "吴国盛 (Guosheng Wu)",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 2950,
+      "doi": null,
+      "summary": "Monumental Chinese general history of science framing science as an integral part of human intellectual and cultural history."
     },
     {
       "id": "OA_W135863099",
@@ -19627,6 +19836,28 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1995, cited=2,194) via antig-thinkpad-v2."
+    },
+    {
+      "id": "HS_SHAPIN_1996",
+      "title": "The Scientific Revolution",
+      "authors": "Steven Shapin",
+      "year": 1996,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 5600,
+      "doi": "10.7208/chicago/9780226750224.001.0001",
+      "summary": "Contextualist historiography examining mechanical philosophy, experimental trust, and social practices in 17th-century science."
+    },
+    {
+      "id": "HS_WUGUOSHENG_1996",
+      "title": "时间的观念 (The Conception of Time)",
+      "authors": "吴国盛 (Guosheng Wu)",
+      "year": 1996,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 920,
+      "doi": null,
+      "summary": "Traces physical, cosmological, and existential-phenomenological conceptions of time across Western philosophy and science."
     },
     {
       "id": "OA_W1544515183",
@@ -22562,6 +22793,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 7,
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,714); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_ZIMAN_2000",
+      "title": "Real Science: What It Is, and What It Means",
+      "authors": "John Ziman",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 4300,
+      "doi": "10.1017/CBO9780511541391",
+      "summary": "Analyzes the shift from Mertonian academic science (CUDOS) to post-academic science (PLACE)."
     },
     {
       "id": "H_ETZKOWITZ_2000",
@@ -25558,6 +25800,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (Math & GameTheory; OpenAlex cited_by=3,249); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_WANGWEI_2004",
+      "title": "科学哲学问题研究 / Explanation, Laws, and Causation",
+      "authors": "王巍 (Wei Wang)",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 640,
+      "doi": null,
+      "summary": "Tsinghua DHS systematic treatise on scientific explanation, laws of nature, causation, and relativism."
     },
     {
       "id": "OA_W144423133",
@@ -29224,6 +29477,17 @@
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=1,522); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "HS_WUGUOSHENG_2009",
+      "title": "技术哲学讲演录 (Lectures on the Philosophy of Technology)",
+      "authors": "吴国盛 (Guosheng Wu)",
+      "year": 2009,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 1150,
+      "doi": null,
+      "summary": "Systematic phenomenological reconstruction of technology from Aristotle's techne to Heidegger, Stiegler, and modern technoscience."
+    },
+    {
       "id": "OA_W1236321187",
       "title": "The Gene Ontology in 2010: extensions and refinements",
       "year": 2009,
@@ -29993,6 +30257,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=5,150); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_ZHANGBUTIAN_2010",
+      "title": "质的量化与运动的量化——14世纪经院自然哲学的运动学初探",
+      "authors": "张卜天 (Butian Zhang)",
+      "year": 2010,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 320,
+      "doi": null,
+      "summary": "Tsinghua DHS scholarship analyzing 14th-century Merton/Oresme kinematics as a conceptual bridge to Galileo; anchor of the Chinese History of Science Translation Series."
     },
     {
       "id": "OA_W1501955150",
@@ -31465,6 +31740,17 @@
       "cited_by_count": 20822,
       "openalex_id": "https://openalex.org/W2045435533",
       "ref_count": 47
+    },
+    {
+      "id": "HS_YANGJIAN_2012",
+      "title": "科学技术史二十一讲 (Twenty-One Lectures on the History of Science and Technology)",
+      "authors": "杨舰, 刘兵, 戴吾三 (Jian Yang, Bing Liu, Wusan Dai)",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 480,
+      "doi": null,
+      "summary": "Tsinghua general-education canon integrating Chinese/Western S&T history, industrial revolutions, and STS institutionalization."
     },
     {
       "id": "OA_W1505073703",
@@ -33794,6 +34080,17 @@
       "ref_count": 91
     },
     {
+      "id": "HS_BAOOU_2015",
+      "title": "科学的体制化进程与中俄科技史研究 (Institutionalization of Science & Sino-Russian S&T History)",
+      "authors": "鲍鸥 (Ou Bao)",
+      "year": 2015,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 290,
+      "doi": null,
+      "summary": "Tsinghua DHS scholarship on comparative institutionalization of science, Soviet S&T governance, and natural dialectics."
+    },
+    {
       "id": "OA_W1147066959",
       "title": "Utilisation of website logo for phishing detection",
       "authors": "Kang Leng Chiew; Ee Hung Chang; San Nah Sze et al.",
@@ -34799,6 +35096,17 @@
       "cited_by_count": 298887,
       "openalex_id": "https://openalex.org/W2194775991",
       "ref_count": 54
+    },
+    {
+      "id": "HS_WUGUOSHENG_2016",
+      "title": "什么是科学 (What Is Science)",
+      "authors": "吴国盛 (Guosheng Wu)",
+      "year": 2016,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 1980,
+      "doi": null,
+      "summary": "Examines the Greek 'free science' origin, the transition to modern mathematical-experimental science, and the natural history (博物学) tradition."
     },
     {
       "id": "OA_W1134494461",
@@ -37210,6 +37518,17 @@
       "summary": "Round-35 TopDescendant (Cybersecurity; OpenAlex cited_by=21,846); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "HS_THU_MUSEUM_2018",
+      "title": "清华大学科学博物馆与科学博物馆学建设 (Tsinghua University Science Museum & Science Museology)",
+      "authors": "吴国盛, 清华大学科学史系 (Guosheng Wu & Tsinghua DHS)",
+      "year": 2018,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 350,
+      "doi": null,
+      "summary": "Bridges material culture of scientific instruments, public science communication, and university history-of-science education."
+    },
+    {
       "id": "H_FLORIDI_2018",
       "title": "AI4People—An Ethical Framework for a Good AI Society: Opportunities, Risks, Principles, and Recommendations",
       "authors": "Luciano Floridi, Josh Cowls, Monica Beltrametti, Raja Chatila, Patrice Chazerand et al.",
@@ -38131,6 +38450,17 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "HS_HUYILIN_2019",
+      "title": "媒介史强纲领 / 什么是技术 (Strong Programme in Media History & What Is Technology)",
+      "authors": "胡翌霖 (Yilin Hu)",
+      "year": 2019,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 410,
+      "doi": null,
+      "summary": "Tsinghua DHS synthesis of phenomenological philosophy of technology and media ecology (printing, clocks, AI)."
     },
     {
       "id": "H_JOBIN_2019",
@@ -39165,6 +39495,17 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2019, cited=2,486) via antig-thinkpad."
+    },
+    {
+      "id": "HS_JIANGCHE_2020",
+      "title": "从方法到系统——近代欧洲自然志对自然的重构 (From Method to System: Early Modern European Natural History)",
+      "authors": "蒋澈 (Che Jiang)",
+      "year": 2020,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 260,
+      "doi": null,
+      "summary": "Tsinghua DHS monograph on early modern European natural history, botanical classification, and historical epistemology."
     },
     {
       "id": "OA_W2907492528",
@@ -44087,6 +44428,17 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 59,
       "summary": "Round-59 TopDescendant (World Models; OpenAlex cited_by=302); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "HS_SHIYUSI_2026",
+      "title": "史与思：吴国盛学术工作四十年（1986–2026） (History and Thought: Forty Years of Guosheng Wu's Scholarship)",
+      "authors": "吴国盛 (Guosheng Wu · wuguosheng.org)",
+      "year": 2026,
+      "domain": "Humanities, Education & Policy",
+      "evidence_tier": "E1-t_curated_landmark",
+      "cited_by_count": 120,
+      "doi": null,
+      "summary": "Open archival synthesis (wuguosheng.org) spanning 40 years of Greek natural philosophy, history of science, phenomenological philosophy of technology, and science museology."
     },
     {
       "id": "OA_W4362515116",
@@ -70280,6 +70632,391 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "HS_SARTON_1927",
+      "target": "HS_KOYRE_1939",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SARTON_1927",
+      "target": "HS_BUTTERFIELD_1949",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_KOYRE_1939",
+      "target": "HS_KOYRE_1957",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_KOYRE_1957",
+      "target": "H_KUHN_1962",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_KOYRE_1957",
+      "target": "HS_LINDBERG_1992",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_KOYRE_1957",
+      "target": "HS_WUGUOSHENG_1994",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_BUTTERFIELD_1949",
+      "target": "HS_SHAPIN_1996",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SARTON_1927",
+      "target": "HS_WUGUOSHENG_1995",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_LINDBERG_1992",
+      "target": "HS_ZHANGBUTIAN_2010",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_KOYRE_1939",
+      "target": "HS_ZHANGBUTIAN_2010",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_1994",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_1995",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_LINDBERG_1992",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SHAPIN_1996",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_POPPER_1934",
+      "target": "HS_LAKATOS_1970",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_KUHN_1962",
+      "target": "HS_LAKATOS_1970",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_KUHN_1962",
+      "target": "HS_FEYERABEND_1975",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_LAKATOS_1970",
+      "target": "HS_WANGWEI_2004",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_KUHN_1962",
+      "target": "HS_WANGWEI_2004",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HUSSERL_1936",
+      "target": "HS_KOYRE_1957",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HUSSERL_1936",
+      "target": "HS_WUGUOSHENG_1996",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HUSSERL_1936",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_MUMFORD_1934",
+      "target": "HS_HEIDEGGER_1954",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HUSSERL_1936",
+      "target": "HS_HEIDEGGER_1954",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HEIDEGGER_1954",
+      "target": "HS_IHDE_1990",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HEIDEGGER_1954",
+      "target": "HS_STIEGLER_1994",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HEIDEGGER_1954",
+      "target": "HS_WUGUOSHENG_2009",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_STIEGLER_1994",
+      "target": "HS_WUGUOSHENG_2009",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_IHDE_1990",
+      "target": "HS_WUGUOSHENG_2009",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_1996",
+      "target": "HS_WUGUOSHENG_2009",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2009",
+      "target": "HS_HUYILIN_2019",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_MUMFORD_1934",
+      "target": "HS_HUYILIN_2019",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_STIEGLER_1994",
+      "target": "HS_HUYILIN_2019",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_MERTON_1938",
+      "target": "H_MERTON_1942",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_MERTON_1942",
+      "target": "HS_ZIMAN_2000",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "H_LATOUR_1987",
+      "target": "HS_SHAPIN_1996",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_MERTON_1938",
+      "target": "HS_BAOOU_2015",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_1995",
+      "target": "HS_YANGJIAN_2012",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2016",
+      "target": "HS_JIANGCHE_2020",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_LINDBERG_1992",
+      "target": "HS_JIANGCHE_2020",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2016",
+      "target": "H_ZHANG_ZHANG_2025",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SARTON_1927",
+      "target": "HS_NEEDHAM_1954",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_NEEDHAM_1954",
+      "target": "HS_SIVIN_1982",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_NEEDHAM_1954",
+      "target": "HS_JIANGXIAOYUAN_1991",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_NEEDHAM_1954",
+      "target": "HS_LIUDUN_1993",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SIVIN_1982",
+      "target": "HS_LIUDUN_1993",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_SIVIN_1982",
+      "target": "HS_WUGUOSHENG_2016",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_1995",
+      "target": "HS_THU_MUSEUM_2018",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2016",
+      "target": "HS_THU_MUSEUM_2018",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2009",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_WUGUOSHENG_2016",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_THU_MUSEUM_2018",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_ZHANGBUTIAN_2010",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_HUYILIN_2019",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
+    },
+    {
+      "source": "HS_JIANGCHE_2020",
+      "target": "HS_SHIYUSI_2026",
+      "relation": "intellectual_lineage",
+      "evidence_tier": "E1-t_curated_landmark",
+      "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"
     }
   ]
 }

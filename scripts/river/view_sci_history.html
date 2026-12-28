@@ -1,0 +1,658 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>倕思薪火 · 史与思：科学史与技术哲学演进脉络</title><style>html,body{margin:0;background:#080f1d} #tic-app .tic{min-height:680px;height:100dvh;border-radius:0} @media(max-width:650px){#tic-app .tic{min-height:740px}}</style></head><body>
+<style>
+.tic, .tic *{box-sizing:border-box}
+.tic{container-type:inline-size;--fg:#edf3ff;--weak:#93a6c1;--faint:#788ca6;--mint:#5de3cf;--line:#203044;--pad:clamp(20px,2.55vw,56px);position:relative;isolation:isolate;height:660px;display:flex;flex-direction:column;overflow:hidden;background:#080f1d;color:var(--fg);font:14px/1.45 "Segoe UI","Microsoft YaHei","PingFang SC",sans-serif;text-align:left;letter-spacing:0;border-radius:12px;color-scheme:dark;font-variant-numeric:tabular-nums}
+.tic [hidden]{display:none!important}
+.tic :is(button,kbd,input,select,h3,h4,p){font:inherit;color:inherit;margin:0;letter-spacing:inherit}
+.tic button{border:0;background:none;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;min-width:0;line-height:1.4;cursor:pointer;transition:background-color .17s,color .17s,border-color .17s,box-shadow .17s}
+.tic button:disabled{cursor:default;opacity:.45}
+.tic :is(button,input,a,select):focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.tic a{color:var(--mint);text-decoration:none}
+.tic a:hover{text-decoration:underline}
+.tic svg{flex:0 0 auto;vertical-align:middle}
+.tic .tc-head,.tic .tc-brand,.tic .tc-tools,.tic .tc-titleline,.tic .tc-leg,.tic .tc-action,.tic .tc-titlebox,.tic .tc-foot,.tic .tc-modelabel,.tic .tc-foot span,.tic .tc-phead,.tic .tc-sort,.tic .tc-rowmeta,.tic .tc-mini,.tic .tc-opt span,.tic .tc-tip>div,.tic .tc-links,.tic .tc-pages,.tic .tc-range{display:flex;align-items:center;gap:10px}
+.tic .tc-head{height:68px;flex:none;border-bottom:1px solid var(--line);background:#0c1525;padding:0 var(--pad);justify-content:space-between;gap:20px}
+.tic .tc-brand{flex:none;gap:11px}
+.tic .tc-brand strong{font-size:18px;font-weight:650;letter-spacing:2.6px;line-height:1.45;display:block}
+.tic .tc-brand small{color:#8ca1bb;font-size:8px;display:block;font-weight:600;letter-spacing:1.05px}
+.tic nav{display:flex;gap:clamp(11px,2.2cqw,45px);align-self:stretch}
+.tic .navitem,.tic .tc-modelabel{color:#a8b8d0;font-size:14px;font-weight:500;position:relative;white-space:nowrap;gap:8px;padding:0 2px}
+.tic .navitem[aria-pressed=true],.tic .tc-modelabel{color:var(--mint)}
+.tic .navitem[aria-pressed=true]:after{content:"";position:absolute;inset:auto 0 -1px;height:2px;background:var(--mint);box-shadow:0 -3px 14px #4dffd761}
+.tic .navitem:hover,.tic .tc-key:hover,.tic .tc-source:hover{color:#fff}
+.tic .tc-modelabel{border-left:1px solid #304054;padding-left:19px;margin-right:auto}
+.tic .tc-search,.tic .soft,.tic .ic,.tic select,.tic .tc-input{border:1px solid #27364c;border-radius:8px;height:34px;color:#c3d1e3;background:#101c2e;font-size:13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 12px;white-space:nowrap}
+.tic .tc-search{background:#091323;color:#92a4c0;width:clamp(180px,16cqw,300px);justify-content:start}
+.tic kbd{margin-left:auto;background:#172537;border:1px solid #2c3a50;color:#aec0d5;padding:0 5px;font-size:11px;border-radius:4px}
+.tic .ic{width:34px;padding:0;background:none;border-color:transparent;color:#a5b6ce}
+.tic .tc-search:hover,.tic .soft:hover,.tic .ic:not(:disabled):hover,.tic .tc-opt:hover{background-color:#1b2a40;border-color:#324a62;color:#fff;text-decoration:none}
+.tic .lit,.tic .tc-key.lit{background:#103332;color:var(--mint);border-color:#25635e}
+.tic .tc-top{padding:24px var(--pad) 12px;flex:none;position:relative;z-index:2;background:linear-gradient(180deg,#0b1423,transparent)}
+.tic .tc-titleline,.tic .tc-foot,.tic .tc-phead,.tic .tc-sort{justify-content:space-between}
+.tic .tc-titlebox{gap:19px}
+.tic .tc-title{font-size:clamp(20px,1.7cqw,27px);font-weight:650;color:#f4f8ff;gap:10px;letter-spacing:.3px}
+.tic .tc-title svg{color:#8d9db7}
+.tic .tc-title:hover svg{color:var(--mint)}
+.tic .tc-totals{font-size:13px;color:var(--weak);white-space:nowrap;border-left:1px solid #31405a;padding-left:19px;line-height:18px}
+.tic .tc-totals i{font-style:normal;padding:0 5px}
+.tic .tc-totals b{font-weight:600;color:#ccdaec}
+.tic .tc-leg{flex-wrap:wrap;gap:3px clamp(8px,1.6cqw,28px);margin-top:13px}
+.tic .tc-key{color:#b6c5da;gap:8px;line-height:24px;font-size:13px;padding:0 3px;border:1px solid transparent;border-radius:6px}
+.tic .tc-key[aria-pressed=true]{background:color-mix(in srgb,var(--c,var(--mint)) 10%,transparent);color:var(--c,var(--mint));border-color:color-mix(in srgb,var(--c,var(--mint)) 23%,transparent);padding:0 10px}
+.tic .allkey{padding:0 10px}
+.tic .tc-dot{background:var(--c);border-radius:50%;display:inline-block;flex:none;width:7px;height:7px;box-shadow:0 0 8px color-mix(in srgb,var(--c) 48%,transparent)}
+.tic .tc-area{flex:1;position:relative;overflow:hidden;isolation:isolate;min-height:0;background-image:radial-gradient(ellipse at 53% 50%,#15294e43,transparent 72%),radial-gradient(#658db317 .75px,transparent .94px);background-size:auto,19px 19px}
+.tic .tc-hit{position:absolute;border-radius:5px}
+.tic .tc-hit:hover{box-shadow:inset 0 0 0 1px #b4eaff61;background:#78d9ff15}
+.tic .tc-lower{padding:14px 0 17px}
+.tic .tc-brush{position:relative;height:38px;touch-action:none;background:#0d1a2c;border-radius:5px;border:1px solid #23374a;cursor:crosshair}
+.tic .tc-win{position:absolute;top:-1px;height:38px;overflow:hidden;background:#153e4355;border-block:1px solid #38746f;pointer-events:none}
+.tic .tc-win svg{position:absolute;top:0;max-width:none}
+.tic .tc-grip{position:absolute;top:-1px;height:38px;width:18px;transform:translateX(-50%);cursor:ew-resize;touch-action:none}
+.tic .tc-grip:before{content:"";background:#60d5c6;border:1px solid #73e3d6;border-radius:4px;height:36px;width:10px}
+.tic .tc-grip:after{content:"";position:absolute;width:2px;border-inline:1px solid #134441;height:10px}
+.tic .tc-y{position:absolute;right:calc(100% + 18px);top:8px;color:#b4c6dc;font:600 13px "Segoe UI",sans-serif}
+.tic .tc-y:last-child{left:calc(100% + 18px);right:auto}
+.tic .tc-foot{border-top:1px solid #1b293f;padding:0 var(--pad);font-size:12px;color:#8196b1;height:40px;flex:none;gap:6px}
+.tic .tc-foot span{gap:7px}
+.tic .tc-source{font-size:11px;letter-spacing:.4px}
+.tic .tc-tip,.tic .tc-popup,.tic .tc-panel{position:absolute;color:#eef5ff;background:#101d30;border:1px solid #304158;box-shadow:0 18px 65px #03081296;z-index:7;border-radius:12px}
+.tic .tc-tip{width:min(320px,90%);pointer-events:none;padding:13px 16px;line-height:1.45;z-index:4;overflow-wrap:anywhere;border-color:color-mix(in srgb,var(--c) 30%,#223245);background:#101d30fa}
+.tic .tc-tip>div,.tic .tc-mini{color:var(--c);font-size:12px;font-weight:600}
+.tic .tc-tip span,.tic .tc-mini span{margin-left:auto}
+.tic .tc-tip strong,.tic .tc-row strong{display:block;font-size:14px;margin:6px 0;font-weight:600}
+.tic .tc-tip small,.tic .tc-row small,.tic .tc-hero small{display:block;color:#9fb1c9;font-size:12px}
+.tic .tc-popup{padding:6px;min-width:210px;z-index:5}
+.tic .tc-opt{width:100%;padding:9px 12px;display:flex;justify-content:space-between;line-height:1.5;color:#bfcee3;border-radius:7px;font-size:13px}
+.tic .tc-opt.on{color:var(--mint)}
+.tic .tc-density{margin:5px 4px 1px;padding:8px 5px;border-top:1px solid var(--line);color:var(--weak);font-size:12px}
+.tic .tc-density>div{display:flex;gap:5px;margin-top:8px}
+.tic .tc-density button{padding:0 12px;height:30px;font-size:12px}
+.tic .tc-range{padding:6px;gap:7px;color:var(--weak)}
+.tic select{padding:0 8px;font-family:inherit}
+.tic .tc-shade{position:absolute;inset:0;z-index:6;background:#02081475}
+.tic .tc-panel{inset:0 0 0 auto;border-radius:0;width:min(455px,100%);display:flex;flex-direction:column;background:#0d192b;border:none;border-left:1px solid #2a3d56}
+.tic .tc-phead{flex:none;padding:14px 19px;border-bottom:1px solid var(--line)}
+.tic .tc-phead b{margin-right:auto;font-size:16px;font-weight:600}
+.tic .tc-scroll{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;scrollbar-color:#314863 transparent;padding:20px 22px;overflow-wrap:anywhere}
+.tic .tc-input{display:flex;height:41px;gap:10px;background:#0a1221;border-color:#354c68}
+.tic .tc-input input{min-width:0;background:transparent;border:none;flex:1;color:#fff;font-size:14px;outline:none}
+.tic .tc-input:focus-within{border-color:var(--mint)}
+.tic .tc-sort{padding:12px 0;color:var(--weak);font-size:13px}
+.tic .tc-pages{justify-content:center;margin-bottom:12px;color:#aabed7;font-size:12px}
+.tic .tc-row{display:block;width:100%;text-align:left;padding:14px 2px;border-top:1px solid #23334a}
+.tic .tc-row:hover strong{color:var(--mint)}
+.tic .tc-rowmeta{font-size:12px;color:#acc1dc}
+.tic .tc-rowmeta small{margin-left:auto;font-size:11px}
+.tic .tc-row>small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tic .tc-detail h3,.tic .tc-info h3{font-size:21px;line-height:1.35;font-weight:600;margin:12px 0}
+.tic .tc-detail p,.tic .tc-info p,.tic .tc-results p{color:#b3c6de;font-size:14px;line-height:1.8;margin-bottom:14px}
+.tic .tc-info b{color:#eaf3ff}
+.tic .tc-facts{border-block:1px solid #26344b;display:flex;margin:20px 0;padding:14px 0}
+.tic .tc-facts>div{width:33.33%;font-size:12px;color:#8da3c1}
+.tic .tc-facts b{display:block;font-weight:600;font-size:19px;color:#eaf4ff}
+.tic .tc-detail h4,.tic .tc-info h4{margin:25px 0 10px;font-weight:600;font-size:15px}
+.tic .tc-detail em{font-style:normal;color:var(--mint)}
+.tic .tc-note{font-size:12px;color:#8da2bd;margin:14px 0;line-height:1.8}
+.tic .tc-empty{height:100%;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:18px;color:var(--weak)}
+
+@container(max-width:1080px){
+.tic .tc-head{gap:14px;height:62px}
+.tic nav{gap:1.5cqw}
+.tic .navitem{font-size:13px;gap:5px}
+.tic .tc-head,.tic .tc-top,.tic .tc-foot{padding-inline:21px}
+.tic .tc-top{padding-top:19px}
+.tic .tc-titlebox{gap:13px}
+.tic .tc-totals{padding-left:13px}
+.tic .tc-tools{gap:4px}
+.tic .tc-search{width:154px}
+.tic .tc-search kbd,.tic .tc-xnav{display:none}
+}
+@container(max-width:930px){
+.tic .tc-search{width:34px;justify-content:center}
+.tic .tc-search span,.tic .tc-action .soft:not(:first-child) span{display:none}
+.tic .tc-key{font-size:12px}
+.tic .tc-action{gap:7px}
+.tic .tc-action .soft{padding:0 9px}
+}
+@container(max-width:810px){
+.tic .tc-head:has(nav){display:grid;grid-template-columns:1fr auto;grid-template-rows:50px 42px;height:92px;gap:0}
+.tic nav{grid-area:2 / 1 / 3 / 3;justify-content:space-between}
+.tic .tc-brand small{display:none}
+.tic .tc-brand strong{font-size:16px}
+.tic .tc-brand>svg{width:30px;height:30px}
+.tic .tc-titlebox{flex-direction:column;align-items:flex-start;gap:3px}
+.tic .tc-totals{border:none;padding:0;font-size:12px}
+.tic .tc-leg{gap:4px 8px}
+.tic .tc-key{gap:5px;padding:0}
+.tic .tc-source{font-size:10px}
+}
+@container(max-width:650px){
+.tic .tc-head,.tic .tc-top,.tic .tc-foot{padding-inline:13px}
+.tic .tc-top{padding-block:14px 5px}
+.tic .tc-title{font-size:17px;gap:6px}
+.tic .tc-leg{margin-top:9px;gap:3px 12px}
+.tic .tc-key{font-size:11.5px}
+.tic .tc-key[aria-pressed=true]{padding:0 5px}
+.tic .tc-head{height:53px}
+.tic .tc-brand{gap:5px}
+.tic .tc-action{gap:4px}
+.tic .tc-action .soft{height:32px;width:32px;font-size:12px;gap:5px}
+.tic .tc-action .soft:first-child{width:auto;padding:0 7px}
+.tic .tc-action .soft:first-child svg:last-child{display:none}
+.tic .tc-foot{font-size:11px;height:35px}
+.tic .tc-source{display:none}
+.tic .navitem{font-size:12px;gap:4px}
+.tic .navitem svg{display:none}
+.tic .tc-lozenge{gap:3px}
+.tic .tc-th,.tic .tc-rh,.tic .tc-lab{font-size:11px;overflow-wrap:anywhere}
+.tic .tc-matrix{gap:4px}
+.tic .tc-rh .tc-dot{margin-right:4px}
+.tic .tc-lozenge b{padding:2px 3px}
+.tic .tc-modelabel{font-size:13px;padding-left:11px;gap:5px}
+}
+@container(max-width:559px){
+.tic .tc-y{display:none}
+.tic .tc-lower{padding-block:10px}
+.tic .tc-title{font-size:16px}
+.tic .tc-totals{font-size:11px}
+.tic .tc-totals i{padding:0 2px}
+.tic .tc-input input{font-size:16px}
+}
+@container(max-width:420px){
+.tic .tc-action .soft:first-child>svg{display:none}
+.tic .tc-action .soft:first-child{padding:0 5px;font-size:11px}
+.tic .tc-titleline{gap:3px}
+.tic .tc-head{gap:8px}
+.tic .tc-brand strong{font-size:15px;letter-spacing:1px}
+.tic .tc-totals{font-size:10.5px}
+.tic .tc-key{font-size:11px}
+.tic .tc-leg{gap:3px 9px}
+.tic .tc-modelabel{padding-left:8px}
+.tic .tc-lozenge svg{display:none}
+.tic .tc-era{padding-inline:4px}
+.tic .tc-matrix .tc-th{font-size:10.5px}
+.tic .tc-scroll{padding:14px}
+.tic .navitem{padding:0}
+.tic .tc-prev{font-size:10px}
+}
+@media(max-width:680px){#tic-viz .tic{height:708px}}
+@media(prefers-reduced-motion:reduce){.tic *{transition:none!important}}
+
+</style>
+<main id="tic-app"><section  aria-label="论文路线图"><div class="tic" data-mode="0"></div></section></main>
+<script>
+(()=>{
+'use strict';
+const inline=false;
+const atlas=__ATLAS__;
+const root=document.getElementById(inline?'tic-viz':'tic-app');
+const modes=['史与思 · 科学史星河'],icons=['map'];
+const colors=['#44ddcc','#56aaff','#a5de74','#b098ff','#ffa86b','#ff81a3','#70d0ff','#ebbb68'];
+const types=['西方科学思想史','科学哲学与范式','技术哲学与媒介史','科学社会学与STS','李约瑟·中国科技史与科博'];
+const worldTopics=['西方科学思想史','科学哲学与范式','技术哲学与媒介史','科学社会学与STS','李约瑟·中国科技史与科博'];
+const fields=['计算与 AI','网络安全','世界模型','生物与医学','数理科学','系统与工程','化学与材料','人文与教育政策'];
+const categories=[4,3,3,5,4,0,1,5,2,5,6,7];
+const ico={
+ map:'M2 17C10 17 8 6 15 6H22 M2 17C12 17 8 12 17 12H22 M2 17C12 17 10 19 18 19H22',
+ rail:'M2 12h20M6 12V6M18 12v6M12 12v-2 M4 3h4v3H4z M16 18h4v3h-4z M10 6h4v4h-4z',
+ branch:'M7 12h10M7 12C13 12 10 4 17 4M7 12C13 12 10 20 17 20 M7 12a2.5 2.5 0 1 1-5 0a2.5 2.5 0 1 1 5 0M21 12a2 2 0 1 1-4 0a2 2 0 1 1 4 0M21 4a2 2 0 1 1-4 0a2 2 0 1 1 4 0M21 20a2 2 0 1 1-4 0a2 2 0 1 1 4 0',
+ grid:'M3 3h7v7H3z M14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
+ orbit:'M14 12a2 2 0 1 0-4 0a2 2 0 1 0 4 0 M19 5C11-3-3 8 4.5 18M6 20C15 26 26 14 20 6M22 5a2 2 0 1 0-4 0a2 2 0 1 0 4 0M7 19a2 2 0 1 0-4 0a2 2 0 1 0 4 0M9 7l-3 9m3 2 10-11',
+ search:'M18.5 10.5a8 8 0 1 1-16 0a8 8 0 1 1 16 0M16.4 16.4 22 22',
+ down:'m6 9 6 6 6-6', right:'m9 6 6 6-6 6', left:'m15 6-6 6 6 6',go:'M4 12h16m-6-6 6 6-6 6',
+ close:'m6 6 12 12M6 18 18 6',check:'m4 12 5 5L20 6',
+ info:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M12 11v6M12 7v.3',
+ calendar:'M4 5h16q1 0 1 1v14q0 1-1 1H4q-1 0-1-1V6q0-1 1-1M3 10h18M8 3v4m8-4v4',
+ filter:'M4 7h4m4 0h8M4 17h8m4 0h4M12 7a2 2 0 1 1-4 0a2 2 0 1 1 4 0M16 17a2 2 0 1 1-4 0a2 2 0 1 1 4 0',
+ list:'M8 5h13M8 12h13M8 19h13M3 5h.4M3 12h.4M3 19h.4',launch:'M14 3h7v7M21 3 10 14M10 5H5Q3 5 3 7V19Q3 21 5 21H17Q19 21 19 19V14',
+ reset:'M3 4v6h6M3.6 10a8.6 8.6 0 1 1 .9 7',more:'M5 12h.1M12 12h.1M19 12h.1',
+ cursor:'M4 3 20 11 13 13 10 20z M13 13l6 6',
+ plus:'M5 12h14M12 5v14',minus:'M5 12h14',expand:'M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6',
+ book:'M5 3h14v18H5Q3 21 3 19V5Q3 3 5 3M3 19Q3 17 5 17H19M8 8h7',
+ clock:'M22 12A10 10 0 1 1 2 12a10 10 0 1 1 20 0M12 6v6l4 2',
+ chip:'M5 5h14v14H5z M9 9h6v6H9z M9 2v3M15 2v3M9 19v3M15 19v3M2 9h3m14 0h3M2 15h3m14 0h3',
+ text:'M3 4h18v13H8l-5 4zM7 9h10m-10 4h6',eye:'M2 12Q12-3 22 12Q12 27 2 12M15 12a3 3 0 1 1-6 0a3 3 0 1 1 6 0',
+ spark:'M11 2Q11 11 2 12Q11 12 11 22Q12 12 21 12Q11 11 11 2M19 2v5m-2.5-2.5h5',
+ cube:'M12 2 3 7v10l9 5 9-5V7L12 2M3 7l9 5 9-5M12 12v10',
+ hand:'M8 13V4a1.5 1.5 0 0 1 3 0v7-8a1.5 1.5 0 0 1 3 0v8-6a1.5 1.5 0 0 1 3 0v7-4a1.5 1.5 0 0 1 3 0v8a6 6 0 0 1-6 6H12c-2 0-4-1-6-4L3 13q-1-4 2-3L8 13'
+};
+const icon=(name,size=16)=>`<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${ico[name]}"/></svg>`;
+const mark=`<svg width="36" height="36" viewBox="0 0 40 40" fill="none" stroke-width="2.8" stroke-linecap="round"><path d="M4 28C20 28 12 7 30 7" stroke="#52eccf"/><path d="M5 34C20 34 19 15 33 15" stroke="#5cbfff"/><path d="M14 36C26 34 25 24 35 24" stroke="#a58bff"/><circle cx="31" cy="7" r="3.5" fill="#62f8d1"/><circle cx="4" cy="19" r="2.6" fill="#51dbff"/></svg>`;
+const esc=s=>String(s??'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+const fmt=x=>x.toLocaleString('en-US'),clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
+const label=(n,max=14)=>{let t=n.short||n.title.split(/[:(]/)[0].trim()||n.title;return t.length>max?t.slice(0,max-1).trim()+'…':t};
+const btn=(a,t,cl='',add='')=>`<button type="button" class="${cl} cursor-interaction" data-a="${a}" ${add}>${t}</button>`;
+const ib=(a,im,alt,cl='ic')=>btn(a,icon(im,17),cl,`aria-label="${alt}" data-hint="${alt}"`);
+const important=["史与思·吴国盛四十年", "吴国盛·什么是科学", "吴国盛·科学的历程", "吴国盛·技术哲学讲演录", "吴国盛·希腊空间概念", "吴国盛·时间的观念", "清华科学博物馆学", "萨顿·科学史导论", "柯瓦雷·伽利略研究", "柯瓦雷·封闭世界到无限宇宙", "库恩·科学革命的结构", "波普尔·证伪主义", "胡塞尔·欧洲科学危机", "海德格尔·技术的追问", "李约瑟·中国科学技术史", "席文·重审李约瑟问题", "林德伯格·西方科学起源", "夏平·科学革命", "拉卡托斯·研究纲领", "费耶阿本德·反对方法", "斯蒂格勒·技术与时间", "唐·伊德·后现象学", "芒福德·技术与文明", "默顿论题", "默顿·科学规范", "拉图尔·行动中的科学", "张卜天·质的量化与科学史译丛", "胡翌霖·媒介史强纲领", "蒋澈·近代欧洲自然志", "王巍·科学哲学问题研究", "刘钝·大哉言数", "江晓原·天学真原", "杨舰·科技史二十一讲", "鲍鸥·科学体制化研究", "张凤·科技的教育属性", "巴特菲尔德·近代科学起源", "齐曼·真科学"];
+const allEdges=atlas.links.map(([source,target,t])=>({source,target,t}));
+const all=atlas.rows.map(([id,title,authors,year,domain,cites,doi,oa,topic,short,summary])=>({id,title,authors,year,domain,cites,doi,oa,topic,short,summary,degree:0}));
+const ids=new Map(all.map(n=>[n.id,n]));
+allEdges.forEach(e=>{ids.get(e.source).degree++;ids.get(e.target).degree++});
+for(const n of all){
+ let k=important.indexOf(n.short);
+ n.score=k>=0?3000-k*20:n.summary?2100:(n.short?500:0)+n.degree*6+Math.log10((n.cites||0)+1)*17;
+ n.find=[n.short,n.title,n.authors,n.year,n.id,n.doi,n.oa,atlas.domains[n.domain],types[n.topic]].join(' ').toLowerCase();
+}
+const ranked=(a,b)=>b.score-a.score||b.degree-a.degree||a.year-b.year;
+const evidence=['候选关联','全文核验','人工整理','人工核定地标'];
+const scopeNames=['史与思 · 科学史与技术哲学','1990 以来中文科学史与清华谱系','全部学科'];
+function setup(el,init){
+ let mode=init,scope=0,limits=[1916,2026],range=limits.slice(),cat=-1,active=null,focus='HS_SHIYUSI_2026',trail=[],sidePages=[0,0],rated=false;
+ let lastList=null,listPage=0,sort='score',cleanup,dragEnd, raf,visible=true,rangeMove;
+ let base,universe,nodes,edges,byId,names,Ws,Hs;
+ const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+ let paused=reduce.matches;
+ const preferences={glow:true,labels:'适中'};
+ const Q=s=>el.querySelector(s);
+ const cut=()=>Math.round(el.getBoundingClientRect().width);
+ el.innerHTML=`<header class="tc-head"><div class="tc-brand">${mark}<div><strong>倕思薪火</strong><small>INGENUITY COMMONS</small></div></div>
+<div class="tc-modelabel">${icon(icons[mode],18)}${modes[mode]}</div>
+ <div class="tc-tools"><a class="soft tc-xnav" href="river.html" title="切换至计算与人工智能星河">AI 星河 ↗</a><a class="soft tc-xnav" href="river-cyber.html" title="切换至网络安全星河">安全星河 ↗</a><a class="soft tc-xnav" href="pilot-scifi-tech.html" title="打开 TIC v1.2 科幻→科技跨界挑错样板">科幻样板 ↗</a><a class="soft tc-xnav" href="index.html" title="打开 10 支柱深度探索器">深度探索 ↗</a>${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
+ <div class="tc-top"></div><div class="tc-area"></div><div class="tc-lower"></div>
+ <footer class="tc-foot"></footer><div class="tc-popup" hidden></div><div class="tc-shade" hidden></div><aside class="tc-panel" hidden aria-label="文献资料"></aside><div class="tc-tip" hidden></div>`;
+ const area=Q('.tc-area'),top=Q('.tc-top'),lower=Q('.tc-lower'),pop=Q('.tc-popup'),panel=Q('.tc-panel'),shade=Q('.tc-shade'),tipBox=Q('.tc-tip');
+ const scoped=()=>all.filter(n=>scope===2||scope===1&&n.topic>=0&&n.year>=1990||scope===0&&n.topic>=0).map(n=>({...n,cat:scope===2?categories[n.domain]:n.topic})).sort((a,b)=>a.year-b.year);
+ function filter(){
+  names=scope===2?fields:scope===1?worldTopics:types;
+  base=scoped();
+  limits=[base[0].year,base.at(-1).year];
+  universe=base.filter(n=>n.year>=range[0]&&n.year<=range[1]&&(!rated||n.cites>=1000));
+  nodes=universe.filter(n=>cat<0||n.cat===cat);
+  byId=new Map(nodes.map(n=>[n.id,n]));
+  edges=allEdges.filter(e=>byId.has(e.source)&&byId.has(e.target));
+  if(!byId.has(focus)&&nodes.length){focus=(byId.get('OA_W2781723315')||[...nodes].sort((a,b)=>b.degree-a.degree)[0]).id;trail=[];sidePages=[0,0]}
+  if(!byId.has(active))active=null;
+ }
+ const dot=c=>`<i class="tc-dot" style="--c:${colors[c]}"></i>`;
+ function bar(){
+   el.querySelectorAll('.navitem').forEach((b,i)=>b.setAttribute('aria-pressed',i===mode));
+   top.innerHTML=`<div class="tc-titleline"><div class="tc-titlebox">${btn('scope',scopeNames[scope]+icon('down',19),'tc-title')}<div class="tc-totals" aria-live="polite"><b>${fmt(nodes.length)}</b> 个节点 <i>·</i> <b>${fmt(edges.length)}</b> 条关联</div></div>
+   <div class="tc-action">${btn('dates',icon('calendar')+`<span class="tc-dates">${range.join(' – ')}</span>`+icon('down',13),'soft '+(limits.join()!=range.join()?'lit':''))}
+   ${btn('filter',icon('filter')+'<span>筛选</span>','soft '+(rated||cat>=0?'lit':''),'aria-label="筛选"')}
+   ${btn('list',icon('list')+'<span>文献列表</span>','soft','aria-label="文献列表"')}</div></div>
+   <div class="tc-leg" aria-label="主题筛选">${btn('cat:-1','全部','tc-key allkey',`aria-pressed="${cat<0}"`)}${names.map((t,i)=>base.some(n=>n.cat===i)?btn('cat:'+i,dot(i)+t,'tc-key',`style="--c:${colors[i]}" aria-pressed="${cat===i}"`):'').join('')}${rated?btn('rate','高被引 '+icon('close',14),'tc-key lit'):''}</div>`;
+ }
+ function footer(){
+  const text=cut()<600?'曲线表示主题，点选看关联':'曲线表示主题，悬停看直接关联';
+  Q('.tc-foot').innerHTML=`<span>${icon(mode===4?'hand':'cursor',14)}${text}</span>${btn('motion',reduce.matches?'已减少动效':paused?'开启动效':'暂停动效','soft',reduce.matches?'disabled':'')}${btn('info','TIC &nbsp;·&nbsp; CC BY-SA 4.0','tc-source')}`;
+ }
+ function paint(){
+   if(!el.clientWidth||!area.clientWidth)return;
+   cleanup?.();cleanup=null;hide();area.replaceChildren();area.removeAttribute('style');
+   const W=area.clientWidth,H=area.clientHeight;Ws=W;Hs=H;
+   if(!nodes.length){area.innerHTML=`<div class="tc-empty">${icon('search',28)}<b>当前条件下没有文献</b>${btn('reset','清除筛选','soft lit')}</div>`;return}
+   const ctx={area,nodes,edges,colors,names,W,H,highlight:active,select,tip,hide,label,esc,byId,zoom:1,onZoom:()=>{}};
+   if(mode===0)cleanup=river(ctx);
+
+
+
+
+ }
+ function render(){
+   filter();bar();footer();lower.hidden=mode!==0;lower.replaceChildren();
+   if(mode===0)brush();
+   paint();
+ }
+ function schedule(){cancelAnimationFrame(raf);raf=requestAnimationFrame(()=>{if(!el.clientWidth)return;if(area.clientWidth!==Ws||area.clientHeight!==Hs){if(mode===0)brush();paint()}})}
+ new ResizeObserver(schedule).observe(area);
+ const gap=()=>cut()<600?12:cut()<1000?22:34;
+ function hide(){tipBox.hidden=true}
+ function tip(ev,id,more=''){
+  const n=byId.get(id);if(!n||!panel.hidden)return;
+  const box=el.getBoundingClientRect(),x=ev.clientX-box.left,y=ev.clientY-box.top;
+  tipBox.style.setProperty('--c',colors[n.cat]);tipBox.hidden=false;
+  tipBox.innerHTML=`<div>${dot(n.cat)}${names[n.cat]} <span>${n.year}</span></div><strong>${esc(n.title)}</strong><small>${esc(n.authors)}</small>${more}`;
+  let w=tipBox.offsetWidth,h=tipBox.offsetHeight;
+  tipBox.style.left=clamp(x+16+w>box.width?x-w-16:x+16,6,box.width-w-6)+'px';
+  tipBox.style.top=clamp(y-h-14<6?y+18:y-h-14,6,box.height-h-6)+'px';
+ }
+ function close(){pop.hidden=true;panel.hidden=shade.hidden=true;hide()}
+ function panelOf(title,html,back=false){
+  hide();pop.hidden=true;panel.hidden=shade.hidden=false;
+  area.querySelectorAll('.tc-glint').forEach(s=>s.remove());panel.innerHTML=`<div class="tc-phead">${back?ib('return','left','返回列表'):''}<b>${title}</b>${ib('close','close','关闭')}</div><div class="tc-scroll">${html}</div>`;
+ }
+ function select(id,fromList=false){
+   let n=byId.get(id);if(!n)return;
+   active=id;if(!fromList)lastList=null;
+   let inc=edges.filter(e=>e.target===id),out=edges.filter(e=>e.source===id);
+   const src=n.doi?'https://doi.org/'+encodeURI(n.doi):n.oa?'https://openalex.org/'+encodeURIComponent(n.oa):'';
+   const section=(arr,k)=>arr.length?`<h4>${k==='source'?'前序':'后续'}文献 <em>${arr.length}</em></h4>${arr.sort((a,b)=>b.t-a.t).map(e=>row(byId.get(e[k]),evidence[e.t],'related')).join('')}`:'';
+   panelOf('文献详情',`<div class="tc-detail"><div class="tc-mini" style="color:${colors[n.cat]}">${dot(n.cat)}${names[n.cat]} <span>${n.year}</span></div>
+    <h3>${esc(n.title)}</h3><p>${esc(n.authors)}</p>
+    <div class="tc-facts"><div><b>${inc.length}</b>前序记录</div><div><b>${out.length}</b>后续记录</div><div><b>${n.cites===null?'—':fmt(n.cites)}</b>被引次数</div></div>
+    ${n.summary?`<p>${esc(n.summary)}</p>`:''}
+    <div class="tc-links">
+    ${src?`<a class="soft" href="${esc(src)}" target="_blank" rel="noopener noreferrer">${n.doi?'DOI':'OpenAlex'} ${icon('launch',13)}</a>`:''}</div>
+    <div class="tc-note">原始学科 · ${esc(atlas.domains[n.domain])}<br>${esc(n.doi||n.id)}</div>
+    ${section(inc,'source')}${section(out,'target')}${!inc.length&&!out.length?'<p>当前筛选范围内没有直接关联。</p>':''}</div>`,!!lastList);
+ }
+ function row(n,extra='',action='paper'){
+  return btn(action+':'+n.id,`<span class="tc-rowmeta">${dot(n.cat)}${n.year}　${names[n.cat]} <small>${esc(extra)}</small></span><strong>${esc(n.title)}</strong><small>${esc(n.authors)}</small>`,'tc-row');
+ }
+ function searchList(items=nodes,title='文献列表',query='',start=false,keep=false){
+   if(!keep)listPage=0;
+   lastList={items,title,query};
+   panelOf(title,`<div class="tc-input">${icon('search',17)}<input type="search" aria-label="检索当前结果" value="${esc(query)}" placeholder="标题、简称、作者、年份、DOI"></div>
+   <div class="tc-sort"><span aria-live="polite"></span><select aria-label="文献排序"><option value="score">代表作优先</option><option value="new">最新优先</option><option value="old">最早优先</option><option value="cite">被引最多</option><option value="degree">关联最多</option></select></div><div class="tc-results"></div>`);
+   const input=Q('.tc-input input'),order=Q('.tc-sort select'),res=Q('.tc-results');order.value=sort;
+   function update(){
+    let q=input.value.trim().toLowerCase();lastList.query=input.value;
+    let years=q.match(/^(\d{4})\s*[-~–]\s*(\d{4})$/);
+    const list=items.filter(n=>years?n.year>=Number(years[1])&&n.year<=Number(years[2]):q.split(/\s+/).every(t=>n.find.includes(t)));
+    list.sort(({score:ranked,new:(a,b)=>b.year-a.year,old:(a,b)=>a.year-b.year,cite:(a,b)=>(b.cites||0)-(a.cites||0),degree:(a,b)=>b.degree-a.degree})[sort]);
+    const pages=Math.ceil(list.length/25);listPage=clamp(listPage,0,Math.max(0,pages-1));
+    Q('.tc-sort span').textContent=fmt(list.length)+' 个节点';
+    res.innerHTML=(pages>1?`<div class="tc-pages">${btn('prevpage',icon('left'),'ic',listPage?'':'disabled')} ${listPage+1} / ${pages} ${btn('nextpage',icon('right'),'ic',listPage>=pages-1?'disabled':'')}</div>`:'')+list.slice(listPage*25,listPage*25+25).map(n=>row(n,n.cites===null?'':'被引 '+fmt(n.cites))).join('')+(list.length?'':'<p>未找到匹配文献。请尝试其他关键词或放宽筛选。</p>');
+    Q('.tc-scroll').scrollTop=0;
+   }
+   update();if(start)input.focus();
+   input.oninput=()=>{listPage=0;update()};order.onchange=()=>{sort=order.value;listPage=0;update()};
+   res.onclick=e=>{let a=e.target.closest('button')?.dataset.a;if(['prevpage','nextpage'].includes(a)){listPage+=a==='prevpage'?-1:1;update()}};
+ }
+ function popup(anchor,id){
+  const show=pop.hidden||pop.dataset.pop!==id;close();if(!show)return;
+  pop.dataset.pop=id;
+  let tpl='';
+  const option=(txt,on,act)=>btn(act,txt+(on?icon('check'):''),'tc-opt'+(on?' on':''));
+  if(id==='scope')tpl=scopeNames.map((s,i)=>option(s,scope===i,'setScope:'+i)).join('');
+  if(id==='dates'){
+   const years=[...new Set(base.map(n=>n.year))];
+   const selectY=i=>`<select aria-label="${i?'结束':'起始'}年份">${[...new Set([...years,range[i]])].sort((a,b)=>a-b).map(y=>`<option ${range[i]===y?'selected':''}>${y}</option>`).join('')}</select>`;
+   tpl=`<div class="tc-range">${selectY(0)}至${selectY(1)}${btn('applyDate','应用','soft lit')}</div>`+option('全部年份',range.join()===limits.join(),'years:0')+[5,10,20].map(v=>option('最近 '+v+' 年',range[0]===limits[1]-v+1&&range[1]===limits[1],'years:'+v)).join('');
+  }
+  if(id==='filter')tpl=option('高被引 ≥ 1,000',rated,'rate')+option('全部主题',cat<0,'cat:-1')+names.map((n,i)=>base.some(d=>d.cat===i)?option(`<span>${dot(i)}${n}</span>`,i===cat,'cat:'+i):'').join('')+option('清除筛选',false,'reset');
+  if(id==='filter'&&mode===0&&!inline)tpl+='<div class="tc-density">标签密度<div>'+['精简','适中','丰富'].map((word,i)=>btn('density:'+i,word,'soft '+(word===preferences.labels?'lit':''))).join('')+'</div></div>';
+  pop.innerHTML=tpl;pop.hidden=false;
+  let r=anchor.getBoundingClientRect(),b=el.getBoundingClientRect();
+  pop.style.left=clamp((id==='scope'?r.left:r.right-pop.offsetWidth)-b.left,6,b.width-pop.offsetWidth-6)+'px';pop.style.top=r.bottom-b.top+6+'px';
+ }
+ function info(){
+   panelOf('关于论文路线图',`<div class="tc-info"><h3>倕思薪火 · 网络安全演进脉络</h3>
+   <p>这份路线图保留原站的 ${fmt(all.length)} 个节点与 ${fmt(allEdges.length)} 条有向关联。默认范围覆盖原站的 Cybersecurity 学科及 4 篇现代密码学奠基文献（1926 Vernam、1929 Hill、1949 香农保密理论、1976 Diffie-Hellman），按 5 条攻防演进脉络展开。点标题可切换范围。</p>
+   <h4>怎么读图</h4><p><b>演进脉络</b>　曲线串联同一主题，时间轴分段展开。亮环标出代表作，小点表示其他记录。悬停看直接关联，点击读详情。拖动底部两端手柄缩小年份范围。</p>
+   <p>点击主题可单独浏览一条分支。在「筛选」中可调整标签密度，或仅查看被引至少 1,000 次的文献。点开节点可查阅前序和后续记录。主题曲线表示研究方向，引用与传承关系需结合证据核实。</p>
+   <h4>数据与整理</h4><p>星河视觉原型源自 anqi-codex，网络安全 5 轨短标签与全图数据由 TIC 协同团队整理适配；悬停连线以实线表示核定/E1-t 证据关联、虚线表示 E0 引文候选。原始学科、年份、被引数和关系沿用快照。同一工作可能有多条记录，节点数未经过去重。缺失的被引数以「—」表示。</p>
+   <p>数据快照 · ${atlas.date}<br><a href="https://triza-cn.github.io/ingenuity-commons-seed/" target="_blank" rel="noopener">倕思薪火 · TRIZᵃ Ingenuity Commons</a><br><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">数据及改编沿用 CC BY-SA 4.0</a></p></div>`);
+ }
+ const reset=()=>{cat=-1;range=limits.slice();rated=false};
+ function setDates(a,b){
+   range=[clamp(Math.min(a,b),...limits),clamp(Math.max(a,b),...limits)];close();sidePages=[0,0];trail=[];render();
+ }
+ el.addEventListener('click',ev=>{
+  const b=ev.target.closest('button[data-a]'),[a,k]=b?.dataset.a.split(':')||[];
+  if(!b){if(ev.target===shade)close();if(!pop.contains(ev.target))pop.hidden=true;return}
+  if(['scope','filter','dates'].includes(a))return popup(b,a);
+  pop.hidden=true;
+  if(a==='motion'){paused=!paused;footer();paint();return}
+  if(a==='close')return close();
+  if(a==='applyDate'){let v=Array.from(pop.querySelectorAll('select'),s=>+s.value);return setDates(...v)}
+  if(a==='density'){preferences.labels=['精简','适中','丰富'][+k];return paint()}
+  if(a==='years')return setDates(+k?limits[1]-Number(k)+1:limits[0],limits[1]);
+  if(a==='paper'||a==='related')return select(k,true);
+  if(a==='return'&&lastList)return searchList(lastList.items,lastList.title,lastList.query,false,true);
+  if(a==='search'||a==='list')return searchList(nodes,'文献列表','',a==='search');
+
+  if(a==='info')return info();
+
+
+  if(a==='showNode')return select(k);
+
+
+  if(a==='cat')cat=+k===cat?-1:+k;
+  else if(a==='rate')rated=!rated;
+  else if(a==='setScope'){scope=+k;let src=scoped();limits=[src[0].year,src.at(-1).year];reset()}
+  else if(a==='reset')reset();
+  else return;
+  sidePages=[0,0];trail=[];close();render();
+ });
+ el.addEventListener('pointerover',e=>{
+  let item=e.target.closest('[data-paper]');if(item&&!item.contains(e.relatedTarget))tip(e,item.dataset.paper);
+ });
+ el.addEventListener('pointerout',e=>{let item=e.target.closest('[data-paper]');if(item&&!item.contains(e.relatedTarget))hide()});
+ document.addEventListener('keydown',e=>{
+   if(!el.clientWidth)return;
+   if(e.key==='Escape'){close();return}
+   if(e.key==='/'&&!/INPUT|SELECT|TEXTAREA/.test(e.target.tagName)&&!e.metaKey&&!e.ctrlKey){e.preventDefault();searchList(nodes,'文献列表','',true)}
+ });
+ document.addEventListener('pointerdown',e=>{if(!el.contains(e.target))close()});
+ function scale(domain,allMode=false){
+ const stops=(allMode?[[1687,0],[1859,.085],[1900,.14],[1936,.2],[1960,.3],[1980,.38],[1995,.49],[2005,.59],[2012,.68],[2017,.77],[2021,.86],[2026,1]]:[[1926,0],[1949,.07],[1973,.145],[1976,.195],[1978,.245],[1987,.315],[1996,.39],[2006,.49],[2011,.575],[2014,.655],[2017,.74],[2020,.825],[2023,.915],[2026,1]]);
+ function frac(y){let i=Math.max(1,stops.findIndex(t=>t[0]>=y));if(y>2026)i=stops.length-1;let [a,x]=stops[i-1],[b,z]=stops[i];return x+(y-a)/(b-a)*(z-x)}
+ const a=frac(domain[0]),b=frac(domain[1]);
+ return y=>a===b?.5:(frac(y)-a)/(b-a);
+}
+function brush(){
+ const W=lower.clientWidth,g=gap(),side=W<560?0:66, railW=W-2*(g+side),[lo,hi]=limits,fx=scale(limits,scope===2);
+ const records=base.filter(n=>(cat<0||cat===n.cat)&&(!rated||n.cites>=1000));
+ let items=Array.from({length:hi-lo+1},(_,i)=>({year:lo+i,x:fx(lo+i)*railW,v:0}));records.forEach(n=>items[n.year-lo].v++);
+ const max=Math.max(1,...items.map(y=>y.v));
+ let bars=items.map((d,i)=>{
+   const w=Math.max(.8,Math.min(9,railW*(fx(d.year+.5)-fx(d.year-.5))*.73));
+   return `<rect x="${d.x-w/2}" y="${34-d.v/max*29}" width="${w}" height="${d.v/max*29}" rx="1.4"/>`;
+ }).join('');
+ lower.innerHTML=`<div class="tc-brush" style="margin:0 ${g+side}px"><svg width="100%" height="38" style="overflow:visible" aria-hidden="true"><g fill="#34465a">${bars}</g></svg><div class="tc-win"><svg height="38" width="${railW}" aria-hidden="true"><g fill="#4ca49f">${bars}</g></svg></div>${[0,1].map(i=>`<button type="button" class="tc-grip cursor-interaction" data-grip="${i}" aria-label="${i?'终点':'起点'}，使用方向键调整年份"></button><span class="tc-y" data-y="${i}"></span>`).join('')}</div>`;
+ const rail=Q('.tc-brush'),win=Q('.tc-win'),knobs=el.querySelectorAll('.tc-grip'),values=el.querySelectorAll('.tc-y');
+ let now=range.slice();
+ function sync(){
+  let a=fx(now[0])*railW,b=fx(now[1])*railW;
+  win.style.left=a+'px';win.style.width=b-a+'px';win.firstElementChild.style.left=-a+'px';
+  knobs.forEach((kn,i)=>{let v=fx(now[i])*railW;kn.style.left=(v+(b-a<15?(i?8:-8):0))+'px';values[i].textContent=now[i]});
+  const d=Q('.tc-dates');if(d)d.textContent=now.join(' – ');
+ }
+ sync();
+ let held=null;
+ const loc=e=>items.reduce((a,b)=>Math.abs(b.x-e.clientX+rail.getBoundingClientRect().left)<Math.abs(a.x-e.clientX+rail.getBoundingClientRect().left)?b:a).year;
+ function move(e){
+   if(held===null)return;
+   const year=loc(e);now[held]=held?Math.max(year,now[0]):Math.min(year,now[1]);sync();
+ }
+ rail.onpointerdown=e=>{held=e.target.dataset.grip!==undefined?+e.target.dataset.grip:Math.abs(fx(loc(e))-fx(now[0]))<Math.abs(fx(loc(e))-fx(now[1]))?0:1;rail.setPointerCapture(e.pointerId);if(e.target.dataset.grip===undefined)move(e)};
+ rail.onpointermove=move;
+ rail.onpointerup=()=>{if(held!==null){held=null;setDates(...now)}};
+ rail.onpointercancel=()=>{held=null;now=range.slice();sync()};
+ knobs.forEach((kn,i)=>kn.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();now[i]=clamp(now[i]+(e.key==='ArrowRight'?1:-1),i?now[0]:lo,i?hi:now[1]);setDates(...now);Q('[data-grip="'+i+'"]').focus()}});
+}
+function river({W,H}){
+ const narrow=W<625,micro=W<430,g=narrow?23:W<1050?43:64,w=W-2*g,fx=scale(range,scope===2),world=scale(limits,scope===2);
+ const xAt=y=>g+fx(y)*w, font='"Segoe UI","Microsoft YaHei",sans-serif',dots=[],ordered=[...nodes].sort(ranked);
+ const canvas=document.createElement('canvas'),hover=document.createElement('canvas');
+ const build=c=>{let dpr=Math.max(1.5,Math.min(3,window.devicePixelRatio||1));c.width=W*dpr;c.height=H*dpr;c.style.cssText='width:100%;height:100%;position:absolute;inset:0;';area.append(c);let t=c.getContext('2d');t.scale(dpr,dpr);t.lineJoin=t.lineCap='round';return t};
+ let p=build(canvas),over=build(hover);canvas.setAttribute('aria-label','按年份和主题排列的论文演进图');
+ const rand=(n,s)=>{let f=Math.sin((n+5)*127.1+s*311.7)*43758.5453;return f-Math.floor(f)};
+ const bloom=(c,x,y,r,col,alpha)=>{if(!preferences.glow)return;const grad=c.createRadialGradient(x,y,0,x,y,r);grad.addColorStop(0,col);grad.addColorStop(1,col+'00');c.fillStyle=grad;c.globalAlpha=alpha;c.fillRect(x-r,y-r,r*2,r*2);c.globalAlpha=1};
+ const disc=(c,x,y,r,color,opacity=1)=>{c.fillStyle=color;c.globalAlpha=opacity;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fill();c.globalAlpha=1};
+ const ring=(c,x,y,r,col,thick=1)=>{c.strokeStyle=col;c.lineWidth=thick;c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.stroke()};
+ let ticks=[range[0],range[1]];
+ const ticks0=scope===2?[1900,1980,2010,1859,1960,1995,2017,2022,1936,2005,2013]:[1949,1976,1987,1996,2006,2011,2014,2017,2020,2023];
+ for(const y of [...ticks0,...Array.from({length:range[1]-range[0]+1},(_,i)=>range[0]+i)]){
+   if(y<=range[0]||y>=range[1])continue;
+   if(ticks.every(t=>Math.abs(xAt(t)-xAt(y))>(narrow?62:86)))ticks.push(y);
+ }
+ p.font='500 12px '+font;p.textAlign='center';
+ for(const y of new Set(ticks)){
+   let x=Math.round(xAt(y))+.5;p.fillStyle='#8d9fb7';p.fillText(y,x,21);
+   p.strokeStyle='#93b8eb22';p.lineWidth=1;p.setLineDash([2,6]);p.beginPath();p.moveTo(x,35);p.lineTo(x,H-7);p.stroke();
+ }p.setLineDash([]);
+ const rangeMap=[
+ [.49,.47,.45,.46,.50,.48,.45,.44,.48,.50,.47,.43,.45,.49,.47,.46,.49],
+ [.49,.48,.46,.42,.36,.31,.27,.25,.28,.32,.29,.25,.24,.28,.31,.27,.26],
+ [.49,.49,.51,.55,.61,.65,.67,.65,.61,.63,.68,.70,.65,.61,.63,.68,.67],
+ [.48,.46,.45,.36,.26,.18,.11,.10,.14,.17,.13,.095,.095,.14,.13,.10,.10],
+ [.49,.50,.54,.63,.73,.80,.86,.86,.82,.81,.87,.89,.85,.81,.84,.89,.87]];
+ function spline(a,t){
+   const v=clamp(t,0,.99999)*(a.length-1),i=Math.floor(v),k=v-i;
+   let u=a[i],z=a[i+1],f=a[i-1]??u,j=a[i+2]??z;
+   return u+(z-f)*.5*k+(f-2.5*u+2*z-j*.5)*k*k+(-f+3*u-3*z+j)*.5*k*k*k;
+ }
+ const lanes=(scope===2?fields.map((_,i)=>i):[3,1,0,2,4]).filter(c=>nodes.some(n=>n.cat===c));
+ const h=H-65,sampleH=Math.min(h/5,106);
+ const first=range[0],last=range[1],full=scope===0&&lanes.length===5&&first!==last;
+ const spread=new Map();
+ if(last-first<=12){
+   const groups=new Map();
+   for(let n of ordered){
+     const k=n.year*10+n.cat;
+     if(!groups.has(k))groups.set(k,[]);
+     groups.get(k).push(n);
+   }
+   for(let batch of groups.values()){
+     const y=batch[0].year,center=fx(y),start=y===first?0:(center+fx(y-1))*.5,end=y===last?1:(fx(y+1)+center)*.5;
+     const n=batch.length;
+     batch.forEach((d,j)=>{
+       const rank=j%2?Math.ceil(j/2):n-Math.floor(j/2);
+       spread.set(d.id,n===1?center:start+(end-start)*(rank-.5)/n);
+     });
+   }
+ }
+ const plot=n=>spread.get(n.id)??fx(n.year);
+ const toY=(i,t)=>{
+  let gl=world(first)+(world(last)-world(first))*t;
+  let y=full?spline(rangeMap[i],gl):(.5+lanes.indexOf(i))/lanes.length+Math.sin(t*9+i*1.4)*.18/lanes.length;
+  return 38+h*y;
+ };
+ const ranges=new Map(),placement=new Map();
+ for(let i of lanes){
+   const ns=ordered.filter(n=>n.cat===i);let a=Math.min(...ns.map(plot)),b=Math.max(...ns.map(plot));ranges.set(i,[a,b]);
+   const col=colors[i],X=t=>g+w*t,Y=t=>toY(i,t);
+   if(ns.length<2||a===b)continue;
+   if(full&&a>0&&a<.72&&first<1978){
+    let u=Math.max(0,a-(i===4?.08:.105));let grad=p.createLinearGradient(X(u),0,X(a),0);grad.addColorStop(0,colors[0]+'87');grad.addColorStop(1,col+'cd');
+    for(let j=-4;j<=4;j++){
+      p.beginPath();p.moveTo(X(u),toY(0,u));p.bezierCurveTo(X(u+.42*(a-u)),toY(0,u)+j*1.4,X(a-.42*(a-u)),Y(a)+j*.8,X(a),Y(a)+j*.5);p.strokeStyle=grad;p.globalAlpha=j?.19:1;p.lineWidth=j?.7:1.6;p.stroke()
+    }p.globalAlpha=1;
+   }
+   const span=b-a;
+   const widthAt=t=>Math.min(31,sampleH*.27)*(Math.min(1,(t-a)*22+.22))*(.45+.55*Math.sin((t-a)*9+i)**2);
+   for(let j=-11;j<=11;j++){
+    let u=j/11;
+    p.beginPath();const count=Math.ceil(w*span/3);
+    for(let k=0;k<=count;k++){
+      let t=a+k/count*span;
+      const amp=widthAt(t)*(.50+.42*Math.sin(t*22+i*3+u)+.23*Math.cos(t*37+i+u*.7));
+      let y=Y(t)+u*amp;
+      k?p.lineTo(X(t),y):p.moveTo(X(t),y)
+    }
+    p.strokeStyle=col;p.globalAlpha=!j?.98:.19+.15*(1-Math.abs(u));p.lineWidth=!j?2:.65;
+    if(!j&&preferences.glow){p.shadowColor=col;p.shadowBlur=9}
+    p.stroke();p.shadowBlur=0;
+   }p.globalAlpha=1;
+   for(let t=a;t<b;t+=.04)bloom(p,X(t),Y(t),Math.min(65,w*.09),col,.064);
+ }
+ let count=clamp(Math.round(W*Math.max(H,385)/20000),8,44);
+ if(preferences.labels==='精简')count=Math.ceil(count*.63);
+ if(preferences.labels==='丰富')count=Math.ceil(count*1.46);
+ const maxL=lanes.length===1?Math.min(count,Math.ceil(w/62)*2):count;
+ const used=[],pins=[],Pmin=clamp(sampleH*.08,5.4,8.5);
+ const mSize=micro?11:W<1000?12:13,lfont='600 '+mSize+'px '+font;
+ const collide=(a,b,x,y)=>a.x<b.x+b.w+x&&a.x+a.w+x>b.x&&a.y<b.y+b.h+y&&a.y+a.h+y>b.y;
+ const anchor=n=>({x:g+w*plot(n),y:toY(n.cat,plot(n))});
+ const pinQueue=scope===2||scope===1?lanes.flatMap(i=>ordered.filter(n=>n.cat===i).slice(0,Math.max(1,Math.floor(count*.65/lanes.length)))).concat(ordered):ordered;
+ for(let n of pinQueue){
+  if(placement.has(n.id))continue;
+  if(scope!==2&&!n.short)continue;
+  if(pins.length>=maxL)break;
+  let {x,y}=anchor(n),col=colors[n.cat];
+  const r=n.score>2700?Pmin+1:Pmin-1, txt=label(n,narrow?12:18);
+  const marker={x:x-r-2,y:y-r-2,w:r*2+4,h:r*2+4};
+  if(used.some(b=>collide(marker,b,3,2)))continue;
+  p.font=lfont;
+  const tw=p.measureText(txt).width+8,eq=narrow||H<420,lh=eq?17:32;
+  const x0=clamp(x-tw/2,3,W-tw-3);
+  let pos=null;
+  const neighbors=pins.filter(b=>b.n.cat===n.cat&&Math.abs(b.x-x)<150).sort((a,b)=>Math.abs(a.x-x)-Math.abs(b.x-x));
+  let sign=neighbors.length?-neighbors[0].sign:([0,1,3].includes(n.cat)?-1:1);
+  for(let s of [sign,-sign]){
+   let top=s<0?y-r-7-lh:y+r+7;
+   let box={x:x0,y:top,w:tw,h:lh};
+   if(top<29||top+lh>H-3||used.some(b=>collide(box,b,10,4)))continue;
+   if(lanes.some(i=>i!==n.cat&&plot(n)>=ranges.get(i)[0]&&plot(n)<=ranges.get(i)[1]&&Math.abs(toY(i,plot(n))-(top+lh/2))<lh/2+10))continue;
+   pos=box;sign=s;break;
+  }
+  if(!pos)continue;
+  let d={n,x,y,r,col,pos,txt,sign,eq};
+  used.push(pos,marker);pins.push(d);placement.set(n.id,d)
+ }
+ const small=[];
+ for(let [idx,n] of ordered.entries()){
+  if(placement.has(n.id))continue;
+  const t=plot(n),mx=anchor(n),col=colors[n.cat],r=clamp(1.05+Math.sqrt(n.degree)*.35+(n.score>1300?.6:0),1.25,3.5);
+  const dev=Math.min(60,(H-70)/lanes.length*.41);
+  let x=mx.x,y=mx.y;
+  for(let z=0;z<12;z++){
+   let a=rand(idx,z+3),b=rand(idx,z+31);x=mx.x+(a-.5)*Math.min(spread.size?5:32,Math.abs(xAt(n.year+.75)-xAt(n.year-.75))*.78)*(z>3?1:.7);
+   y=clamp(toY(n.cat,(x-g)/w)+(b-.5)*dev*(z>4?2:1.24),40,H-12);
+   if(!used.some(box=>collide({x,y,w:0,h:0},box,3,3))&&!small.some(d=>Math.abs(d.x-x)<4&&Math.abs(d.y-y)<4))break
+  }
+  const d={n,x,y,r,col};small.push(d);placement.set(n.id,d);
+  if(Math.abs(y-mx.y)>5){
+   const s=Math.max(ranges.get(n.cat)[0],t-(.01+rand(idx,1)*.045));
+   p.strokeStyle=col+'45';p.lineWidth=.65;p.beginPath();p.moveTo(g+w*s,toY(n.cat,s));p.bezierCurveTo(x-15,toY(n.cat,s),x-10,y,x,y);p.stroke()
+  }
+ }
+ for(let d of small){
+   let {x,y,col,r}=d;disc(p,x,y,r+.7,'#071525',.68);disc(p,x,y,r,col,r>2.45?.95:.60);
+   if(r>2.6)bloom(p,x,y,9,col,.34);
+ }
+ function markNode(c,d){
+  const {x,y,col,r}=d;bloom(c,x,y,25,col,.45);disc(c,x,y,r+2,'#080f1d');ring(c,x,y,r+1,col,1.35);disc(c,x,y,r-1.7,col);disc(c,x-.65,y-.85,Math.max(1.3,r*.3),'#f3fffe',.97);
+ }
+ for(let d of pins){markNode(p,d)}
+ for(let d of pins){
+   const {pos:b,txt,n,eq,col}=d,tx=b.x+b.w/2;
+   p.fillStyle='#080f1def';p.beginPath();p.roundRect(b.x,b.y,b.w,b.h,4);p.fill();
+   p.fillStyle='#f3f7ff';p.font=lfont;p.textAlign='center';p.fillText(txt,tx,b.y+mSize+1);
+   if(!eq){p.fillStyle=col;p.font='500 11px '+font;p.fillText(n.year,tx,b.y+28)}
+   let hit=btn('showNode:'+n.id,'','tc-hit',`data-paper="${n.id}" aria-label="${esc(n.year+' '+n.title)}" style="left:${b.x}px;top:${b.y}px;width:${b.w}px;height:${b.h}px"`);
+   area.insertAdjacentHTML('beforeend',hit);
+ }
+ dots.push(...pins,...small);
+ const adj=new Map();
+ for(let e of edges)for(let [a,b] of [[e.source,e.target],[e.target,e.source]]){if(!adj.has(a))adj.set(a,[]);adj.get(a).push({end:placement.get(b),tier:e.t})}
+ let lastHover=null;
+ function light(d){
+   if(d===lastHover)return;lastHover=d;if(d)area.querySelectorAll('.tc-glint').forEach(s=>s.remove());over.clearRect(0,0,W,H);if(!d){hide();return}
+   over.fillStyle='#060e1d69';over.fillRect(0,27,W,H-27);
+   for(let {end,tier} of adj.get(d.n.id)||[]){
+     over.setLineDash(tier ? [] : [4,4]);
+     let mid=(end.x+d.x)/2;
+     over.beginPath();over.moveTo(d.x,d.y);over.bezierCurveTo(mid,d.y,mid,end.y,end.x,end.y);
+     over.strokeStyle=d.col+'cf';over.lineWidth=tier?1.65:1;over.stroke();over.setLineDash([]);
+     disc(over,end.x,end.y,3,end.col);ring(over,end.x,end.y,5.5,end.col,1.2);
+   }
+   markNode(over,{...d,r:Math.max(d.r,6)});ring(over,d.x,d.y,13,d.col+'b0',1.2);
+ }
+ const find=e=>{let pid=e.target.closest('[data-paper]')?.dataset.paper;if(pid)return placement.get(pid);
+   const b=area.getBoundingClientRect();let x=e.clientX-b.left,y=e.clientY-b.top,v=Infinity,hit=null;
+   for(let d of dots){let l=(x-d.x)**2+(y-d.y)**2;if(l<v&&l<(d.pos?13:6)**2){v=l;hit=d}}
+   return hit};
+ const onmove=e=>{if(e.pointerType==='touch')return;let d=find(e);light(d);hover.style.cursor=d?'pointer':'default';if(d)tip(e,d.n.id)};
+ const leave=()=>{light(null);hide()};
+ const click=e=>{const d=find(e);leave();if(d&&e.target===hover)select(d.n.id)};
+ area.addEventListener('pointermove',onmove);area.addEventListener('pointerleave',leave);area.addEventListener('click',click);
+ let timer;
+ if(!paused&&!reduce.matches&&dots.length){
+   const shimmer=()=>{
+     if(document.hidden||lastHover||!panel.hidden||!pop.hidden||!tipBox.hidden)return;
+     const d=dots[Math.floor(Math.random()*dots.length)];
+     if(pins.some(p=>d.x>=p.pos.x-4&&d.x<=p.pos.x+p.pos.w+4&&d.y>=p.pos.y-4&&d.y<=p.pos.y+p.pos.h+4))return;
+     const span=document.createElement('span');span.className='tc-glint';
+     span.style.cssText='pointer-events:none;position:absolute;border-radius:50%;width:4px;height:4px;background:white;opacity:0;left:'+(d.x-2)+'px;top:'+(d.y-2)+'px;box-shadow:0 0 6px '+d.col;
+     area.append(span);
+     const fx=span.animate([{opacity:0},{opacity:.84},{opacity:0}],{duration:1200,easing:'ease-in-out'});
+     fx.onfinish=()=>span.remove();
+   };
+   timer=setInterval(shimmer,540);
+ }
+ return ()=>{clearInterval(timer);area.removeEventListener('pointermove',onmove);area.removeEventListener('pointerleave',leave);area.removeEventListener('click',click)};
+}
+
+ reduce.addEventListener('change',()=>{paused=true;footer();paint()});
+ const initial=scoped();range=[initial[0].year,initial.at(-1).year];
+ render();
+}
+root.querySelectorAll('.tic').forEach(el=>setup(el,+el.dataset.mode));
+})();
+</script>
+</body></html>

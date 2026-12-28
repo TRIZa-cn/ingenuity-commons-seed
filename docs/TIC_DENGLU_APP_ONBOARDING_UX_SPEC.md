@@ -77,3 +77,18 @@
 1. `mode = "hidden"` 时，`https://triza.cn/tic/` 页面与现网行为 100% 一致，游客仍可零注册完成领题、交件、查流水；
 2. `?preview_denglu=1` 桌面端（1440px）与手机端（393px）下，触点 A/B/C 与双栏弹窗布局无遮挡、无横向滚动条；
 3. 伪造 `local_secret` 或他人 `worker_id` 调用 `POST /api/tic/claim-bind` 必被 `403` 拒绝；服务端日志与公开 `identity_bindings.jsonl` 严禁落盘原盐、手机号或真实姓名。
+
+---
+
+## 6. Online-Form Alignment & Campus-NAT Hardening (2026-12-28 QA Addendum)
+
+Per end-to-end anonymous-volunteer QA by `anqi-codex`, the following P0/P1 alignments are locked for `https://triza.cn/tic/`:
+
+1. **Campus-NAT Isolation (P0)**: Concurrency limit (1 active claim for anonymous / 3 for bound `triza.cn` accounts) and `POST /tic/mine` ownership MUST be keyed by a browser-generated anonymous `volunteer_session_token` (stored in `localStorage` / `HttpOnly` cookie), **never** by client IP alone—preventing university classrooms sharing one NAT egress IP from triggering cross-user `409` collisions or state leakage.
+2. **Form & Source Hardening (P0)**:
+   - Escape `-` in HTML5 `pattern="[a-z0-9][a-z0-9_\-]{2,47}"` for Chrome `/v` regex mode compatibility;
+   - Mirror all task source files (e.g., `REV-02`, `REV-03`) on same-origin `triza.cn` with non-empty `seed_ids`/`edge_ids`, and enforce `target="_blank" rel="noopener"` on every external link to prevent unsaved form loss;
+   - Show inline `409` feedback next to the clicked card button and provide an explicit **Release Claim (释放/放弃认领)** action.
+3. **Trigger A/B/C & Dual-Mode Claim Binding (P1)**:
+   - In the current asynchronous web-form review flow, **Trigger A** mounts directly beneath the post-submission **"Submitted · SHA-256 Receipt Card"**, highlighting real user value (review-approval notification, permanent receipt backup against cache clearing, 3 concurrent slots, and university course certificates);
+   - `POST /api/tic/claim-bind` supports **both** (a) RC2.5+ offline package `v-xxxxxxxx` + `claim_commitment` preimage verification, and (b) web-form `alias` + `receipt_sha256` + `volunteer_session_token` verification.

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T22:24:28Z",
+  "generatedAt": "2026-12-28T22:34:29Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3221,
-    "totalEdges": 4135,
+    "totalNodes": 3230,
+    "totalEdges": 4145,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1479,
-    "completedRounds": 283,
-    "lastUpdatedAt": "2026-12-28T22:24:28Z"
+    "swarmNodes": 1488,
+    "completedRounds": 284,
+    "lastUpdatedAt": "2026-12-28T22:34:29Z"
   },
   "nodes": [
     {
@@ -5972,6 +5972,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=2,082) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4249212548",
+      "title": "Programming semantics for multiprogrammed computations",
+      "year": 1966,
+      "domain": "Systems & Standards",
+      "authors": "Jack B. Dennis; Earl C. Van Horn",
+      "doi": "10.1145/365230.365252",
+      "cited_by_count": 1092,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=1,092) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W600163741",
       "title": "The molecular orbital theory of conjugated systems",
       "year": 1966,
@@ -11279,6 +11293,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=453) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1978932379",
+      "title": "Free buffer allocation — An investigation by simulation",
+      "year": 1978,
+      "domain": "Systems & Standards",
+      "authors": "A. Giessler; Jürgen Hänle; Andro Konig; E. Pade",
+      "doi": "10.1016/0376-5075(78)90028-4",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=180) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981455414",
       "title": "An improved algorithm for computing logarithms overGF(p)and its cryptographic significance (Corresp.)",
       "authors": "S.C. Pohlig; Martin E. Hellman",
@@ -12034,6 +12062,20 @@
       "summary": "Round-8 high-impact landmark seed (Math & GameTheory; cited_by=73,482); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3019258481",
+      "title": "Power and deterministic rules of thumb for probabilistic problems in computer communications",
+      "year": 1979,
+      "domain": "Systems & Standards",
+      "authors": "Leonard Kleinrock",
+      "doi": null,
+      "cited_by_count": 225,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1979, cited=225) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W30853191",
       "title": "Conditional Independence in Statistical Theory",
       "authors": "A. P. Dawid",
@@ -12575,6 +12617,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1980, cited=715) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2128283555",
+      "title": "Flow Control: A Comparative Survey",
+      "year": 1980,
+      "domain": "Systems & Standards",
+      "authors": "Mário Gerla; Leonard Kleinrock",
+      "doi": "10.1109/tcom.1980.1094691",
+      "cited_by_count": 452,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=452) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2131238817",
+      "title": "Pilot: an operating system for a personal computer",
+      "year": 1980,
+      "domain": "Systems & Standards",
+      "authors": "David D. Redell; Yogen K. Dalal; Thomas R. Horsley; Hugh C. Lauer; William C. Lynch",
+      "doi": "10.1145/358818.358822",
+      "cited_by_count": 186,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=186) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2140899734",
@@ -14403,6 +14473,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=252) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1999955156",
+      "title": "Congestion control in IP/TCP internetworks",
+      "year": 1984,
+      "domain": "Systems & Standards",
+      "authors": "John Nagle",
+      "doi": "10.1145/1015614.1015616",
+      "cited_by_count": 377,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=377) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001576461",
       "title": "Oscillatory effects and the magnetic susceptibility of carriers in inversion layers",
       "year": 1984,
@@ -14635,6 +14719,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1984, cited=12,737) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2106035061",
+      "title": "Implementing remote procedure calls",
+      "year": 1984,
+      "domain": "Systems & Standards",
+      "authors": "Andrew D. Birrell; Bruce Jay Nelson",
+      "doi": "10.1145/2080.357392",
+      "cited_by_count": 2267,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=2,267) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2112246162",
@@ -15253,6 +15351,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1985, cited=1,237) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4255207260",
+      "title": "The structuring of systems using upcalls",
+      "year": 1985,
+      "domain": "Systems & Standards",
+      "authors": "David D. Clark",
+      "doi": "10.1145/323647.323645",
+      "cited_by_count": 217,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=217) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W577661416",
@@ -16857,6 +16969,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1988, cited=1,033) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1511703107",
+      "title": "The V distributed system",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "David R. Cheriton",
+      "doi": "10.1145/42392.42400",
+      "cited_by_count": 506,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=506) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1511715654",
@@ -78259,6 +78385,76 @@
     {
       "source": "OA_W2040156526",
       "target": "OA_W2065424643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2106035061",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2418656106",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4249212548",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1511703107",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4255207260",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131238817",
+      "target": "OA_W2042559279",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2128283555",
+      "target": "OA_W2096597645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999955156",
+      "target": "OA_W2096597645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3019258481",
+      "target": "OA_W2096597645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978932379",
+      "target": "OA_W2096597645",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

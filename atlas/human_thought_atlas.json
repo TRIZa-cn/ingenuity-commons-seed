@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T01:29:46Z",
+  "generatedAt": "2026-12-28T01:39:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2591,
-    "totalEdges": 3337,
+    "totalNodes": 2598,
+    "totalEdges": 3344,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 881,
-    "completedRounds": 212,
-    "lastUpdatedAt": "2026-12-28T01:29:46Z"
+    "swarmNodes": 888,
+    "completedRounds": 213,
+    "lastUpdatedAt": "2026-12-28T01:39:40Z"
   },
   "nodes": [
     {
@@ -4151,6 +4151,20 @@
       "summary": "Identifies cumulative prestige distortion in scientific recognition, directly foreshadowing static E0 citation-prior bias."
     },
     {
+      "id": "OA_W1558446093",
+      "title": "THE KINEMATICS OF MANIPULATORS UNDER COMPUTER CONTROL",
+      "year": 1968,
+      "domain": "World Models",
+      "authors": "Donald L Peiper",
+      "doi": null,
+      "cited_by_count": 748,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1968, cited=748) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1613274888",
       "title": "Radiofrequency Spectroscopy of Stored Ions I: Storage",
       "year": 1968,
@@ -5498,6 +5512,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=346) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2025299767",
+      "title": "An efficient algorith for determining the convex hull of a finite planar set",
+      "year": 1972,
+      "domain": "World Models",
+      "authors": "Ron L. Graham",
+      "doi": "10.1016/0020-0190(72)90045-2",
+      "cited_by_count": 2117,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=2,117) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029208233",
       "title": "The band structures of some transition metal dichalcogenides. III. Group VIA: trigonal prism materials",
       "year": 1972,
@@ -6558,6 +6586,20 @@
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,009); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2007610503",
+      "title": "Closest-point problems",
+      "year": 1975,
+      "domain": "World Models",
+      "authors": "Michael Ian Shamos; Dan Hoey",
+      "doi": "10.1109/sfcs.1975.8",
+      "cited_by_count": 1267,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=1,267) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2019709661",
       "title": "Discovery of a pulsar in a binary system",
       "authors": "Russell A Hulse; Joseph H. Taylor",
@@ -7047,6 +7089,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=736); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1966881796",
+      "title": "AUTOPASS: An Automatic Programming System for Computer Controlled Mechanical Assembly",
+      "year": 1977,
+      "domain": "World Models",
+      "authors": "L. I. Lieberman; Michael A. Wesley",
+      "doi": "10.1147/rd.214.0321",
+      "cited_by_count": 347,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=347) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982999858",
@@ -7701,6 +7757,20 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,378); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1604766291",
+      "title": "VISUAL MAPPING BY A ROBOT ROVER",
+      "year": 1979,
+      "domain": "World Models",
+      "authors": "Hans P. Moravec",
+      "doi": null,
+      "cited_by_count": 374,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1979, cited=374) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1662114873",
       "title": "Let's Design Algorithms for VLSI Systems",
       "authors": "H. T. Kung",
@@ -7747,6 +7817,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 122,
       "summary": "Round-122 TopAncestor (Hardware; cited_by=133); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1874694348",
+      "title": "Algorithms for Reporting and Counting Geometric Intersections",
+      "year": 1979,
+      "domain": "World Models",
+      "authors": "Jon Louis Bentley; Ottmann",
+      "doi": "10.1109/tc.1979.1675432",
+      "cited_by_count": 1167,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1979, cited=1,167) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971711898",
@@ -28524,6 +28608,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopDescendant (Biology & Med; OpenAlex cited_by=3,290); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2017197542",
+      "title": "KnowRob: A knowledge processing infrastructure for cognition-enabled robots",
+      "year": 2013,
+      "domain": "World Models",
+      "authors": "Moritz Tenorth; Michael Beetz",
+      "doi": "10.1177/0278364913481635",
+      "cited_by_count": 516,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2013, cited=516) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2019375098",
@@ -63949,6 +64047,55 @@
     {
       "source": "OA_W2222705885",
       "target": "OA_W1591565312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025299767",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007610503",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1874694348",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1558446093",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1604766291",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966881796",
+      "target": "OA_W2150500908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017197542",
+      "target": "OA_W2346505350",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

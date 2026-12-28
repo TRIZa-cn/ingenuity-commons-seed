@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T03:59:18Z",
+  "generatedAt": "2026-12-28T04:10:05Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2731,
-    "totalEdges": 3493,
+    "totalNodes": 2743,
+    "totalEdges": 3505,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1021,
-    "completedRounds": 227,
-    "lastUpdatedAt": "2026-12-28T03:59:18Z"
+    "swarmNodes": 1033,
+    "completedRounds": 228,
+    "lastUpdatedAt": "2026-12-28T04:10:05Z"
   },
   "nodes": [
     {
@@ -3363,6 +3363,34 @@
       "summary": "Round-135 TopAncestor (Computing & AI; cited_by=1,170); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1757333299",
+      "title": "RECEPTIVE FIELDS OF CELLS IN STRIATE CORTEX OF VERY YOUNG, VISUALLY INEXPERIENCED KITTENS",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1152/jn.1963.26.6.994",
+      "cited_by_count": 1280,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1963, cited=1,280) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1870538900",
+      "title": "SINGLE-CELL RESPONSES IN STRIATE CORTEX OF KITTENS DEPRIVED OF VISION IN ONE EYE",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Torsten Nils Wiesel; David Hunter Hubel",
+      "doi": "10.1152/jn.1963.26.6.1003",
+      "cited_by_count": 3002,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1963, cited=3,002) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963811960",
       "title": "Comparison of quantum and semiclassical radiation theories with application to the beam maser",
       "year": 1963,
@@ -3896,6 +3924,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1965, cited=322) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1721980902",
+      "title": "EXTENT OF RECOVERY FROM THE EFFECTS OF VISUAL DEPRIVATION IN KITTENS",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "authors": "Torsten Nils Wiesel; David Hunter Hubel",
+      "doi": "10.1152/jn.1965.28.6.1060",
+      "cited_by_count": 786,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=786) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1997898533",
@@ -5360,6 +5402,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=429) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008625057",
+      "title": "Development of the Brain depends on the Visual Environment",
+      "year": 1970,
+      "domain": "Biology & Med",
+      "authors": "Colin Blakemore; Grahame F. Cooper",
+      "doi": "10.1038/228477a0",
+      "cited_by_count": 1111,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1970, cited=1,111) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2031498913",
       "title": "Thin Film Phenomena",
       "year": 1970,
@@ -6543,6 +6599,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=702) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2019203033",
+      "title": "A Physiological Mechanism for Hebb's Postulate of Learning",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "Gunther Siegmund Stent",
+      "doi": "10.1073/pnas.70.4.997",
+      "cited_by_count": 828,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1973, cited=828) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029656838",
       "title": "Carbon from carbon monoxide disproportionation on nickel and iron catalysts: Morphological studies and possible growth mechanisms",
       "year": 1973,
@@ -7372,6 +7442,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1975, cited=559) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2039030743",
+      "title": "The contribution of inhibitory mechanisms to the receptive field properties of neurones in the striate cortex of the cat.",
+      "year": 1975,
+      "domain": "Biology & Med",
+      "authors": "Adam Murdin Sillito",
+      "doi": "10.1113/jphysiol.1975.sp011056",
+      "cited_by_count": 782,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1975, cited=782) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2062082009",
@@ -16979,6 +17063,20 @@
       "summary": "Round-154 TopAncestor (Cybersecurity; cited_by=1,392); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2003907692",
+      "title": "pl5INK4B is a potentia| effector of TGF-β-induced cell cycle arrest",
+      "year": 1994,
+      "domain": "Biology & Med",
+      "authors": "Gregory James Hannon; David H. Beach",
+      "doi": "10.1038/371257a0",
+      "cited_by_count": 2342,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=2,342) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2016185009",
       "title": "Ultrafast Field-Induced Dissociation of Excitons in Conjugated Polymers",
       "year": 1994,
@@ -18412,6 +18510,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 TopAncestor (Cybersecurity; cited_by=4,769); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2042103448",
+      "title": "The Future of Genetic Studies of Complex Human Diseases",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Neil J. Risch; Kathleen Ries Merikangas",
+      "doi": "10.1126/science.273.5281.1516",
+      "cited_by_count": 6033,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=6,033) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050938834",
@@ -25917,6 +26029,20 @@
       "summary": "Swarm-ingested landmark (2007, cited=2,541) via antig-thinkpad."
     },
     {
+      "id": "OA_W1499959019",
+      "title": "A Common Allele on Chromosome 9 Associated with Coronary Heart Disease",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "authors": "Ruth McPherson; Alexander Pertsemlidis; Nihan Kavaslar; Alexandre F.R. Stewart; Robert Roberts",
+      "doi": "10.1126/science.1142447",
+      "cited_by_count": 1865,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2007, cited=1,865) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1523532434",
       "title": "Concurrent Number Cruncher: An Efficient Sparse Linear Solver on the GPU",
       "authors": "Luc Buatois; Guillaume Caumon; Bruno Lévy",
@@ -25980,6 +26106,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=2,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1944558458",
+      "title": "Replication of Genome-Wide Association Signals in UK Samples Reveals Risk Loci for Type 2 Diabetes",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "authors": "Eleftheria Zeggini; Michael N. Weedon; Cecilia M. Lindgren; Timothy M. Frayling; Katherine S. Elliott",
+      "doi": "10.1126/science.1142364",
+      "cited_by_count": 2419,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2007, cited=2,419) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1963734567",
@@ -26176,6 +26316,20 @@
       "summary": "Round-105 TopAncestor (Systems & Standards; OpenAlex cited_by=862); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2048755332",
+      "title": "Genome-Wide Association Analysis Identifies Loci for Type 2 Diabetes and Triglyceride Levels",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "authors": "Richa Saxena; Benjamin F. Voight; Valeriya Lyssenko; Noël P. Burtt; Paul I. W. de Bakker",
+      "doi": "10.1126/science.1142358",
+      "cited_by_count": 3114,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2007, cited=3,114) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053774863",
       "title": "A framework for detection and measurement of phishing attacks",
       "year": 2007,
@@ -26236,6 +26390,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 20,
       "summary": "Round-20 TopDescendant (Cybersecurity; OpenAlex cited_by=2,054); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2082122713",
+      "title": "A Genome-Wide Association Study of Type 2 Diabetes in Finns Detects Multiple Susceptibility Variants",
+      "year": 2007,
+      "domain": "Biology & Med",
+      "authors": "Laura J. Scott; Karen L. Mohlke; Lori L.C. Bonnycastle; Cristen J. Willer; Yun Li",
+      "doi": "10.1126/science.1142382",
+      "cited_by_count": 3028,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2007, cited=3,028) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2089176229",
@@ -67001,6 +67169,90 @@
     {
       "source": "OA_W2011361905",
       "target": "OA_W2156492599",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042103448",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048755332",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082122713",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1944558458",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003907692",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1499959019",
+      "target": "OA_W2120451046",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1870538900",
+      "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1757333299",
+      "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008625057",
+      "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019203033",
+      "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1721980902",
+      "target": "OA_W1733248925",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039030743",
+      "target": "OA_W1733248925",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

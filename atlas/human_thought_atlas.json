@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T14:34:37Z",
+  "generatedAt": "2026-12-28T14:44:13Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3081,
-    "totalEdges": 3959,
+    "totalNodes": 3085,
+    "totalEdges": 3963,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1339,
-    "completedRounds": 266,
-    "lastUpdatedAt": "2026-12-28T14:34:37Z"
+    "swarmNodes": 1343,
+    "completedRounds": 267,
+    "lastUpdatedAt": "2026-12-28T14:44:13Z"
   },
   "nodes": [
     {
@@ -200,6 +200,20 @@
       "evidence_tier": "E1-t_curated_landmark",
       "cited_by_count": 48500,
       "summary": "Foundational philosophy of experiential inquiry, reflective thinking, and democratic education treating scientific method as a core engine of human growth."
+    },
+    {
+      "id": "OA_W2053050060",
+      "title": "Über Graphen und ihre Anwendung auf Determinantentheorie und Mengenlehre",
+      "year": 1916,
+      "domain": "World Models",
+      "authors": "Dénes König",
+      "doi": "10.1007/bf01456961",
+      "cited_by_count": 841,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1916, cited=841) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2138086364",
@@ -865,6 +879,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Round-11 high-impact landmark seed (Physics; cited_by=22,164); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2063292248",
+      "title": "On Representatives of Subsets",
+      "year": 1935,
+      "domain": "World Models",
+      "authors": "P. Hall",
+      "doi": "10.1112/jlms/s1-10.37.26",
+      "cited_by_count": 2632,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1935, cited=2,632) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2146256869",
@@ -2007,6 +2035,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=5,924) via antig-thinkpad."
     },
     {
+      "id": "OA_W3113130260",
+      "title": "Application of the simplex method to a transportation problem",
+      "year": 1951,
+      "domain": "World Models",
+      "authors": "George Bernard Dantzig",
+      "doi": null,
+      "cited_by_count": 661,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1951, cited=661) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4234761190",
       "title": "Non-Cooperative Games",
       "year": 1951,
@@ -2082,6 +2124,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 10,
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=89); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2056653303",
+      "title": "On the Theory of Dynamic Programming",
+      "year": 1952,
+      "domain": "World Models",
+      "authors": "Richard Ernest Bellman",
+      "doi": "10.1073/pnas.38.8.716",
+      "cited_by_count": 1433,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1952, cited=1,433) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2057131857",
@@ -75067,6 +75123,34 @@
     {
       "source": "OA_W2027763631",
       "target": "OA_W2089686892",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056653303",
+      "target": "OA_W1994924964",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063292248",
+      "target": "OA_W2222512263",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053050060",
+      "target": "OA_W2222512263",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3113130260",
+      "target": "OA_W2222512263",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

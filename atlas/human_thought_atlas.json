@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:04:24Z",
+  "generatedAt": "2026-12-28T21:14:42Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3151,
-    "totalEdges": 4052,
+    "totalNodes": 3159,
+    "totalEdges": 4061,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1409,
-    "completedRounds": 275,
-    "lastUpdatedAt": "2026-12-28T21:04:24Z"
+    "swarmNodes": 1417,
+    "completedRounds": 276,
+    "lastUpdatedAt": "2026-12-28T21:14:42Z"
   },
   "nodes": [
     {
@@ -12141,6 +12141,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=383) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1592472943",
+      "title": "HYDRA/C.mmp : an experimental computer system",
+      "year": 1981,
+      "domain": "Systems & Standards",
+      "authors": "William A. Wulf; Roy Levin; Samuel P. Harbison",
+      "doi": null,
+      "cited_by_count": 223,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1981, cited=223) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1601700513",
       "title": "Quantized Hall conductivity in two dimensions",
       "year": 1981,
@@ -12230,6 +12244,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1981, cited=247) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2008633193",
+      "title": "Operating system support for database management",
+      "year": 1981,
+      "domain": "Systems & Standards",
+      "authors": "Michael R Stonebraker",
+      "doi": "10.1145/358699.358703",
+      "cited_by_count": 457,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=457) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2011757658",
@@ -12386,6 +12414,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1981, cited=182) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2123878303",
+      "title": "Bottleneck Flow Control",
+      "year": 1981,
+      "domain": "Systems & Standards",
+      "authors": "Jeffrey M. Jaffe",
+      "doi": "10.1109/tcom.1981.1095081",
+      "cited_by_count": 492,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=492) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W22745672",
@@ -13508,6 +13550,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,389); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2155143729",
+      "title": "Distributed asynchronous computation of fixed points",
+      "year": 1983,
+      "domain": "Systems & Standards",
+      "authors": "Dimitri P. Bertsekas",
+      "doi": "10.1007/bf02591967",
+      "cited_by_count": 306,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=306) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2156492599",
@@ -18214,6 +18270,20 @@
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=1,008); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2042559279",
+      "title": "Lightweight remote procedure call",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "Brian N. Bershad; Thomas E. Anderson; Edward D. Lazowska; Henry M. Levy",
+      "doi": "10.1145/77648.77650",
+      "cited_by_count": 317,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=317) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2045271686",
       "title": "A Bridging Model for Parallel Computation",
       "authors": "Leslie Gabriel Valiant",
@@ -19604,6 +19674,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1992, cited=568) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1966938284",
+      "title": "Scheduler activations: effective kernel support for the user-level management of parallelism",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Thomas E. Anderson; Brian N. Bershad; Edward D. Lazowska; Henry M. Levy",
+      "doi": "10.1145/146941.146944",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=443) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967756161",
@@ -21686,6 +21770,20 @@
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=532); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1527961683",
+      "title": "A Hierarchical Internet Object Cache",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Anawat Chankhunthod; Peter B. Danzig; Chuck Neerdaels; Michael F. Schwartz; Kurt J. Worrell",
+      "doi": "10.21236/ada446612",
+      "cited_by_count": 552,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=552) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1541762854",
       "title": "The Triple Helix - -University-Industry-Government Relations: A Laboratory for Knowledge Based Economic Development",
       "year": 1995,
@@ -22093,6 +22191,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1995, cited=1,267) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2008793926",
+      "title": "Improving TCI/IP performance over wireless networks",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Hari Balakrishnan; Srinivasan Seshan; Elan Amir; Randy Howard Katz",
+      "doi": "10.1145/215530.215544",
+      "cited_by_count": 547,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=547) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2009508114",
@@ -76698,6 +76810,69 @@
     {
       "source": "OA_W2004235775",
       "target": "OA_W1968548012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1527961683",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008793926",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008633193",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966938284",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042559279",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1592472943",
+      "target": "OA_W2083469471",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2123878303",
+      "target": "OA_W2158700277",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2155143729",
+      "target": "OA_W2158700277",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4243720974",
+      "target": "OA_W2158700277",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

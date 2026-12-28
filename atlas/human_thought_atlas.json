@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T15:24:40Z",
+  "generatedAt": "2026-12-28T15:34:21Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3118,
-    "totalEdges": 4011,
+    "totalNodes": 3125,
+    "totalEdges": 4019,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1376,
-    "completedRounds": 271,
-    "lastUpdatedAt": "2026-12-28T15:24:40Z"
+    "swarmNodes": 1383,
+    "completedRounds": 272,
+    "lastUpdatedAt": "2026-12-28T15:34:21Z"
   },
   "nodes": [
     {
@@ -2288,6 +2288,20 @@
       "summary": "Round-49 TopAncestor (World Models; OpenAlex cited_by=6,022); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993352479",
+      "title": "A Metal-Filled Microelectrode",
+      "year": 1953,
+      "domain": "Biology & Med",
+      "authors": "Robert M. Dowben; Jerzy E. Rose",
+      "doi": "10.1126/science.118.3053.22",
+      "cited_by_count": 210,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1953, cited=210) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2018753433",
       "title": "An experimental and theoretical study of the relation between magnetic field and current in a superconductor",
       "year": 1953,
@@ -2903,6 +2917,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1956, cited=256) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2086916200",
+      "title": "Stimulation of spinal motoneurones with intracellular electrodes",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "authors": "Karl Frank; M. G. F. Fuortes",
+      "doi": "10.1113/jphysiol.1956.sp005657",
+      "cited_by_count": 303,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=303) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090296656",
@@ -20425,6 +20453,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=1,854) via antig-thinkpad."
     },
     {
+      "id": "OA_W1994894525",
+      "title": "Risk Factors for Complications of Chronic Anticoagulation: A Multicenter Study",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Stephan D. Fihn; Mary B. McDonell; Donald Martin; Jorja G. Henikoff; Domokos Vermes",
+      "doi": "10.7326/0003-4819-118-7-199304010-00005",
+      "cited_by_count": 735,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1993, cited=735) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996931099",
       "title": "A methodology for implementing highly concurrent data objects",
       "year": 1993,
@@ -21009,6 +21051,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1994, cited=1,148) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1977244553",
+      "title": "Impaired (S)-warfarin metabolism catalysed by the R144C allelic variant of CYP2C9",
+      "year": 1994,
+      "domain": "Biology & Med",
+      "authors": "Allan E. Rettie; Larry C. Wienkers; Frank J. Gonzalez; William F. Trager; Kenneth R. Korzekwa",
+      "doi": "10.1097/00008571-199402000-00005",
+      "cited_by_count": 519,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (1994, cited=519) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981349122",
@@ -22601,6 +22657,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61,
       "summary": "Round-61 TopAncestor (Computing & AI; OpenAlex cited_by=2,301); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2001411232",
+      "title": "The Risk for and Severity of Bleeding Complications in Elderly Patients Treated with Warfarin",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Stephan D. Fihn; Catherine M. Callahan; Donald C. Martin; Mary B. McDonell; Jorja G. Henikoff",
+      "doi": "10.7326/0003-4819-124-11-199606010-00004",
+      "cited_by_count": 616,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1996, cited=616) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2006941567",
@@ -25641,6 +25711,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=4,267); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1614927947",
+      "title": "Influence of cytochrome P-450 CYP2C9 polymorphisms on warfarin sensitivity and risk of over-anticoagulation in patients on long-term treatment",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Janis Marie Taube; David John Halsall; Trevor P Baglin",
+      "doi": "10.1182/blood.v96.5.1816",
+      "cited_by_count": 426,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (2000, cited=426) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1626854854",
       "title": "Nano-sized transition-metal oxides as negative-electrode materials for lithium-ion batteries",
       "authors": "Philippe Poizot; Stéphane Laruelle; Sylvie Grugeon et al.",
@@ -27321,6 +27405,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2002, cited=7,432) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2009313893",
+      "title": "Cytochrome P450 2C9 polymorphisms: a comprehensive review of the in-vitro and human data",
+      "year": 2002,
+      "domain": "Biology & Med",
+      "authors": "Craig R. Lee; Joyce A. Goldstein; John A. Pieper",
+      "doi": "10.1097/00008571-200204000-00010",
+      "cited_by_count": 746,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Pharmacology, Toxicology and Pharmaceutics",
+      "summary": "Swarm-ingested landmark (2002, cited=746) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2012365979",
@@ -75949,6 +76047,62 @@
     {
       "source": "OA_W1978413780",
       "target": "OA_W618254468",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2086916200",
+      "target": "OA_W2037316494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993352479",
+      "target": "OA_W2037316494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979862336",
+      "target": "OA_W2104488513",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009313893",
+      "target": "OA_W2104488513",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994894525",
+      "target": "OA_W2104488513",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001411232",
+      "target": "OA_W2104488513",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977244553",
+      "target": "OA_W2104488513",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1614927947",
+      "target": "OA_W2104488513",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

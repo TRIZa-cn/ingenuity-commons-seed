@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T08:29:32Z",
+  "generatedAt": "2026-12-28T08:39:52Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2976,
-    "totalEdges": 3814,
+    "totalNodes": 2983,
+    "totalEdges": 3823,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1234,
-    "completedRounds": 253,
-    "lastUpdatedAt": "2026-12-28T08:29:32Z"
+    "swarmNodes": 1241,
+    "completedRounds": 254,
+    "lastUpdatedAt": "2026-12-28T08:39:52Z"
   },
   "nodes": [
     {
@@ -3446,6 +3446,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=1,647) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2034541289",
+      "title": "Conditional Markov Processes",
+      "year": 1960,
+      "domain": "Systems & Standards",
+      "authors": "Rouslan L. Stratonovich",
+      "doi": "10.1137/1105015",
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053566542",
       "title": "The information available in brief visual presentations.",
       "authors": "George Sperling",
@@ -3714,6 +3728,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=138); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2083402998",
+      "title": "New Results in Linear Filtering and Prediction Theory",
+      "year": 1961,
+      "domain": "Systems & Standards",
+      "authors": "Rudolf E. Kalman; Richard S. Bucy",
+      "doi": "10.1115/1.3658902",
+      "cited_by_count": 7890,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1961, cited=7,890) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2144946856",
@@ -4221,6 +4249,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=2,542) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3185903058",
+      "title": "System Theory",
+      "year": 1963,
+      "domain": "Systems & Standards",
+      "authors": "Lotfi Asker Zadeh; E. Polak; Lotfi Asker Zadeh",
+      "doi": null,
+      "cited_by_count": 469,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=469) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W97187038",
       "title": "Covalency Effects in KNi F3 . III. Theoretical Studies",
       "year": 1963,
@@ -4564,6 +4606,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=63,346) via antig-thinkpad."
     },
     {
+      "id": "OA_W2971175571",
+      "title": "Astronautical Guidance",
+      "year": 1964,
+      "domain": "Systems & Standards",
+      "authors": "Richard H. Battin",
+      "doi": null,
+      "cited_by_count": 387,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1964, cited=387) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4252707658",
       "title": "Risk Aversion in the Small and in the Large",
       "authors": "John W. Pratt",
@@ -4837,6 +4893,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 132,
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2094227853",
+      "title": "Maximum likelihood estimates of linear dynamic systems",
+      "year": 1965,
+      "domain": "Systems & Standards",
+      "authors": "Herbert E. Rauch; F. Tung; Charlotte T. Striebel",
+      "doi": "10.2514/3.3166",
+      "cited_by_count": 2548,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1965, cited=2,548) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2125495920",
@@ -24019,6 +24089,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=224) via antig-thinkpad."
     },
     {
+      "id": "OA_W1966995810",
+      "title": "Enterprise resource planning: the emerging organizational value systems",
+      "year": 2000,
+      "domain": "Systems & Standards",
+      "authors": "Atul Gupta",
+      "doi": "10.1108/02635570010286131",
+      "cited_by_count": 453,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (2000, cited=453) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973308526",
       "title": "PARAMESH: A parallel adaptive mesh refinement community toolkit",
       "year": 2000,
@@ -24656,6 +24740,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2001, cited=389) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1512956924",
+      "title": "The Freedom Economy: Gaining the mCommerce Edge in the Era of the Wireless Internet",
+      "year": 2001,
+      "domain": "Systems & Standards",
+      "authors": "Peter G. W. Keen; Ron Mackintosh; Mikko Heikkonen",
+      "doi": null,
+      "cited_by_count": 182,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (2001, cited=182) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1513873506",
@@ -72582,6 +72680,69 @@
     {
       "source": "OA_W2105935112",
       "target": "OA_W2115091574",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989395115",
+      "target": "OA_W2032610528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105934661",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083402998",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094227853",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3185903058",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034541289",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2971175571",
+      "target": "OA_W107400462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966995810",
+      "target": "OA_W1988486393",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1512956924",
+      "target": "OA_W1988486393",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

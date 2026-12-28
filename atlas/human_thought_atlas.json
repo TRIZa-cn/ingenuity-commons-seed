@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T08:39:52Z",
+  "generatedAt": "2026-12-28T08:49:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2983,
-    "totalEdges": 3823,
+    "totalNodes": 2988,
+    "totalEdges": 3829,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1241,
-    "completedRounds": 254,
-    "lastUpdatedAt": "2026-12-28T08:39:52Z"
+    "swarmNodes": 1246,
+    "completedRounds": 255,
+    "lastUpdatedAt": "2026-12-28T08:49:35Z"
   },
   "nodes": [
     {
@@ -1380,6 +1380,20 @@
       "summary": "Swarm-ingested landmark (1943, cited=1,475) via antig-thinkpad."
     },
     {
+      "id": "OA_W2162488624",
+      "title": "Stochastic Problems in Physics and Astronomy",
+      "year": 1943,
+      "domain": "Chemistry & Materials",
+      "authors": "Subrahmanyan Chandrasekhar",
+      "doi": "10.1103/revmodphys.15.1",
+      "cited_by_count": 9405,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1943, cited=9,405) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4234096190",
       "title": "Molecular Weights and Intrinsic Viscosities of Polyisobutylenes",
       "year": 1943,
@@ -1446,6 +1460,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2002729176",
+      "title": "Conduction of Heat in Solids",
+      "year": 1947,
+      "domain": "Chemistry & Materials",
+      "authors": "Horatio Scott Carslaw; John Conrad Jaeger",
+      "doi": null,
+      "cited_by_count": 4038,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1947, cited=4,038) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2078900571",
@@ -1680,6 +1708,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1949, cited=1,312) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2047723546",
+      "title": "Diffusion-controlled reaction rates",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "Frank C Collins; George E. Kimball",
+      "doi": "10.1016/0095-8522(49)90023-9",
+      "cited_by_count": 1480,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1949, cited=1,480) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090853324",
@@ -6867,6 +6909,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=735) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2022667526",
+      "title": "Phosphorescence and Fluorescence of Phthalocyanines",
+      "year": 1971,
+      "domain": "Chemistry & Materials",
+      "authors": "P.S. Vincett; E. M. Voigt; K. E. Rieckhoff",
+      "doi": "10.1063/1.1676714",
+      "cited_by_count": 322,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1971, cited=322) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2023616637",
       "title": "Optical Levitation by Radiation Pressure",
       "year": 1971,
@@ -10540,6 +10596,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1979, cited=8,014) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2078824085",
+      "title": "Photovoltaic properties of metal-free phthalocyanines. I. Al/H2Pc Schottky barrier solar cells",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "Rafik O. Loutfy; James H. Sharp",
+      "doi": "10.1063/1.438476",
+      "cited_by_count": 235,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1979, cited=235) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2091327546",
@@ -72743,6 +72813,48 @@
     {
       "source": "OA_W1512956924",
       "target": "OA_W1988486393",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2162488624",
+      "target": "OA_W1988562867",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002729176",
+      "target": "OA_W1988562867",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047723546",
+      "target": "OA_W1988562867",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089229441",
+      "target": "OA_W2031158625",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022667526",
+      "target": "OA_W2031158625",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078824085",
+      "target": "OA_W2031158625",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

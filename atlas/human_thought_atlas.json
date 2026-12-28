@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T04:59:49Z",
+  "generatedAt": "2026-12-28T05:09:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2786,
-    "totalEdges": 3559,
+    "totalNodes": 2794,
+    "totalEdges": 3571,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1076,
-    "completedRounds": 233,
-    "lastUpdatedAt": "2026-12-28T04:59:49Z"
+    "swarmNodes": 1084,
+    "completedRounds": 234,
+    "lastUpdatedAt": "2026-12-28T05:09:47Z"
   },
   "nodes": [
     {
@@ -8206,6 +8206,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=9,939); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993177346",
+      "title": "Nonphysical sampling distributions in Monte Carlo free-energy estimation: Umbrella sampling",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Glenn M. Torrie; John P. Valleau",
+      "doi": "10.1016/0021-9991(77)90121-8",
+      "cited_by_count": 7023,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1977, cited=7,023) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2003653478",
       "title": "Evidence for a three-factor theory of emotions",
       "authors": "James A. Russell; Albert Mehrabian",
@@ -12830,6 +12844,20 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=4,295); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2037139490",
+      "title": "Nonuniversal critical dynamics in Monte Carlo simulations",
+      "year": 1987,
+      "domain": "Math & GameTheory",
+      "authors": "Robert H. Swendsen; Jian‐Sheng Wang",
+      "doi": "10.1103/physrevlett.58.86",
+      "cited_by_count": 3443,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1987, cited=3,443) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2042349004",
       "title": "Science in Action",
       "year": 1987,
@@ -13506,6 +13534,34 @@
       "summary": "Swarm-ingested landmark (1988, cited=6,669) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2023502716",
+      "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Robert G. Edwards; Alan D. Sokal",
+      "doi": "10.1103/physrevd.38.2009",
+      "cited_by_count": 693,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=693) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2027384625",
+      "title": "New Monte Carlo technique for studying phase transitions",
+      "year": 1988,
+      "domain": "Math & GameTheory",
+      "authors": "Alan M. Ferrenberg; Robert H. Swendsen",
+      "doi": "10.1103/physrevlett.61.2635",
+      "cited_by_count": 3037,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=3,037) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029875668",
       "title": "New semiconductor device physics in polymer diodes and transistors",
       "year": 1988,
@@ -14131,6 +14187,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1989, cited=1,298) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2051039246",
+      "title": "Optimized Monte Carlo data analysis",
+      "year": 1989,
+      "domain": "Math & GameTheory",
+      "authors": "Alan M. Ferrenberg; Robert H. Swendsen",
+      "doi": "10.1103/physrevlett.63.1195",
+      "cited_by_count": 3032,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1989, cited=3,032) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2051385641",
@@ -15163,6 +15233,20 @@
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=484); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1565709818",
+      "title": "Markov Chain Monte Carlo Maximum Likelihood",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "authors": "Charles J. Geyer",
+      "doi": null,
+      "cited_by_count": 1446,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1991, cited=1,446) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1681790396",
       "title": "Human change processes: the scientific foundations of psychotherapy",
       "year": 1991,
@@ -15529,6 +15613,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1991, cited=134) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2030081405",
+      "title": "Multicanonical algorithms for first order phase transitions",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "authors": "Bernd A. Berg; Thomas Neuhaus",
+      "doi": "10.1016/0370-2693(91)91256-u",
+      "cited_by_count": 1328,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1991, cited=1,328) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2038055588",
@@ -19610,6 +19708,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1997, cited=415) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2040008731",
+      "title": "Equilibrium free-energy differences from nonequilibrium measurements: A master-equation approach",
+      "year": 1997,
+      "domain": "Math & GameTheory",
+      "authors": "Christopher Jarzynski",
+      "doi": "10.1103/physreve.56.5018",
+      "cited_by_count": 1652,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1997, cited=1,652) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2052169397",
@@ -68233,6 +68345,90 @@
     {
       "source": "OA_W2090892039",
       "target": "OA_W2003132088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024060531",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037139490",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027384625",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051039246",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030081405",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023502716",
+      "target": "OA_W1983628095",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024060531",
+      "target": "OA_W1513873506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993177346",
+      "target": "OA_W1513873506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1567512734",
+      "target": "OA_W1513873506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983628095",
+      "target": "OA_W1513873506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040008731",
+      "target": "OA_W1513873506",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1565709818",
+      "target": "OA_W1513873506",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

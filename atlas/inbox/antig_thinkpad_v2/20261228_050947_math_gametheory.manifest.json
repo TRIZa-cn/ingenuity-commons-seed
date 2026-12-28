@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Math & GameTheory",
+  "created_at_utc": "2026-12-28T05:09:47.210280+00:00",
+  "batch_file": "20261228_050947_math_gametheory.jsonl",
+  "batch_sha256": "10c1cc45da85d289a48f979b4e3c9bdf8443e57bd197c30d4e42a1d5a026d034",
+  "new_nodes": 8,
+  "new_edges": 12
+}

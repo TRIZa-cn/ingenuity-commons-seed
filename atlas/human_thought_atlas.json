@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T14:54:47Z",
+  "generatedAt": "2026-12-28T15:04:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3095,
-    "totalEdges": 3973,
+    "totalNodes": 3104,
+    "totalEdges": 3985,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1353,
-    "completedRounds": 268,
-    "lastUpdatedAt": "2026-12-28T14:54:47Z"
+    "swarmNodes": 1362,
+    "completedRounds": 269,
+    "lastUpdatedAt": "2026-12-28T15:04:51Z"
   },
   "nodes": [
     {
@@ -679,6 +679,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1932, cited=701) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W569283484",
+      "title": "Le problème de Cauchy et les équations aux dérivées partielles linéaires hyperboliques",
+      "year": 1932,
+      "domain": "Physics",
+      "authors": "Jacques Hadamard; Jacques Hadamard",
+      "doi": null,
+      "cited_by_count": 527,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1932, cited=527) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030255224",
@@ -5306,6 +5320,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1965, cited=612) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4230151690",
+      "title": "Gaussian-Type Functions for Polyatomic Systems. I",
+      "year": 1965,
+      "domain": "Physics",
+      "authors": "Sigeru Huzinaga",
+      "doi": "10.1063/1.1696113",
+      "cited_by_count": 5300,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1965, cited=5,300) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4299735549",
@@ -12718,6 +12746,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=2,497) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1573450855",
+      "title": "DE 102: a numerically integrated ephemeris of the moon and planets spanning forty-four centuries.",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "X. X. Newhall; E. Myles Standish Jr.; J. G. Williams",
+      "doi": null,
+      "cited_by_count": 322,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=322) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1583833196",
       "title": "Neuronlike adaptive elements that can solve difficult learning control problems",
       "authors": "Andrew G. Barto; Richard S. Sutton; Charles W. Anderson",
@@ -13798,6 +13840,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=449); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1625147384",
+      "title": "Lagrangians forn point masses at the second post-Newtonian approximation of general relativity",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "Thibault Damour; Gerhard Schäfer",
+      "doi": "10.1007/bf00773685",
+      "cited_by_count": 174,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=174) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1719054056",
       "title": "Anxiety Disorders and Phobias: A Cognitive Perspective",
       "year": 1985,
@@ -14372,6 +14428,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=2,259) via antig-thinkpad."
     },
     {
+      "id": "OA_W1634412711",
+      "title": "THE PROBLEM OF MOTION IN NEWTONIAN AND EINSTEINIAN GRAVITY",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Thibault Damour",
+      "doi": null,
+      "cited_by_count": 160,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=160) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965258786",
       "title": "Tissue-specific in vitro transcription from the mouse albumin promoter",
       "year": 1986,
@@ -14803,6 +14873,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=355) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2090135568",
+      "title": "Accurate and simple density functional for the electronic exchange energy: Generalized gradient approximation",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "John P. Perdew; Wang Yue",
+      "doi": "10.1103/physrevb.33.8800",
+      "cited_by_count": 5205,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=5,205) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2143457654",
@@ -17328,6 +17412,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=381) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W275344484",
+      "title": "Post-Newtonian generation of gravitational waves.",
+      "year": 1989,
+      "domain": "Physics",
+      "authors": "Luc Blanchet; Thibault Damour",
+      "doi": null,
+      "cited_by_count": 174,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1989, cited=174) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W40005850",
       "title": "Receiver operating characteristic (ROC) methodology: the state of the art.",
       "year": 1989,
@@ -19500,6 +19598,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=3,855) via antig-thinkpad."
     },
     {
+      "id": "OA_W2050476929",
+      "title": "Electronic structure of chiral graphene tubules",
+      "year": 1992,
+      "domain": "Physics",
+      "authors": "Riichiro Saito; Mitsutaka Fujita; G. Dresselhaus; Mildred S. Dresselhaus",
+      "doi": "10.1063/1.107080",
+      "cited_by_count": 3399,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1992, cited=3,399) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050802944",
       "title": "Low-molecular-weight heparin versus standard heparin in general and orthopaedic surgery: a meta-analysis",
       "year": 1992,
@@ -21274,6 +21386,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 49,
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,528); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1965995299",
+      "title": "Gravitational waves from inspiralling compact binaries: Energy loss and waveform to second-post-Newtonian order",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Luc Blanchet; Thibault Damour; Bala R. Iyer",
+      "doi": "10.1103/physrevd.51.5360",
+      "cited_by_count": 289,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=289) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967045838",
@@ -75361,6 +75487,90 @@
     {
       "source": "OA_W2054191565",
       "target": "OA_W1982999858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018858346",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4230151690",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090135568",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067058956",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050476929",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071709099",
+      "target": "OA_W2018413247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W569283484",
+      "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1573450855",
+      "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965995299",
+      "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W275344484",
+      "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1625147384",
+      "target": "OA_W1632633759",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1634412711",
+      "target": "OA_W1632633759",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

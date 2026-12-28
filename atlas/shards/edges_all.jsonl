@@ -3726,3 +3726,14 @@
 {"source": "HS_ZHANGBUTIAN_2010", "target": "HS_SHIYUSI_2026", "relation": "intellectual_lineage", "evidence_tier": "E1-t_curated_landmark", "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"}
 {"source": "HS_HUYILIN_2019", "target": "HS_SHIYUSI_2026", "relation": "intellectual_lineage", "evidence_tier": "E1-t_curated_landmark", "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"}
 {"source": "HS_JIANGCHE_2020", "target": "HS_SHIYUSI_2026", "relation": "intellectual_lineage", "evidence_tier": "E1-t_curated_landmark", "source_provenance": "wuguosheng.org & Tsinghua DHS History of Science Curation (2026-12-28)"}
+{"source": "OA_W2101182788", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2133985894", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W1867902620", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2067764765", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2021085547", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2118760020", "target": "OA_W2022844530", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2185907055", "target": "OA_W2085772207", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2047499522", "target": "OA_W2085772207", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2162041048", "target": "OA_W2085772207", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2165986112", "target": "OA_W2085772207", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2179246790", "target": "OA_W2085772207", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}

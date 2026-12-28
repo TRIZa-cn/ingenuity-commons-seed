@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T13:24:37Z",
+  "generatedAt": "2026-12-28T13:47:09Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3028,
-    "totalEdges": 3891,
+    "totalNodes": 3038,
+    "totalEdges": 3903,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1286,
-    "completedRounds": 260,
-    "lastUpdatedAt": "2026-12-28T13:24:37Z"
+    "swarmNodes": 1296,
+    "completedRounds": 261,
+    "lastUpdatedAt": "2026-12-28T13:47:09Z"
   },
   "nodes": [
     {
@@ -12220,6 +12220,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=8,708) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2043671329",
+      "title": "Grapevine: an exercise in distributed computing",
+      "year": 1982,
+      "domain": "Systems & Standards",
+      "authors": "Andrew D. Birrell; Roy Levin; Michael D. Schroeder; Roger M. Needham",
+      "doi": "10.1145/358468.358487",
+      "cited_by_count": 500,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=500) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049471987",
       "title": "A single quantum cannot be cloned",
       "authors": "William K. Wootters; Wojciech Hubert Zurek",
@@ -13536,6 +13550,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1985, cited=1,511) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2048071586",
+      "title": "Consistency in a partitioned network: a survey",
+      "year": 1985,
+      "domain": "Systems & Standards",
+      "authors": "Susan B. Davidson; Héctor García-Molina; Dale Skeen",
+      "doi": "10.1145/5505.5508",
+      "cited_by_count": 600,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=600) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2056242268",
@@ -14880,6 +14908,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=3,443) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2038562061",
+      "title": "Epidemic algorithms for replicated database maintenance",
+      "year": 1987,
+      "domain": "Systems & Standards",
+      "authors": "Alan J. Demers; Dan Greene; Carl H. Hauser; Wes Irish; John Larson",
+      "doi": "10.1145/41840.41841",
+      "cited_by_count": 2002,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=2,002) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2042349004",
       "title": "Science in Action",
       "year": 1987,
@@ -16050,6 +16092,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=3,813) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4243720974",
+      "title": "A binary feedback scheme for congestion avoidance in computer networks with a connectionless network layer",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "Kadangode K. Ramakrishnan; Raj Kumar Jain",
+      "doi": "10.1145/52324.52355",
+      "cited_by_count": 201,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=201) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4248578633",
       "title": "A case for redundant arrays of inexpensive disks (RAID)",
       "authors": "David A. Patterson; Garth A. Gibson; Randy Howard Katz",
@@ -16096,6 +16152,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=4,164); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1556522047",
+      "title": "A new architecture for packet switching network protocols",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "Lixia Zhang",
+      "doi": null,
+      "cited_by_count": 181,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=181) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1574539612",
@@ -16451,6 +16521,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=11,510) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2056429635",
+      "title": "A delay-based approach for congestion avoidance in interconnected heterogeneous computer networks",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "Raj Kumar Jain",
+      "doi": "10.1145/74681.74686",
+      "cited_by_count": 369,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=369) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2061352573",
       "title": "Electroluminescence of doped organic thin films",
       "year": 1989,
@@ -16635,6 +16719,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=5,614); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2158700277",
+      "title": "Analysis of the increase and decrease algorithms for congestion avoidance in computer networks",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "Dah Ming Chiu; Raj Kumar Jain",
+      "doi": "10.1016/0169-7552(89)90019-6",
+      "cited_by_count": 2171,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=2,171) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2163156789",
@@ -17429,6 +17527,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=1,112) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2116142433",
+      "title": "Coda: a highly available file system for a distributed workstation environment",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "Mahadev Satyanarayanan; James Jay Kistler; Puneet Kumar; M.E. Okasaki; Ellen H. Siegel",
+      "doi": "10.1109/12.54838",
+      "cited_by_count": 921,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=921) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2138484437",
       "title": "Identification and control of dynamical systems using neural networks",
       "authors": "Kumpati S. Narendra; K. Parthasarathy",
@@ -17810,6 +17922,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1991, cited=4,815) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1985349143",
+      "title": "Lightweight causal and atomic group multicast",
+      "year": 1991,
+      "domain": "Systems & Standards",
+      "authors": "Ken Birman; André Schiper; Pat Stephenson",
+      "doi": "10.1145/128738.128742",
+      "cited_by_count": 1017,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1991, cited=1,017) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991544298",
@@ -20029,6 +20155,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1994, cited=273) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1992757438",
+      "title": "Mobile wireless computing: challenges in data management",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Tomasz Imieliński; B. R. Badrinath",
+      "doi": "10.1145/194313.194317",
+      "cited_by_count": 677,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=677) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1994688157",
@@ -73849,6 +73989,90 @@
     {
       "source": "OA_W2017696952",
       "target": "OA_W1628017834",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4231918747",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158700277",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073440460",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056429635",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4243720974",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1556522047",
+      "target": "OA_W1996174552",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038562061",
+      "target": "OA_W2117260615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985349143",
+      "target": "OA_W2117260615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116142433",
+      "target": "OA_W2117260615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992757438",
+      "target": "OA_W2117260615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048071586",
+      "target": "OA_W2117260615",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043671329",
+      "target": "OA_W2117260615",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

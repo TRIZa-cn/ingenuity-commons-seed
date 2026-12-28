@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T05:39:40Z",
+  "generatedAt": "2026-12-28T05:49:42Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2816,
-    "totalEdges": 3599,
+    "totalNodes": 2826,
+    "totalEdges": 3609,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1106,
-    "completedRounds": 237,
-    "lastUpdatedAt": "2026-12-28T05:39:40Z"
+    "swarmNodes": 1116,
+    "completedRounds": 238,
+    "lastUpdatedAt": "2026-12-28T05:49:42Z"
   },
   "nodes": [
     {
@@ -2320,6 +2320,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1955, cited=432) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2012757283",
+      "title": "A Multiple Comparison Procedure for Comparing Several Treatments with a Control",
+      "year": 1955,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Charles W. Dunnett",
+      "doi": "10.1080/01621459.1955.10501294",
+      "cited_by_count": 6735,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1955, cited=6,735) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030335602",
@@ -5489,6 +5503,20 @@
       "summary": "Round-143 TopAncestor (Systems & Standards; cited_by=179); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2158814886",
+      "title": "Simultaneous Test Procedures--Some Theory of Multiple Comparisons",
+      "year": 1969,
+      "domain": "Humanities, Education & Policy",
+      "authors": "K. R. Gabriel",
+      "doi": "10.1214/aoms/1177697819",
+      "cited_by_count": 409,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1969, cited=409) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2328371280",
       "title": "Photosensitized Electrolytic Oxidation on Semiconducting n-Type TiO2 Electrode",
       "year": 1969,
@@ -7838,6 +7866,20 @@
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=3,828); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2092931793",
+      "title": "Some selection rules for comparing p processes with a standard",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Umesh D. Naik",
+      "doi": "10.1080/03610927508827267",
+      "cited_by_count": 68,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1975, cited=68) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2103920867",
       "title": "Implementation of integrity constraints and views by query modification",
       "year": 1975,
@@ -8140,6 +8182,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1976, cited=1,250) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2120148445",
+      "title": "On closed testing procedures with special reference to ordered analysis of variance",
+      "year": 1976,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Ruth Marcus; Eric Peritz; K. Ruben Gabriel",
+      "doi": "10.1093/biomet/63.3.655",
+      "cited_by_count": 1618,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1976, cited=1,618) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2130140280",
@@ -9035,6 +9091,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 HighImpactSeed (Cybersecurity; OpenAlex cited_by=2,743); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2339926369",
+      "title": "Problems of Spectrum and Bias in Evaluating the Efficacy of Diagnostic Tests",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "David F. Ransohoff; Alvan R. Feinstein",
+      "doi": "10.1056/nejm197810262991705",
+      "cited_by_count": 1893,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1978, cited=1,893) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2611598995",
@@ -10379,6 +10449,20 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=5,160); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2395380129",
+      "title": "Selection and interpretation of diagnostic tests and procedures. Principles and applications.",
+      "year": 1981,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Paul F. Griner; Raymond J. Mayewski; A I Mushlin; Philip Greenland",
+      "doi": null,
+      "cited_by_count": 709,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1981, cited=709) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W264456315",
       "title": "The importance of phase in signals",
       "year": 1981,
@@ -11393,6 +11477,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1984, cited=437) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1529153994",
+      "title": "Factors affecting sensitivity and specificity of exercise electrocardiography. Multivariable analysis",
+      "year": 1984,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Mark Andrew Hlatky; David B. Pryor; Frank E. Harrell; Robert M. Califf; Daniel B. Mark",
+      "doi": "10.1016/0002-9343(84)90437-6",
+      "cited_by_count": 402,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1984, cited=402) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1592591612",
@@ -12675,6 +12773,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1986, cited=194) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4256179691",
+      "title": "Carcinoembryonic Antigen",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert Huntington Fletcher",
+      "doi": "10.7326/0003-4819-104-1-66",
+      "cited_by_count": 549,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1986, cited=549) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4300402905",
@@ -15129,6 +15241,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=157) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2037510063",
+      "title": "Determinants of sensitivity and specificity of electrocardiographic criteria for left ventricular hypertrophy.",
+      "year": 1990,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Daniel A Levy; Sherif B. Labib; Keaven M. Anderson; Jane C. Christiansen; William B. Kannel",
+      "doi": "10.1161/01.cir.81.3.815",
+      "cited_by_count": 576,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1990, cited=576) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037781104",
       "title": "Cortical microstimulation influences perceptual judgements of motion direction",
       "authors": "C. Daniel Salzman; Kenneth H. Britten; William T. Newsome",
@@ -16235,6 +16361,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1991, cited=415) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W73534250",
+      "title": "The Diagnostic Accuracy of Rapid Dipstick Tests to Predict Urinary Tract Infection",
+      "year": 1991,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Terry A. Hurlbut; Benjamin Littenberg",
+      "doi": "10.1093/ajcp/96.5.582",
+      "cited_by_count": 190,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1991, cited=190) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1504499192",
@@ -68933,6 +69073,76 @@
     {
       "source": "OA_W2021328726",
       "target": "OA_W2058662585",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2339926369",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2395380129",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037510063",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4256179691",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529153994",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W73534250",
+      "target": "OA_W1985408831",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012757283",
+      "target": "OA_W2121044470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2120148445",
+      "target": "OA_W2121044470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158814886",
+      "target": "OA_W2121044470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2092931793",
+      "target": "OA_W2121044470",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

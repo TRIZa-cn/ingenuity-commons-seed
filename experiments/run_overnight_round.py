@@ -151,8 +151,9 @@ def main():
     crossed = any(n_before < m <= n_after for m in milestones)
     pushed = False
     if args.iter % 3 == 0 or crossed or args.iter == 24:
+        subprocess.run([sys.executable, "scripts/check_pages_pair.py", "--stage"], cwd=REPO, check=True)
         add_cmd = [
-            "git", "add", "atlas/", "docs/index.html",
+            "git", "add", "atlas/",
             "experiments/cish_p0_p1_p2/p1_cross_ecosystem_results.json",
             "experiments/cish_p0_p1_p2/overnight_20261226_log.jsonl",
             "experiments/cish_p1_cross_ecosystem_audit.py",

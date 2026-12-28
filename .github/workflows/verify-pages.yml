@@ -1,0 +1,24 @@
+name: Verify synchronized atlas pages
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify checked-in HTML, hashes and endpoints
+        run: python -B scripts/check_pages_pair.py
+      - name: Rebuild with all metadata amendments and compare the serialized snapshot
+        run: |
+          python -B scripts/render_explorer.py --split
+          git diff --exit-code --stat -- docs/atlas_data.json docs/index.html

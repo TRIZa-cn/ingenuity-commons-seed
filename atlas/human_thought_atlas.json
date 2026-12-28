@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T22:04:24Z",
+  "generatedAt": "2026-12-28T22:14:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3207,
-    "totalEdges": 4116,
+    "totalNodes": 3214,
+    "totalEdges": 4123,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1465,
-    "completedRounds": 281,
-    "lastUpdatedAt": "2026-12-28T22:04:24Z"
+    "swarmNodes": 1472,
+    "completedRounds": 282,
+    "lastUpdatedAt": "2026-12-28T22:14:27Z"
   },
   "nodes": [
     {
@@ -1672,6 +1672,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W118296737",
+      "title": "How we know universals the perception of auditory and visual forms",
+      "year": 1947,
+      "domain": "World Models",
+      "authors": "Walter H. Pitts; Warren S. McCulloch",
+      "doi": "10.1007/bf02478291",
+      "cited_by_count": 977,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1947, cited=977) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2002729176",
       "title": "Conduction of Heat in Solids",
       "year": 1947,
@@ -1976,6 +1990,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=11,672); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2333080640",
+      "title": "The Discrimination of Visual Number",
+      "year": 1949,
+      "domain": "World Models",
+      "authors": "Edward Kaufman; M. W. Lord; T. W. Reese; Jens Volkmann",
+      "doi": "10.2307/1418556",
+      "cited_by_count": 1481,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1949, cited=1,481) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2947596026",
@@ -2590,6 +2618,20 @@
       "summary": "Round-133 TopAncestor (Physics; cited_by=115); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2332457645",
+      "title": "Ecological Cue-Validity of 'Proximity' and of Other Gestalt Factors",
+      "year": 1953,
+      "domain": "World Models",
+      "authors": "Egon Brunswik; Joe Kamiya",
+      "doi": "10.2307/1417965",
+      "cited_by_count": 224,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1953, cited=224) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3211966597",
       "title": "On some asymptotic properties of maximum likelihood estimates and related Bayes estimates",
       "year": 1953,
@@ -2840,6 +2882,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=282) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2071497152",
+      "title": "The Conceptual Framework of Psychology",
+      "year": 1954,
+      "domain": "World Models",
+      "authors": "Julian E. Hochberg; Egon Brunswik",
+      "doi": "10.2307/1418656",
+      "cited_by_count": 192,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1954, cited=192) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2119359259",
       "title": "Minimizing the number of tankers to meet a fixed schedule",
       "year": 1954,
@@ -2852,6 +2908,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1954, cited=347) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2122741244",
+      "title": "Some informational aspects of visual perception.",
+      "year": 1954,
+      "domain": "World Models",
+      "authors": "Fred Attneave",
+      "doi": "10.1037/h0054663",
+      "cited_by_count": 3350,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1954, cited=3,350) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2399100674",
@@ -3081,6 +3151,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1955, cited=798) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2402606581",
+      "title": "Symmetry, Information, and Memory for Patterns",
+      "year": 1955,
+      "domain": "World Models",
+      "authors": "Fred Attneave",
+      "doi": "10.2307/1418892",
+      "cited_by_count": 309,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1955, cited=309) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965680834",
@@ -5858,6 +5942,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1966, cited=4,244) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2158240273",
+      "title": "Sequential Operations in Digital Picture Processing",
+      "year": 1966,
+      "domain": "World Models",
+      "authors": "Azriel Rosenfeld; John L. Pfaltz",
+      "doi": "10.1145/321356.321357",
+      "cited_by_count": 2082,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=2,082) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W600163741",
@@ -77930,6 +78028,55 @@
     {
       "source": "OA_W2029875668",
       "target": "OA_W1999665858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2122741244",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2333080640",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W118296737",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2402606581",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2332457645",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071497152",
+      "target": "OA_W1982485672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158240273",
+      "target": "OA_W1976678415",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T09:09:27Z",
+  "generatedAt": "2026-12-28T09:20:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3003,
-    "totalEdges": 3852,
+    "totalNodes": 3011,
+    "totalEdges": 3867,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1261,
-    "completedRounds": 257,
-    "lastUpdatedAt": "2026-12-28T09:09:27Z"
+    "swarmNodes": 1269,
+    "completedRounds": 258,
+    "lastUpdatedAt": "2026-12-28T09:20:25Z"
   },
   "nodes": [
     {
@@ -1918,6 +1918,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=606) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1991328494",
+      "title": "The Effect of a Magnetic Field on Electrons in a Periodic Potential",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "J. M. Luttinger",
+      "doi": "10.1103/physrev.84.814",
+      "cited_by_count": 537,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1951, cited=537) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994616650",
       "title": "A Stochastic Approximation Method",
       "authors": "Herbert E. Robbins; Sutton Monro",
@@ -2448,6 +2462,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=1,702) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2063938814",
+      "title": "Theory of Donor and Acceptor States in Silicon and Germanium",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "Charles Kittel; A. H. Mitchell",
+      "doi": "10.1103/physrev.96.1488",
+      "cited_by_count": 282,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1954, cited=282) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2399100674",
       "title": "Solution of a Large-Scale Traveling-Salesman Problem",
       "year": 1954,
@@ -2518,6 +2546,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1955, cited=489) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1984839087",
+      "title": "Motion of Electrons and Holes in Perturbed Periodic Fields",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "J. M. Luttinger; Walter Kohn",
+      "doi": "10.1103/physrev.97.869",
+      "cited_by_count": 3698,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=3,698) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1985332128",
@@ -26573,6 +26615,20 @@
       "summary": "Swarm-ingested landmark (2003, cited=1,494) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1968548012",
+      "title": "Doped organic semiconductors: Physics and application in light emitting diodes",
+      "year": 2003,
+      "domain": "Chemistry & Materials",
+      "authors": "Martin Pfeiffer; Karl Leo; Xin Xiang Zhou; Jingsong Huang; Michael Hofmann",
+      "doi": "10.1016/j.orgel.2003.08.004",
+      "cited_by_count": 520,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2003, cited=520) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980269624",
       "title": "The nuclear RNase III Drosha initiates microRNA processing",
       "authors": "Yoontae Lee; Chiyoung Ahn; Jinju Han et al.",
@@ -26772,6 +26828,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2003, cited=955) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2089686892",
+      "title": "Controlled p doping of the hole-transport molecular material N,N′-diphenyl-N,N′-bis(1-naphthyl)-1,1′-biphenyl-4,4′-diamine with tetrafluorotetracyanoquinodimethane",
+      "year": 2003,
+      "domain": "Chemistry & Materials",
+      "authors": "Weiying Gao; Antoine Kahn",
+      "doi": "10.1063/1.1577400",
+      "cited_by_count": 334,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2003, cited=334) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2097419009",
@@ -28871,6 +28941,20 @@
       "summary": "Swarm-ingested landmark (2006, cited=1,764) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2007967261",
+      "title": "Enhanced charge mobility in a molecular hole transporter via addition of redox inactive ionic dopant: Implication to dye-sensitized solar cells",
+      "year": 2006,
+      "domain": "Chemistry & Materials",
+      "authors": "Henry James Snaith; Michaël Grätzel",
+      "doi": "10.1063/1.2424552",
+      "cited_by_count": 523,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Energy",
+      "summary": "Swarm-ingested landmark (2006, cited=523) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013013942",
       "title": "Lattice of double wells for manipulating pairs of cold atoms",
       "year": 2006,
@@ -29577,6 +29661,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (2007, cited=3,114) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2050928656",
+      "title": "Efficiency Enhancements in Solid-State Hybrid Solar Cells via Reduced Charge Recombination and Increased Light Capture",
+      "year": 2007,
+      "domain": "Chemistry & Materials",
+      "authors": "Henry James Snaith; Adam J. Moulé; Cédric Klein; Klaus Meerholz; Richard Henry Friend",
+      "doi": "10.1021/nl071656u",
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Energy",
+      "summary": "Swarm-ingested landmark (2007, cited=429) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2053774863",
@@ -32450,6 +32548,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105,
       "summary": "Round-105 TopAncestor (Systems & Standards; OpenAlex cited_by=1,988); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1975624378",
+      "title": "Highly Efficient Solid‐State Dye‐Sensitized Solar Cells Based on Triphenylamine Dyes",
+      "year": 2011,
+      "domain": "Chemistry & Materials",
+      "authors": "Xiao Jiang; Karl Martin Karlsson; Erik Gabrielsson; Erik M. J. Johansson; María E. Quintana",
+      "doi": "10.1002/adfm.201002319",
+      "cited_by_count": 209,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Energy",
+      "summary": "Swarm-ingested landmark (2011, cited=209) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978876197",
@@ -73226,6 +73338,111 @@
     {
       "source": "OA_W1980017334",
       "target": "OA_W2067058956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089229441",
+      "target": "OA_W2078824085",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060400975",
+      "target": "OA_W2078824085",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050515203",
+      "target": "OA_W2078824085",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984839087",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024143736",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008867996",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078900571",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991328494",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063938814",
+      "target": "OA_W1985332128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1896289247",
+      "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007967261",
+      "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968548012",
+      "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050928656",
+      "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089686892",
+      "target": "OA_W1965921951",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975624378",
+      "target": "OA_W1965921951",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T00:29:37Z",
+  "generatedAt": "2026-12-28T00:55:41Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2555,
-    "totalEdges": 3297,
+    "totalNodes": 2566,
+    "totalEdges": 3309,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 845,
-    "completedRounds": 208,
-    "lastUpdatedAt": "2026-12-28T00:29:37Z"
+    "swarmNodes": 856,
+    "completedRounds": 209,
+    "lastUpdatedAt": "2026-12-28T00:55:41Z"
   },
   "nodes": [
     {
@@ -430,6 +430,20 @@
       "summary": "Swarm-ingested landmark (1928, cited=730) via antig-thinkpad."
     },
     {
+      "id": "OA_W2016980290",
+      "title": "Bemerkung zur Elektronentheorie des Ferromagnetismus und der elektrischen Leitfähigkeit",
+      "year": 1929,
+      "domain": "Physics",
+      "authors": "Felix Bloch",
+      "doi": "10.1007/bf01340281",
+      "cited_by_count": 788,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1929, cited=788) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2331322161",
       "title": "Cryptography in An Algebraic Alphabet",
       "authors": "Lester S. Hill",
@@ -444,6 +458,48 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=362); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969545869",
+      "title": "Note on Hartree's Method",
+      "year": 1930,
+      "domain": "Physics",
+      "authors": "J. C. Slater",
+      "doi": "10.1103/physrev.35.210.2",
+      "cited_by_count": 1082,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=1,082) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2134344701",
+      "title": "Note on Exchange Phenomena in the Thomas Atom",
+      "year": 1930,
+      "domain": "Physics",
+      "authors": "P. A. M. Dirac",
+      "doi": "10.1017/s0305004100016108",
+      "cited_by_count": 4813,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=4,813) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2883197357",
+      "title": "Näherungsmethode zur Lösung des quantenmechanischen Mehrkörperproblems",
+      "year": 1930,
+      "domain": "Physics",
+      "authors": "V. Fock",
+      "doi": "10.1007/bf01340294",
+      "cited_by_count": 3725,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=3,725) via antig-thinkpad-v2."
     },
     {
       "id": "M_GODEL_1931",
@@ -490,6 +546,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 92,
       "summary": "Round-92 TopAncestor (Math & GameTheory; OpenAlex cited_by=11,893); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2098765871",
+      "title": "On the Constitution of Metallic Sodium",
+      "year": 1933,
+      "domain": "Physics",
+      "authors": "Eugene Paul Wigner; Frederick Seitz",
+      "doi": "10.1103/physrev.43.804",
+      "cited_by_count": 1427,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1933, cited=1,427) via antig-thinkpad-v2."
     },
     {
       "id": "H_POPPER_1934",
@@ -545,6 +615,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1934, cited=1,206) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4252721808",
+      "title": "On the Constitution of Metallic Sodium. II",
+      "year": 1934,
+      "domain": "Physics",
+      "authors": "Eugene Paul Wigner; Frederick Seitz",
+      "doi": "10.1103/physrev.46.509",
+      "cited_by_count": 628,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1934, cited=628) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1984760308",
@@ -15627,6 +15711,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=2,314) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1985536898",
+      "title": "Gravitational waves from inspiraling compact binaries: Parameter estimation using second-post-Newtonian waveforms",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Eric Poisson; Clifford M. Will",
+      "doi": "10.1103/physrevd.52.848",
+      "cited_by_count": 634,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=634) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989175805",
       "title": "New perspectives of C1328-137-mediated T cell costimulation",
       "authors": "Jeffrey A. Bluestone",
@@ -23674,6 +23772,20 @@
       "summary": "Swarm-ingested landmark (2007, cited=381) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1967606422",
+      "title": "A phenomenological template family for black-hole coalescence waveforms",
+      "year": 2007,
+      "domain": "Physics",
+      "authors": "Parameswaran Ajith; Stanislav Babak; Y Chen; M. Hewitson; Badri Krishnan",
+      "doi": "10.1088/0264-9381/24/19/s31",
+      "cited_by_count": 394,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2007, cited=394) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983267627",
       "title": "Solution-phase deposition and nanopatterning of GeSbSe phase-change materials",
       "year": 2007,
@@ -24487,6 +24599,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=117); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2016260496",
+      "title": "Calibration of moving puncture simulations",
+      "year": 2008,
+      "domain": "Physics",
+      "authors": "Bernd Brügmann; José A. González; Mark D. Hannam; Sascha Husa; Ulrich Sperhake",
+      "doi": "10.1103/physrevd.77.024027",
+      "cited_by_count": 494,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2008, cited=494) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022844530",
@@ -25981,6 +26107,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,492); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2012291066",
+      "title": "Advanced LIGO: the next generation of gravitational wave detectors",
+      "year": 2010,
+      "domain": "Physics",
+      "authors": "G. M. Harry",
+      "doi": "10.1088/0264-9381/27/8/084006",
+      "cited_by_count": 1589,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2010, cited=1,589) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013587666",
@@ -28743,6 +28883,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 5,
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=5,154); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1996004845",
+      "title": "Simple Model of Complete Precessing Black-Hole-Binary Gravitational Waveforms",
+      "year": 2014,
+      "domain": "Physics",
+      "authors": "Mark D. Hannam; Patricia Schmidt; Alejandro Bohé; Leïla Haegel; Sascha Husa",
+      "doi": "10.1103/physrevlett.113.151101",
+      "cited_by_count": 910,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2014, cited=910) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1998490996",
@@ -63165,6 +63319,90 @@
     {
       "source": "OA_W2058723611",
       "target": "OA_W1966015622",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012291066",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996004845",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985536898",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016260496",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967606422",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999405654",
+      "target": "OA_W1134494461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2134344701",
+      "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2883197357",
+      "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098765871",
+      "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969545869",
+      "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016980290",
+      "target": "OA_W2619609791",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4252721808",
+      "target": "OA_W2619609791",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

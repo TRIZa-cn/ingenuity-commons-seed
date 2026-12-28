@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T21:14:42Z",
+  "generatedAt": "2026-12-28T21:24:45Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3159,
-    "totalEdges": 4061,
+    "totalNodes": 3170,
+    "totalEdges": 4073,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1417,
-    "completedRounds": 276,
-    "lastUpdatedAt": "2026-12-28T21:14:42Z"
+    "swarmNodes": 1428,
+    "completedRounds": 277,
+    "lastUpdatedAt": "2026-12-28T21:24:45Z"
   },
   "nodes": [
     {
@@ -1215,6 +1215,20 @@
       "summary": "Pioneered conceptual history of science, framing the Scientific Revolution as mathematization of nature and destruction of the cosmos."
     },
     {
+      "id": "OA_W2056353558",
+      "title": "THE DISTRIBUTION OF RANGE IN SAMPLES FROM A NORMAL POPULATION, EXPRESSED IN TERMS OF AN INDEPENDENT ESTIMATE OF STANDARD DEVIATION",
+      "year": 1939,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Deena I.J. Newman",
+      "doi": "10.1093/biomet/31.1-2.20",
+      "cited_by_count": 644,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1939, cited=644) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2124995301",
       "title": "On the Magnetic Behavior of Vanadium, Titanium and Chrome Alum",
       "year": 1939,
@@ -2166,6 +2180,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=330) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2046586101",
+      "title": "The use of the „studentized range” in connection with an analysis of variance",
+      "year": 1952,
+      "domain": "Humanities, Education & Policy",
+      "authors": "M. Keuls",
+      "doi": "10.1007/bf01908269",
+      "cited_by_count": 731,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (1952, cited=731) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2052864234",
       "title": "Note on the Free Volume Equation of State for Hard Spheres",
       "authors": "William W. Wood",
@@ -2342,6 +2370,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1953, cited=210) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1998495461",
+      "title": "A METHOD FOR JUDGING ALL CONTRASTS IN THE ANALYSIS OF VARIANCE",
+      "year": 1953,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Henry Scheffé",
+      "doi": "10.1093/biomet/40.1-2.87",
+      "cited_by_count": 2263,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1953, cited=2,263) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2018753433",
@@ -2871,6 +2913,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1955, cited=176) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2092713296",
+      "title": "Multiple Range and Multiple F Tests",
+      "year": 1955,
+      "domain": "Humanities, Education & Policy",
+      "authors": "David B. Duncan",
+      "doi": "10.2307/3001478",
+      "cited_by_count": 31650,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1955, cited=31,650) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2222512263",
@@ -3836,6 +3892,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1960, cited=432) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2021142183",
+      "title": "The Analysis of Variance",
+      "year": 1960,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Henry Scheffé",
+      "doi": "10.1097/00010694-196006000-00016",
+      "cited_by_count": 1525,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=1,525) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032938251",
@@ -9437,6 +9507,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=1,267) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2009949319",
+      "title": "A New Information System for Medical Practice",
+      "year": 1975,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert A. Rosati; J. Frederick McNeer; C F Starmer; B S Mittler; J G Morris",
+      "doi": "10.1001/archinte.1975.00330080019003",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Health Professions",
+      "summary": "Swarm-ingested landmark (1975, cited=232) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2019709661",
       "title": "Discovery of a pulsar in a binary system",
       "authors": "Russell A Hulse; Joseph H. Taylor",
@@ -9827,6 +9911,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=2,079) via antig-thinkpad."
     },
     {
+      "id": "OA_W2027173184",
+      "title": "Treadmill Stress Tests as Indicators of Presence and Severity of Coronary Artery Disease",
+      "year": 1976,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Nora Goldschlager; Arthur Selzer; Keith E. Cohn",
+      "doi": "10.7326/0003-4819-85-3-277",
+      "cited_by_count": 471,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1976, cited=471) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2038531793",
       "title": "Energy levels and wave functions of Bloch electrons in rational and irrational magnetic fields",
       "year": 1976,
@@ -10178,6 +10276,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1977, cited=347) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1969123614",
+      "title": "Exercise stress testing.",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Nicholas J. Fortuin; James L. Weiss",
+      "doi": "10.1161/01.cir.56.5.699",
+      "cited_by_count": 186,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1977, cited=186) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982999858",
@@ -10807,6 +10919,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1978, cited=984) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2023084233",
+      "title": "The role of the exercise test in the evaluation of patients for ischemic heart disease.",
+      "year": 1978,
+      "domain": "Humanities, Education & Policy",
+      "authors": "J. Frederick McNeer; James R. Margolis; K L Lee; Joseph A. Kisslo; Robert H. Peter",
+      "doi": "10.1161/01.cir.57.1.64",
+      "cited_by_count": 499,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1978, cited=499) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029487046",
@@ -12275,6 +12401,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=2,459) via antig-thinkpad."
     },
     {
+      "id": "OA_W2012192382",
+      "title": "Angiographic prevalence of high-risk coronary artery disease in patient subsets (CASS).",
+      "year": 1981,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Bernard R. Chaitman; Martial G. Bourassa; K B Davis; William J. Rogers; Denis H. Tyras",
+      "doi": "10.1161/01.cir.64.2.360",
+      "cited_by_count": 517,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1981, cited=517) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2036259465",
       "title": "Segmentation and Estimation of Image Region Properties through Cooperative Hierarchial Computation",
       "year": 1981,
@@ -13357,6 +13497,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=397) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2013362167",
+      "title": "Estimating the likelihood of significant coronary artery disease",
+      "year": 1983,
+      "domain": "Humanities, Education & Policy",
+      "authors": "David B. Pryor; Frank E. Harrell; Kerry L. Lee; Robert M. Califf; Robert A. Rosati",
+      "doi": "10.1016/0002-9343(83)90406-0",
+      "cited_by_count": 369,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1983, cited=369) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014689788",
@@ -76873,6 +77027,90 @@
     {
       "source": "OA_W4243720974",
       "target": "OA_W2158700277",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012192382",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023084233",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027173184",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013362167",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009949319",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969123614",
+      "target": "OA_W1529153994",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2092713296",
+      "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012757283",
+      "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998495461",
+      "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021142183",
+      "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046586101",
+      "target": "OA_W2158814886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056353558",
+      "target": "OA_W2158814886",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

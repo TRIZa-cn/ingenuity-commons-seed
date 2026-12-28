@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T14:07:08Z",
+  "generatedAt": "2026-12-28T14:17:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3052,
-    "totalEdges": 3925,
+    "totalNodes": 3063,
+    "totalEdges": 3937,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1310,
-    "completedRounds": 263,
-    "lastUpdatedAt": "2026-12-28T14:07:08Z"
+    "swarmNodes": 1321,
+    "completedRounds": 264,
+    "lastUpdatedAt": "2026-12-28T14:17:11Z"
   },
   "nodes": [
     {
@@ -10239,6 +10239,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1608662179",
+      "title": "Sensory Mechanisms of the Spinal Cord",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "authors": "William D. Willis; Richard E. Coggeshall",
+      "doi": "10.1007/978-1-4757-1688-7",
+      "cited_by_count": 415,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1978, cited=415) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W18090057",
       "title": "System Level Concurrency Control for Distributed Database Systems",
       "authors": "Daniel J. Rosenkrantz; Richard Edwin Stearns; Philip Lewis",
@@ -11665,6 +11679,20 @@
       "summary": "Round-94 TopAncestor (Computing & AI; OpenAlex cited_by=7,888); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1560227765",
+      "title": "Mouse actin messenger RNAs. Construction and characterization of a recombinant plasmid molecule containing a complementary DNA transcript of mouse alpha-actin mRNA.",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Adrian J. Minty; Mario Caravatti; Benoît Robert; A. Cohen; Philippe Daubas",
+      "doi": "10.1016/s0021-9258(19)70080-5",
+      "cited_by_count": 383,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=383) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1601700513",
       "title": "Quantized Hall conductivity in two dimensions",
       "year": 1981,
@@ -12567,6 +12595,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=941) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1791175376",
+      "title": "Neural Tissues Express High Levels of the Cellular src Gene Product pp60c-src",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Patricia C. Cotton; Joan S. Brugge",
+      "doi": "10.1128/mcb.3.6.1157-1162.1983",
+      "cited_by_count": 318,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=318) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1956559956",
       "title": "Introduction to Modern Information Retrieval",
       "authors": "Gerard Salton; Michael J. McGill",
@@ -12705,6 +12747,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=183) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1993243592",
+      "title": "Accurate transcription initiation by RNA polymerase II in a soluble extract from isolated mammalian nuclei",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "John David Dignam; Russell M. Lebovitz; Robert G. Roeder",
+      "doi": "10.1093/nar/11.5.1475",
+      "cited_by_count": 11494,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=11,494) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993820377",
       "title": "Multi-dimensional fuzzy reasoning",
       "authors": "Michio Sugeno; Tomohiro Takagi",
@@ -12797,6 +12853,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=397) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2014689788",
+      "title": "Buffer gradient gels and 35S label as an aid to rapid DNA sequence determination.",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Mark D. Biggin; Toby James Gibson; G. F. Hong",
+      "doi": "10.1073/pnas.80.13.3963",
+      "cited_by_count": 2618,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=2,618) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2015835796",
@@ -13269,6 +13339,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=21,210) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2017968214",
+      "title": "Formation of germ-line chimaeras from embryo-derived teratocarcinoma cell lines",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Allan Bradley; Martin John Evans; Matthew Howard Kaufman; Elizabeth J. Robertson",
+      "doi": "10.1038/309255a0",
+      "cited_by_count": 1960,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=1,960) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2020999234",
       "title": "Stochastic Relaxation, Gibbs Distributions, and the Bayesian Restoration of Images",
       "authors": "Stuart Geman; Donald Geman",
@@ -13617,6 +13701,48 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1985, cited=3,660) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2013545053",
+      "title": "B Lineage—Specific Interactions of an Immunoglobulin Enhancer with Cellular Factors in Vivo",
+      "year": 1985,
+      "domain": "Biology & Med",
+      "authors": "Anne Ephrussi; George McDonald Church; Susumu Tonegawa; Walter Gilbert",
+      "doi": "10.1126/science.3917574",
+      "cited_by_count": 832,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1985, cited=832) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2028622989",
+      "title": "Improved M13 phage cloning vectors and host strains: nucleotide sequences of the M13mpl8 and pUC19 vectors",
+      "year": 1985,
+      "domain": "Biology & Med",
+      "authors": "Celeste Yanisch-Perron; Jeffrey Vieira; Joachim W. Messing",
+      "doi": "10.1016/0378-1119(85)90120-9",
+      "cited_by_count": 16449,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1985, cited=16,449) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2035208645",
+      "title": "The Action of Oncogenes in the Cytoplasm and Nucleus",
+      "year": 1985,
+      "domain": "Biology & Med",
+      "authors": "Robert A. Weinberg",
+      "doi": "10.1126/science.2997917",
+      "cited_by_count": 764,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1985, cited=764) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2042492924",
@@ -14006,6 +14132,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1986, cited=2,259) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965258786",
+      "title": "Tissue-specific in vitro transcription from the mouse albumin promoter",
+      "year": 1986,
+      "domain": "Biology & Med",
+      "authors": "K. Gorski; M. Carneiro; Ueli Schibler",
+      "doi": "10.1016/0092-8674(86)90519-2",
+      "cited_by_count": 1290,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1986, cited=1,290) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965378868",
@@ -14725,6 +14865,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopDescendant (Math & GameTheory; OpenAlex cited_by=5,425); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1982598173",
+      "title": "CAT constructions with multiple unique restriction sites for the functional analysis of eukaryotic promoters and regulatory elements",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "Bruno Luckow; Günther Schütz",
+      "doi": "10.1093/nar/15.13.5490",
+      "cited_by_count": 1714,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=1,714) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1984565341",
@@ -74423,6 +74577,90 @@
     {
       "source": "OA_W2018413247",
       "target": "OA_W2013146709",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993243592",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017968214",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982598173",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965258786",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013545053",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997317042",
+      "target": "OA_W233481338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028622989",
+      "target": "OA_W1977025966",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014689788",
+      "target": "OA_W1977025966",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035208645",
+      "target": "OA_W1977025966",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1608662179",
+      "target": "OA_W1977025966",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1560227765",
+      "target": "OA_W1977025966",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1791175376",
+      "target": "OA_W1977025966",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

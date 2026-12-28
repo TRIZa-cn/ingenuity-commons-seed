@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T01:10:19Z",
+  "generatedAt": "2026-12-28T01:19:42Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 2574,
-    "totalEdges": 3318,
+    "totalNodes": 2581,
+    "totalEdges": 3326,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 864,
-    "completedRounds": 210,
-    "lastUpdatedAt": "2026-12-28T01:10:19Z"
+    "swarmNodes": 871,
+    "completedRounds": 211,
+    "lastUpdatedAt": "2026-12-28T01:19:42Z"
   },
   "nodes": [
     {
@@ -12987,6 +12987,20 @@
       "summary": "Round-133 TopAncestor (Math & GameTheory; cited_by=413); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2032908359",
+      "title": "Monte Carlo analysis of semiconductor devices: The DAMOCLES program",
+      "year": 1990,
+      "domain": "Hardware",
+      "authors": "S.E. Laux; Massimo V. Fischetti; D. J. Frank",
+      "doi": "10.1147/rd.344.0466",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=157) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037781104",
       "title": "Cortical microstimulation influences perceptual judgements of motion direction",
       "authors": "C. Daniel Salzman; Kenneth H. Britten; William T. Newsome",
@@ -14580,6 +14594,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=21,112); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2133800303",
+      "title": "Scaling the Si MOSFET: from bulk to SOI to bulk",
+      "year": 1992,
+      "domain": "Hardware",
+      "authors": "Ran Yan; Abbas Ourmazd; K.F. Lee",
+      "doi": "10.1109/16.141237",
+      "cited_by_count": 1019,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1992, cited=1,019) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2146052399",
@@ -19877,6 +19905,20 @@
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=3,949); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W150281289",
+      "title": "Laser induced crystallization of amorphous Ge2Sb2Te5 films",
+      "year": 2001,
+      "domain": "Hardware",
+      "authors": "Volker Weidenhof; Inés Friedrich; S. Ziegler; Matthias Wuttig",
+      "doi": "10.1063/1.1351868",
+      "cited_by_count": 349,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2001, cited=349) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1508276673",
       "title": "Including qualitative research in systematic reviews: opportunities and problems",
       "year": 2001,
@@ -22065,6 +22107,20 @@
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=124); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1993110198",
+      "title": "High-mobility ultrathin semiconducting films prepared by spin coating",
+      "year": 2004,
+      "domain": "Hardware",
+      "authors": "David B. Mitzi; Laura L. Kosbar; Conal E. Murray; Matthew Copel; Ali Afzali",
+      "doi": "10.1038/nature02389",
+      "cited_by_count": 607,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2004, cited=607) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994391392",
       "title": "Innate Antiviral Responses by Means of TLR7-Mediated Recognition of Single-Stranded RNA",
       "authors": "Sandra S. Diebold; Tsuneyasu Kaisho; Hiroaki Hemmi et al.",
@@ -22710,6 +22766,20 @@
       "summary": "Auto-crawled Round-5 foundational ancestor (Physics; cited_by=1,952); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1989224511",
+      "title": "Low‐Voltage Transistor Employing a High‐Mobility Spin‐Coated Chalcogenide Semiconductor",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "David B. Mitzi; Matthew Copel; S. Jay Chey",
+      "doi": "10.1002/adma.200401443",
+      "cited_by_count": 146,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2005, cited=146) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990487336",
       "title": "Intervening Sequences of Regularly Spaced Prokaryotic Repeats Derive from Foreign Genetic Elements",
       "authors": "Francisco J. M. Mojica; Chc)sar D�ez-Villase�or; Jes�s Garc�a-Mart�nez et al.",
@@ -22800,6 +22870,20 @@
       "summary": "Round-144 HighImpactSeed (Biology & Med; cited_by=3,183); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2026804797",
+      "title": "Low-cost and nanoscale non-volatile memory concept for future silicon chips",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "Martijn H. R. Lankhorst; Bas Ketelaars; Rob A. M. Wolters",
+      "doi": "10.1038/nmat1350",
+      "cited_by_count": 1189,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2005, cited=1,189) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027450919",
       "title": "The gender similarities hypothesis.",
       "authors": "Janet Shibley Hyde",
@@ -22814,6 +22898,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 51,
       "summary": "Round-51 TopDescendant (Biology & Med; OpenAlex cited_by=4,168); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2029506411",
+      "title": "Unravelling the interplay of local structure and physical properties in phase-change materials",
+      "year": 2005,
+      "domain": "Hardware",
+      "authors": "Wojciech Wełnic; Ariesto Pamungkas; Ralf Detemple; C. Steimer; Stefan Blügel",
+      "doi": "10.1038/nmat1539",
+      "cited_by_count": 350,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2005, cited=350) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030164271",
@@ -63578,6 +63676,62 @@
     {
       "source": "OA_W2076581609",
       "target": "OA_W2055405437",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2133800303",
+      "target": "OA_W2537621164",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032908359",
+      "target": "OA_W2537621164",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026804797",
+      "target": "OA_W1983267627",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993110198",
+      "target": "OA_W1983267627",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029506411",
+      "target": "OA_W1983267627",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W150281289",
+      "target": "OA_W1983267627",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009976704",
+      "target": "OA_W1983267627",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989224511",
+      "target": "OA_W1983267627",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

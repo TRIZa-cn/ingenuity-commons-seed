@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Hardware",
+  "created_at_utc": "2026-12-28T06:39:56.062848+00:00",
+  "batch_file": "20261228_063956_hardware.jsonl",
+  "batch_sha256": "bb89e9e2035d6a11b606b5ea7705d57d02fc3eca78650b533e9b1f7e95d5e22f",
+  "new_nodes": 11,
+  "new_edges": 12
+}

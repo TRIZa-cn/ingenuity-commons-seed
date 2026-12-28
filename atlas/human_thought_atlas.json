@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T14:44:13Z",
+  "generatedAt": "2026-12-28T14:54:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3085,
-    "totalEdges": 3963,
+    "totalNodes": 3095,
+    "totalEdges": 3973,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1343,
-    "completedRounds": 267,
-    "lastUpdatedAt": "2026-12-28T14:44:13Z"
+    "swarmNodes": 1353,
+    "completedRounds": 268,
+    "lastUpdatedAt": "2026-12-28T14:54:47Z"
   },
   "nodes": [
     {
@@ -3578,6 +3578,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1959, cited=3,547) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2054191565",
+      "title": "Theorv of flame propagation",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "Ya. B. Zel’dovich; Grigory Isaakovich Barenblatt",
+      "doi": "10.1016/0010-2180(59)90007-0",
+      "cited_by_count": 156,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1959, cited=156) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2103212315",
@@ -9066,6 +9080,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=211) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1973339747",
+      "title": "Turbulence and turbulent flame propagation—A critical appraisal",
+      "year": 1975,
+      "domain": "Math & GameTheory",
+      "authors": "Gordon Edward Andrews; Derek Bradley; S.B. Lwakabamba",
+      "doi": "10.1016/0010-2180(75)90163-7",
+      "cited_by_count": 291,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1975, cited=291) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1974789605",
       "title": "Formation of N-nitroso compounds: Chemistry, kinetics, and in vivo occurrence",
       "year": 1975,
@@ -10067,6 +10095,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=770) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2027388439",
+      "title": "Nonlinear analysis of hydrodynamic instability in laminar flames—II. Numerical experiments",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Daniel Michelson; Gregory I. Sivashinsky",
+      "doi": "10.1016/0094-5765(77)90097-2",
+      "cited_by_count": 351,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=351) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027980028",
       "title": "Encryption-based protection for interactive user/computer communication",
       "authors": "Stephen Kent",
@@ -10081,6 +10123,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopAncestor (Cybersecurity; OpenAlex cited_by=37); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2036957539",
+      "title": "Diffusional-Thermal Theory of Cellular Flames",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "Gregory I. Sivashinsky",
+      "doi": "10.1080/00102207708946779",
+      "cited_by_count": 631,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=631) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040189193",
@@ -13756,6 +13812,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=3,006) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1977606140",
+      "title": "The Hypercoagulable States",
+      "year": 1985,
+      "domain": "Math & GameTheory",
+      "authors": "Andrew I. Schafer",
+      "doi": "10.7326/0003-4819-102-6-814",
+      "cited_by_count": 437,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1985, cited=437) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991794210",
       "title": "Canonical dynamics: Equilibrium phase-space distributions",
       "year": 1985,
@@ -13785,6 +13855,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1985, cited=1,484) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2001947764",
+      "title": "Type A Viral Hepatitis: New Developments in an Old Disease",
+      "year": 1985,
+      "domain": "Math & GameTheory",
+      "authors": "Stanley M. Lemon",
+      "doi": "10.1056/nejm198510243131706",
+      "cited_by_count": 356,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1985, cited=356) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2002695800",
@@ -13841,6 +13925,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1985, cited=832) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2019941028",
+      "title": "The Athletic Heart Syndrome",
+      "year": 1985,
+      "domain": "Math & GameTheory",
+      "authors": "Tim P. Huston; James C. Puffer; Wm. MacMillan Rodney",
+      "doi": "10.1056/nejm198507043130106",
+      "cited_by_count": 422,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1985, cited=422) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2028622989",
@@ -14245,6 +14343,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=1,410) via antig-thinkpad."
     },
     {
+      "id": "OA_W1584994490",
+      "title": "New Positive Inotropic Agents in the Treatment of Congestive Heart Failure",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "authors": "Wilson S. Colucci; Richard F. Wright; Eugene Braunwald",
+      "doi": "10.1056/nejm198602063140605",
+      "cited_by_count": 320,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1986, cited=320) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W162128149",
       "title": "The Sociology of an Actor-Network: The Case of the Electric Vehicle",
       "year": 1986,
@@ -14368,6 +14480,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=171) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1978618775",
+      "title": "Infections with Herpes Simplex Viruses",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "authors": "Lawrence Corey; Patricia G. Spear",
+      "doi": "10.1056/nejm198603133141105",
+      "cited_by_count": 657,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1986, cited=657) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980074085",
       "title": "Phase behaviour of concentrated suspensions of nearly hard colloidal spheres",
       "year": 1986,
@@ -14380,6 +14506,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1986, cited=2,551) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1981262703",
+      "title": "The Risks of Surgery in Obese Patients",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "authors": "Patrick S. Pasulka; Bruce Ryan Bistrian; Peter N. Benotti; George L. Blackburn",
+      "doi": "10.7326/0003-4819-104-4-540",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1986, cited=348) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1993438123",
@@ -75151,6 +75291,76 @@
     {
       "source": "OA_W3113130260",
       "target": "OA_W2222512263",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978618775",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977606140",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019941028",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001947764",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981262703",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1584994490",
+      "target": "OA_W1980300818",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036957539",
+      "target": "OA_W1982999858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027388439",
+      "target": "OA_W1982999858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973339747",
+      "target": "OA_W1982999858",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054191565",
+      "target": "OA_W1982999858",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

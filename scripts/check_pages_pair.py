@@ -7,7 +7,7 @@ import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PAGES = ('docs/explorer.html','docs/atlas_data.json','docs/river.html','docs/river-cyber.html','docs/index.html')
+PAGES = ('docs/explorer.html','docs/atlas_data.json','docs/river.html','docs/river-cyber.html','docs/index.html','docs/river-sci-history.html')
 
 
 def check(read):

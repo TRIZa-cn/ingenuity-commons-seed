@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T05:14:57Z",
+  "generatedAt": "2026-12-29T05:24:23Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3409,
-    "totalEdges": 4381,
+    "totalNodes": 3414,
+    "totalEdges": 4389,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1667,
-    "completedRounds": 308,
-    "lastUpdatedAt": "2026-12-29T05:14:57Z"
+    "swarmNodes": 1672,
+    "completedRounds": 309,
+    "lastUpdatedAt": "2026-12-29T05:24:23Z"
   },
   "nodes": [
     {
@@ -6110,6 +6110,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=529) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2096825367",
+      "title": "On Distributed Communications Networks",
+      "year": 1964,
+      "domain": "Systems & Standards",
+      "authors": "Paul Baran",
+      "doi": "10.1109/tcom.1964.1088883",
+      "cited_by_count": 1122,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1964, cited=1,122) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2097415784",
       "title": "Principles of mathematical analysis",
       "authors": "Walter Rudin",
@@ -7330,6 +7344,20 @@
       "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=5,461); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2108301529",
+      "title": "An upper bound for the chromatic number of a graph and its application to timetabling problems",
+      "year": 1967,
+      "domain": "Systems & Standards",
+      "authors": "Dominic J. A. Welsh",
+      "doi": "10.1093/comjnl/10.1.85",
+      "cited_by_count": 977,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1967, cited=977) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2122111042",
       "title": "Nearest neighbor pattern classification",
       "authors": "Thomas M. Cover; Peter E. Hart",
@@ -8272,6 +8300,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1969, cited=687) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2142022975",
+      "title": "The Design of Minimum-Cost Survivable Networks",
+      "year": 1969,
+      "domain": "Systems & Standards",
+      "authors": "Ken Steiglitz; Peter D. Weiner; Daniel J. Kleitman",
+      "doi": "10.1109/tct.1969.1083004",
+      "cited_by_count": 249,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1969, cited=249) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2144717132",
@@ -9868,6 +9910,20 @@
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=3,366); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2058200712",
+      "title": "Worst-case analysis of memory allocation algorithms",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "Michael R. Garey; Ron L. Graham; Jeffrey David Ullman",
+      "doi": "10.1145/800152.804907",
+      "cited_by_count": 222,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1972, cited=222) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2075510082",
       "title": "Characteristics of Random Nets of Analog Neuron-Like Elements",
       "authors": "Shun-Ichi Amarimber",
@@ -10133,6 +10189,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 42,
       "summary": "Round-42 TopAncestor (Computing & AI; OpenAlex cited_by=3,494); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1595545560",
+      "title": "Near-optimal bin packing algorithms",
+      "year": 1973,
+      "domain": "Systems & Standards",
+      "authors": "David S. Johnson",
+      "doi": null,
+      "cited_by_count": 860,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1973, cited=860) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1855301476",
@@ -82613,6 +82683,62 @@
     {
       "source": "OA_W2055194705",
       "target": "OA_W2018861466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2401610261",
+      "target": "OA_W2040924621",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036265926",
+      "target": "OA_W2040924621",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108301529",
+      "target": "OA_W2040924621",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1595545560",
+      "target": "OA_W2040924621",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058200712",
+      "target": "OA_W2040924621",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2096825367",
+      "target": "OA_W937455145",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131624837",
+      "target": "OA_W937455145",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2142022975",
+      "target": "OA_W937455145",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

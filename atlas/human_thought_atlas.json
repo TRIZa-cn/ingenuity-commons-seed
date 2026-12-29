@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T16:49:52Z",
+  "generatedAt": "2026-12-29T16:59:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4946,
-    "totalEdges": 6355,
+    "totalNodes": 4955,
+    "totalEdges": 6367,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3204,
-    "completedRounds": 377,
-    "lastUpdatedAt": "2026-12-29T16:49:52Z"
+    "swarmNodes": 3213,
+    "completedRounds": 378,
+    "lastUpdatedAt": "2026-12-29T16:59:46Z"
   },
   "nodes": [
     {
@@ -3301,6 +3301,20 @@
       "summary": "Swarm-ingested landmark (1940, cited=116) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1533466233",
+      "title": "The propagation of order in co-operative phenomena",
+      "year": 1940,
+      "domain": "Physics",
+      "authors": "F. Zernike",
+      "doi": "10.1016/s0031-8914(40)90008-8",
+      "cited_by_count": 357,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1940, cited=357) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1569506110",
       "title": "How to Read a Book",
       "year": 1940,
@@ -5800,6 +5814,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1950, cited=7,918) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2000760826",
+      "title": "An Approximate Theory of Order in Alloys",
+      "year": 1950,
+      "domain": "Physics",
+      "authors": "John M. Cowley",
+      "doi": "10.1103/physrev.77.669",
+      "cited_by_count": 1478,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1950, cited=1,478) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001771035",
@@ -11835,6 +11863,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=254) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2015705437",
+      "title": "Relation between the specific heat and susceptibility of an antiferromagnet",
+      "year": 1962,
+      "domain": "Physics",
+      "authors": "Michael Ellis Fisher",
+      "doi": "10.1080/14786436208213705",
+      "cited_by_count": 811,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=811) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2034675798",
       "title": "The nature of bonds between carbon atoms how they vary with environment",
       "year": 1962,
@@ -12450,6 +12492,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=9,971) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2018175666",
+      "title": "On the van der Waals Theory of the Vapor-Liquid Equilibrium. I. Discussion of a One-Dimensional Model",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Mark Kac; George Eugène Uhlenbeck; Per Chr. Hemmer",
+      "doi": "10.1063/1.1703946",
+      "cited_by_count": 959,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1963, cited=959) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2022772618",
       "title": "A Rapidly Convergent Descent Method for Minimization",
       "year": 1963,
@@ -12973,6 +13029,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1964, cited=328) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1975523774",
+      "title": "Ising-Model Spin Correlations on the Triangular Lattice",
+      "year": 1964,
+      "domain": "Physics",
+      "authors": "John Stephenson",
+      "doi": "10.1063/1.1704202",
+      "cited_by_count": 316,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1964, cited=316) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981741654",
@@ -14718,6 +14788,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=47); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2001705220",
+      "title": "Theory of Toeplitz Determinants and the Spin Correlations of the Two-Dimensional Ising Model. I",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "Tai Tsun Wu",
+      "doi": "10.1103/physrev.149.380",
+      "cited_by_count": 333,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1966, cited=333) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013243898",
@@ -27876,6 +27960,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=3,229) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1676529478",
+      "title": "Theory of Nonlinear Lattices",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Morikazu Toda",
+      "doi": "10.1007/978-3-642-96585-2",
+      "cited_by_count": 748,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=748) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1761592956",
       "title": "Rating scales to assess depression in school-aged children.",
       "year": 1981,
@@ -29273,6 +29371,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=369) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2121123255",
+      "title": "Quantized Hall conductance, current-carrying edge states, and the existence of extended states in a two-dimensional disordered potential",
+      "year": 1982,
+      "domain": "Physics",
+      "authors": "Bertrand I. Halperin",
+      "doi": "10.1103/physrevb.25.2185",
+      "cited_by_count": 3128,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1982, cited=3,128) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2147965707",
       "title": "The Epidemiology of Tourette's Syndrome: A Pilot Study",
       "year": 1982,
@@ -29810,6 +29922,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=2,269) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1988195577",
+      "title": "Homotopy and Quantization in Condensed Matter Physics",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Joseph E. Avron; Ruedi Seiler; Barry Simon",
+      "doi": "10.1103/physrevlett.51.51",
+      "cited_by_count": 753,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=753) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1988337648",
@@ -117872,6 +117998,90 @@
     {
       "source": "OA_W2002697775",
       "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037807652",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601700513",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121123255",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063397682",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988195577",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1676529478",
+      "target": "OA_W1993382772",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000760826",
+      "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018175666",
+      "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015705437",
+      "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1533466233",
+      "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001705220",
+      "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975523774",
+      "target": "OA_W2071139396",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

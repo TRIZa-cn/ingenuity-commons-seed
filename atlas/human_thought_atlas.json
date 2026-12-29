@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T09:09:28Z",
+  "generatedAt": "2026-12-29T09:19:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3573,
-    "totalEdges": 4583,
+    "totalNodes": 3578,
+    "totalEdges": 4595,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1831,
-    "completedRounds": 331,
-    "lastUpdatedAt": "2026-12-29T09:09:28Z"
+    "swarmNodes": 1836,
+    "completedRounds": 332,
+    "lastUpdatedAt": "2026-12-29T09:19:27Z"
   },
   "nodes": [
     {
@@ -22316,6 +22316,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=418) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2000195111",
+      "title": "Confinement of charge carriers and molecular excitons within 5-nm-thick emitter layer in organic electroluminescent devices with a double heterostructure",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": "Chihaya Adachi; Tetsuo Tsutsui; Shōgo Saito",
+      "doi": "10.1063/1.103638",
+      "cited_by_count": 424,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=424) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2002934700",
       "title": "An empirical study of the reliability of UNIX utilities",
       "authors": "Barton P. Miller; Lars Fredriksen; Bryan So",
@@ -24973,6 +24987,20 @@
       "summary": "Round-135 TopAncestor (Hardware; cited_by=793); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1977809632",
+      "title": "Bright blue electroluminescence from poly(N-vinylcarbazole)",
+      "year": 1993,
+      "domain": "Chemistry & Materials",
+      "authors": "Junji Kido; Kenichi Hongawa; Katsuro Okuyama; Katsutoshi Nagai",
+      "doi": "10.1063/1.110402",
+      "cited_by_count": 327,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=327) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1978049536",
       "title": "Femtosecond energy relaxation in π-conjugated polymers",
       "year": 1993,
@@ -25925,6 +25953,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1994, cited=377) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018202954",
+      "title": "Electroluminescence from trap-limited current transport in vacuum deposited organic light emitting devices",
+      "year": 1994,
+      "domain": "Chemistry & Materials",
+      "authors": "Paul E. Burrows; Stephen R. Forrest",
+      "doi": "10.1063/1.111645",
+      "cited_by_count": 313,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1994, cited=313) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021878030",
@@ -27669,6 +27711,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=18,448) via antig-thinkpad."
     },
     {
+      "id": "OA_W1997447277",
+      "title": "Relationship between electroluminescence and current transport in organic heterojunction light-emitting devices",
+      "year": 1996,
+      "domain": "Chemistry & Materials",
+      "authors": "Paul E. Burrows; Zhifeng Shen; Vladimir Bulović; D. M. McCarty; Stephen R. Forrest",
+      "doi": "10.1063/1.362350",
+      "cited_by_count": 960,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=960) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1999250663",
       "title": "OBBTree: a hierarchical structure for rapid interference detection",
       "authors": "S. Gottschalk; Ming C. Lin; Dinesh Manocha",
@@ -28006,6 +28062,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 102,
       "summary": "Round-102 TopAncestor (World Models; OpenAlex cited_by=779); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2088045779",
+      "title": "Enhanced quantum efficiency in polymer electroluminescence devices by inserting a tunneling barrier formed by Langmuir–Blodgett films",
+      "year": 1996,
+      "domain": "Chemistry & Materials",
+      "authors": "Young-Eun Kim; Heuk Park; Jang‐Joo Kim",
+      "doi": "10.1063/1.117919",
+      "cited_by_count": 213,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=213) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2089652186",
@@ -86323,6 +86393,90 @@
     {
       "source": "OA_W2164155474",
       "target": "OA_W1987225815",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061352573",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997447277",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000195111",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018202954",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088045779",
+      "target": "OA_W2035486617",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W1964484426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3023854223",
+      "target": "OA_W1964484426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001154320",
+      "target": "OA_W1964484426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057731465",
+      "target": "OA_W1964484426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035486617",
+      "target": "OA_W1964484426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977809632",
+      "target": "OA_W1964484426",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

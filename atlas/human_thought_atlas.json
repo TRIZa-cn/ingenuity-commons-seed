@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T12:20:11Z",
+  "generatedAt": "2026-12-29T12:29:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3723,
-    "totalEdges": 4782,
+    "totalNodes": 3728,
+    "totalEdges": 4790,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1981,
-    "completedRounds": 351,
-    "lastUpdatedAt": "2026-12-29T12:20:11Z"
+    "swarmNodes": 1986,
+    "completedRounds": 352,
+    "lastUpdatedAt": "2026-12-29T12:29:38Z"
   },
   "nodes": [
     {
@@ -4692,6 +4692,20 @@
       "summary": "Round-125 HighImpactSeed (Physics; cited_by=17,915); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2017927472",
+      "title": "Shortest Connection Networks And Some Generalizations",
+      "year": 1957,
+      "domain": "World Models",
+      "authors": "R. C. Prim",
+      "doi": "10.1002/j.1538-7305.1957.tb01515.x",
+      "cited_by_count": 5731,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1957, cited=5,731) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026994686",
       "title": "On the Solution of Discrete Programming Problems",
       "year": 1957,
@@ -9159,6 +9173,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=10,309) via antig-thinkpad."
     },
     {
+      "id": "OA_W619543029",
+      "title": "Manual and automatic control : a theory of manual control and its application to manual and to automatic systems",
+      "year": 1968,
+      "domain": "World Models",
+      "authors": "Charles R. Kelley",
+      "doi": null,
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1968, cited=157) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W101468984",
       "title": "Stress testing in screening for cardiovascular disease.",
       "year": 1969,
@@ -10465,6 +10493,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=9,303); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2038933051",
+      "title": "The Location of Emergency Service Facilities",
+      "year": 1971,
+      "domain": "World Models",
+      "authors": "Constantine Toregas; Ralph W. Swain; Charles S ReVelle; Lawrence A. Bergman",
+      "doi": "10.1287/opre.19.6.1363",
+      "cited_by_count": 2255,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1971, cited=2,255) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2047499522",
@@ -12451,6 +12493,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=15,765) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4254900683",
+      "title": "Linear Multivariable Control",
+      "year": 1974,
+      "domain": "World Models",
+      "authors": "Walter Murray Wonham",
+      "doi": "10.1007/978-3-662-22673-5",
+      "cited_by_count": 450,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1974, cited=450) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4292157289",
       "title": "Judgment under Uncertainty: Heuristics and Biases",
       "authors": "Amos Tversky; Daniel J. Kahneman",
@@ -13100,6 +13156,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1975, cited=1,167) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2913066018",
+      "title": "Clustering Algorithms",
+      "year": 1975,
+      "domain": "World Models",
+      "authors": "John A. Hartigan",
+      "doi": null,
+      "cited_by_count": 6688,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=6,688) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2945636879",
@@ -89816,6 +89886,62 @@
     {
       "source": "OA_W2008403862",
       "target": "OA_W1584994490",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4254900683",
+      "target": "OA_W4239074664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W619543029",
+      "target": "OA_W4239074664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965680834",
+      "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2913066018",
+      "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017927472",
+      "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1655990431",
+      "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038933051",
+      "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025299767",
+      "target": "OA_W2007610503",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

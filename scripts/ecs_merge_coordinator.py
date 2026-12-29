@@ -50,7 +50,7 @@ def read_batch(path):
     if "claim_commitment" in m or "claim_scheme" in m:
         if m.get("claim_scheme")!="tic-claim-v1" or not re.fullmatch("[0-9a-f]{64}",m.get("claim_commitment","")):
             raise ValueError("invalid claim metadata")
-    if set(m)-set("schema worker_id contributor domain created_at_utc batch_file batch_sha256 new_nodes new_edges claim_scheme claim_commitment".split()):
+    if set(m)-set("schema worker_id contributor domain created_at_utc batch_file batch_sha256 new_nodes new_edges missing_doi_count claim_scheme claim_commitment".split()):
         raise ValueError("unexpected manifest fields")
     name = m["batch_file"]
     if (m["schema"] != "tic.swarm_inbox_batch.v1" or m["domain"] not in DOMAIN_QUOTAS
@@ -99,6 +99,9 @@ def read_batch(path):
             raise ValueError("unknown record")
     if (len(nodes),len(edges)) != (m["new_nodes"],m["new_edges"]):
         raise ValueError("count mismatch")
+    if "missing_doi_count" in m and (type(m["missing_doi_count"]) is not int
+            or m["missing_doi_count"] != sum(not n.get("doi") for n in nodes)):
+        raise ValueError("missing DOI count mismatch")
     return m,nodes,edges
 
 

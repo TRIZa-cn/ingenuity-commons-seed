@@ -9,6 +9,13 @@ ROOT=Path(__file__).resolve().parent
 sys.path.insert(0,str(ROOT/"scripts"))
 
 
+def output_name(worker, meta):
+    # Keep the SHA companion under 48 ASCII characters, including the suffix.
+    short = worker if len(worker) <= 10 else hashlib.sha256(worker.encode()).hexdigest()[:10]
+    stamp = meta["batch_file"][2:15]
+    return f"TIC-{short}-{stamp}-{meta['batch_sha256'][:6]}.zip"
+
+
 def main():
     for line in (ROOT/"SHA256SUMS.txt").read_text("ascii").splitlines():
         digest,name=line.split("  ",1)
@@ -72,11 +79,11 @@ def main():
     if not manifests:
         print("No qualifying new records. Nothing to send.")
     for m in manifests:
-        out=ROOT/("TIC-"+slugify(worker)+"_"+m.name.split(".")[0]+".zip")
+        out=ROOT/output_name(worker,json.loads(m.read_text("utf8")))
         digest=pack(m,out)
         out.with_suffix(".zip.sha256").write_text(digest+"  "+out.name+"\n","ascii")
         print("Keep ~/.tic-volunteer/claims private. Do not share or commit receipts.")
-        print("Return only",out.name,"and the following line:")
+        print("仅提交结果包",out.name,"到 https://triza.cn/tic/#upload 或将本包和下行交给邀请人。请勿重复交件。")
         print("TIC-SUBMIT",worker,digest)
 
 

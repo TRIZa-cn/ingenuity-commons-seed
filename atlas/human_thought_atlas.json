@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T03:54:46Z",
+  "generatedAt": "2026-12-29T04:04:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3355,
-    "totalEdges": 4312,
+    "totalNodes": 3365,
+    "totalEdges": 4324,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1613,
-    "completedRounds": 301,
-    "lastUpdatedAt": "2026-12-29T03:54:46Z"
+    "swarmNodes": 1623,
+    "completedRounds": 302,
+    "lastUpdatedAt": "2026-12-29T04:04:26Z"
   },
   "nodes": [
     {
@@ -623,6 +623,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1930, cited=187) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2060501150",
+      "title": "Atomic Shielding Constants",
+      "year": 1930,
+      "domain": "Physics",
+      "authors": "J. C. Slater",
+      "doi": "10.1103/physrev.36.57",
+      "cited_by_count": 3902,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=3,902) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134344701",
@@ -2202,6 +2216,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125,
       "summary": "Round-125 TopAncestor (Physics; cited_by=614); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1980073965",
+      "title": "Error Detecting and Error Correcting Codes",
+      "year": 1950,
+      "domain": "Physics",
+      "authors": "Richard W. Hamming",
+      "doi": "10.1002/j.1538-7305.1950.tb00463.x",
+      "cited_by_count": 7918,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1950, cited=7,918) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001771035",
@@ -5296,6 +5324,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=1,862) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1981458170",
+      "title": "An Extended Hückel Theory. I. Hydrocarbons",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Roald Hoffmann",
+      "doi": "10.1063/1.1734456",
+      "cited_by_count": 5107,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=5,107) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2025739397",
       "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
       "year": 1963,
@@ -5324,6 +5366,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1963, cited=1,131) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2033086110",
+      "title": "Atomic Screening Constants from SCF Functions",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Enrico Clementi; D. L. Raimondi",
+      "doi": "10.1063/1.1733573",
+      "cited_by_count": 2750,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=2,750) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040623864",
@@ -7400,6 +7456,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1968, cited=251) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2072522903",
+      "title": "Transition Temperature of Strong-Coupled Superconductors",
+      "year": 1968,
+      "domain": "Physics",
+      "authors": "W. L. McMillan",
+      "doi": "10.1103/physrev.167.331",
+      "cited_by_count": 6560,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=6,560) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2078250023",
@@ -9553,6 +9623,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=1,713) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3020833317",
+      "title": "Principles of the Theory of Solids",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "John Michael Ziman",
+      "doi": "10.1017/cbo9781139644075",
+      "cited_by_count": 3113,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=3,113) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3021697678",
       "title": "CV. Total synthesis of the structural gene for an alanine transfer ribonucleic acid from yeast. Chemical synthesis of an icosadeoxyribonucle",
       "authors": "H. Büchi; H. G. Khorana",
@@ -11039,6 +11123,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=502) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2149208519",
+      "title": "Charge-density waves and superlattices in the metallic layered transition metal dichalcogenides",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "John A. Wilson; Frank J. DiSalvo; S. Mahajan",
+      "doi": "10.1080/00018737500101391",
+      "cited_by_count": 2430,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1975, cited=2,430) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2156273867",
       "title": "Bayesian Inference in Statistical Analysis.",
       "year": 1975,
@@ -12123,6 +12221,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1977, cited=3,088) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W7034628009",
+      "title": "The Theory of Error-Correcting Codes",
+      "year": 1977,
+      "domain": "Physics",
+      "authors": "F. J. Macwilliams; Neil J.A. Sloane",
+      "doi": null,
+      "cited_by_count": 2224,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1977, cited=2,224) via antig-thinkpad-v2."
     },
     {
       "id": "H_VYGOTSKY_1978",
@@ -18883,6 +18995,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=730) via antig-thinkpad."
     },
     {
+      "id": "OA_W2075138946",
+      "title": "Generalized entropic uncertainty relations",
+      "year": 1988,
+      "domain": "Physics",
+      "authors": "Hans Maassen; Jos Uffink",
+      "doi": "10.1103/physrevlett.60.1103",
+      "cited_by_count": 1440,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=1,440) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2076581609",
       "title": "VPI-5: The first molecular sieve with pores larger than 10 Ångstroms",
       "year": 1988,
@@ -20501,6 +20627,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1990, cited=5,934) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2094119863",
+      "title": "Extreme quantum entanglement in a superposition of macroscopically distinct states",
+      "year": 1990,
+      "domain": "Physics",
+      "authors": "N. David Mermin",
+      "doi": "10.1103/physrevlett.65.1838",
+      "cited_by_count": 1818,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1990, cited=1,818) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2096597645",
@@ -81374,6 +81514,90 @@
     {
       "source": "OA_W582596868",
       "target": "OA_W2014556244",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980073965",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148132004",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999706070",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7034628009",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094119863",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2075138946",
+      "target": "OA_W2042474962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2072522903",
+      "target": "OA_W2069169092",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981458170",
+      "target": "OA_W2069169092",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060501150",
+      "target": "OA_W2069169092",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3020833317",
+      "target": "OA_W2069169092",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033086110",
+      "target": "OA_W2069169092",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2149208519",
+      "target": "OA_W2069169092",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

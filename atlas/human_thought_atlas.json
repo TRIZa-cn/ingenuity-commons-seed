@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T23:29:59Z",
+  "generatedAt": "2026-12-29T23:39:39Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5682,
-    "totalEdges": 7276,
+    "totalNodes": 5692,
+    "totalEdges": 7288,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3940,
-    "completedRounds": 418,
-    "lastUpdatedAt": "2026-12-29T23:29:59Z"
+    "swarmNodes": 3950,
+    "completedRounds": 419,
+    "lastUpdatedAt": "2026-12-29T23:39:39Z"
   },
   "nodes": [
     {
@@ -11154,6 +11154,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1958, cited=2,164) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1977838850",
+      "title": "Band Structure of Graphite",
+      "year": 1958,
+      "domain": "Physics",
+      "authors": "John C. Slonczewski; P. R. Weiss",
+      "doi": "10.1103/physrev.109.272",
+      "cited_by_count": 1994,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1958, cited=1,994) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1983449598",
@@ -36675,6 +36689,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=561) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1983421851",
+      "title": "Nucleation and growth of thin films",
+      "year": 1984,
+      "domain": "Physics",
+      "authors": "J. A. Venables; G. D. T. Spiller; Margrit Hanbücken",
+      "doi": "10.1088/0034-4885/47/4/002",
+      "cited_by_count": 3311,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=3,311) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983478051",
       "title": "Modulation-transfer-function analysis for sampled image systems",
       "year": 1984,
@@ -40680,6 +40708,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1987, cited=382) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2066638392",
+      "title": "General Relativistic Collapse to Black Holes and Gravitational Waves from Black Holes",
+      "year": 1987,
+      "domain": "Physics",
+      "authors": "Takashi Nakamura; Ken-ichi Oohara; Yasufumi Kojima",
+      "doi": "10.1143/ptps.90.1",
+      "cited_by_count": 716,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1987, cited=716) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2067550511",
@@ -55225,6 +55267,20 @@
       "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=297); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2104853465",
+      "title": "Numerical integration of Einstein’s field equations",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": "Thomas W. Baumgarte; Stuart L. Shapiro",
+      "doi": "10.1103/physrevd.59.024007",
+      "cited_by_count": 1408,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1998, cited=1,408) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2109059823",
       "title": "Predictive Reward Signal of Dopamine Neurons",
       "authors": "Wolfram Schultz",
@@ -59979,6 +60035,20 @@
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=5,061); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2041739167",
+      "title": "Discovery of a Binary Active Galactic Nucleus in the Ultraluminous Infrared Galaxy NGC 6240 Using Chandra",
+      "year": 2002,
+      "domain": "Physics",
+      "authors": "Stefanie Komossa; Vadim Burwitz; Günther Hasinger; Peter Predehl; Jelle S. Kaastra",
+      "doi": "10.1086/346145",
+      "cited_by_count": 704,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2002, cited=704) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047606184",
       "title": "Rabi Oscillations in a Large Josephson-Junction Qubit",
       "year": 2002,
@@ -61491,6 +61561,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 92,
       "summary": "Round-92 TopAncestor (Computing & AI; OpenAlex cited_by=4,426); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2144112457",
+      "title": "Gauge conditions for long-term numerical black hole evolutions without excision",
+      "year": 2003,
+      "domain": "Physics",
+      "authors": "Miguel Alcubierre; Bernd Brügmann; Peter Diener; Michael Koppitz; Denis Pollney",
+      "doi": "10.1103/physrevd.67.084023",
+      "cited_by_count": 671,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=671) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2149604183",
@@ -63731,6 +63815,20 @@
       "summary": "Swarm-ingested landmark (2006, cited=1,011) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1491016379",
+      "title": "Electronic states of graphene nanoribbons studied with the Dirac equation",
+      "year": 2006,
+      "domain": "Physics",
+      "authors": "Luis Brey; H. A. Fertig",
+      "doi": "10.1103/physrevb.73.235411",
+      "cited_by_count": 1441,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2006, cited=1,441) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1492556495",
       "title": "Three-Dimensional Electron Microscopy of Macromolecular Assemblies",
       "year": 2006,
@@ -63864,6 +63962,20 @@
       "summary": "Swarm-ingested landmark (2006, cited=2,598) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1965319603",
+      "title": "Sub-Poissonian Shot Noise in Graphene",
+      "year": 2006,
+      "domain": "Physics",
+      "authors": "Jakub Tworzydło; Björn Trauzettel; M. Titov; Adam Rycerz; Carlo W. J. Beenakker",
+      "doi": "10.1103/physrevlett.96.246802",
+      "cited_by_count": 951,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2006, cited=951) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970874697",
       "title": "Network-Based Marketing: Identifying Likely Adopters via Consumer Networks",
       "year": 2006,
@@ -63966,6 +64078,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (2006, cited=3,585) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1983208835",
+      "title": "Energy Gaps in Graphene Nanoribbons",
+      "year": 2006,
+      "domain": "Physics",
+      "authors": "Young‐Woo Son; Marvin Lou Cohen; Steven G. Louie",
+      "doi": "10.1103/physrevlett.97.216803",
+      "cited_by_count": 5519,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2006, cited=5,519) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986342936",
@@ -64645,6 +64771,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=2,122); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1760544772",
+      "title": "Quantum Transport of Massless Dirac Fermions",
+      "year": 2007,
+      "domain": "Physics",
+      "authors": "Kentaro Nomura; Allan H. MacDonald",
+      "doi": "10.1103/physrevlett.98.076602",
+      "cited_by_count": 786,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2007, cited=786) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1944558458",
@@ -134623,6 +134763,90 @@
     {
       "source": "OA_W2028907859",
       "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989170879",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2104853465",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2066638392",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041739167",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144112457",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004812491",
+      "target": "OA_W1997367763",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983208835",
+      "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983421851",
+      "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977838850",
+      "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1491016379",
+      "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965319603",
+      "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1760544772",
+      "target": "OA_W2014935324",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

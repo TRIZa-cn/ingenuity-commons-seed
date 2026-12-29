@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T12:39:56Z",
+  "generatedAt": "2026-12-29T12:49:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3733,
-    "totalEdges": 4797,
+    "totalNodes": 3740,
+    "totalEdges": 4805,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1991,
-    "completedRounds": 353,
-    "lastUpdatedAt": "2026-12-29T12:39:56Z"
+    "swarmNodes": 1998,
+    "completedRounds": 354,
+    "lastUpdatedAt": "2026-12-29T12:49:35Z"
   },
   "nodes": [
     {
@@ -6514,6 +6514,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=5,107) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1983272724",
+      "title": "Time-Dependent Statistics of the Ising Model",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Roy J. Glauber",
+      "doi": "10.1063/1.1703954",
+      "cited_by_count": 4350,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=4,350) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1986665958",
       "title": "Acute Myocardial Infarction in a Large Industrial Population: Report of a 6-Year Study of 1,356 Cases",
       "year": 1963,
@@ -8962,6 +8976,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1968, cited=3,461) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2003537107",
+      "title": "Dynamics of the Ising Model near the Critical Point. I",
+      "year": 1968,
+      "domain": "Physics",
+      "authors": "Masuo Suzuki; Ryogo Kubo",
+      "doi": "10.1143/jpsj.24.51",
+      "cited_by_count": 556,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=556) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005097301",
@@ -12869,6 +12897,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=236) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2022820481",
+      "title": "Solvable Model of a Spin-Glass",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "David Sherrington; Scott Kirkpatrick",
+      "doi": "10.1103/physrevlett.35.1792",
+      "cited_by_count": 5192,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=5,192) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024681562",
       "title": "Photovoltaic effects of metal–chlorophyll-a–metal sandwich cells",
       "year": 1975,
@@ -13481,6 +13523,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=2,079) via antig-thinkpad."
     },
     {
+      "id": "OA_W2022068533",
+      "title": "Application of the renormalization group to phase transitions in disordered systems",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "G. Grinstein; Alan H. Luther",
+      "doi": "10.1103/physrevb.13.1329",
+      "cited_by_count": 576,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=576) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2027173184",
       "title": "Treadmill Stress Tests as Indicators of Presence and Severity of Coronary Artery Disease",
       "year": 1976,
@@ -13991,6 +14047,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Math & GameTheory; OpenAlex cited_by=3,523); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1990755770",
+      "title": "Solution of 'Solvable model of a spin glass'",
+      "year": 1977,
+      "domain": "Physics",
+      "authors": "D. J. Thouless; Philip Warren Anderson; Richard G. Palmer",
+      "doi": "10.1080/14786437708235992",
+      "cited_by_count": 1579,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1977, cited=1,579) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991374982",
@@ -24586,6 +24656,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=30,356) via antig-thinkpad."
     },
     {
+      "id": "OA_W1982968317",
+      "title": "Neutron star and black hole binaries in the Galaxy",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "Ramesh Narayan; Tsvi Piran; Amotz Shemi",
+      "doi": "10.1086/186143",
+      "cited_by_count": 468,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1991, cited=468) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983382833",
       "title": "Molecular Self-Assembly and Nanochemistry: a Chemical Strategy for the Synthesis of Nanostructures",
       "year": 1991,
@@ -25221,6 +25305,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1991, cited=64) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2158571066",
+      "title": "The rate of neutron star binary mergers in the universe - Minimal predictions for gravity wave detectors",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "E. S. Phinney",
+      "doi": "10.1086/186163",
+      "cited_by_count": 639,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1991, cited=639) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2169004268",
@@ -90061,6 +90159,62 @@
     {
       "source": "OA_W2164345903",
       "target": "OA_W2051332157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158571066",
+      "target": "OA_W1998187857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982968317",
+      "target": "OA_W1998187857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022820481",
+      "target": "OA_W2022494241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967084746",
+      "target": "OA_W2022494241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983272724",
+      "target": "OA_W2022494241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990755770",
+      "target": "OA_W2022494241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022068533",
+      "target": "OA_W2022494241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003537107",
+      "target": "OA_W2022494241",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

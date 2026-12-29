@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T11:49:39Z",
+  "generatedAt": "2026-12-29T11:56:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3698,
-    "totalEdges": 4749,
+    "totalNodes": 3703,
+    "totalEdges": 4755,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1956,
-    "completedRounds": 347,
-    "lastUpdatedAt": "2026-12-29T11:49:39Z"
+    "swarmNodes": 1961,
+    "completedRounds": 348,
+    "lastUpdatedAt": "2026-12-29T11:56:35Z"
   },
   "nodes": [
     {
@@ -19813,6 +19813,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=763) via antig-thinkpad."
     },
     {
+      "id": "OA_W2024168339",
+      "title": "On the automatic activation of attitudes.",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Russell H. Fázio; David M. Sanbonmatsu; Martha C. Powell; Frank R. Kardes",
+      "doi": "10.1037/0022-3514.50.2.229",
+      "cited_by_count": 3122,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1986, cited=3,122) via v-477d68c9."
+    },
+    {
       "id": "OA_W2024709860",
       "title": "Crystal structures of the hydro-sodalite Na6[AlSiO4]6 8H2O and of the anhydrous sodalite Na6[AlSiO4]6",
       "year": 1986,
@@ -22579,6 +22593,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1989, cited=1,298) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2047982742",
+      "title": "Social stigma and self-esteem: The self-protective properties of stigma.",
+      "year": 1989,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Jennifer Crocker; Brenda N. Major",
+      "doi": "10.1037/0033-295x.96.4.608",
+      "cited_by_count": 4490,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1989, cited=4,490) via v-477d68c9."
     },
     {
       "id": "OA_W2051039246",
@@ -27358,6 +27386,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=474) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2070679881",
+      "title": "The role of stereotyping in system‐justification and the production of false consciousness",
+      "year": 1994,
+      "domain": "Humanities, Education & Policy",
+      "authors": "John T. Jost; Mahzarin R. Banaji",
+      "doi": "10.1111/j.2044-8309.1994.tb01008.x",
+      "cited_by_count": 4457,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1994, cited=4,457) via v-477d68c9."
+    },
+    {
       "id": "OA_W2077967211",
       "title": "Cooperative caching: using remote client memory to improve file system performance",
       "year": 1994,
@@ -28498,6 +28540,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1995, cited=2,692) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2105535487",
+      "title": "Variability in automatic activation as an unobstrusive measure of racial attitudes: A bona fide pipeline?",
+      "year": 1995,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Russell H. Fázio; Joni R. Jackson; Bridget C. Dunton; Carol Williams",
+      "doi": "10.1037/0022-3514.69.6.1013",
+      "cited_by_count": 2822,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1995, cited=2,822) via v-477d68c9."
     },
     {
       "id": "OA_W2111149452",
@@ -32305,6 +32361,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1999, cited=1,946) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2098676269",
+      "title": "The chameleon effect: The perception–behavior link and social interaction.",
+      "year": 1999,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Tanya L. Chartrand; John A. Bargh",
+      "doi": "10.1037/0022-3514.76.6.893",
+      "cited_by_count": 5392,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1999, cited=5,392) via v-477d68c9."
     },
     {
       "id": "OA_W2109504624",
@@ -89238,6 +89308,48 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965514675",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2098676269",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2047982742",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2070679881",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2024168339",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2105535487",
+      "target": "OA_W2066255970",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-477d68c9"
     }
   ]
 }

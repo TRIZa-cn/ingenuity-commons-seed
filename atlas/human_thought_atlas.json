@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T05:24:23Z",
+  "generatedAt": "2026-12-29T05:34:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3414,
-    "totalEdges": 4389,
+    "totalNodes": 3426,
+    "totalEdges": 4401,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1672,
-    "completedRounds": 309,
-    "lastUpdatedAt": "2026-12-29T05:24:23Z"
+    "swarmNodes": 1684,
+    "completedRounds": 310,
+    "lastUpdatedAt": "2026-12-29T05:34:51Z"
   },
   "nodes": [
     {
@@ -3755,6 +3755,34 @@
       "summary": "Swarm-ingested landmark (1955, cited=309) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1487306980",
+      "title": "PEPTIDES OBTAINED BY TRYPTIC HYDROLYSIS OF PERFORMIC ACID-OXIDIZED RIBONUCLEASE",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "authors": "C.H.W. Hirs; Stanford Moore; William H. Stein",
+      "doi": "10.1016/s0021-9258(18)65722-9",
+      "cited_by_count": 727,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1956, cited=727) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1567804644",
+      "title": "THE OXIDATION OF RIBONUCLEASE WITH PERFORMIC ACID",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "authors": "C.H.W. Hirs",
+      "doi": "10.1016/s0021-9258(18)65721-7",
+      "cited_by_count": 1871,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1956, cited=1,871) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965680834",
       "title": "On the Shortest Spanning Subtree of a Graph and the Traveling Salesman Problem",
       "year": 1956,
@@ -4370,6 +4398,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=344) via antig-thinkpad."
     },
     {
+      "id": "OA_W2017470279",
+      "title": "Automatic Recording Apparatus for Use in Chromatography of Amino Acids",
+      "year": 1958,
+      "domain": "Biology & Med",
+      "authors": "Darrel H. Spackman; William H. Stein; Stanford Moore",
+      "doi": "10.1021/ac60139a006",
+      "cited_by_count": 10369,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1958, cited=10,369) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2040870580",
       "title": "The perceptron: A probabilistic model for information storage and organization in the brain.",
       "authors": "Frank F. Rosenblatt",
@@ -4730,6 +4772,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1959, cited=426) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1512007935",
+      "title": "The Sequence of the Amino Acid Residues in Performic Acid-oxidized Ribonuclease",
+      "year": 1960,
+      "domain": "Biology & Med",
+      "authors": "C.H.W. Hirs; Stanford Moore; William H. Stein",
+      "doi": "10.1016/s0021-9258(19)67917-2",
+      "cited_by_count": 457,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1960, cited=457) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1587896874",
@@ -5238,6 +5294,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 148,
       "summary": "Round-148 TopAncestor (Math & GameTheory; cited_by=1,163); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1528159964",
+      "title": "Nonenzymatic Cleavage of Peptide Bonds: The Methionine Residues in Bovine Pancreatic Ribonuclease",
+      "year": 1962,
+      "domain": "Biology & Med",
+      "authors": "Erhard Gross; Bernhard Witkop",
+      "doi": "10.1016/s0021-9258(19)73948-9",
+      "cited_by_count": 932,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1962, cited=932) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1572453332",
@@ -5801,6 +5871,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1963, cited=469) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W61918926",
+      "title": "The Use of Cyanate for the Determination of NH2-terminal Residues in Proteins",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "George Robert Stark; Derek G. Smyth",
+      "doi": "10.1016/s0021-9258(19)83983-2",
+      "cited_by_count": 490,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1963, cited=490) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W7053169766",
@@ -27625,6 +27709,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=2,614) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1967551062",
+      "title": "Eukaryotic phytochromes: Light-regulated serine/threonine protein kinases with histidine kinase ancestry",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Kuo‐Chen Yeh; John Clark Lagarias",
+      "doi": "10.1073/pnas.95.23.13976",
+      "cited_by_count": 469,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (1998, cited=469) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975329089",
       "title": "Resonant Spin Amplification in n -Type GaAs",
       "year": 1998,
@@ -27681,6 +27779,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=2,694); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979590043",
+      "title": "Arabidopsis thaliana: A Model Plant for Genome Analysis",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "David W. Meinke; J. Michael Cherry; Caroline Dean; Steven D. Rounsley; Maarten Koornneef",
+      "doi": "10.1126/science.282.5389.662",
+      "cited_by_count": 954,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (1998, cited=954) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981088384",
@@ -28344,6 +28456,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1999, cited=1,570) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1490937614",
+      "title": "A phylogenomic study of DNA repair genes, proteins, and processes",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Jonathan A. Eisen; Philip C. Hanawalt",
+      "doi": "10.1016/s0921-8777(99)00050-6",
+      "cited_by_count": 534,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=534) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1516111018",
@@ -29387,6 +29513,20 @@
       "summary": "Round-52 TopAncestor (Computing & AI; OpenAlex cited_by=2,178); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1728228146",
+      "title": "SHATTERPROOF MADS-box genes control seed dispersal in Arabidopsis",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Sarah J. Liljegren; Gary S. Ditta; Yuval Eshed; Beth Savidge; John L. Bowman",
+      "doi": "10.1038/35008089",
+      "cited_by_count": 1041,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (2000, cited=1,041) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1741890539",
       "title": "The Role of Goal Orientation in Self-Regulated Learning",
       "authors": "Paul R. Pintrich",
@@ -29417,6 +29557,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=6,107); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1963584517",
+      "title": "Microbial genome analyses: comparative transport capabilities in eighteen prokaryotes 1 1Edited by G. von Heijne",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Ian T. Paulsen; Lily Nguyen; Marek K. Sliwinski; Ralf Rabus; Milton H. Saier",
+      "doi": "10.1006/jmbi.2000.3961",
+      "cited_by_count": 316,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=316) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1966015622",
@@ -29529,6 +29683,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Systems & Standards; OpenAlex cited_by=954); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1984675152",
+      "title": "Structure, function and evolution of plant disease resistance genes",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Jeff G. Ellis; Peter N. Dodds; Tony Pryor",
+      "doi": "10.1016/s1369-5266(00)00080-7",
+      "cited_by_count": 697,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (2000, cited=697) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1993392258",
@@ -82739,6 +82907,90 @@
     {
       "source": "OA_W2142022975",
       "target": "OA_W937455145",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017470279",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1567804644",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1528159964",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487306980",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W61918926",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1512007935",
+      "target": "OA_W2396159587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1728228146",
+      "target": "OA_W1494075612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979590043",
+      "target": "OA_W1494075612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984675152",
+      "target": "OA_W1494075612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1490937614",
+      "target": "OA_W1494075612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967551062",
+      "target": "OA_W1494075612",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963584517",
+      "target": "OA_W1494075612",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

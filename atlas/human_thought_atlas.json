@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T23:19:51Z",
+  "generatedAt": "2026-12-29T23:29:59Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5672,
-    "totalEdges": 7264,
+    "totalNodes": 5682,
+    "totalEdges": 7276,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3930,
-    "completedRounds": 417,
-    "lastUpdatedAt": "2026-12-29T23:19:51Z"
+    "swarmNodes": 3940,
+    "completedRounds": 418,
+    "lastUpdatedAt": "2026-12-29T23:29:59Z"
   },
   "nodes": [
     {
@@ -20277,6 +20277,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=960) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1993726758",
+      "title": "The Unrelated Question Randomized Response Model: Theoretical Framework",
+      "year": 1969,
+      "domain": "Cybersecurity",
+      "authors": "Bernard Greenberg; Abdel-Latif A. Abul-Ela; Walt R. Simmons; Daniel G. Horvitz",
+      "doi": "10.1080/01621459.1969.10500991",
+      "cited_by_count": 849,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1969, cited=849) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2005290531",
       "title": "DIAGNO II: Further Developments in a Computer Program for Psychiatric Diagnosis",
       "year": 1969,
@@ -23876,6 +23890,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1972, cited=441) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2028907859",
+      "title": "On the Question of Statistical Confidentiality",
+      "year": 1972,
+      "domain": "Cybersecurity",
+      "authors": "Ivan P. Fellegi",
+      "doi": "10.1080/01621459.1972.10481199",
+      "cited_by_count": 218,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1972, cited=218) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029208233",
@@ -32347,6 +32375,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=455) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2023401109",
+      "title": "Suppression Methodology and Statistical Disclosure Control",
+      "year": 1980,
+      "domain": "Cybersecurity",
+      "authors": "Lawrence H. Cox",
+      "doi": "10.1080/01621459.1980.10477481",
+      "cited_by_count": 306,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=306) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024140722",
       "title": "Toward a positive theory of consumer choice",
       "year": 1980,
@@ -34087,6 +34129,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1982, cited=585) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1882297107",
+      "title": "Cryptography and data security",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "authors": "Dorothy E. Denning",
+      "doi": null,
+      "cited_by_count": 1923,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=1,923) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1963569877",
@@ -37566,6 +37622,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1985, cited=471) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1981961329",
+      "title": "A data distortion by probability distribution",
+      "year": 1985,
+      "domain": "Cybersecurity",
+      "authors": "Chong Kiew Liew; Uinam J. Choi; Chung Ja Liew",
+      "doi": "10.1145/3979.4017",
+      "cited_by_count": 233,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=233) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986525510",
@@ -65588,6 +65658,20 @@
       "summary": "Swarm-ingested landmark (2008, cited=645) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1581009051",
+      "title": "Learning and Classification of Malware Behavior",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "authors": "Konrad Rieck; Thorsten Holz; Carsten Willems; Patrick Düssel; Pavel Laskov",
+      "doi": "10.1007/978-3-540-70542-0_6",
+      "cited_by_count": 779,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=779) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1710734607",
       "title": "KLEE: unassisted and automatic generation of high-coverage tests for complex systems programs",
       "authors": "Cristian Cadar; Daniel Dunbar; Dawson R. Engler",
@@ -66002,6 +66086,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2008, cited=426) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2066220442",
+      "title": "A survey on automated dynamic malware-analysis techniques and tools",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "authors": "Manuel Egele; Theodoor Scholte; Engin Kirda; Christopher Kruegel",
+      "doi": "10.1145/2089125.2089126",
+      "cited_by_count": 1225,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=1,225) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2067117154",
@@ -67899,6 +67997,20 @@
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,492); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1997201541",
+      "title": "An Android Application Sandbox system for suspicious software detection",
+      "year": 2010,
+      "domain": "Cybersecurity",
+      "authors": "Thomas Bläsing; Leonid Batyuk; Aubrey-Derrick Schmidt; Seyit Ahmet Camtepe; Şahin Albayrak",
+      "doi": "10.1109/malware.2010.5665792",
+      "cited_by_count": 526,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=526) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1997556497",
       "title": "Additive layered manufacturing: sectors of industrial application shown through case studies",
       "year": 2010,
@@ -68593,6 +68705,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=2,422); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1964241047",
+      "title": "“Andromaly”: a behavioral malware detection framework for android devices",
+      "year": 2011,
+      "domain": "Cybersecurity",
+      "authors": "Asaf Shabtai; Uri Kanonov; Yuval Elovici; Chanan Glezer; Yael Weiss",
+      "doi": "10.1007/s10844-010-0148-x",
+      "cited_by_count": 869,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2011, cited=869) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965921951",
@@ -69384,6 +69510,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2011, cited=1,616) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W81879861",
+      "title": "A study of android application security",
+      "year": 2011,
+      "domain": "Cybersecurity",
+      "authors": "William Enck; Damien Octeau; Patrick Drew McDaniel; Swarat Chaudhuri",
+      "doi": null,
+      "cited_by_count": 994,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2011, cited=994) via antig-thinkpad-v2."
     },
     {
       "id": "B_CRISPR_2012",
@@ -134399,6 +134539,90 @@
     {
       "source": "OA_W1948560580",
       "target": "OA_W2062376760",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963971515",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2066220442",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W81879861",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964241047",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1581009051",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997201541",
+      "target": "OA_W1990649188",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013823004",
+      "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1882297107",
+      "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993726758",
+      "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023401109",
+      "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981961329",
+      "target": "OA_W2113427031",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028907859",
+      "target": "OA_W2113427031",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

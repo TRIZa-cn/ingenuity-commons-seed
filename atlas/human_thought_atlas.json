@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T17:19:48Z",
+  "generatedAt": "2026-12-29T17:29:48Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4971,
-    "totalEdges": 6387,
+    "totalNodes": 4982,
+    "totalEdges": 6399,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3229,
-    "completedRounds": 380,
-    "lastUpdatedAt": "2026-12-29T17:19:48Z"
+    "swarmNodes": 3240,
+    "completedRounds": 381,
+    "lastUpdatedAt": "2026-12-29T17:29:48Z"
   },
   "nodes": [
     {
@@ -11692,6 +11692,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=157) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1480319329",
+      "title": "Approximate formulas for some functions of prime numbers",
+      "year": 1962,
+      "domain": "Cybersecurity",
+      "authors": "J. Barkley Rosser; Lowell Schoenfeld",
+      "doi": "10.1215/ijm/1255631807",
+      "cited_by_count": 2196,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1962, cited=2,196) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1496057935",
       "title": "Further Results on Tests of Separate Families of Hypotheses",
       "authors": "David Roxbee Cox",
@@ -22786,6 +22800,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=164) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1605256314",
+      "title": "Transcendental Number Theory",
+      "year": 1975,
+      "domain": "Cybersecurity",
+      "authors": "Alan Baker",
+      "doi": "10.1017/cbo9780511565977",
+      "cited_by_count": 1036,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1975, cited=1,036) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1608638180",
       "title": "The size and detergent binding of membrane proteins.",
       "year": 1975,
@@ -29553,6 +29581,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=3,128) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2141040012",
+      "title": "Factoring polynomials with rational coefficients",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "authors": "A. K. Lenstra; Hendrik W. Lenstra Jr.; László Lovász",
+      "doi": "10.1007/bf01457454",
+      "cited_by_count": 5327,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=5,327) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2147965707",
       "title": "The Epidemiology of Tourette's Syndrome: A Pilot Study",
       "year": 1982,
@@ -30627,6 +30669,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1983, cited=2,747) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2123355614",
+      "title": "On a problem of Oppenheim concerning “factorisatio numerorum”",
+      "year": 1983,
+      "domain": "Cybersecurity",
+      "authors": "E. Rodney Canfield; Paul Erdős; Carl B. Pomerance",
+      "doi": "10.1016/0022-314x(83)90002-1",
+      "cited_by_count": 386,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1983, cited=386) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2132822703",
@@ -33281,6 +33337,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=1,778) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2071483197",
+      "title": "Solving sparse linear equations over finite fields",
+      "year": 1986,
+      "domain": "Cybersecurity",
+      "authors": "Doug Wiedemann",
+      "doi": "10.1109/tit.1986.1057137",
+      "cited_by_count": 708,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=708) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2075894130",
       "title": "Linear Inversion of Band-Limited Reflection Seismograms",
       "authors": "Fadil Santosa; William W. Symes",
@@ -34054,6 +34124,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1987, cited=732) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2005317356",
+      "title": "Factoring Integers with Elliptic Curves",
+      "year": 1987,
+      "domain": "Cybersecurity",
+      "authors": "Hendrik W. Lenstra Jr.",
+      "doi": "10.2307/1971363",
+      "cited_by_count": 1231,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=1,231) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005383273",
@@ -50400,6 +50484,34 @@
       "summary": "Swarm-ingested landmark (2001, cited=2,995) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2069981713",
+      "title": "Human TLR9 confers responsiveness to bacterial DNA via species-specific CpG motif recognition",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Stefan Bauer; Carsten J. Kirschning; Hans Häcker; Vanessa Redecke; Susanne Hausmann",
+      "doi": "10.1073/pnas.161293498",
+      "cited_by_count": 1823,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2001, cited=1,823) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2076361525",
+      "title": "Recognition of double-stranded RNA and activation of NF-κB by Toll-like receptor 3",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Lena Alexopoulou; Agnieszka K. Czopik; Ruslan M. Medzhitov; Richard Anthony Flavell",
+      "doi": "10.1038/35099560",
+      "cited_by_count": 7424,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2001, cited=7,424) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2099641086",
       "title": "Uncertainty principles and ideal atomic decomposition",
       "year": 2001,
@@ -50902,6 +51014,20 @@
       "summary": "Swarm-ingested landmark (2002, cited=195) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1972776583",
+      "title": "Small anti-viral compounds activate immune cells via the TLR7 MyD88–dependent signaling pathway",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "authors": "Hiroaki Hemmi; Tsuneyasu Kaisho; Osamu Takeuchi; Shintaro Sato; Hideki Sanjo",
+      "doi": "10.1038/ni758",
+      "cited_by_count": 2939,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2002, cited=2,939) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975812346",
       "title": "The Slant of the News: How Editorial Endorsements Influence Campaign Coverage and Citizens' Views of Candidates",
       "year": 2002,
@@ -51125,6 +51251,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2002, cited=9,139) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2025412364",
+      "title": "Chromatin–IgG complexes activate B cells by dual engagement of IgM and Toll-like receptors",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "authors": "Elizabeth A. Leadbetter; Ian R. Rifkin; Andreas M. Hohlbaum; Britte C. Beaudette-Zlatanova; Mark Jay Shlomchik",
+      "doi": "10.1038/416603a",
+      "cited_by_count": 2101,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2002, cited=2,101) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026920679",
@@ -52371,6 +52511,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (2003, cited=230) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2101363646",
+      "title": "Toll-Like Receptors",
+      "year": 2003,
+      "domain": "Cybersecurity",
+      "authors": "Kiyoshi Takeda; Tsuneyasu Kaisho; Shizuo Akira",
+      "doi": "10.1146/annurev.immunol.21.120601.141126",
+      "cited_by_count": 6662,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2003, cited=6,662) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2102258543",
@@ -118446,6 +118600,90 @@
     {
       "source": "OA_W2887602126",
       "target": "OA_W2168890118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1514540900",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076361525",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101363646",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972776583",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025412364",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069981713",
+      "target": "OA_W1969072247",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2141040012",
+      "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1480319329",
+      "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005317356",
+      "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1605256314",
+      "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071483197",
+      "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2123355614",
+      "target": "OA_W1969728959",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

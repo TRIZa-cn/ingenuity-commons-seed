@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T17:59:54Z",
+  "generatedAt": "2026-12-29T18:09:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5010,
-    "totalEdges": 6434,
+    "totalNodes": 5016,
+    "totalEdges": 6442,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3268,
-    "completedRounds": 384,
-    "lastUpdatedAt": "2026-12-29T17:59:54Z"
+    "swarmNodes": 3274,
+    "completedRounds": 385,
+    "lastUpdatedAt": "2026-12-29T18:09:25Z"
   },
   "nodes": [
     {
@@ -9556,6 +9556,20 @@
       "summary": "Swarm-ingested landmark (1957, cited=153) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2063785360",
+      "title": "On the Theory of Relaxation Processes",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "Alfred G. Redfield",
+      "doi": "10.1147/rd.11.0019",
+      "cited_by_count": 2163,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1957, cited=2,163) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2069736034",
       "title": "The Measurement of Meaning",
       "year": 1957,
@@ -9584,6 +9598,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 125,
       "summary": "Round-125 TopAncestor (Physics; cited_by=960); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2230110036",
+      "title": "Microscopic Theory of Superconductivity",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "J. Bardeen; Leon N. Cooper; J. R. Schrieffer",
+      "doi": "10.1103/physrev.106.162",
+      "cited_by_count": 3850,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1957, cited=3,850) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2313274380",
@@ -23289,6 +23317,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=1,311) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1978998128",
+      "title": "Theory of Hall Effect in a Two-Dimensional Electron System",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Tsuneya Ando; Yukio Matsumoto; Yasutada Uemura",
+      "doi": "10.1143/jpsj.39.279",
+      "cited_by_count": 403,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=403) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1979505044",
       "title": "A dynamic model of process and product innovation",
       "year": 1975,
@@ -28534,6 +28576,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=1,019) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1967711132",
+      "title": "Anderson Localization in Two Dimensions",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Patrick A. Lee; Daniel S. Fisher",
+      "doi": "10.1103/physrevlett.47.882",
+      "cited_by_count": 741,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=741) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1968315580",
       "title": "Feedback and optimal sensitivity: Model reference transformations, multiplicative seminorms, and approximate inverses",
       "authors": "G. Zames",
@@ -28991,6 +29047,20 @@
       "summary": "Round-53 TopAncestor (Computing & AI; OpenAlex cited_by=31,353); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2087231921",
+      "title": "Quantized Hall resistance and the measurement of the fine-structure constant",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Richard E. Prange",
+      "doi": "10.1103/physrevb.23.4802",
+      "cited_by_count": 387,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=387) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2105935112",
       "title": "Optimum Path Planning for Mechanical Manipulators",
       "year": 1981,
@@ -29089,6 +29159,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1981, cited=2,668) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W4232240305",
+      "title": "Effect of localization on the hall conductivity in the two-dimensional system in strong magnetic fields",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Hideo Aoki; Toshiya Ando",
+      "doi": "10.1016/0038-1098(81)90021-1",
+      "cited_by_count": 412,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=412) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4241108585",
@@ -119321,6 +119405,62 @@
     {
       "source": "OA_W2114668440",
       "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2230110036",
+      "target": "OA_W2002188998",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063785360",
+      "target": "OA_W2002188998",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061000251",
+      "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601700513",
+      "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967711132",
+      "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4232240305",
+      "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978998128",
+      "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087231921",
+      "target": "OA_W2121123255",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

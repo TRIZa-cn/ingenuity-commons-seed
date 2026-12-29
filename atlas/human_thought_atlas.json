@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T22:39:50Z",
+  "generatedAt": "2026-12-29T22:49:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5230,
-    "totalEdges": 6725,
+    "totalNodes": 5235,
+    "totalEdges": 6735,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3488,
-    "completedRounds": 412,
-    "lastUpdatedAt": "2026-12-29T22:39:50Z"
+    "swarmNodes": 3493,
+    "completedRounds": 413,
+    "lastUpdatedAt": "2026-12-29T22:49:33Z"
   },
   "nodes": [
     {
@@ -25886,6 +25886,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=269) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2094873755",
+      "title": "A lattice model of secure information flow",
+      "year": 1976,
+      "domain": "Cybersecurity",
+      "authors": "Dorothy E. Denning",
+      "doi": "10.1145/360051.360056",
+      "cited_by_count": 2500,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1976, cited=2,500) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2101773087",
       "title": "Modern Wiener-Hopf design of optimal controllers--Part II: The multivariable case",
       "authors": "Dante C. Youla; H. Jabr; J. Bongiorno",
@@ -31885,6 +31899,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=394) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1601001795",
+      "title": "Blind Signatures for Untraceable Payments",
+      "year": 1983,
+      "domain": "Cybersecurity",
+      "authors": "David Chaum",
+      "doi": "10.1007/978-1-4757-0602-4_18",
+      "cited_by_count": 4121,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=4,121) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1601422968",
       "title": "Theory of Electron Transfer Reactions: Insights and Hindsights",
       "year": 1983,
@@ -34027,6 +34055,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1985, cited=1,396) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2004814164",
+      "title": "Modular multiplication without trial division",
+      "year": 1985,
+      "domain": "Cybersecurity",
+      "authors": "Peter L. Montgomery",
+      "doi": "10.1090/s0025-5718-1985-0777282-x",
+      "cited_by_count": 3161,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=3,161) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2004945157",
@@ -44385,6 +44427,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=366) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1527701244",
+      "title": "Description of a new variable-length key, 64-bit block cipher (Blowfish)",
+      "year": 1994,
+      "domain": "Cybersecurity",
+      "authors": "Bruce Schneier",
+      "doi": "10.1007/3-540-58108-1_24",
+      "cited_by_count": 1006,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=1,006) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1530155984",
       "title": "Fundamentals of Product Modularity",
       "year": 1994,
@@ -45192,6 +45248,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1995, cited=431) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1500356409",
+      "title": "The RC5 encryption algorithm",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "authors": "Ronald L. Rivest",
+      "doi": "10.1007/3-540-60590-8_7",
+      "cited_by_count": 941,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=941) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1503432700",
@@ -124438,6 +124508,76 @@
     {
       "source": "OA_W2035085251",
       "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W1613874182",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601001795",
+      "target": "OA_W1613874182",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004814164",
+      "target": "OA_W1613874182",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1527701244",
+      "target": "OA_W1613874182",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1500356409",
+      "target": "OA_W1613874182",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4232836212",
+      "target": "OA_W2067580212",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010939995",
+      "target": "OA_W2067580212",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2146973388",
+      "target": "OA_W2067580212",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094873755",
+      "target": "OA_W2067580212",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W238861864",
+      "target": "OA_W2067580212",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

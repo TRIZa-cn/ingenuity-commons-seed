@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T22:59:26Z",
+  "generatedAt": "2026-12-29T23:09:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5243,
-    "totalEdges": 6743,
+    "totalNodes": 5250,
+    "totalEdges": 6754,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3501,
-    "completedRounds": 414,
-    "lastUpdatedAt": "2026-12-29T22:59:26Z"
+    "swarmNodes": 3508,
+    "completedRounds": 415,
+    "lastUpdatedAt": "2026-12-29T23:09:28Z"
   },
   "nodes": [
     {
@@ -14356,6 +14356,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=529) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2062533874",
+      "title": "Applied Dynamic Programming.",
+      "year": 1964,
+      "domain": "World Models",
+      "authors": "Marshall L. Freimer; Richard E. Bellman; Stuart E. Dreyfus",
+      "doi": "10.2307/2282884",
+      "cited_by_count": 311,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=311) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2072378281",
       "title": "Conjoint measurement: The Luce-Tukey axiomatization and some extensions",
       "year": 1964,
@@ -15141,6 +15155,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1965, cited=557) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2046076510",
+      "title": "ON THE RELATION BETWEEN INTEGER AND NONINTEGER SOLUTIONS TO LINEAR PROGRAMS",
+      "year": 1965,
+      "domain": "World Models",
+      "authors": "Ralph E. Gomory",
+      "doi": "10.1073/pnas.53.2.260",
+      "cited_by_count": 226,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1965, cited=226) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2048303474",
@@ -34082,6 +34110,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=471) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1986525510",
+      "title": "Modeling Data and Process Quality in Multi-Input, Multi-Output Information Systems",
+      "year": 1985,
+      "domain": "World Models",
+      "authors": "Donald P. Ballou; Harold L. Pazer",
+      "doi": "10.1287/mnsc.31.2.150",
+      "cited_by_count": 748,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=748) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991794210",
       "title": "Canonical dynamics: Equilibrium phase-space distributions",
       "year": 1985,
@@ -35703,6 +35745,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=5,205) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2090453846",
+      "title": "Data quality and due process in large interorganizational record systems",
+      "year": 1986,
+      "domain": "World Models",
+      "authors": "Kenneth C. Laudon",
+      "doi": "10.1145/5465.5466",
+      "cited_by_count": 200,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=200) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2093203937",
@@ -46812,6 +46868,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=492) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2151580670",
+      "title": "A framework for analysis of data quality research",
+      "year": 1995,
+      "domain": "World Models",
+      "authors": "Richard Wang; Veda Catherine Storey; Chris Firth",
+      "doi": "10.1109/69.404034",
+      "cited_by_count": 886,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=886) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2164446969",
       "title": "On a confusion about a function of consciousness",
       "authors": "Ned Block",
@@ -47007,6 +47077,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 103,
       "summary": "Round-103 TopAncestor (Math & GameTheory; OpenAlex cited_by=3,538); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1567491469",
+      "title": "Beyond Accuracy: What Data Quality Means to Data Consumers",
+      "year": 1996,
+      "domain": "World Models",
+      "authors": "Richard Wang; Diane M. Strong",
+      "doi": "10.1080/07421222.1996.11518099",
+      "cited_by_count": 7310,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=7,310) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1567512734",
@@ -47565,6 +47649,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1996, cited=3,784) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2034334856",
+      "title": "Anchoring data quality dimensions in ontological foundations",
+      "year": 1996,
+      "domain": "World Models",
+      "authors": "Yair Wand; Richard Wang",
+      "doi": "10.1145/240455.240479",
+      "cited_by_count": 1963,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=1,963) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2037498077",
@@ -124746,6 +124844,83 @@
     {
       "source": "OA_W2079324866",
       "target": "OA_W2154558448",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144946856",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085478109",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060322444",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2153774705",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062533874",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046076510",
+      "target": "OA_W2021328726",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1567491469",
+      "target": "OA_W1966188439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034334856",
+      "target": "OA_W1966188439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2151580670",
+      "target": "OA_W1966188439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986525510",
+      "target": "OA_W1966188439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090453846",
+      "target": "OA_W1966188439",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

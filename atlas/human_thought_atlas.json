@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T20:49:27Z",
+  "generatedAt": "2026-12-29T20:59:39Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5142,
-    "totalEdges": 6615,
+    "totalNodes": 5151,
+    "totalEdges": 6627,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3400,
-    "completedRounds": 401,
-    "lastUpdatedAt": "2026-12-29T20:49:27Z"
+    "swarmNodes": 3409,
+    "completedRounds": 402,
+    "lastUpdatedAt": "2026-12-29T20:59:39Z"
   },
   "nodes": [
     {
@@ -20335,6 +20335,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=4,931) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2004360551",
+      "title": "The interpretation of protein structures: Estimation of static accessibility",
+      "year": 1971,
+      "domain": "Biology & Med",
+      "authors": "Bill Lee; Frederic M. Richards",
+      "doi": "10.1016/0022-2836(71)90324-x",
+      "cited_by_count": 6433,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1971, cited=6,433) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008758010",
       "title": "Properties and Structure of Glasses in the System Ge‐S",
       "year": 1971,
@@ -26588,6 +26602,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=2,316) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1526255571",
+      "title": "A model of evolutionary change in protein",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "authors": "Margaret Oakley Dayhoff",
+      "doi": null,
+      "cited_by_count": 2368,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1978, cited=2,368) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1550621568",
       "title": "Social Learning Theory.",
       "authors": "Jackson Kytle; Albert Bandura",
@@ -29887,6 +29915,20 @@
       "summary": "Round-53 TopAncestor (Computing & AI; OpenAlex cited_by=31,353); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2087064593",
+      "title": "Identification of common molecular subsequences",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Temple F. Smith; Michael S. Waterman",
+      "doi": "10.1016/0022-2836(81)90087-5",
+      "cited_by_count": 11881,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1981, cited=11,881) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2087231921",
       "title": "Quantized Hall resistance and the measurement of the fine-structure constant",
       "year": 1981,
@@ -31664,6 +31706,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=187) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008708467",
+      "title": "Dictionary of protein secondary structure: Pattern recognition of hydrogen‐bonded and geometrical features",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Wolfgang Kabsch; Christian Sander",
+      "doi": "10.1002/bip.360221211",
+      "cited_by_count": 16967,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=16,967) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2009428216",
       "title": "Maintaining the time in a distributed system",
       "authors": "Keith Marzullo; Susan S. Owicki",
@@ -33355,6 +33411,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1985, cited=16,449) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029195137",
+      "title": "Rapid and Sensitive Protein Similarity Searches",
+      "year": 1985,
+      "domain": "Biology & Med",
+      "authors": "David J. Lipman; William R. Pearson",
+      "doi": "10.1126/science.2983426",
+      "cited_by_count": 4404,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1985, cited=4,404) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2035208645",
@@ -36516,6 +36586,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=532) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1969419384",
+      "title": "Glutathione Transferases—Structure and Catalytic Activit",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Bengt Mannervik; U. Helena Danielson; Brian KETTERER",
+      "doi": "10.3109/10409238809088226",
+      "cited_by_count": 2001,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=2,001) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970132032",
       "title": "A tissue-specific transcription factor containing a homeodomain specifies a pituitary phenotype",
       "year": 1988,
@@ -37040,6 +37124,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1988, cited=467) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2015292449",
+      "title": "Improved tools for biological sequence comparison.",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "William R. Pearson; David J. Lipman",
+      "doi": "10.1073/pnas.85.8.2444",
+      "cited_by_count": 12408,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=12,408) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017977879",
@@ -45401,6 +45499,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=1,033) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2085277871",
+      "title": "SCOP: A structural classification of proteins database for the investigation of sequences and structures",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Alexey G. Murzin; Steven E. Brenner; Tim J. P. Hubbard; Cyrus Chothia",
+      "doi": "10.1016/s0022-2836(05)80134-2",
+      "cited_by_count": 7173,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=7,173) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2085391208",
       "title": "Human ADP-ribosylation Factor-activated Phosphatidylcholine-specific Phospholipase D Defines a New and Highly Conserved Gene Family",
       "year": 1995,
@@ -47804,6 +47916,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 24,
       "summary": "Round-24 TopAncestor (Cybersecurity; OpenAlex cited_by=1,043); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2108067237",
+      "title": "CATH – a hierarchic classification of protein domain structures",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Christine Anne Orengo; Alex D. Michie; S Jones; David T. Jones; Mark B. Swindells",
+      "doi": "10.1016/s0969-2126(97)00260-8",
+      "cited_by_count": 3040,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=3,040) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2120240539",
@@ -122436,6 +122562,90 @@
     {
       "source": "OA_W2000446942",
       "target": "OA_W2097387859",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008708467",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015292449",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966041739",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085277871",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004360551",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108067237",
+      "target": "OA_W2130479394",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074231493",
+      "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015292449",
+      "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087064593",
+      "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029195137",
+      "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1526255571",
+      "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969419384",
+      "target": "OA_W1558365920",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T20:39:50Z",
+  "generatedAt": "2026-12-29T20:49:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5137,
-    "totalEdges": 6607,
+    "totalNodes": 5142,
+    "totalEdges": 6615,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3395,
-    "completedRounds": 400,
-    "lastUpdatedAt": "2026-12-29T20:39:50Z"
+    "swarmNodes": 3400,
+    "completedRounds": 401,
+    "lastUpdatedAt": "2026-12-29T20:49:27Z"
   },
   "nodes": [
     {
@@ -9461,6 +9461,20 @@
       "summary": "Swarm-ingested landmark (1957, cited=236) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2000446942",
+      "title": "Venous thrombosis of the lower limbs with particular reference to bed-rest",
+      "year": 1957,
+      "domain": "Math & GameTheory",
+      "authors": "N. M. Gibbs",
+      "doi": "10.1002/bjs.18004519102",
+      "cited_by_count": 418,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1957, cited=418) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001853671",
       "title": "The Clinical Significance of Obsessions in Schizophrenia",
       "year": 1957,
@@ -11048,6 +11062,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=1,525) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2026258334",
+      "title": "An Automatic Method for Finding the Greatest or Least Value of a Function",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "H.H. Rosenbrock",
+      "doi": "10.1093/comjnl/3.3.175",
+      "cited_by_count": 3746,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=3,746) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026912546",
       "title": "A simple efficient liquid scintillator for counting aqueous solutions in a liquid scintillation counter",
       "year": 1960,
@@ -12511,6 +12539,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=376) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2140691217",
+      "title": "Sequential Application of Simplex Designs in Optimisation and Evolutionary Operation",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "W. Spendley; G. R. Hext; F. R. Himsworth",
+      "doi": "10.1080/00401706.1962.10490033",
+      "cited_by_count": 1777,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1962, cited=1,777) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2153586914",
       "title": "Stoffwechselprodukte von Actinomyceten. 32. Mitteilung. Über die Konstitution von Nonactin",
       "year": 1962,
@@ -13938,6 +13980,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=461) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2114013702",
+      "title": "An efficient method for finding the minimum of a function of several variables without calculating derivatives",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "M. J. D. Powell",
+      "doi": "10.1093/comjnl/7.2.155",
+      "cited_by_count": 5624,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1964, cited=5,624) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2135830616",
       "title": "On the Einstein Podolsky Rosen paradox",
       "authors": "J. S. Bell",
@@ -14821,6 +14877,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1965, cited=205) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2171074980",
+      "title": "A Simplex Method for Function Minimization",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "John Ashworth Nelder; R. Mead",
+      "doi": "10.1093/comjnl/7.4.308",
+      "cited_by_count": 35158,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=35,158) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2230728100",
@@ -122310,6 +122380,62 @@
     {
       "source": "OA_W1529816420",
       "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2171074980",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012231377",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114013702",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022772618",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026258334",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2140691217",
+      "target": "OA_W2318609557",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042704496",
+      "target": "OA_W2097387859",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000446942",
+      "target": "OA_W2097387859",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

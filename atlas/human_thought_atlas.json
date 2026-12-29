@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T05:04:34Z",
+  "generatedAt": "2026-12-29T05:14:57Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3402,
-    "totalEdges": 4374,
+    "totalNodes": 3409,
+    "totalEdges": 4381,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1660,
-    "completedRounds": 307,
-    "lastUpdatedAt": "2026-12-29T05:04:34Z"
+    "swarmNodes": 1667,
+    "completedRounds": 308,
+    "lastUpdatedAt": "2026-12-29T05:14:57Z"
   },
   "nodes": [
     {
@@ -453,6 +453,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=418); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W91905814",
+      "title": "The Innervation of the Heart.",
+      "year": 1926,
+      "domain": "Math & GameTheory",
+      "authors": "H. H. Woollard",
+      "doi": null,
+      "cited_by_count": 183,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1926, cited=183) via antig-thinkpad-v2."
     },
     {
       "id": "P_QM_1926",
@@ -2594,6 +2608,20 @@
       "summary": "Round-146 TopAncestor (Cybersecurity; cited_by=3,501); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2141893784",
+      "title": "“WATER DIURESIS” PRODUCED DURING RECUMBENCY BY THE INTRAVENOUS INFUSION OF ISOTONIC SALINE SOLUTION 1",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "Maurice Benjamin Strauss; Robert K. Davis; Jack D. Rosenbaum; Elsie C. Rossmeisl",
+      "doi": "10.1172/jci102501",
+      "cited_by_count": 300,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1951, cited=300) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2619609791",
       "title": "A Simplification of the Hartree-Fock Method",
       "year": 1951,
@@ -2980,6 +3008,34 @@
       "summary": "Swarm-ingested landmark (1953, cited=293) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2102734012",
+      "title": "A study of right and left atrial receptors",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "A. S. Paintal",
+      "doi": "10.1113/jphysiol.1953.sp004920",
+      "cited_by_count": 231,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1953, cited=231) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2123429421",
+      "title": "The conduction velocities of respiratory and cardiovascular afferent fibres in the vagus nerve",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "A. S. Paintal",
+      "doi": "10.1113/jphysiol.1953.sp004950",
+      "cited_by_count": 168,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1953, cited=168) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2212384750",
       "title": "DISCHARGE PATTERNS AND FUNCTIONAL ORGANIZATION OF MAMMALIAN RETINA",
       "year": 1953,
@@ -3115,6 +3171,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1954, cited=823) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W150606601",
+      "title": "The Anæsthetist's Viewpoint on the Treatment of Respiratory Complications in Poliomyelitis during the Epidemic in Copenhagen, 1952",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Bjørn Ibsen",
+      "doi": "10.1177/003591575404700120",
+      "cited_by_count": 283,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=283) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1625910593",
@@ -7971,6 +8041,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=155) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008472511",
+      "title": "Coronary and precoronary care",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Bernard Lown; Michael D. Klein; Philip I. Hershberg",
+      "doi": "10.1016/0002-9343(69)90022-9",
+      "cited_by_count": 209,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=209) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008844584",
       "title": "The Conservation of Orbital Symmetry",
       "year": 1969,
@@ -8118,6 +8202,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=180); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2055194705",
+      "title": "A Comprehensive Care Program for Chronic Airway Obstruction: Methods and Preliminary Evaluation of Symptomatic and Functional Improvement",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Thomas L. Petty; Louise M. Nett; Michael M. Finigan; Glen A. Brink; PHILIP R. CORSELLO",
+      "doi": "10.7326/0003-4819-70-6-1109",
+      "cited_by_count": 163,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=163) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2070425988",
@@ -82466,6 +82564,55 @@
     {
       "source": "OA_W1965734251",
       "target": "OA_W4210980289",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2141893784",
+      "target": "OA_W1993757135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2102734012",
+      "target": "OA_W1993757135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W91905814",
+      "target": "OA_W1993757135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2123429421",
+      "target": "OA_W1993757135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W150606601",
+      "target": "OA_W2018861466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008472511",
+      "target": "OA_W2018861466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055194705",
+      "target": "OA_W2018861466",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

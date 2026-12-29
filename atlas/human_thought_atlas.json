@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T21:29:38Z",
+  "generatedAt": "2026-12-29T21:40:02Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5174,
-    "totalEdges": 6653,
+    "totalNodes": 5185,
+    "totalEdges": 6665,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3432,
-    "completedRounds": 405,
-    "lastUpdatedAt": "2026-12-29T21:29:38Z"
+    "swarmNodes": 3443,
+    "completedRounds": 406,
+    "lastUpdatedAt": "2026-12-29T21:40:02Z"
   },
   "nodes": [
     {
@@ -26940,6 +26940,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1573176827",
+      "title": "THE CONVERGENCE OF VARIABLE METRIC METHODS FOR NONLINEARLY CONSTRAINED OPTIMIZATION CALCULATIONS",
+      "year": 1978,
+      "domain": "World Models",
+      "authors": "M. J. D. Powell",
+      "doi": "10.1016/b978-0-12-468660-1.50007-4",
+      "cited_by_count": 632,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1978, cited=632) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1597009130",
       "title": "Kinematic geometry of mechanisms",
       "year": 1978,
@@ -27312,6 +27326,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1978, cited=499) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2025469203",
+      "title": "Algorithms for nonlinear constraints that use lagrangian functions",
+      "year": 1978,
+      "domain": "World Models",
+      "authors": "M. J. D. Powell",
+      "doi": "10.1007/bf01588967",
+      "cited_by_count": 641,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1978, cited=641) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029487046",
@@ -45001,6 +45029,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=790) via antig-thinkpad."
     },
     {
+      "id": "OA_W1968553199",
+      "title": "CUTE: constrained and unconstrained testing environment",
+      "year": 1995,
+      "domain": "World Models",
+      "authors": "Ingrid Bongartz; Andrew R. Conn; Nicholas I. M. Gould; Philippe L. Toint",
+      "doi": "10.1145/200979.201043",
+      "cited_by_count": 863,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1995, cited=863) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1971403296",
       "title": "Whole-Genome Random Sequencing and Assembly of Haemophilus influenzae Rd",
       "year": 1995,
@@ -47747,6 +47789,20 @@
       "summary": "Swarm-ingested landmark (1997, cited=404) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1966188439",
+      "title": "Data quality in context",
+      "year": 1997,
+      "domain": "World Models",
+      "authors": "Diane M. Strong; Yang W. Lee; Richard Wang",
+      "doi": "10.1145/253769.253804",
+      "cited_by_count": 1919,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=1,919) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973613246",
       "title": "Nanocrystalline Titanium Oxide Electrodes for Photovoltaic Applications",
       "year": 1997,
@@ -49868,6 +49924,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=534) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1508335918",
+      "title": "An Interior-Point Algorithm for Nonconvex Nonlinear Programming",
+      "year": 1999,
+      "domain": "World Models",
+      "authors": "Robert J. Vanderbei; David F. Shanno",
+      "doi": "10.1023/a:1008677427361",
+      "cited_by_count": 615,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1999, cited=615) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1516111018",
       "title": "An Introduction to Variational Methods for Graphical Models",
       "authors": "Michael I. Jordan; Zoubin Ghahramani; Tommi S. Jaakkola et al.",
@@ -50149,6 +50219,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1999, cited=3,398) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1971536112",
+      "title": "An Interior Point Algorithm for Large-Scale Nonlinear Programming",
+      "year": 1999,
+      "domain": "World Models",
+      "authors": "Richard H. Byrd; Mary E. Hribar; Jorge M. Nocedal",
+      "doi": "10.1137/s1052623497325107",
+      "cited_by_count": 2167,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1999, cited=2,167) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975055339",
@@ -51135,6 +51219,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 142,
       "summary": "Round-142 TopAncestor (Biology & Med; cited_by=4,267); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1610496399",
+      "title": "Data Cleaning: Problems and Current Approaches.",
+      "year": 2000,
+      "domain": "World Models",
+      "authors": "Erhard Rahm; Hai Hong",
+      "doi": null,
+      "cited_by_count": 2458,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2000, cited=2,458) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1614927947",
@@ -60085,6 +60183,20 @@
       "summary": "Swarm-ingested landmark (2009, cited=4,254) via antig-thinkpad."
     },
     {
+      "id": "OA_W1598064945",
+      "title": "Hadoop: The Definitive Guide",
+      "year": 2009,
+      "domain": "World Models",
+      "authors": "Tom White",
+      "doi": null,
+      "cited_by_count": 1998,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2009, cited=1,998) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1598629441",
       "title": "Reconstitution of Membrane Proteins in Phospholipid Bilayer Nanodiscs",
       "year": 2009,
@@ -61130,6 +61242,20 @@
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=456); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W192446467",
+      "title": "ZooKeeper: wait-free coordination for internet-scale systems",
+      "year": 2010,
+      "domain": "World Models",
+      "authors": "P. G. Hunt; Mahadev Konar; Flavio P. Junqueira; Benjamin C. Reed",
+      "doi": null,
+      "cited_by_count": 2007,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=2,007) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1938553034",
       "title": "An analysis of Linux scalability to many cores",
       "year": 2010,
@@ -61814,6 +61940,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 61,
       "summary": "Round-61 TopDescendant (World Models; OpenAlex cited_by=6,994); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1494137514",
+      "title": "Big data: The next frontier for innovation, competition, and productivity",
+      "year": 2011,
+      "domain": "World Models",
+      "authors": "James M. Manyika",
+      "doi": null,
+      "cited_by_count": 6347,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2011, cited=6,347) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1521903627",
@@ -62901,6 +63041,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (2012, cited=330) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976188373",
+      "title": "Security and Privacy in Cloud Computing",
+      "year": 2012,
+      "domain": "World Models",
+      "authors": "Zhifeng Xiao; Yang Xiao",
+      "doi": "10.1109/surv.2012.060912.00182",
+      "cited_by_count": 797,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=797) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978288593",
@@ -123150,6 +123304,90 @@
     {
       "source": "OA_W2018729763",
       "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005126631",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971536112",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968553199",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025469203",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1573176827",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508335918",
+      "target": "OA_W2022144657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1494137514",
+      "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1610496399",
+      "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W192446467",
+      "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1598064945",
+      "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966188439",
+      "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976188373",
+      "target": "OA_W2149140091",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

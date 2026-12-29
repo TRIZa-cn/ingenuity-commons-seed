@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T17:49:57Z",
+  "generatedAt": "2026-12-29T17:59:54Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4999,
-    "totalEdges": 6422,
+    "totalNodes": 5010,
+    "totalEdges": 6434,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3257,
-    "completedRounds": 383,
-    "lastUpdatedAt": "2026-12-29T17:49:57Z"
+    "swarmNodes": 3268,
+    "completedRounds": 384,
+    "lastUpdatedAt": "2026-12-29T17:59:54Z"
   },
   "nodes": [
     {
@@ -8585,6 +8585,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=1,340) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2085915138",
+      "title": "The Concept Of Electronegativity",
+      "year": 1955,
+      "domain": "Hardware",
+      "authors": "Huw Owen Pritchard; Henry A. Skinner",
+      "doi": "10.1021/cr50004a005",
+      "cited_by_count": 704,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (1955, cited=704) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2092713296",
       "title": "Multiple Range and Multiple F Tests",
       "year": 1955,
@@ -8908,6 +8922,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1956, cited=262) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1994056495",
+      "title": "Electronegativities of the Elements",
+      "year": 1956,
+      "domain": "Hardware",
+      "authors": "Walter Gordy; William John Thomas",
+      "doi": "10.1063/1.1742493",
+      "cited_by_count": 822,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (1956, cited=822) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021030805",
@@ -17219,6 +17247,20 @@
       "summary": "Round-93 TopAncestor (Computing & AI; OpenAlex cited_by=1,130); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2114668440",
+      "title": "Dielectric Definition of Electronegativity",
+      "year": 1968,
+      "domain": "Hardware",
+      "authors": "J. C. Phillips",
+      "doi": "10.1103/physrevlett.20.550",
+      "cited_by_count": 466,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=466) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2123369785",
       "title": "Pharmacological Modifications of the Sodium Channels of Frog Nerve",
       "year": 1968,
@@ -17531,6 +17573,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Immunology and Microbiology",
       "summary": "Swarm-ingested landmark (1969, cited=213) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1974031699",
+      "title": "Electron Spin Resonance in Amorphous Silicon, Germanium, and Silicon Carbide",
+      "year": 1969,
+      "domain": "Hardware",
+      "authors": "M. H. Brodsky; Reuben S. Title",
+      "doi": "10.1103/physrevlett.23.581",
+      "cited_by_count": 505,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1969, cited=505) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976411385",
+      "title": "Evidence of Voids Within the As-Deposited Structure of Glassy Silicon",
+      "year": 1969,
+      "domain": "Hardware",
+      "authors": "S. C. Moss; J. F. Graczyk",
+      "doi": "10.1103/physrevlett.23.1167",
+      "cited_by_count": 406,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1969, cited=406) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979773093",
@@ -18132,6 +18202,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=31,328) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2230467557",
+      "title": "Quantum Dielectric Theory of Electronegativity in Covalent Systems. II. Ionization Potentials and Interband Transition Energies",
+      "year": 1969,
+      "domain": "Hardware",
+      "authors": "James A. Van Vechten",
+      "doi": "10.1103/physrev.187.1007",
+      "cited_by_count": 678,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1969, cited=678) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2328371280",
       "title": "Photosensitized Electrolytic Oxidation on Semiconducting n-Type TiO2 Electrode",
       "year": 1969,
@@ -18514,6 +18598,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1970, cited=454) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1970937988",
+      "title": "Random phase model of amorphous semiconductors I. Transport and optical properties",
+      "year": 1970,
+      "domain": "Hardware",
+      "authors": "Norman K. Hindley",
+      "doi": "10.1016/0022-3093(70)90193-6",
+      "cited_by_count": 206,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1970, cited=206) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1972885239",
@@ -19038,6 +19136,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1970, cited=123) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2150597085",
+      "title": "Ionicity of the Chemical Bond in Crystals",
+      "year": 1970,
+      "domain": "Hardware",
+      "authors": "J. C. Phillips",
+      "doi": "10.1103/revmodphys.42.317",
+      "cited_by_count": 2067,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=2,067) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2154878346",
@@ -19591,6 +19703,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1971, cited=333) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1990190381",
+      "title": "High-Resolution Electron Microscope Observation of Voids in Amorphous Ge",
+      "year": 1971,
+      "domain": "Hardware",
+      "authors": "Terence M. Donovan; K. Heinemann",
+      "doi": "10.1103/physrevlett.27.1794",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1971, cited=180) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1998256201",
@@ -20624,6 +20750,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=1,376) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1995755190",
+      "title": "Metal contact induced crystallization in films of amorphous silicon and germanium",
+      "year": 1972,
+      "domain": "Hardware",
+      "authors": "S. R. Herd; P. K. Chaudhari; M. H. Brodsky",
+      "doi": "10.1016/0022-3093(72)90267-0",
+      "cited_by_count": 341,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=341) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007233433",
       "title": "Long range order and metastability in two dimensional solids and superfluids. (Application of dislocation theory)",
       "year": 1972,
@@ -21433,6 +21573,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1973, cited=5,662) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1973368797",
+      "title": "Electronic Properties of Complex Crystalline and Amorphous Phases of Ge and Si. I. Density of States and Band Structures",
+      "year": 1973,
+      "domain": "Hardware",
+      "authors": "John D. Joannopoulos; Marvin Lou Cohen",
+      "doi": "10.1103/physrevb.7.2644",
+      "cited_by_count": 294,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1973, cited=294) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980054641",
@@ -119083,6 +119237,90 @@
     {
       "source": "OA_W2071519987",
       "target": "OA_W2150550688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974031699",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976411385",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995755190",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973368797",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970937988",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990190381",
+      "target": "OA_W1995189093",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3214200033",
+      "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2150597085",
+      "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994056495",
+      "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085915138",
+      "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2230467557",
+      "target": "OA_W2017719934",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114668440",
+      "target": "OA_W2017719934",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

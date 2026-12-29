@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T08:34:20Z",
+  "generatedAt": "2026-12-29T08:44:45Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3547,
-    "totalEdges": 4546,
+    "totalNodes": 3551,
+    "totalEdges": 4556,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1805,
-    "completedRounds": 327,
-    "lastUpdatedAt": "2026-12-29T08:34:20Z"
+    "swarmNodes": 1809,
+    "completedRounds": 328,
+    "lastUpdatedAt": "2026-12-29T08:44:45Z"
   },
   "nodes": [
     {
@@ -32007,6 +32007,20 @@
       "summary": "Round-21 TopAncestor (Computing & AI; OpenAlex cited_by=42,728); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W186268426",
+      "title": "Systematic Reviews in Health Care: Meta‐Analysis in Context",
+      "year": 2001,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Matthias Egger; George Davey Smith; Douglas G Altman",
+      "doi": "10.1002/9780470693926",
+      "cited_by_count": 1451,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2001, cited=1,451) via v-58ef3f30."
+    },
+    {
       "id": "OA_W1880646165",
       "title": "Growth and characterization of a novel In2Se3 structure",
       "year": 2001,
@@ -34808,6 +34822,20 @@
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=2,500); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2105045890",
+      "title": "Applying systematic review methods to studies of people’s views: an example from public health research",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Angela Harden; Jo Garcia; Sandy R. Oliver; Rebecca W. Rees; Jonathan Shepherd",
+      "doi": "10.1136/jech.2003.014829",
+      "cited_by_count": 421,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2004, cited=421) via v-58ef3f30."
+    },
+    {
       "id": "OA_W2112422413",
       "title": "Determining the sentiment of opinions",
       "year": 2004,
@@ -35651,6 +35679,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 1,
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=13,094); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2088547373",
+      "title": "Systematically reviewing qualitative and quantitative evidence to inform management and policy-making in the health field",
+      "year": 2005,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Nicholas Mays; Catherine J. Pope; Jennie Popay",
+      "doi": "10.1258/1355819054308576",
+      "cited_by_count": 1745,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2005, cited=1,745) via v-58ef3f30."
     },
     {
       "id": "OA_W2097230269",
@@ -37446,6 +37488,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (2007, cited=1,207) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W611810312",
+      "title": "Synthesizing Qualitative and Quantitative Health Research: A Guide to Methods",
+      "year": 2007,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Catherine J. Pope; Nicholas Mays; Jennie Popay",
+      "doi": null,
+      "cited_by_count": 686,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (2007, cited=686) via v-58ef3f30."
     },
     {
       "id": "OA_W6907659760",
@@ -85703,6 +85759,76 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1531627077",
+      "target": "OA_W2883539206",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W3125550155",
+      "target": "OA_W2883539206",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W6998484019",
+      "target": "OA_W2883539206",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W2766424535",
+      "target": "OA_W2883539206",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W2075950485",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W1546345004",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W2088547373",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W186268426",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W611810312",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W2105045890",
+      "target": "OA_W1981119137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-58ef3f30"
     }
   ]
 }

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T21:09:38Z",
+  "generatedAt": "2026-12-29T21:19:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5160,
-    "totalEdges": 6636,
+    "totalNodes": 5166,
+    "totalEdges": 6643,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3418,
-    "completedRounds": 403,
-    "lastUpdatedAt": "2026-12-29T21:09:38Z"
+    "swarmNodes": 3424,
+    "completedRounds": 404,
+    "lastUpdatedAt": "2026-12-29T21:19:51Z"
   },
   "nodes": [
     {
@@ -1138,6 +1138,20 @@
       "summary": "Swarm-ingested landmark (1927, cited=125) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2012016549",
+      "title": "Zur Quantenmechanik einfacher Bewegungstypen",
+      "year": 1927,
+      "domain": "Math & GameTheory",
+      "authors": "Earle H. Kennard",
+      "doi": "10.1007/bf01391200",
+      "cited_by_count": 1478,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1927, cited=1,478) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2033442452",
       "title": "A law of comparative judgment.",
       "year": 1927,
@@ -1235,6 +1249,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1928, cited=779) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2059437767",
+      "title": "The Normal State of Helium",
+      "year": 1928,
+      "domain": "Math & GameTheory",
+      "authors": "J. C. Slater",
+      "doi": "10.1103/physrev.32.349",
+      "cited_by_count": 214,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1928, cited=214) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079843014",
@@ -1423,6 +1451,20 @@
       "summary": "Swarm-ingested landmark (1930, cited=187) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2017957151",
+      "title": "On the Theory of the Brownian Motion",
+      "year": 1930,
+      "domain": "Math & GameTheory",
+      "authors": "George Eugène Uhlenbeck; L. S. Ornstein",
+      "doi": "10.1103/physrev.36.823",
+      "cited_by_count": 6092,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1930, cited=6,092) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2060501150",
       "title": "Atomic Shielding Constants",
       "year": 1930,
@@ -1435,6 +1477,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1930, cited=3,902) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2068036936",
+      "title": "Zur Theorie und Systematik der Molekularkräfte",
+      "year": 1930,
+      "domain": "Math & GameTheory",
+      "authors": "F. London",
+      "doi": "10.1007/bf01421741",
+      "cited_by_count": 2025,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1930, cited=2,025) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134344701",
@@ -1799,6 +1855,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1932, cited=11,417) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4255039614",
+      "title": "Zur Theorie des Austauschproblems und der Remanenzerscheinung der Ferromagnetika",
+      "year": 1932,
+      "domain": "Math & GameTheory",
+      "authors": "Felix Bloch",
+      "doi": "10.1007/bf01337791",
+      "cited_by_count": 819,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1932, cited=819) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W569283484",
@@ -14066,6 +14136,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1964, cited=77) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2339010498",
+      "title": "Diagnosis of Massive Pulmonary Embolism in Man by Radioisotope Scanning",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Henry N. Wagner; David C. Sabiston; John G. McAfee; Donald E. Tow; Howard S. Stern",
+      "doi": "10.1056/nejm196408202710801",
+      "cited_by_count": 326,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1964, cited=326) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2339561284",
@@ -122835,6 +122919,55 @@
     {
       "source": "OA_W2016111063",
       "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017957151",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068036936",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012016549",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045979429",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4255039614",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2059437767",
+      "target": "OA_W1987152439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2339010498",
+      "target": "OA_W2062462241",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

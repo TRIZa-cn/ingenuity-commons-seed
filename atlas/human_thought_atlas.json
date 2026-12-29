@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T15:40:37Z",
+  "generatedAt": "2026-12-29T15:50:06Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4902,
-    "totalEdges": 6299,
+    "totalNodes": 4909,
+    "totalEdges": 6307,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3160,
-    "completedRounds": 371,
-    "lastUpdatedAt": "2026-12-29T15:40:37Z"
+    "swarmNodes": 3167,
+    "completedRounds": 372,
+    "lastUpdatedAt": "2026-12-29T15:50:06Z"
   },
   "nodes": [
     {
@@ -7457,6 +7457,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=823) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1493655848",
+      "title": "The optical principles of the diffraction of x-rays.",
+      "year": 1954,
+      "domain": "Hardware",
+      "authors": "Reginald William James",
+      "doi": null,
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1954, cited=429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W150606601",
       "title": "The Anæsthetist's Viewpoint on the Treatment of Respiratory Complications in Poliomyelitis during the Epidemic in Copenhagen, 1952",
       "year": 1954,
@@ -8939,6 +8953,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1957, cited=2,844) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1724924956",
+      "title": "The determination of crystal structures",
+      "year": 1957,
+      "domain": "Hardware",
+      "authors": "H. Lipson; W. G. Cochran",
+      "doi": null,
+      "cited_by_count": 109,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1957, cited=109) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976742910",
@@ -21652,6 +21680,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=1,989) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1995444162",
+      "title": "Structural interpretation of the infrared and Raman spectra of glasses in the alloy system Ge1−xSx",
+      "year": 1974,
+      "domain": "Hardware",
+      "authors": "Gerald Lucovsky; Frank L. Galeener; Richard C. Keezer; R. H. Geils; H. A. Six",
+      "doi": "10.1103/physrevb.10.5134",
+      "cited_by_count": 490,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1974, cited=490) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1997298258",
       "title": "Minority carrier MIS tunnel diodes and their application to electron- and photo-voltaic energy conversion—I. Theory",
       "year": 1974,
@@ -21721,6 +21763,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1974, cited=443) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2017719934",
+      "title": "Quantum-Defect Electronegativity Scale for Nontransition Elements",
+      "year": 1974,
+      "domain": "Hardware",
+      "authors": "Judith John; Aaron N. Bloch",
+      "doi": "10.1103/physrevlett.33.1095",
+      "cited_by_count": 276,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=276) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2018008910",
@@ -25094,6 +25150,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1978, cited=5,912) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1977548228",
+      "title": "Quantum-defect theory of heats of formation and structural transition energies of liquid and solid simple metal alloys and compounds",
+      "year": 1978,
+      "domain": "Hardware",
+      "authors": "James R. Chelikowsky; J. C. Phillips",
+      "doi": "10.1103/physrevb.17.2453",
+      "cited_by_count": 243,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1978, cited=243) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978932379",
@@ -35905,6 +35975,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=529) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2040484346",
+      "title": "Structural phase transitions in chalcogenide glasses",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Keiji Tanaka",
+      "doi": "10.1103/physrevb.39.1270",
+      "cited_by_count": 645,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1989, cited=645) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2044118191",
       "title": "TREESPH - A unification of SPH with the hierarchical tree method",
       "year": 1989,
@@ -42003,6 +42087,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1995, cited=563) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1974000734",
+      "title": "Covalent bond approach to the glass-transition temperature of chalcogenide glasses",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Ladislav Tichý; Helena Tichá",
+      "doi": "10.1016/0022-3093(95)00202-2",
+      "cited_by_count": 355,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1995, cited=355) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1974958661",
@@ -116864,6 +116962,62 @@
     {
       "source": "OA_W2032113267",
       "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040484346",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995444162",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003132088",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974000734",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017719934",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977548228",
+      "target": "OA_W2086825528",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1493655848",
+      "target": "OA_W1992300986",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1724924956",
+      "target": "OA_W1992300986",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

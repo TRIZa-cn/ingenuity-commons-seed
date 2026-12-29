@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T07:54:46Z",
+  "generatedAt": "2026-12-29T08:05:02Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3522,
-    "totalEdges": 4517,
+    "totalNodes": 3528,
+    "totalEdges": 4525,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1780,
-    "completedRounds": 323,
-    "lastUpdatedAt": "2026-12-29T07:54:46Z"
+    "swarmNodes": 1786,
+    "completedRounds": 324,
+    "lastUpdatedAt": "2026-12-29T08:05:02Z"
   },
   "nodes": [
     {
@@ -3638,6 +3638,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=192) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2077046253",
+      "title": "Movements of the thoracic cage and diaphragm in respiration",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Owen Lyndon Wade",
+      "doi": "10.1113/jphysiol.1954.sp005099",
+      "cited_by_count": 334,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=334) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2119359259",
       "title": "Minimizing the number of tankers to meet a fixed schedule",
       "year": 1954,
@@ -5703,6 +5717,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=628) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2073158944",
+      "title": "A CORONARY PROGNOSTIC INDEX FOR GRADING THE SEVERITY OF INFARCTION",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "A. A. F. Peel; T. Semple; I. Wang; W. M. Lancaster; J. L. G. Dall",
+      "doi": "10.1136/hrt.24.6.745",
+      "cited_by_count": 449,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1962, cited=449) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2084312697",
       "title": "Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, Aequorea",
       "authors": "Osamu Shimomura; Frank H. Johnson; Yo Saiga",
@@ -7100,6 +7128,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=612) via antig-thinkpad."
     },
     {
+      "id": "OA_W2332762551",
+      "title": "Acute Myocardial Infarction in 258 Cases of Diabetes",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "Jean O. Partamian; Robert F. Bradley",
+      "doi": "10.1056/nejm196508262730901",
+      "cited_by_count": 177,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1965, cited=177) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4230151690",
       "title": "Gaussian-Type Functions for Polyatomic Systems. I",
       "year": 1965,
@@ -7286,6 +7328,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=721) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2050110431",
+      "title": "Temporal dispersion of recovery of excitability in atrium and ventricle as a function of heart rate",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Jaok Han; David Millet; Barbara Chizzonitti; Gordon Kenneth Moe",
+      "doi": "10.1016/0002-8703(66)90213-4",
+      "cited_by_count": 416,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1966, cited=416) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W205373327",
       "title": "An introduction to optimal control",
       "year": 1966,
@@ -7384,6 +7440,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1966, cited=2,082) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2165257441",
+      "title": "Epidemiological Study of Sudden and Unexpected Deaths due to Arteriosclerotic Heart Disease",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Lewis H. Kuller; Abraham M. Lilienfeld; Russell Fisher",
+      "doi": "10.1161/01.cir.34.6.1056",
+      "cited_by_count": 246,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1966, cited=246) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2405748452",
@@ -7920,6 +7990,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1967, cited=649) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4253612423",
+      "title": "The Coronary Care Unit: New Perspectives and Directions",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Bernard Lown",
+      "doi": "10.1001/jama.1967.03120030092017",
+      "cited_by_count": 613,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1967, cited=613) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W573599649",
@@ -85147,6 +85231,62 @@
     {
       "source": "OA_W2083392146",
       "target": "OA_W4240906956",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W175071349",
+      "target": "OA_W2092164626",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077046253",
+      "target": "OA_W2092164626",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4253612423",
+      "target": "OA_W1974818732",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073158944",
+      "target": "OA_W1974818732",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050110431",
+      "target": "OA_W1974818732",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2165257441",
+      "target": "OA_W1974818732",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965123407",
+      "target": "OA_W1974818732",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2332762551",
+      "target": "OA_W1974818732",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

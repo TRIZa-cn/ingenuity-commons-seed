@@ -1,0 +1,13 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-8e2a9ca9",
+  "contributor": "v-8e2a9ca9",
+  "domain": "World Models",
+  "created_at_utc": "2026-12-29T16:32:44.548549+00:00",
+  "batch_file": "20261229_163244_world_models.jsonl",
+  "batch_sha256": "ef15350c023246bf16f0c1850ef8cf5866c78d3932c2523c2e515f6a6b0f91e1",
+  "new_nodes": 11,
+  "new_edges": 12,
+  "claim_commitment": "5efb3158f7036433fd832561beb056ad7691db590e637b3935f6bbb6d80590ba",
+  "claim_scheme": "tic-claim-v1"
+}

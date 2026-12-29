@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T03:34:48Z",
+  "generatedAt": "2026-12-29T03:44:30Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3342,
-    "totalEdges": 4296,
+    "totalNodes": 3349,
+    "totalEdges": 4304,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1600,
-    "completedRounds": 299,
-    "lastUpdatedAt": "2026-12-29T03:34:48Z"
+    "swarmNodes": 1607,
+    "completedRounds": 300,
+    "lastUpdatedAt": "2026-12-29T03:44:30Z"
   },
   "nodes": [
     {
@@ -2843,6 +2843,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=1,309) via antig-thinkpad."
     },
     {
+      "id": "OA_W4210980289",
+      "title": "Paramagnetic resonance",
+      "year": 1953,
+      "domain": "Chemistry & Materials",
+      "authors": "Brebis Bleaney; K W H Stevens",
+      "doi": "10.1088/0034-4885/16/1/304",
+      "cited_by_count": 825,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1953, cited=825) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7033318409",
       "title": "Principles of polymer chemistry",
       "year": 1953,
@@ -4352,6 +4366,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1959, cited=2,724) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4245503216",
+      "title": "The mechanism of the Diels-Alder reaction",
+      "year": 1959,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Burns Woodward; Thomas J. Katz",
+      "doi": "10.1016/0040-4020(59)80072-7",
+      "cited_by_count": 426,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1959, cited=426) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1587896874",
@@ -7507,6 +7535,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1969, cited=155) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2008844584",
+      "title": "The Conservation of Orbital Symmetry",
+      "year": 1969,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Burns Woodward; Roald Hoffmann",
+      "doi": "10.1002/anie.196907811",
+      "cited_by_count": 3488,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1969, cited=3,488) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2009647387",
@@ -10799,6 +10841,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=312) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2060943125",
+      "title": "Frontier molecular orbital theory of cycloaddition reactions",
+      "year": 1975,
+      "domain": "Chemistry & Materials",
+      "authors": "Kendall N. Houk",
+      "doi": "10.1021/ar50095a001",
+      "cited_by_count": 958,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1975, cited=958) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2061620672",
       "title": "A random-walk simulation of the Schrödinger equation: H+3",
       "year": 1975,
@@ -13557,6 +13613,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=715) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2111485304",
+      "title": "Mechanistic Aspects of Diels‐Alder Reactions: A Critical Survey",
+      "year": 1980,
+      "domain": "Chemistry & Materials",
+      "authors": "Jürgen Sauer; Reiner Sustmann",
+      "doi": "10.1002/anie.198007791",
+      "cited_by_count": 1171,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1980, cited=1,171) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2128283555",
       "title": "Flow Control: A Comparative Survey",
       "year": 1980,
@@ -15747,6 +15817,20 @@
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=2,012); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2950884861",
+      "title": "Multibond reactions cannot normally be synchronous",
+      "year": 1984,
+      "domain": "Chemistry & Materials",
+      "authors": "Michael J. S. Dewar",
+      "doi": "10.1021/ja00313a042",
+      "cited_by_count": 407,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1984, cited=407) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4210300416",
       "title": "Probabilistic encryption",
       "authors": "Shafi Goldwasser; Silvio Micali",
@@ -16885,6 +16969,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1986, cited=173) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029793661",
+      "title": "Mechanism of the Diels-Alder reaction: reactions of butadiene with ethylene and cyanoethylenes",
+      "year": 1986,
+      "domain": "Chemistry & Materials",
+      "authors": "Michael J. S. Dewar; Santiago Olivella; James J. P. Stewart",
+      "doi": "10.1021/ja00279a018",
+      "cited_by_count": 358,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1986, cited=358) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2043801088",
@@ -81080,6 +81178,62 @@
     {
       "source": "OA_W2052330087",
       "target": "OA_W1642457845",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4210980289",
+      "target": "OA_W1515004291",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2146256869",
+      "target": "OA_W1515004291",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008844584",
+      "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111485304",
+      "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060943125",
+      "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4245503216",
+      "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2950884861",
+      "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029793661",
+      "target": "OA_W170992918",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

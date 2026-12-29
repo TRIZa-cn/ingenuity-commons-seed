@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T07:34:36Z",
+  "generatedAt": "2026-12-29T07:45:18Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3508,
-    "totalEdges": 4500,
+    "totalNodes": 3518,
+    "totalEdges": 4512,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1766,
-    "completedRounds": 321,
-    "lastUpdatedAt": "2026-12-29T07:34:36Z"
+    "swarmNodes": 1776,
+    "completedRounds": 322,
+    "lastUpdatedAt": "2026-12-29T07:45:18Z"
   },
   "nodes": [
     {
@@ -2702,6 +2702,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=606) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1549825490",
+      "title": "CHROMATOGRAPHY OF AMINO ACIDS ON SULFONATED POLYSTYRENE RESINS",
+      "year": 1951,
+      "domain": "Biology & Med",
+      "authors": "Stanford Moore; William H. Stein",
+      "doi": "10.1016/s0021-9258(19)77791-6",
+      "cited_by_count": 1602,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1951, cited=1,602) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991328494",
       "title": "The Effect of a Magnetic Field on Electrons in a Periodic Potential",
       "year": 1951,
@@ -3341,6 +3355,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=283) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1553854484",
+      "title": "PROCEDURES FOR THE CHROMATOGRAPHIC DETERMINATION OF AMINO ACIDS ON FOUR PER CENT CROSS-LINKED SULFONATED POLYSTYRENE RESINS",
+      "year": 1954,
+      "domain": "Biology & Med",
+      "authors": "Stanford Moore; William H. Stein",
+      "doi": "10.1016/s0021-9258(18)71177-0",
+      "cited_by_count": 846,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1954, cited=846) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1625910593",
       "title": "High-Temperature Equation of State by a Perturbation Method. I. Nonpolar Gases",
       "year": 1954,
@@ -3353,6 +3381,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1954, cited=3,530) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1767907712",
+      "title": "Chromatographic determination of cystine as cysteic acid",
+      "year": 1954,
+      "domain": "Biology & Med",
+      "authors": "Eric Schram; S. Moore; E. J. Bigwood",
+      "doi": "10.1042/bj0570033",
+      "cited_by_count": 773,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1954, cited=773) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1969285894",
@@ -5765,6 +5807,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=3,498); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1484221965",
+      "title": "On the Determination of Cystine as Cysteic Acid",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Stanford Moore",
+      "doi": "10.1016/s0021-9258(19)83985-6",
+      "cited_by_count": 3301,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1963, cited=3,301) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1519425272",
@@ -27620,6 +27676,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=753); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1608218663",
+      "title": "The complete genome sequence of the hyperthermophilic, sulphate-reducing archaeon Archaeoglobus fulgidus",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Hans‐Peter Klenk; Rebecca A. Clayton; Jean-François Tomb; Owen R. White; Karen E. Nelson",
+      "doi": "10.1038/37052",
+      "cited_by_count": 1584,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=1,584) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1623047895",
       "title": "Gate Control of Spin-Orbit Interaction in an Inverted I n0.53 G a0.47 As/I n0.52 A l0.48 As Heterostructure",
       "year": 1997,
@@ -27715,6 +27785,34 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 131,
       "summary": "Round-131 TopAncestor (Hardware; cited_by=3,688); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1845321470",
+      "title": "DNA glycosylases in the base excision repair of DNA",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Hans Einar Krokan; Rune Standal; Geir Slupphaug",
+      "doi": "10.1042/bj3250001",
+      "cited_by_count": 1042,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=1,042) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1926303070",
+      "title": "Genomic sequence of a Lyme disease spirochaete, Borrelia burgdorferi",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Claire M. Fraser; Sherwood Casjens; Wai Mun Huang; Granger G. Sutton III; Rebecca A. Clayton",
+      "doi": "10.1038/37551",
+      "cited_by_count": 2399,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1997, cited=2,399) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1964484426",
@@ -28460,6 +28558,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=506) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1569904835",
+      "title": "The genome sequence of Rickettsia prowazekii and the origin of mitochondria",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Siv G. E. Andersson; Alireza Zomorodipour; Jan O. Andersson; Thomas Sicheritz‐Pontén; U. Cecilia M. Alsmark",
+      "doi": "10.1038/24094",
+      "cited_by_count": 1986,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=1,986) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1615371353",
       "title": "Nanocomposite polymer electrolytes for lithium batteries",
       "authors": "Fausto Croce; Giovanni Battista Appetecchi; Lorenzo Persi et al.",
@@ -28488,6 +28600,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1998, cited=1,555) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1627698625",
+      "title": "The complete genome of the hyperthermophilic bacterium Aquifex aeolicus",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Gerard Deckert; Patrick V. Warren; Terry Gaasterland; William G. Young; Anna L. Lenox",
+      "doi": "10.1038/32831",
+      "cited_by_count": 1269,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=1,269) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1646294624",
@@ -29546,6 +29672,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 155,
       "summary": "Round-155 TopAncestor (Systems & Standards; cited_by=1,648); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1669459870",
+      "title": "Evidence for lateral gene transfer between Archaea and Bacteria from genome sequence of Thermotoga maritima",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Karen E. Nelson; Rebecca A. Clayton; Steven R. Gill; Michelle L. Gwinn; Robert J. Dodson",
+      "doi": "10.1038/20601",
+      "cited_by_count": 1718,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=1,718) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1677747913",
@@ -84832,6 +84972,90 @@
     {
       "source": "OA_W257503886",
       "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1484221965",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1567804644",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1549825490",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1553854484",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1767907712",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487306980",
+      "target": "OA_W61918926",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1926303070",
+      "target": "OA_W1490937614",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1569904835",
+      "target": "OA_W1490937614",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1669459870",
+      "target": "OA_W1490937614",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1608218663",
+      "target": "OA_W1490937614",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1627698625",
+      "target": "OA_W1490937614",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1845321470",
+      "target": "OA_W1490937614",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

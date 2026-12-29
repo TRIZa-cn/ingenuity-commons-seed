@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T14:49:34Z",
+  "generatedAt": "2026-12-29T14:59:58Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4861,
-    "totalEdges": 6252,
+    "totalNodes": 4872,
+    "totalEdges": 6264,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3119,
-    "completedRounds": 367,
-    "lastUpdatedAt": "2026-12-29T14:49:34Z"
+    "swarmNodes": 3130,
+    "completedRounds": 368,
+    "lastUpdatedAt": "2026-12-29T14:59:58Z"
   },
   "nodes": [
     {
@@ -12285,6 +12285,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=320) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2042704496",
+      "title": "IN VIVO BEHAVIOR OF I131-FIBRINOGEN",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Arthur Sproul McFarlane",
+      "doi": "10.1172/jci104721",
+      "cited_by_count": 505,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1963, cited=505) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049942702",
       "title": "The structure and total synthesis of valinomycin",
       "year": 1963,
@@ -13349,6 +13363,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=993) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1977822596",
+      "title": "A class of methods for solving nonlinear simultaneous equations",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "C. G. Broyden",
+      "doi": "10.1090/s0025-5718-1965-0198670-6",
+      "cited_by_count": 3517,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=3,517) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983902487",
       "title": "Catecholamine excretion and cardiac stores of norepinephrine in congestive heart failure",
       "year": 1965,
@@ -13667,6 +13695,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 57,
       "summary": "Round-57 TopAncestor (Computing & AI; OpenAlex cited_by=17,894); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2062462241",
+      "title": "Frequency of Pulmonary Thromboembolism in Man",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "David G. Freiman; Joe Suyemoto; Stanford Wessler",
+      "doi": "10.1056/nejm196506172722406",
+      "cited_by_count": 294,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1965, cited=294) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2064797716",
@@ -14198,6 +14240,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1966, cited=577) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1969811075",
+      "title": "Minimization of functions having Lipschitz continuous first partial derivatives",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Larry Armijo",
+      "doi": "10.2140/pjm.1966.16.1",
+      "cited_by_count": 2692,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1966, cited=2,692) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1972077715",
@@ -16446,6 +16502,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=249) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2097387859",
+      "title": "The detection of venous thrombosis of the legs using 125I-labelled fibrinogen",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "authors": "Charles Flanc; Vijay V. Kakkar; Maxine Clarke",
+      "doi": "10.1002/bjs.1800551007",
+      "cited_by_count": 491,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1968, cited=491) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2103819762",
       "title": "Global Structure of the Kerr Family of Gravitational Fields",
       "year": 1968,
@@ -16733,6 +16803,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=270) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1964211461",
+      "title": "NATURAL HISTORY OF POSTOPERATIVE DEEP-VEIN THROMBOSIS",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "V V Kakkar; C T Howe; Charles Flanc; Maxine Clarke",
+      "doi": "10.1016/s0140-6736(69)90002-6",
+      "cited_by_count": 955,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=955) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966502880",
       "title": "Estimating the components of a mixture of normal distributions",
       "year": 1969,
@@ -16845,6 +16929,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1969, cited=155) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1988849934",
+      "title": "Convergence Conditions for Ascent Methods",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Philip Wolfe",
+      "doi": "10.1137/1011036",
+      "cited_by_count": 1488,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1969, cited=1,488) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990451546",
@@ -17003,6 +17101,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 51,
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=2,504); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2025178523",
+      "title": "Treatment of Deep Vein Thrombosis. A Trial of Heparin, Streptokinase, and Arvin",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "V V Kakkar; Charles Flanc; C T Howe; Margaret O’Shea; P.T. Flute",
+      "doi": "10.1136/bmj.1.5647.806",
+      "cited_by_count": 276,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=276) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026575291",
@@ -17662,6 +17774,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=2,513) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1966539012",
+      "title": "Unified approach to quadratically convergent algorithms for function minimization",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "H. Y. Huang",
+      "doi": "10.1007/bf00927440",
+      "cited_by_count": 626,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=626) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966932096",
       "title": "Estimation of Heteroscedastic Variances in Linear Models",
       "year": 1970,
@@ -18084,6 +18210,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1970, cited=5,336) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2082143091",
+      "title": "125I-LABELLED FIBRINOGEN TEST ADAPTED FOR ROUTINE SCREENING FOR DEEP-VEIN THROMBOSIS",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "V V Kakkar; Andrew N Nicolaides; J. T. G. Renney; John Friend; Maxine Clarke",
+      "doi": "10.1016/s0140-6736(70)90769-5",
+      "cited_by_count": 259,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1970, cited=259) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2098644398",
@@ -18765,6 +18905,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1971, cited=134) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2012960907",
+      "title": "Convergence Conditions for Ascent Methods. II: Some Corrections",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Philip Wolfe",
+      "doi": "10.1137/1013035",
+      "cited_by_count": 695,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=695) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017417570",
@@ -115961,6 +116115,90 @@
     {
       "source": "OA_W1985782474",
       "target": "OA_W2081593922",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964211461",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042704496",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2097387859",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062462241",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025178523",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082143091",
+      "target": "OA_W1554127422",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005136695",
+      "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977822596",
+      "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969811075",
+      "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988849934",
+      "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012960907",
+      "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966539012",
+      "target": "OA_W2062294426",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

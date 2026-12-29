@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T15:09:40Z",
+  "generatedAt": "2026-12-29T15:19:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4880,
-    "totalEdges": 6276,
+    "totalNodes": 4890,
+    "totalEdges": 6287,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3138,
-    "completedRounds": 369,
-    "lastUpdatedAt": "2026-12-29T15:09:40Z"
+    "swarmNodes": 3148,
+    "completedRounds": 370,
+    "lastUpdatedAt": "2026-12-29T15:19:34Z"
   },
   "nodes": [
     {
@@ -3984,6 +3984,20 @@
       "summary": "Swarm-ingested landmark (1943, cited=9,405) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2321541861",
+      "title": "On the Statistical Treatment of Linear Stochastic Difference Equations",
+      "year": 1943,
+      "domain": "World Models",
+      "authors": "Henry B. Mann; Abraham Wald",
+      "doi": "10.2307/1905674",
+      "cited_by_count": 814,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1943, cited=814) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2602148597",
       "title": "THE ELECTRICAL ACTIVITY OF A THALAMOCORTICAL RELAY SYSTEM",
       "year": 1943,
@@ -4512,6 +4526,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1946, cited=5,160) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2524449277",
+      "title": "Mathematical Methods of Statistics (PMS-9)",
+      "year": 1946,
+      "domain": "World Models",
+      "authors": "Harald Cramér",
+      "doi": "10.1515/9781400883868",
+      "cited_by_count": 2774,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1946, cited=2,774) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W38403571",
@@ -5835,6 +5863,20 @@
       "summary": "Swarm-ingested landmark (1950, cited=2,648) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2049917002",
+      "title": "Stochastic processes and statistical inference",
+      "year": 1950,
+      "domain": "World Models",
+      "authors": "Ulf Grenander",
+      "doi": "10.1007/bf02590638",
+      "cited_by_count": 465,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1950, cited=465) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2062488264",
       "title": "The Separation of Adenosine Polyphosphates by Ion Exchange and Paper Chromatography",
       "year": 1950,
@@ -7032,6 +7074,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1953, cited=210) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1997927852",
+      "title": "Estimation and information in stationary time series",
+      "year": 1953,
+      "domain": "World Models",
+      "authors": "Peter Whittle",
+      "doi": "10.1007/bf02590998",
+      "cited_by_count": 686,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1953, cited=686) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1998495461",
@@ -11625,6 +11681,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=175) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2044121814",
+      "title": "Partitioning procedures for solving mixed-variables programming problems",
+      "year": 1962,
+      "domain": "World Models",
+      "authors": "J.F. Benders",
+      "doi": "10.1007/bf01386316",
+      "cited_by_count": 5139,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1962, cited=5,139) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053742475",
       "title": "SEMICONDUCTOR MASER OF GaAs",
       "year": 1962,
@@ -12381,6 +12451,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1963, cited=1,473) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2127470768",
+      "title": "Linear Programming and Extensions",
+      "year": 1963,
+      "domain": "World Models",
+      "authors": "George Bernard Dantzig",
+      "doi": "10.7249/r366",
+      "cited_by_count": 8251,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1963, cited=8,251) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2148347826",
@@ -13755,6 +13839,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 132,
       "summary": "Round-132 TopAncestor (Computing & AI; cited_by=1,744); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2082656177",
+      "title": "Quasilinearization and nonlinear boundary-value problems",
+      "year": 1965,
+      "domain": "World Models",
+      "authors": "Richard Ernest Bellman; Robert E. Kalaba",
+      "doi": null,
+      "cited_by_count": 1510,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=1,510) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2094227853",
@@ -18084,6 +18182,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=404) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2045699373",
+      "title": "Elements of Large-Scale Mathematical Programming Part I: Concepts",
+      "year": 1970,
+      "domain": "World Models",
+      "authors": "Arthur M. Geoffrion",
+      "doi": "10.1287/mnsc.16.11.652",
+      "cited_by_count": 351,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=351) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050164606",
       "title": "Tight Binding and Transition-Metal Superconductivity",
       "year": 1970,
@@ -18238,6 +18350,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1970, cited=1,702) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2108175518",
+      "title": "Primal Resource-Directive Approaches for Optimizing Nonlinear Decomposable Systems",
+      "year": 1970,
+      "domain": "World Models",
+      "authors": "Arthur M. Geoffrion",
+      "doi": "10.1287/opre.18.3.375",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=157) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2123845384",
@@ -19249,6 +19375,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1971, cited=286) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2107367810",
+      "title": "Duality in Nonlinear Programming: A Simplified Applications-Oriented Development",
+      "year": 1971,
+      "domain": "World Models",
+      "authors": "Arthur M. Geoffrion",
+      "doi": "10.1137/1013001",
+      "cited_by_count": 365,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=365) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2107668593",
@@ -116395,6 +116535,83 @@
     {
       "source": "OA_W1964777250",
       "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2127470768",
+      "target": "OA_W2061962896",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2044121814",
+      "target": "OA_W2061962896",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2107367810",
+      "target": "OA_W2061962896",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045699373",
+      "target": "OA_W2061962896",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108175518",
+      "target": "OA_W2061962896",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2524449277",
+      "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994368767",
+      "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082656177",
+      "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2321541861",
+      "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997927852",
+      "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049917002",
+      "target": "OA_W2397440404",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

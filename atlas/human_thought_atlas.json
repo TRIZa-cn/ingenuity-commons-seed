@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T18:49:42Z",
+  "generatedAt": "2026-12-29T18:59:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5051,
-    "totalEdges": 6490,
+    "totalNodes": 5056,
+    "totalEdges": 6498,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3309,
-    "completedRounds": 389,
-    "lastUpdatedAt": "2026-12-29T18:49:42Z"
+    "swarmNodes": 3314,
+    "completedRounds": 390,
+    "lastUpdatedAt": "2026-12-29T18:59:26Z"
   },
   "nodes": [
     {
@@ -9097,6 +9097,20 @@
       "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=290); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2171369888",
+      "title": "Introduction To Numerical Analysis",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Francis B. Hildebrand",
+      "doi": null,
+      "cited_by_count": 2264,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1956, cited=2,264) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2230232462",
       "title": "Structure of the Proton",
       "authors": "E. E. Chambers; Robert Hofstadter",
@@ -14005,6 +14019,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1965, cited=587) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1965673217",
+      "title": "Quantitative analysis of cat retinal ganglion cell response to visual stimuli",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "R.W. Rodieck",
+      "doi": "10.1016/0042-6989(65)90033-7",
+      "cited_by_count": 886,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=886) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976168084",
@@ -22733,6 +22761,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=236) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2047496335",
+      "title": "Sequence regularity and geometry of orientation columns in the monkey striate cortex",
+      "year": 1974,
+      "domain": "Math & GameTheory",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1002/cne.901580304",
+      "cited_by_count": 1143,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1974, cited=1,143) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2059372149",
       "title": "Linear models in decision making.",
       "year": 1974,
@@ -28021,6 +28063,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=678) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2029683515",
+      "title": "Two-dimensional spectral analysis of cortical receptive field profiles",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "John G. Daugman",
+      "doi": "10.1016/0042-6989(80)90065-6",
+      "cited_by_count": 1382,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1980, cited=1,382) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2030120132",
       "title": "Beyond Adversary Democracy",
       "year": 1980,
@@ -29843,6 +29899,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1982, cited=250) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2027914108",
+      "title": "The orientation and direction selectivity of cells in macaque visual cortex",
+      "year": 1982,
+      "domain": "Math & GameTheory",
+      "authors": "Russell L. De Valois; E. William Yund; Norva Hepler",
+      "doi": "10.1016/0042-6989(82)90112-2",
+      "cited_by_count": 856,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1982, cited=856) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029139248",
@@ -120287,6 +120357,62 @@
     {
       "source": "OA_W1965272462",
       "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999908130",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029683515",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047496335",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022491393",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965673217",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027914108",
+      "target": "OA_W2006500012",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2316564661",
+      "target": "OA_W4231147569",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2171369888",
+      "target": "OA_W4231147569",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

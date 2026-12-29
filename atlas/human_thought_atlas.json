@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T16:10:00Z",
+  "generatedAt": "2026-12-29T16:19:43Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4927,
-    "totalEdges": 6329,
+    "totalNodes": 4932,
+    "totalEdges": 6338,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3185,
-    "completedRounds": 374,
-    "lastUpdatedAt": "2026-12-29T16:10:00Z"
+    "swarmNodes": 3190,
+    "completedRounds": 375,
+    "lastUpdatedAt": "2026-12-29T16:19:43Z"
   },
   "nodes": [
     {
@@ -1015,6 +1015,20 @@
       "summary": "Swarm-ingested landmark (1926, cited=302) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2883283267",
+      "title": "The impulses produced by sensory nerve endings: Part I",
+      "year": 1926,
+      "domain": "Math & GameTheory",
+      "authors": "E. D. Adrian",
+      "doi": "10.1113/jphysiol.1926.sp002273",
+      "cited_by_count": 555,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1926, cited=555) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W91905814",
       "title": "The Innervation of the Heart.",
       "year": 1926,
@@ -1549,6 +1563,20 @@
       "summary": "Swarm-ingested landmark (1931, cited=191) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2168890118",
+      "title": "Potential changes in the isolated brain stem of the goldfish",
+      "year": 1931,
+      "domain": "Math & GameTheory",
+      "authors": "E. D. Adrian; F. J. J. Buytendijk",
+      "doi": "10.1113/jphysiol.1931.sp002720",
+      "cited_by_count": 210,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1931, cited=210) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W49863381",
       "title": "THE ANALYSIS OF WHOLE BLOOD",
       "year": 1931,
@@ -1673,6 +1701,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1932, cited=165) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2159474374",
+      "title": "Discharges in mammalian sympathetic nerves",
+      "year": 1932,
+      "domain": "Math & GameTheory",
+      "authors": "E. D. Adrian; Detlev W. Bronk; Gilbert Phillips",
+      "doi": "10.1113/jphysiol.1932.sp002832",
+      "cited_by_count": 490,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1932, cited=490) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2222848192",
@@ -10276,6 +10318,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=2,724) via antig-thinkpad."
     },
     {
+      "id": "OA_W4231147569",
+      "title": "VARIABLE METRIC METHOD FOR MINIMIZATION",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "William C. Davidon",
+      "doi": "10.2172/4222000",
+      "cited_by_count": 217,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1959, cited=217) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4244389201",
       "title": "Progress in Inorganic Chemistry",
       "year": 1959,
@@ -14874,6 +14930,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1966, cited=65) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2318609557",
+      "title": "A Comparison of Several Current Optimization Methods, and the use of Transformations in Constrained Problems",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Michael J. Box",
+      "doi": "10.1093/comjnl/9.1.67",
+      "cited_by_count": 479,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1966, cited=479) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2327882707",
@@ -117424,6 +117494,69 @@
     {
       "source": "OA_W1600506198",
       "target": "OA_W2522448907",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2883283267",
+      "target": "OA_W2035550723",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2159474374",
+      "target": "OA_W2035550723",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2168890118",
+      "target": "OA_W2035550723",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022772618",
+      "target": "OA_W2005136695",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038210983",
+      "target": "OA_W2005136695",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977822596",
+      "target": "OA_W2005136695",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026393324",
+      "target": "OA_W2005136695",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2318609557",
+      "target": "OA_W2005136695",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4231147569",
+      "target": "OA_W2005136695",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T17:29:48Z",
+  "generatedAt": "2026-12-29T17:39:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4982,
-    "totalEdges": 6399,
+    "totalNodes": 4990,
+    "totalEdges": 6410,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3240,
-    "completedRounds": 381,
-    "lastUpdatedAt": "2026-12-29T17:29:48Z"
+    "swarmNodes": 3248,
+    "completedRounds": 382,
+    "lastUpdatedAt": "2026-12-29T17:39:46Z"
   },
   "nodes": [
     {
@@ -4066,6 +4066,20 @@
       "summary": "Swarm-ingested landmark (1943, cited=454) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2016859302",
+      "title": "Variational methods for the solution of problems of equilibrium and vibrations",
+      "year": 1943,
+      "domain": "World Models",
+      "authors": "Richard Courant",
+      "doi": "10.1090/s0002-9904-1943-07818-4",
+      "cited_by_count": 2632,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1943, cited=2,632) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047439171",
       "title": "Theory of the Elastic Properties of Rubber",
       "year": 1943,
@@ -4249,6 +4263,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1944, cited=514) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2256578114",
+      "title": "A method for the solution of certain non-linear problems in least squares",
+      "year": 1944,
+      "domain": "World Models",
+      "authors": "Kenneth Levenberg",
+      "doi": "10.1090/qam/10666",
+      "cited_by_count": 16171,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1944, cited=16,171) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2337435969",
@@ -6556,6 +6584,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1951, cited=10,623) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W4242186041",
+      "title": "On the Experimental Attainment of Optimum Conditions",
+      "year": 1951,
+      "domain": "World Models",
+      "authors": "George E. P. Box; Kerry Wilson",
+      "doi": "10.1111/j.2517-6161.1951.tb00067.x",
+      "cited_by_count": 6314,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1951, cited=6,314) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W612266680",
@@ -10780,6 +10822,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1960, cited=429) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2037090034",
+      "title": "Gradient Theory of Optimal Flight Paths",
+      "year": 1960,
+      "domain": "World Models",
+      "authors": "Henry J. Kelley",
+      "doi": "10.2514/8.5282",
+      "cited_by_count": 821,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1960, cited=821) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2045255985",
@@ -39865,6 +39921,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=2,699) via antig-thinkpad."
     },
     {
+      "id": "OA_W2003701638",
+      "title": "A new perspective on constrained motion",
+      "year": 1992,
+      "domain": "World Models",
+      "authors": "Firdaus E. Udwadia; Robert E. Kalaba",
+      "doi": "10.1098/rspa.1992.0158",
+      "cited_by_count": 474,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1992, cited=474) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2005718243",
       "title": "Methods to measure properties of slow-scan CCD cameras for electron detection",
       "year": 1992,
@@ -46913,6 +46983,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=364) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2029294123",
+      "title": "A New Algebraic Rigid-Body Collision Law Based on Impulse Space Considerations",
+      "year": 1998,
+      "domain": "World Models",
+      "authors": "Anindya Chatterjee; Andy L. Ruina",
+      "doi": "10.1115/1.2791938",
+      "cited_by_count": 208,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1998, cited=208) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2032113267",
       "title": "Analysis of multivariate probit models",
       "year": 1998,
@@ -51359,6 +51443,20 @@
       "summary": "Swarm-ingested landmark (2002, cited=1,745) via antig-thinkpad."
     },
     {
+      "id": "OA_W2069671092",
+      "title": "Interior Methods for Nonlinear Optimization",
+      "year": 2002,
+      "domain": "World Models",
+      "authors": "Anders L. Forsgren; Philip E. Gill; Margaret H. Wright",
+      "doi": "10.1137/s0036144502414942",
+      "cited_by_count": 900,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (2002, cited=900) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2070493638",
       "title": "Stochastic gradient boosting",
       "authors": "Jerome H. Friedman",
@@ -54326,6 +54424,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2005, cited=930) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2071307076",
+      "title": "Computer optimization of a minimal biped model discovers walking and running",
+      "year": 2005,
+      "domain": "World Models",
+      "authors": "Manoj Srinivasan; Andy L. Ruina",
+      "doi": "10.1038/nature04113",
+      "cited_by_count": 696,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2005, cited=696) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2072544276",
@@ -118684,6 +118796,83 @@
     {
       "source": "OA_W2123355614",
       "target": "OA_W1969728959",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069671092",
+      "target": "OA_W2102883217",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085897137",
+      "target": "OA_W2102883217",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071307076",
+      "target": "OA_W2102883217",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003701638",
+      "target": "OA_W2102883217",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029294123",
+      "target": "OA_W2102883217",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2256578114",
+      "target": "OA_W1019198162",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2316564661",
+      "target": "OA_W1019198162",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4242186041",
+      "target": "OA_W1019198162",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016859302",
+      "target": "OA_W1019198162",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2143101939",
+      "target": "OA_W1019198162",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037090034",
+      "target": "OA_W1019198162",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

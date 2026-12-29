@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T18:09:25Z",
+  "generatedAt": "2026-12-29T18:19:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5016,
-    "totalEdges": 6442,
+    "totalNodes": 5025,
+    "totalEdges": 6454,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3274,
-    "completedRounds": 385,
-    "lastUpdatedAt": "2026-12-29T18:09:25Z"
+    "swarmNodes": 3283,
+    "completedRounds": 386,
+    "lastUpdatedAt": "2026-12-29T18:19:53Z"
   },
   "nodes": [
     {
@@ -16708,6 +16708,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1968, cited=748) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1582796640",
+      "title": "Chapter 4 Low-Resistance Junctions Between Cells in Embryos and Tissue Culture",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "authors": "Edwin J. Furshpan; David D. Potter",
+      "doi": "10.1016/s0070-2153(08)60352-x",
+      "cited_by_count": 371,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1968, cited=371) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1588678505",
@@ -34073,6 +34087,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=1,126) via antig-thinkpad."
     },
     {
+      "id": "OA_W1527979595",
+      "title": "A strategy for the rapid multiple alignment of protein sequences. Confidence levels from tertiary structure comparisons",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "Geoffrey John Barton; Michael J.E. Sternberg",
+      "doi": "10.1016/0022-2836(87)90316-0",
+      "cited_by_count": 520,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=520) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1541453080",
       "title": "Attention and Performance XII: The Psychology of Reading",
       "authors": "Max Coltheart",
@@ -37668,6 +37696,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=723) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1558365920",
+      "title": "[5] Rapid and sensitive sequence comparison with FASTP and FASTA",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "William R. Pearson",
+      "doi": "10.1016/0076-6879(90)83007-v",
+      "cited_by_count": 2164,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=2,164) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1589812083",
       "title": "Calculation of conformational ensembles from potentials of mena force",
       "year": 1990,
@@ -37850,6 +37892,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=776) via antig-thinkpad."
     },
     {
+      "id": "OA_W1977741565",
+      "title": "Connexin family of gap junction proteins",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Eric C. Beyer; David L. Paul; Daniel A. Goodenough",
+      "doi": "10.1007/bf01868459",
+      "cited_by_count": 615,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=615) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1979981202",
       "title": "A POU-domain transcription factor in early stem cells and germ cells of the mammalian embryo",
       "year": 1990,
@@ -37862,6 +37918,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1990, cited=1,086) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1986240433",
+      "title": "Patterned Activity, Synaptic Convergence, And The NMDA Receptor In Developing Visual Pathways",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Martha Constantine‐Paton; Hollis T. Cline; Elizabeth A. Debski",
+      "doi": "10.1146/annurev.ne.13.030190.001021",
+      "cited_by_count": 816,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1990, cited=816) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990266314",
@@ -39017,6 +39087,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=1,017) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1988316236",
+      "title": "Gap junctions: New tools, new answers, new questions",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "authors": "Michael V. L. Bennett; Luis Carlos Barrio; Thaddeus A. Bargiello; David Conover Spray; Elliot L. Hertzberg",
+      "doi": "10.1016/0896-6273(91)90241-q",
+      "cited_by_count": 1064,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1991, cited=1,064) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991544298",
       "title": "Organic Molecular Soft Ferromagnetism in a Fullerene C 60",
       "year": 1991,
@@ -39139,6 +39223,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1991, cited=1,139) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2003564852",
+      "title": "Many diverse types of retinal neurons show tracer coupling when injected with biocytin or Neurobiotin",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "authors": "David I. Vaney",
+      "doi": "10.1016/0304-3940(91)90024-n",
+      "cited_by_count": 416,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1991, cited=416) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2004737002",
@@ -39996,6 +40094,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1992, cited=11,827) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1958166723",
+      "title": "Dopaminergic modulation of gap junction permeability between amacrine cells in mammalian retina",
+      "year": 1992,
+      "domain": "Biology & Med",
+      "authors": "Edith C. G. M. Hampson; David I. Vaney; Reto Weiler",
+      "doi": "10.1523/jneurosci.12-12-04911.1992",
+      "cited_by_count": 363,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=363) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1966186271",
@@ -48098,6 +48210,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1999, cited=3,348) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1593454066",
+      "title": "Structural genomics: beyond the Human Genome Project",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Stephen Kevin Burley; Steven C. Almo; J.B. Bonanno; Malcolm S. Capel; Mark R. Chance",
+      "doi": "10.1038/13783",
+      "cited_by_count": 424,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=424) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1594794537",
@@ -119461,6 +119587,90 @@
     {
       "source": "OA_W2087231921",
       "target": "OA_W2121123255",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988316236",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986240433",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977741565",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003564852",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1582796640",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1958166723",
+      "target": "OA_W2056482899",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508885706",
+      "target": "OA_W2114520383",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1558365920",
+      "target": "OA_W2114520383",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1589812083",
+      "target": "OA_W2114520383",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1495099700",
+      "target": "OA_W2114520383",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1527979595",
+      "target": "OA_W2114520383",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1593454066",
+      "target": "OA_W2114520383",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

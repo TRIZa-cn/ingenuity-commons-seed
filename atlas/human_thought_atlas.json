@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T20:29:29Z",
+  "generatedAt": "2026-12-29T20:39:50Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5127,
-    "totalEdges": 6595,
+    "totalNodes": 5137,
+    "totalEdges": 6607,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3385,
-    "completedRounds": 399,
-    "lastUpdatedAt": "2026-12-29T20:29:29Z"
+    "swarmNodes": 3395,
+    "completedRounds": 400,
+    "lastUpdatedAt": "2026-12-29T20:39:50Z"
   },
   "nodes": [
     {
@@ -26474,6 +26474,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=538); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W150223756",
+      "title": "ON DATA BANKS AND PRIVACY HOMOMORPHISMS",
+      "year": 1978,
+      "domain": "Cybersecurity",
+      "authors": "Ronald L. Rivest; Michael L. Dertouzos",
+      "doi": null,
+      "cited_by_count": 3076,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=3,076) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1509443229",
       "title": "Systolic Arrays for (VLSI).",
       "authors": "H. T. Kung; Charles E. Leiserson",
@@ -34709,6 +34723,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1986, cited=176) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2117362057",
+      "title": "How to construct random functions",
+      "year": 1986,
+      "domain": "Cybersecurity",
+      "authors": "Oded Goldreich; Shafi Goldwasser; Silvio Micali",
+      "doi": "10.1145/6490.6503",
+      "cited_by_count": 2414,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=2,414) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134748213",
@@ -44202,6 +44230,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=1,416) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1513040830",
+      "title": "Microsatellite instability and mutations of the transforming growth factor beta type II receptor gene in colorectal cancer.",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "authors": "Ramon E. Parsons; Lois L. Myeroff; B Liu; James K. V. Willson; Sanford D. Markowitz",
+      "doi": null,
+      "cited_by_count": 795,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1995, cited=795) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1522773084",
       "title": "Immunosuppression by Glucocorticoids: Inhibition of NF-κB Activity Through Induction of IκB Synthesis",
       "year": 1995,
@@ -46685,6 +46727,20 @@
       "summary": "Round-31 TopAncestor (Cybersecurity; OpenAlex cited_by=5,703); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2162653919",
+      "title": "The Exact Security of Digital Signatures-How to Sign with RSA and Rabin",
+      "year": 1996,
+      "domain": "Cybersecurity",
+      "authors": "Mihir Bellare; Phillip Rogaway",
+      "doi": "10.1007/3-540-68339-9_34",
+      "cited_by_count": 1096,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=1,096) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2164888389",
       "title": "High Q inductors for wireless applications in a complementary silicon bipolar process",
       "year": 1996,
@@ -46876,6 +46932,20 @@
       "summary": "Round-141 TopAncestor (Physics; cited_by=3,081); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1529816420",
+      "title": "Drosophila Mad binds to DNA and directly mediates activation of vestigial by Decapentaplegic",
+      "year": 1997,
+      "domain": "Cybersecurity",
+      "authors": "Jaeseob Kim; Kirby D. Johnson; Hui-Ju Chen; Sean B. Carroll; Allen S. Laughon",
+      "doi": "10.1038/40906",
+      "cited_by_count": 591,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=591) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1566114229",
       "title": "STING: A Statistical Information Grid Approach to Spatial Data Mining",
       "year": 1997,
@@ -46916,6 +46986,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-triz-lineage",
       "summary": "TRIZ lineage (design-root-ancestor, 1997, cited=2,731) via v-triz-lineage."
+    },
+    {
+      "id": "OA_W1589205472",
+      "title": "Collision-Free Accumulators and Fail-Stop Signature Schemes Without Trees",
+      "year": 1997,
+      "domain": "Cybersecurity",
+      "authors": "Niko Barić; Birgit Pfitzmann",
+      "doi": "10.1007/3-540-69053-0_33",
+      "cited_by_count": 650,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=650) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1595159159",
@@ -47011,6 +47095,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1997, cited=1,474) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1663371441",
+      "title": "TGF-β signalling from cell membrane to nucleus through SMAD proteins",
+      "year": 1997,
+      "domain": "Cybersecurity",
+      "authors": "Carl‐Henrik Heldin; Kohei Miyazono; Peter ten Dijke",
+      "doi": "10.1038/37284",
+      "cited_by_count": 4301,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=4,301) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1744779065",
@@ -47923,6 +48021,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1998, cited=184) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1533133582",
+      "title": "Smad3 and Smad4 cooperate with c-Jun/c-Fos to mediate TGF-β-induced transcription",
+      "year": 1998,
+      "domain": "Cybersecurity",
+      "authors": "Ying E. Zhang; Xin‐Hua Feng; Rik Derynck",
+      "doi": "10.1038/29814",
+      "cited_by_count": 913,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=913) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1546345004",
@@ -50307,6 +50419,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=465) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1513929030",
+      "title": "Nodal signalling in vertebrate development",
+      "year": 2000,
+      "domain": "Cybersecurity",
+      "authors": "Alexander F. Schier; Michael M. Shen",
+      "doi": "10.1038/35000126",
+      "cited_by_count": 592,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=592) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1514540900",
       "title": "A Toll-like receptor recognizes bacterial DNA",
       "authors": "Hiroaki Hemmi; Osamu Takeuchi; Taro Kawai et al.",
@@ -50447,6 +50573,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (2000, cited=727) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1606441445",
+      "title": "Heterozygous germline mutations in BMPR2, encoding a TGF-β receptor, cause familial primary pulmonary hypertension",
+      "year": 2000,
+      "domain": "Cybersecurity",
+      "authors": "Kirk B. Lane; Rajiv D. Machado; Michael W. Pauciulo; Jennifer R. Thomson; John A. Phillips III",
+      "doi": "10.1038/79226",
+      "cited_by_count": 1663,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2000, cited=1,663) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1607705556",
@@ -122086,6 +122226,90 @@
     {
       "source": "OA_W2398920029",
       "target": "OA_W2040989517",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2052267638",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W150223756",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2117362057",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005725110",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2162653919",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1589205472",
+      "target": "OA_W1594668186",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1663371441",
+      "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1606441445",
+      "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1533133582",
+      "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1513040830",
+      "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1513929030",
+      "target": "OA_W2009629707",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529816420",
+      "target": "OA_W2009629707",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

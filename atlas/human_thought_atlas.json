@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T09:39:30Z",
+  "generatedAt": "2026-12-29T09:49:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3598,
-    "totalEdges": 4616,
+    "totalNodes": 3610,
+    "totalEdges": 4628,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1856,
-    "completedRounds": 334,
-    "lastUpdatedAt": "2026-12-29T09:39:30Z"
+    "swarmNodes": 1868,
+    "completedRounds": 335,
+    "lastUpdatedAt": "2026-12-29T09:49:49Z"
   },
   "nodes": [
     {
@@ -11574,6 +11574,20 @@
       "summary": "Round-65 TopAncestor (World Models; OpenAlex cited_by=1,358); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1482605569",
+      "title": "Isolation of a High Affinity Calcium-binding Protein from Sarcoplasmic Reticulum",
+      "year": 1974,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Thomas J. Ostwald; David H. MacLennan",
+      "doi": "10.1016/s0021-9258(19)43026-3",
+      "cited_by_count": 449,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1974, cited=449) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1498862882",
       "title": "Primitive Culture: Researches Into the Development of Mythology, Philosophy, Religion, Art, and Custom",
       "year": 1974,
@@ -17407,6 +17421,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=648) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1563253655",
+      "title": "Adenine nucleotide stimulation of Ca2+-induced Ca2+ release in sarcoplasmic reticulum.",
+      "year": 1984,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gerhard Meissner",
+      "doi": "10.1016/s0021-9258(17)43361-8",
+      "cited_by_count": 398,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=398) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1592591612",
       "title": "An electronic structural model for the emitting MLCT excited states of Ru(bpy)32+ and Os(bpy)32+",
       "year": 1984,
@@ -18587,6 +18615,20 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W113046133",
+      "title": "Kinetics of rapid calcium release by sarcoplasmic reticulum. Effects of calcium, magnesium, and adenine nucleotides",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gerhard Meissner; Edward Darling; Julia Eveleth",
+      "doi": "10.1021/bi00349a033",
+      "cited_by_count": 527,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1986, cited=527) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1485300768",
       "title": "Possible highT c superconductivity in the Ba?La?Cu?O system",
       "authors": "Johannes Georg Bednorz; K. Alex M�ller",
@@ -18617,6 +18659,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=43,323); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1508885706",
+      "title": "The relation between the divergence of sequence and structure in proteins.",
+      "year": 1986,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Cyrus Chothia; Arthur M. Lesk",
+      "doi": "10.1002/j.1460-2075.1986.tb04288.x",
+      "cited_by_count": 2979,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1986, cited=2,979) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1511223926",
@@ -20303,6 +20359,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=233) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1493485729",
+      "title": "Reproducible high yield sequencing of proteins electrophoretically separated and transferred to an inert support.",
+      "year": 1988,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Malcolm Charles Moos; Nga Yen Nguyen; T Y Liu",
+      "doi": "10.1016/s0021-9258(18)68738-1",
+      "cited_by_count": 388,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1988, cited=388) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1506691924",
       "title": "Reflections on NoteCards: seven issues for the next generation of hypermedia systems",
       "year": 1988,
@@ -20315,6 +20385,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1988, cited=1,033) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1509611865",
+      "title": "Ca2+ binding effects on protein conformation and protein interactions of canine cardiac calsequestrin.",
+      "year": 1988,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Ryan D. Mitchell; Heather K.B. Simmerman; Larry R. Jones",
+      "doi": "10.1016/s0021-9258(19)57313-6",
+      "cited_by_count": 254,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1988, cited=254) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1511703107",
@@ -24079,6 +24163,20 @@
       "summary": "Round-141 TopAncestor (Physics; cited_by=1,944); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1589532501",
+      "title": "Primary structure and binding activity of the hnRNP U protein: binding RNA through RGG box.",
+      "year": 1992,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Megerditch Kiledjian; Gideon Dreyfuss",
+      "doi": "10.1002/j.1460-2075.1992.tb05331.x",
+      "cited_by_count": 726,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=726) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1589549454",
       "title": "The Computational Brain",
       "authors": "Patricia Smith Churchland; Terrence J. Sejnowski A B",
@@ -24686,6 +24784,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=1,943) via antig-thinkpad."
     },
     {
+      "id": "OA_W2085326980",
+      "title": "Primary structure and distribution of a novel ryanodine receptor/calcium release channel from rabbit brain",
+      "year": 1992,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Yoji Hakamata; Junichi Nakai; Hiroshi Takeshima; Keiji Imoto",
+      "doi": "10.1016/0014-5793(92)80941-9",
+      "cited_by_count": 522,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=522) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2087347434",
       "title": "A training algorithm for optimal margin classifiers",
       "authors": "Bernhard E. Boser; Isabelle Guyon; Vladimir N. Vapnik",
@@ -25201,6 +25313,20 @@
       "summary": "Round-128 TopAncestor (Physics; cited_by=1,124); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1980166477",
+      "title": "Inositol trisphosphate and calcium signalling",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Michael John Berridge",
+      "doi": "10.1038/361315a0",
+      "cited_by_count": 7414,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=7,414) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1987044546",
       "title": "Bénard Cells and Taylor Vortices",
       "year": 1993,
@@ -25556,6 +25682,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1993, cited=578) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W206588626",
+      "title": "The ryanodine receptor/Ca2+ release channel",
+      "year": 1993,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Peter Scottt McPherson; Kevin Peter Campbell",
+      "doi": "10.1016/s0021-9258(19)85166-9",
+      "cited_by_count": 421,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=421) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079029390",
@@ -26366,6 +26506,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 66,
       "summary": "Round-66 TopDescendant (World Models; OpenAlex cited_by=2,342); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2138450406",
+      "title": "Ryanodine Receptor/Ca2+ Release Channels and Their Regulation by Endogenous Effectors",
+      "year": 1994,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gerhard Meissner",
+      "doi": "10.1146/annurev.ph.56.030194.002413",
+      "cited_by_count": 1059,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=1,059) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2159028069",
@@ -28491,6 +28645,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 10,
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=34,380); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2915190566",
+      "title": "The PROSITE database, its status in 1995",
+      "year": 1996,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Amos Bairoch; Philipp Bücher; Kay Hofmann",
+      "doi": "10.1093/nar/24.1.189",
+      "cited_by_count": 1159,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=1,159) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3102266259",
@@ -86904,6 +87072,90 @@
     {
       "source": "OA_W60275550",
       "target": "OA_W2137291015",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508885706",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W113046133",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1482605569",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1563253655",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1493485729",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1509611865",
+      "target": "OA_W1525891657",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980166477",
+      "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2915190566",
+      "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2138450406",
+      "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1589532501",
+      "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085326980",
+      "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W206588626",
+      "target": "OA_W1985233638",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

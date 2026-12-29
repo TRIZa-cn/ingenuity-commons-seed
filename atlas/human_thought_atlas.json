@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T20:59:39Z",
+  "generatedAt": "2026-12-29T21:09:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5151,
-    "totalEdges": 6627,
+    "totalNodes": 5160,
+    "totalEdges": 6636,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3409,
-    "completedRounds": 402,
-    "lastUpdatedAt": "2026-12-29T20:59:39Z"
+    "swarmNodes": 3418,
+    "completedRounds": 403,
+    "lastUpdatedAt": "2026-12-29T21:09:38Z"
   },
   "nodes": [
     {
@@ -10255,6 +10255,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=72) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2264002775",
+      "title": "Absence of Diffusion in Certain Random Lattices",
+      "year": 1958,
+      "domain": "Physics",
+      "authors": "Philip Warren Anderson",
+      "doi": "10.1103/physrev.109.1492",
+      "cited_by_count": 15561,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1958, cited=15,561) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2501609791",
       "title": "Social class and mental illness: Community study.",
       "year": 1958,
@@ -13082,6 +13096,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=2,750) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2037230458",
+      "title": "The preparation and properties of some vanadium spinels",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Donald Burl Rogers; Ronald J. Arnott; Aaron Wold; John Bannister Goodenough",
+      "doi": "10.1016/0022-3697(63)90193-8",
+      "cited_by_count": 195,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1963, cited=195) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2040623864",
       "title": "On the Numerical Solution of Fredholm Integral Equations of the First Kind by the Inversion of the Linear System Produced by Quadrature",
       "year": 1963,
@@ -14645,6 +14673,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=593) via antig-thinkpad."
     },
     {
+      "id": "OA_W2055753426",
+      "title": "Preparation and Electrical Properties of Some Thiospinels",
+      "year": 1965,
+      "domain": "Physics",
+      "authors": "Robert J. Bouchard; P. A. Russo; Aaron Wold",
+      "doi": "10.1021/ic50027a019",
+      "cited_by_count": 218,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1965, cited=218) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2060621601",
       "title": "Programming languages for non-numeric processing---1: TMG---a syntax directed compiler",
       "authors": "Robert M. McClure",
@@ -15544,6 +15586,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1966, cited=198) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2043288415",
+      "title": "Breakdown of the Concentration Expansion for the Impurity Resistivity of Metals",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "James S. Langer; Timothy R. Neal",
+      "doi": "10.1103/physrevlett.16.984",
+      "cited_by_count": 250,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=250) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2045110236",
@@ -21236,6 +21292,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=2,354) via antig-thinkpad."
     },
     {
+      "id": "OA_W1970018403",
+      "title": "High-Temperature Superconductors, the First Ternary System",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "Bernd T. Matthias; Massimo Marezio; Ernest Corenzwit; A. S. Cooper; H. E. Barz",
+      "doi": "10.1126/science.175.4029.1465",
+      "cited_by_count": 275,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=275) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1972873979",
       "title": "Time-Oriented Patient Records and a Computer Databank",
       "year": 1972,
@@ -21584,6 +21654,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=3,366); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2048710809",
+      "title": "Numerical studies of localization in disordered systems",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "J. Edwards; D. J. Thouless",
+      "doi": "10.1088/0022-3719/5/8/007",
+      "cited_by_count": 789,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=789) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058200712",
@@ -23447,6 +23531,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=164) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2088245140",
+      "title": "Electrons in disordered systems and the theory of localization",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "D. J. Thouless",
+      "doi": "10.1016/0370-1573(74)90029-5",
+      "cited_by_count": 1836,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1974, cited=1,836) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2089229441",
       "title": "Photovoltaic and rectification properties of Al/Mg phthalocyanine/Ag Schottky-barrier cells",
       "year": 1974,
@@ -24206,6 +24304,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=227) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2016111063",
+      "title": "Conductivity and mobility edges for two-dimensional disordered systems",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Donald C. Licciardello; D. J. Thouless",
+      "doi": "10.1088/0022-3719/8/24/009",
+      "cited_by_count": 240,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=240) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2019709661",
       "title": "Discovery of a pulsar in a binary system",
       "authors": "Russell A Hulse; Joseph H. Taylor",
@@ -24952,6 +25064,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1976, cited=176) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1973981407",
+      "title": "Electrons in disordered systems. Scaling near the mobility edge",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "Franz Wegner",
+      "doi": "10.1007/bf01315248",
+      "cited_by_count": 556,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=556) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976271045",
@@ -122646,6 +122772,69 @@
     {
       "source": "OA_W1969419384",
       "target": "OA_W1558365920",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970018403",
+      "target": "OA_W26149222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055753426",
+      "target": "OA_W26149222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037230458",
+      "target": "OA_W26149222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2264002775",
+      "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088245140",
+      "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048710809",
+      "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973981407",
+      "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043288415",
+      "target": "OA_W2090813143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016111063",
+      "target": "OA_W2090813143",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T04:24:34Z",
+  "generatedAt": "2026-12-29T04:34:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3380,
-    "totalEdges": 4348,
+    "totalNodes": 3389,
+    "totalEdges": 4358,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1638,
-    "completedRounds": 304,
-    "lastUpdatedAt": "2026-12-29T04:24:34Z"
+    "swarmNodes": 1647,
+    "completedRounds": 305,
+    "lastUpdatedAt": "2026-12-29T04:34:33Z"
   },
   "nodes": [
     {
@@ -988,6 +988,20 @@
       "summary": "Swarm-ingested landmark (1934, cited=317) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2088914667",
+      "title": "Electrocardiograms that represent the potential variations of a single electrode",
+      "year": 1934,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Frank N. Wilson; Franklin D. Johnston; A.Garrard Macleod; Paul S. Barker",
+      "doi": "10.1016/s0002-8703(34)90093-4",
+      "cited_by_count": 428,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1934, cited=428) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2137591261",
       "title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
       "year": 1934,
@@ -1398,6 +1412,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1938, cited=2,516) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2045643943",
+      "title": "Standardization of precordial leads",
+      "year": 1938,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Arlie R. Barnes; Harold E.B. Pardee; Paul Dudley White; Frank N. Wilson; Charles C. Wolferth",
+      "doi": "10.1016/s0002-8703(38)90860-9",
+      "cited_by_count": 111,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1938, cited=111) via antig-thinkpad-v2."
     },
     {
       "id": "HS_KOYRE_1939",
@@ -3230,6 +3258,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1954, cited=282) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2070478193",
+      "title": "The image surface of a homogeneous torso",
+      "year": 1954,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Ernest Frank",
+      "doi": "10.1016/0002-8703(54)90196-9",
+      "cited_by_count": 170,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=170) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071497152",
@@ -36183,6 +36225,20 @@
       "summary": "Round-99 TopAncestor (Biology & Med; OpenAlex cited_by=2,372); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1974978266",
+      "title": "Detective quantum efficiency of electron area detectors in electron microscopy",
+      "year": 2009,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Greg McMullan; Shuzong Chen; Richard A. Henderson; A.R. Faruqi",
+      "doi": "10.1016/j.ultramic.2009.04.002",
+      "cited_by_count": 354,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2009, cited=354) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1979519462",
       "title": "Smart objects as building blocks for the Internet of things",
       "authors": "Gerd Kortuem; Fahim Kawsar; Vasughi Sundramoorthy et al.",
@@ -38501,6 +38557,20 @@
       "summary": "Swarm-ingested landmark (2012, cited=11,757) via antig-thinkpad."
     },
     {
+      "id": "OA_W1978288593",
+      "title": "Beam-induced motion of vitrified specimen on holey carbon film",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Axel F. Brilot; James Z. Chen; Anchi Cheng; Junhua Pan; Stephen C. Harrison",
+      "doi": "10.1016/j.jsb.2012.02.003",
+      "cited_by_count": 499,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2012, cited=499) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983485726",
       "title": "The economy of brain network organization",
       "authors": "Edward Thomas Bullmore; Olaf Sporns",
@@ -38515,6 +38585,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopDescendant (Biology & Med; OpenAlex cited_by=3,783); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1987905625",
+      "title": "Movies of Ice-Embedded Particles Enhance Resolution in Electron Cryo-Microscopy",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Melody G. Campbell; Anchi Cheng; Axel F. Brilot; Arne Moeller; Dmitry Lyumkis",
+      "doi": "10.1016/j.str.2012.08.026",
+      "cited_by_count": 354,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2012, cited=354) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990201348",
@@ -39912,6 +39996,20 @@
       "summary": "Round-123 TopAncestor (Cybersecurity; cited_by=593); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1552188451",
+      "title": "Three-dimensional structure of human γ-secretase",
+      "year": 2014,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Peilong Lu; Xiao‐chen Bai; Dan Ma; Tian Xie; Chuangye Yan",
+      "doi": "10.1038/nature13567",
+      "cited_by_count": 389,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (2014, cited=389) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1591801644",
       "title": "Recurrent Neural Network Regularization",
       "year": 2014,
@@ -40071,6 +40169,20 @@
       "summary": "Round-47 TopAncestor (World Models; OpenAlex cited_by=1,832); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1972772651",
+      "title": "Structure of the rabbit ryanodine receptor RyR1 at near-atomic resolution",
+      "year": 2014,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Yan Zhen; Xiao‐chen Bai; Chuangye Yan; Jianping Wu; Zhangqiang Li",
+      "doi": "10.1038/nature14063",
+      "cited_by_count": 516,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2014, cited=516) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1976930960",
       "title": "Informed RRT*: Optimal sampling-based path planning focused via direct sampling of an admissible ellipsoidal heuristic",
       "authors": "Jonathan D. Gammell; Siddhartha S Srinivasa; Timothy D. Barfoot",
@@ -40101,6 +40213,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 126,
       "summary": "Round-126 TopAncestor (Biology & Med; cited_by=494); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1989402738",
+      "title": "Architecture and conformational switch mechanism of the ryanodine receptor",
+      "year": 2014,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Rouslan G. Efremov; Alexander Leitner; Ruedi H. Aebersold; Stefan Raunser",
+      "doi": "10.1038/nature13916",
+      "cited_by_count": 364,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2014, cited=364) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1994870116",
@@ -81976,6 +82102,76 @@
     {
       "source": "OA_W2151089374",
       "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009647387",
+      "target": "OA_W1974945835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088914667",
+      "target": "OA_W1986109532",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2070478193",
+      "target": "OA_W1986109532",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045643943",
+      "target": "OA_W1986109532",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972772651",
+      "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978288593",
+      "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1552188451",
+      "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989402738",
+      "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974978266",
+      "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987905625",
+      "target": "OA_W2039175603",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

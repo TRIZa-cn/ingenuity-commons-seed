@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T13:09:48Z",
+  "generatedAt": "2026-12-29T13:20:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3757,
-    "totalEdges": 4828,
+    "totalNodes": 3768,
+    "totalEdges": 4840,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 2015,
-    "completedRounds": 356,
-    "lastUpdatedAt": "2026-12-29T13:09:48Z"
+    "swarmNodes": 2026,
+    "completedRounds": 357,
+    "lastUpdatedAt": "2026-12-29T13:20:04Z"
   },
   "nodes": [
     {
@@ -3598,6 +3598,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=224) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2799137445",
+      "title": "Stochastic processes",
+      "year": 1953,
+      "domain": "World Models",
+      "authors": "J. L. Doob; J. L. Doob",
+      "doi": null,
+      "cited_by_count": 4983,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1953, cited=4,983) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3211966597",
       "title": "On some asymptotic properties of maximum likelihood estimates and related Bayes estimates",
       "year": 1953,
@@ -5749,6 +5763,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=2,147) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4240374930",
+      "title": "An Automatic Method of Solving Discrete Programming Problems",
+      "year": 1960,
+      "domain": "World Models",
+      "authors": "A. H. Land; Alison G. Doig",
+      "doi": "10.2307/1910129",
+      "cited_by_count": 3392,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1960, cited=3,392) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1642453095",
       "title": "Resistance by Scientists to Scientific Discovery",
       "year": 1961,
@@ -5884,6 +5912,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=607) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2038107162",
+      "title": "On linear control theory",
+      "year": 1961,
+      "domain": "World Models",
+      "authors": "D. Peter Joseph; T. Julius Tou",
+      "doi": "10.1109/tai.1961.6371743",
+      "cited_by_count": 262,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1961, cited=262) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2068933160",
       "title": "A New Treatment of Bose-Chaudhuri Codes",
       "authors": "Harold F. Mattson; Gustave Solomon",
@@ -5955,6 +5997,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1961, cited=1,793) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2725603461",
+      "title": "New results in linear prediction and filtering theory Trans. AMSE",
+      "year": 1961,
+      "domain": "World Models",
+      "authors": "Rudolf E. Kalman",
+      "doi": null,
+      "cited_by_count": 207,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1961, cited=207) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4239022279",
@@ -6540,6 +6596,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1963, cited=175) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1994368767",
+      "title": "Mathematical Description of Linear Dynamical Systems",
+      "year": 1963,
+      "domain": "World Models",
+      "authors": "Rudolf E. Kalman",
+      "doi": "10.1137/0301010",
+      "cited_by_count": 2413,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=2,413) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022772618",
@@ -8028,6 +8098,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1966, cited=246) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2397440404",
+      "title": "Numerical Identification of Linear Dynamic Systems from Normal Operating Records",
+      "year": 1966,
+      "domain": "World Models",
+      "authors": "Karl Johan Åström; Torsten Bohlin",
+      "doi": "10.1007/978-1-4899-6289-8_12",
+      "cited_by_count": 227,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1966, cited=227) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2405748452",
@@ -11308,6 +11392,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1972, cited=222) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2061962896",
+      "title": "Generalized Benders decomposition",
+      "year": 1972,
+      "domain": "World Models",
+      "authors": "Arthur M. Geoffrion",
+      "doi": "10.1007/bf00934810",
+      "cited_by_count": 2948,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=2,948) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2075510082",
@@ -18340,6 +18438,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=1,020) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2159307101",
+      "title": "A numerically stable dual method for solving strictly convex quadratic programs",
+      "year": 1983,
+      "domain": "World Models",
+      "authors": "Donald Goldfarb; A. Idnani",
+      "doi": "10.1007/bf02591962",
+      "cited_by_count": 1295,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1983, cited=1,295) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W50190571",
       "title": "The evaluation of text editors: methodology and empirical results.",
       "year": 1983,
@@ -20389,6 +20501,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=4,984) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2071334094",
+      "title": "An outer-approximation algorithm for a class of mixed-integer nonlinear programs",
+      "year": 1986,
+      "domain": "World Models",
+      "authors": "Marco A. Durán; Ignacio E. Grossmann",
+      "doi": "10.1007/bf02592064",
+      "cited_by_count": 1778,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1986, cited=1,778) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2075894130",
       "title": "Linear Inversion of Band-Limited Reflection Seismograms",
       "authors": "Fadil Santosa; William W. Symes",
@@ -21278,6 +21404,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1987, cited=2,386) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2075194837",
+      "title": "Practical methods of optimization; (2nd ed.)",
+      "year": 1987,
+      "domain": "World Models",
+      "authors": "Roger Fletcher",
+      "doi": null,
+      "cited_by_count": 2369,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1987, cited=2,369) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2077188122",
@@ -25119,6 +25259,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1991, cited=134) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029242918",
+      "title": "A Branch-and-Cut Algorithm for the Resolution of Large-Scale Symmetric Traveling Salesman Problems",
+      "year": 1991,
+      "domain": "World Models",
+      "authors": "Manfred W. Padberg; Giovanni Rinaldi",
+      "doi": "10.1137/1033004",
+      "cited_by_count": 1489,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=1,489) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030081405",
@@ -90614,6 +90768,90 @@
     {
       "source": "OA_W2131238817",
       "target": "OA_W2008633193",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965680834",
+      "target": "OA_W2017927472",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2799137445",
+      "target": "OA_W1972318568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994368767",
+      "target": "OA_W1972318568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038107162",
+      "target": "OA_W1972318568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2397440404",
+      "target": "OA_W1972318568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2725603461",
+      "target": "OA_W1972318568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4240374930",
+      "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061962896",
+      "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2075194837",
+      "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071334094",
+      "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029242918",
+      "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2159307101",
+      "target": "OA_W2053862301",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

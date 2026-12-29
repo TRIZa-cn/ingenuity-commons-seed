@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T21:49:55Z",
+  "generatedAt": "2026-12-29T21:59:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5192,
-    "totalEdges": 6677,
+    "totalNodes": 5202,
+    "totalEdges": 6689,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3450,
-    "completedRounds": 407,
-    "lastUpdatedAt": "2026-12-29T21:49:55Z"
+    "swarmNodes": 3460,
+    "completedRounds": 408,
+    "lastUpdatedAt": "2026-12-29T21:59:53Z"
   },
   "nodes": [
     {
@@ -1323,6 +1323,20 @@
       "summary": "Swarm-ingested landmark (1928, cited=286) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2892201442",
+      "title": "The action of light on the eye: Part III. The interaction of retinal neurones",
+      "year": 1928,
+      "domain": "Biology & Med",
+      "authors": "E. D. Adrian; Rachel Matthews",
+      "doi": "10.1113/jphysiol.1928.sp002475",
+      "cited_by_count": 236,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1928, cited=236) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1987889845",
       "title": "CORONARY THROMBOSIS: ITS VARIOUS CLINICAL FEATURES",
       "year": 1929,
@@ -1785,6 +1799,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1932, cited=338) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2057191168",
+      "title": "Nerve impulses from single receptors in the eye",
+      "year": 1932,
+      "domain": "Biology & Med",
+      "authors": "H. K. Hartline; Clarence H. Graham",
+      "doi": "10.1002/jcp.1030010211",
+      "cited_by_count": 330,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1932, cited=330) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082520075",
@@ -3062,6 +3090,20 @@
       "cited_by_count": 5900,
       "doi": "10.1086/368484",
       "summary": "The Merton Thesis linking Puritan ethos, economic demand, and the institutional rise of 17th-century experimental science."
+    },
+    {
+      "id": "OA_W1678355425",
+      "title": "THE RESPONSE OF SINGLE OPTIC NERVE FIBERS OF THE VERTEBRATE EYE TO ILLUMINATION OF THE RETINA",
+      "year": 1938,
+      "domain": "Biology & Med",
+      "authors": "H. K. Hartline",
+      "doi": "10.1152/ajplegacy.1938.121.2.400",
+      "cited_by_count": 1110,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1938, cited=1,110) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978992106",
@@ -7237,6 +7279,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1952, cited=1,072) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2152164341",
+      "title": "THE PERIPHERAL ORIGIN OF NERVOUS ACTIVITY IN THE VISUAL SYSTEM",
+      "year": 1952,
+      "domain": "Biology & Med",
+      "authors": "H. K. Hartline; H. G. Wagner; Edward F. MacNichol",
+      "doi": "10.1101/sqb.1952.017.01.013",
+      "cited_by_count": 254,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1952, cited=254) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2231483212",
@@ -26144,6 +26200,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=164) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1986006829",
+      "title": "Post-embryonic cell lineages of the nematode, Caenorhabditis elegans",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "authors": "John Sulston; Howard Robert Horvitz",
+      "doi": "10.1016/0012-1606(77)90158-0",
+      "cited_by_count": 4128,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1977, cited=4,128) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1986010321",
       "title": "Semantic priming and retrieval from lexical memory: Roles of inhibitionless spreading activation and limited-capacity attention.",
       "year": 1977,
@@ -31606,6 +31676,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=123) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1948927501",
+      "title": "EGG-LAYING DEFECTIVE MUTANTS OF THE NEMATODE CAENORHABDITIS ELEGANS",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Carol Trent; Nancy Tsung; Howard Robert Horvitz",
+      "doi": "10.1093/genetics/104.4.619",
+      "cited_by_count": 850,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1983, cited=850) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1956559956",
       "title": "Introduction to Modern Information Retrieval",
       "authors": "Gerard Salton; Michael J. McGill",
@@ -32952,6 +33036,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=2,418) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2009310436",
+      "title": "A comprehensive set of sequence analysis programs for the VAX",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "John Devereux; Paul E. Haeberli; Oliver Smithies",
+      "doi": "10.1093/nar/12.1part1.387",
+      "cited_by_count": 14685,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=14,685) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2010881564",
       "title": "Designs for group sequential tests",
       "year": 1984,
@@ -33139,6 +33237,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1984, cited=380) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2062376760",
+      "title": "Heterochronic Mutants of the Nematode Caenorhabditis elegans",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Victor R. Ambros; Howard Robert Horvitz",
+      "doi": "10.1126/science.6494891",
+      "cited_by_count": 953,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=953) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2069836644",
@@ -43776,6 +43888,20 @@
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=1,904); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2138664009",
+      "title": "The C. elegans heterochronic gene lin-4 encodes small RNAs with antisense complementarity to lin-14",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Rosalind C. Lee; Rhonda L. Feinbaum; Victor R. Ambros",
+      "doi": "10.1016/0092-8674(93)90529-y",
+      "cited_by_count": 16000,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=16,000) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2141598607",
       "title": "Messages Received: The Political Impact of Media Exposure",
       "year": 1993,
@@ -48364,6 +48490,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1997, cited=3,040) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2116362436",
+      "title": "The Cold Shock Domain Protein LIN-28 Controls Developmental Timing in C. elegans and Is Regulated by the lin-4 RNA",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Eric G. Moss; Rosalind C. Lee; Victor R. Ambros",
+      "doi": "10.1016/s0092-8674(00)81906-6",
+      "cited_by_count": 1016,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=1,016) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2120240539",
@@ -123570,6 +123710,90 @@
     {
       "source": "OA_W1838131144",
       "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1678355425",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057191168",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1521356744",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067351897",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2152164341",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2892201442",
+      "target": "OA_W2212384750",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2138664009",
+      "target": "OA_W1920303762",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009310436",
+      "target": "OA_W1920303762",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986006829",
+      "target": "OA_W1920303762",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116362436",
+      "target": "OA_W1920303762",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062376760",
+      "target": "OA_W1920303762",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1948927501",
+      "target": "OA_W1920303762",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

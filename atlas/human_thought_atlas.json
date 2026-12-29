@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T22:29:27Z",
+  "generatedAt": "2026-12-29T22:39:50Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5222,
-    "totalEdges": 6713,
+    "totalNodes": 5230,
+    "totalEdges": 6725,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3480,
-    "completedRounds": 411,
-    "lastUpdatedAt": "2026-12-29T22:29:27Z"
+    "swarmNodes": 3488,
+    "completedRounds": 412,
+    "lastUpdatedAt": "2026-12-29T22:39:50Z"
   },
   "nodes": [
     {
@@ -12008,6 +12008,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=242) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1968558024",
+      "title": "Low-Frequency Conductivity Due to Hopping Processes in Silicon",
+      "year": 1961,
+      "domain": "Physics",
+      "authors": "Michael Pollak; Theodore H. Geballe",
+      "doi": "10.1103/physrev.122.1742",
+      "cited_by_count": 1358,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1961, cited=1,358) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1977678755",
       "title": "Myocardial Infarction and Atrial Arrhythmias",
       "year": 1961,
@@ -15612,6 +15626,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=620) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1541945764",
+      "title": "Dielectric materials and applications : papers by twenty-two contributors",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "Arthur R. Von Hippel",
+      "doi": null,
+      "cited_by_count": 847,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1966, cited=847) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1542915664",
       "title": "WEIGHT DISTRIBUTION FORMULA FOR SOME CLASS OF CYCLIC CODES",
       "authors": "Tadao Kasami",
@@ -17972,6 +18000,20 @@
       "summary": "Round-137 HighImpactSeed (Math & GameTheory; cited_by=882); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2035085251",
+      "title": "Conduction in non-crystalline systems: I. localized electronic states in disordered systems",
+      "year": 1968,
+      "domain": "Physics",
+      "authors": "N. F. Mott",
+      "doi": "10.1080/14786436808223200",
+      "cited_by_count": 397,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=397) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037789405",
       "title": "Weighted kappa: Nominal scale agreement provision for scaled disagreement or partial credit.",
       "year": 1968,
@@ -19834,6 +19876,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=1,111) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2016613982",
+      "title": "Conduction in non-crystalline systems V. Conductivity, optical absorption and photoconductivity in amorphous semiconductors",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "E. A. Davis; N. F. Mott",
+      "doi": "10.1080/14786437008221061",
+      "cited_by_count": 4545,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1970, cited=4,545) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2020823395",
       "title": "Determination of lipid phosphorus in the nanomolar range",
       "year": 1970,
@@ -19902,6 +19958,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1970, cited=351) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2048119540",
+      "title": "Atomic vibrations in vitreous silica",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "R. J. Bell; Philip J. A. Dean",
+      "doi": "10.1039/df9705000055",
+      "cited_by_count": 652,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1970, cited=652) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050164606",
@@ -20809,6 +20879,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1971, cited=6,433) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2004945967",
+      "title": "On the frequency dependence of conductivity in amorphous solids",
+      "year": 1971,
+      "domain": "Physics",
+      "authors": "Michael Pollak",
+      "doi": "10.1080/14786437108216402",
+      "cited_by_count": 621,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1971, cited=621) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008758010",
@@ -21854,6 +21938,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1972, cited=341) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2000034640",
+      "title": "ac Conductivity of Glasses",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "Michael Pollak; Gordon E. Pike",
+      "doi": "10.1103/physrevlett.28.1449",
+      "cited_by_count": 435,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1972, cited=435) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2006332263",
@@ -23795,6 +23893,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Immunology and Microbiology",
       "summary": "Swarm-ingested landmark (1974, cited=92) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2031839553",
+      "title": "The theory and properties of randomly disordered crystals and related physical systems",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "Roger James Elliott; James A. Krumhansl; Paul L. Leath",
+      "doi": "10.1103/revmodphys.46.465",
+      "cited_by_count": 1752,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=1,752) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040924621",
@@ -124242,6 +124354,90 @@
     {
       "source": "OA_W2135065813",
       "target": "OA_W2020320444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992755218",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016613982",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968558024",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1541945764",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004945967",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000034640",
+      "target": "OA_W1556177135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2264002775",
+      "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088245140",
+      "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031839553",
+      "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048710809",
+      "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048119540",
+      "target": "OA_W1973981407",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035085251",
+      "target": "OA_W1973981407",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

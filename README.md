@@ -36,7 +36,7 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 
 | 工具 / 仓库 | 定位与核心功能 | 下载 / 获取地址 | 许可 |
 | :--- | :--- | :--- | :---: |
-| **`TIC-Worker-RC2.6.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.6.zip](https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.6.zip) · [官方 SHA-256](https://raw.githubusercontent.com/TRIZa-cn/ingenuity-commons-seed/main/docs/downloads/TIC-Worker-RC2.6.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
+| **`TIC-Worker-RC2.6.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.6.zip](https://triza.cn/tic/TIC-Worker-RC2.6.zip) · [官方 SHA-256](https://triza.cn/tic/TIC-Worker-RC2.6.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
 | **倕思桌面端 & 插件中心** | TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（问题分析、构思、决策、谱系） | https://triza.cn/app/#downloads | 免费/开源生态 |
 | **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | https://github.com/TRIZa-cn/triza-byline | Apache-2.0 |
 | **`triza-paper-audit` (`v1.0.1`)** | 100% 本地离线科研诚信审计器（内置 `statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、`MT19937 RNG`、`FDRS`、`pHash/Copy-Move` 图像取证与硬件 Roofline） | https://github.com/TRIZa-cn/triza-paper-audit | Apache-2.0 |
@@ -54,7 +54,7 @@ python -B run.py --check
 # 或直接命令行 / 交给本机 AI Agent 运行一轮（自动分配 v- 公开代号并按 10 支柱缺口自动选科）：
 python -B run.py --auto
 
-# 第 3 步：只回传本轮新生成的 TIC-*.zip 与终端打印的 TIC-SUBMIT 一行给邀请人即可！
+# 第 3 步：在 https://triza.cn/tic/#upload 手动提交本轮结果包，核对摘要并保存回执。
 # （私密认领凭证保存在本机 ~/.tic-volunteer/claims/，请私密备份，切勿分享或上传。）
 ```
 

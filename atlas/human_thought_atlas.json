@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T13:50:01Z",
+  "generatedAt": "2026-12-29T13:59:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3790,
-    "totalEdges": 4867,
+    "totalNodes": 3796,
+    "totalEdges": 4876,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 2048,
-    "completedRounds": 360,
-    "lastUpdatedAt": "2026-12-29T13:50:01Z"
+    "swarmNodes": 2054,
+    "completedRounds": 361,
+    "lastUpdatedAt": "2026-12-29T13:59:27Z"
   },
   "nodes": [
     {
@@ -1411,6 +1411,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1935, cited=2,913) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4239857525",
+      "title": "The effect of thermal agitaion on atomic arrangement in alloys—II",
+      "year": 1935,
+      "domain": "Physics",
+      "authors": "William Lawrence Bragg; Evan James Williams",
+      "doi": "10.1098/rspa.1935.0165",
+      "cited_by_count": 374,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1935, cited=374) via antig-thinkpad-v2."
     },
     {
       "id": "C_TURING_1936",
@@ -8832,6 +8846,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=649) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4234362502",
+      "title": "Random Matrices and the Statistical Theory of Energy Levels",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "",
+      "doi": "10.1016/c2013-0-12505-6",
+      "cited_by_count": 199,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=199) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4253612423",
       "title": "The Coronary Care Unit: New Perspectives and Directions",
       "year": 1967,
@@ -13189,6 +13217,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=232) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2013299275",
+      "title": "Static Properties of Spin Glasses",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Konrad H. Fischer",
+      "doi": "10.1103/physrevlett.34.1438",
+      "cited_by_count": 227,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=227) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2019709661",
       "title": "Discovery of a pulsar in a binary system",
       "authors": "Russell A Hulse; Joseph H. Taylor",
@@ -13217,6 +13259,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1975, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2021144466",
+      "title": "Critical properties of many-component systems",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Victor J. Emery",
+      "doi": "10.1103/physrevb.11.239",
+      "cited_by_count": 372,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=372) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022820481",
@@ -13303,6 +13359,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1975, cited=415) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2045138729",
+      "title": "Spin glass versus ferromagnet",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "David Sherrington; W Southernl",
+      "doi": "10.1088/0305-4608/5/5/003",
+      "cited_by_count": 159,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=159) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2046322505",
@@ -13957,6 +14027,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1976, cited=2,250) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2068491219",
+      "title": "Critical Properties of Spin-Glasses",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "A. Brooks Harris; Tom C. Lubensky; Jing-Huei Chen",
+      "doi": "10.1103/physrevlett.36.415",
+      "cited_by_count": 269,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1976, cited=269) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2101773087",
@@ -91349,6 +91433,69 @@
     {
       "source": "OA_W1990707047",
       "target": "OA_W2041389828",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967084746",
+      "target": "OA_W2022820481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021144466",
+      "target": "OA_W2022820481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013299275",
+      "target": "OA_W2022820481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045138729",
+      "target": "OA_W2022820481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022820481",
+      "target": "OA_W1990755770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967084746",
+      "target": "OA_W1990755770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4239857525",
+      "target": "OA_W1990755770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068491219",
+      "target": "OA_W1990755770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4234362502",
+      "target": "OA_W1990755770",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

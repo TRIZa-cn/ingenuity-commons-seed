@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T22:19:26Z",
+  "generatedAt": "2026-12-29T22:29:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5213,
-    "totalEdges": 6702,
+    "totalNodes": 5222,
+    "totalEdges": 6713,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3471,
-    "completedRounds": 410,
-    "lastUpdatedAt": "2026-12-29T22:19:26Z"
+    "swarmNodes": 3480,
+    "completedRounds": 411,
+    "lastUpdatedAt": "2026-12-29T22:29:27Z"
   },
   "nodes": [
     {
@@ -2487,6 +2487,20 @@
       "summary": "Swarm-ingested landmark (1935, cited=190) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1978756048",
+      "title": "Eine neue seignette-elektrische Substanz",
+      "year": 1935,
+      "domain": "Hardware",
+      "authors": "Georg A. Busch; Paul Scherrer",
+      "doi": "10.1007/bf01498152",
+      "cited_by_count": 332,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1935, cited=332) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980778096",
       "title": "The Thomas-Fermi Method for Metals",
       "year": 1935,
@@ -2573,6 +2587,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1935, cited=250) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2328807407",
+      "title": "The Structure and Entropy of Ice and of Other Crystals with Some Randomness of Atomic Arrangement",
+      "year": 1935,
+      "domain": "Hardware",
+      "authors": "Linus Carl Pauling",
+      "doi": "10.1021/ja01315a102",
+      "cited_by_count": 2403,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1935, cited=2,403) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2741582595",
@@ -2829,6 +2857,20 @@
       "summary": "Swarm-ingested landmark (1936, cited=66) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2326203395",
+      "title": "Electric Moments of Molecules in Liquids",
+      "year": 1936,
+      "domain": "Hardware",
+      "authors": "Lars Onsager",
+      "doi": "10.1021/ja01299a050",
+      "cited_by_count": 6045,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1936, cited=6,045) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2346647524",
       "title": "Colorimetrische Phosphor- und Arsensäurebestimmung mit Ascorbinsäure.",
       "year": 1936,
@@ -3065,6 +3107,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1937, cited=62) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2135065813",
+      "title": "On the Role of Dipole-Dipole Coupling in Dielectric Media",
+      "year": 1937,
+      "domain": "Hardware",
+      "authors": "John Hasbrouck Van Vleck",
+      "doi": "10.1063/1.1750074",
+      "cited_by_count": 114,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1937, cited=114) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2162645407",
@@ -3705,6 +3761,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1940, cited=168) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1969260598",
+      "title": "Properties of Rochelle Salt",
+      "year": 1940,
+      "domain": "Hardware",
+      "authors": "Hans Mueller",
+      "doi": "10.1103/physrev.57.829",
+      "cited_by_count": 121,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1940, cited=121) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2027642442",
@@ -44014,6 +44084,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=838) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2155356570",
+      "title": "The SEQUOIA 2000 storage benchmark",
+      "year": 1993,
+      "domain": "Hardware",
+      "authors": "Michael R Stonebraker; Jim Frew; Kenn Gardels; Jeff Meredith",
+      "doi": "10.1145/170035.170038",
+      "cited_by_count": 206,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=206) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2158733823",
       "title": "Random early detection gateways for congestion avoidance",
       "year": 1993,
@@ -45114,6 +45198,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 145,
       "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=1,113); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1577072181",
+      "title": "Knowledge discovery in large spatial databases: Focusing techniques for efficient class identification",
+      "year": 1995,
+      "domain": "Hardware",
+      "authors": "Martin Ester; Hans‐Peter Kriegel; Xiaowei Xu",
+      "doi": "10.1007/3-540-60159-7_5",
+      "cited_by_count": 179,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=179) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1581412826",
@@ -46745,6 +46843,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1996, cited=3,431) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1673310716",
+      "title": "A density-based algorithm for discovering clusters in large spatial Databases with Noise",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Martin Ester; Hans‐Peter Kriegel; Jörg Sander; Xiaowei Xu",
+      "doi": null,
+      "cited_by_count": 19007,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=19,007) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1678832177",
+      "title": "Spatial Data Mining: Progress and Challenges.",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Krzysztof Koperski; Junas Adhikary; Jiawei Han",
+      "doi": null,
+      "cited_by_count": 184,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=184) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1927338452",
@@ -124039,6 +124165,83 @@
     {
       "source": "OA_W2013794042",
       "target": "OA_W2059437767",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1673310716",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095897464",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1575476631",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2155356570",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1678832177",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1577072181",
+      "target": "OA_W1566114229",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2326203395",
+      "target": "OA_W2020320444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2328807407",
+      "target": "OA_W2020320444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978756048",
+      "target": "OA_W2020320444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969260598",
+      "target": "OA_W2020320444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2135065813",
+      "target": "OA_W2020320444",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

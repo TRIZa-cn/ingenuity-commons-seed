@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T12:29:38Z",
+  "generatedAt": "2026-12-29T12:39:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3728,
-    "totalEdges": 4790,
+    "totalNodes": 3733,
+    "totalEdges": 4797,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1986,
-    "completedRounds": 352,
-    "lastUpdatedAt": "2026-12-29T12:29:38Z"
+    "swarmNodes": 1991,
+    "completedRounds": 353,
+    "lastUpdatedAt": "2026-12-29T12:39:56Z"
   },
   "nodes": [
     {
@@ -579,6 +579,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=418); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2164345903",
+      "title": "Die Bindung von Kalium durch Kohlenstoff",
+      "year": 1926,
+      "domain": "Chemistry & Materials",
+      "authors": "Karl Fredenhagen; Gustav Cadenbach",
+      "doi": "10.1002/zaac.19261580122",
+      "cited_by_count": 302,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1926, cited=302) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W91905814",
@@ -23676,6 +23690,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=840) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2010772443",
+      "title": "Electronic structure of phthalocyanines: Theoretical investigation of the optical properties of phthalocyanine monomers, dimers, and crystals",
+      "year": 1990,
+      "domain": "Chemistry & Materials",
+      "authors": "Enrique Ortí; Jean‐Luc Brédas; Christian Clarisse",
+      "doi": "10.1063/1.458131",
+      "cited_by_count": 313,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1990, cited=313) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2010939995",
       "title": "A logic of authentication",
       "authors": "Michael T. Burrows; Martín Abadi; Roger M. Needham",
@@ -24712,6 +24740,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=161) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1998602715",
+      "title": "Organic Solar Cells",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "Dieter Wöhrle; D Meißner",
+      "doi": "10.1002/adma.19910030303",
+      "cited_by_count": 1139,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=1,139) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2004737002",
       "title": "Face-Selective Cells in the Temporal Cortex of Monkeys",
       "year": 1991,
@@ -25558,6 +25600,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=152) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1981967809",
+      "title": "p-i-n like behavior in three-layered organic solar cells having a co-deposited interlayer of pigments",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "Masahiro Hiramoto; Hiroshi Fujiwara; Masaaki Yokoyama",
+      "doi": "10.1063/1.352274",
+      "cited_by_count": 339,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1992, cited=339) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1982784029",
       "title": "A new family of mesoporous molecular sieves prepared with liquid crystal templates",
       "year": 1992,
@@ -25703,6 +25759,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141,
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=6,517); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2024700735",
+      "title": "Structure of perylene-tetracarboxylic-dianhydride thin films on alkali halide crystal substrates",
+      "year": 1992,
+      "domain": "Chemistry & Materials",
+      "authors": "M. Möbus; Norbert Karl; Takashi Kobayashi",
+      "doi": "10.1016/0022-0248(92)90658-6",
+      "cited_by_count": 274,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1992, cited=274) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2025490132",
@@ -89942,6 +90012,55 @@
     {
       "source": "OA_W2025299767",
       "target": "OA_W2007610503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016088184",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998602715",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978636515",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981967809",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010772443",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024700735",
+      "target": "OA_W1994725526",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2164345903",
+      "target": "OA_W2051332157",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

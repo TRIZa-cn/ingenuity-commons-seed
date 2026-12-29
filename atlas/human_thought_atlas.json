@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T07:04:42Z",
+  "generatedAt": "2026-12-29T07:14:59Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3488,
-    "totalEdges": 4476,
+    "totalNodes": 3498,
+    "totalEdges": 4488,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1746,
-    "completedRounds": 319,
-    "lastUpdatedAt": "2026-12-29T07:04:42Z"
+    "swarmNodes": 1756,
+    "completedRounds": 320,
+    "lastUpdatedAt": "2026-12-29T07:14:59Z"
   },
   "nodes": [
     {
@@ -4179,6 +4179,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1957, cited=2,844) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976742910",
+      "title": "Vacuum Deposition of Thin Films",
+      "year": 1957,
+      "domain": "Chemistry & Materials",
+      "authors": "L. Holland; Joseph Greenspan",
+      "doi": "10.1149/1.2428554",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1957, cited=232) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979040280",
@@ -11236,6 +11250,20 @@
       "summary": "Round-94 TopAncestor (Cybersecurity; OpenAlex cited_by=5,203); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1997298258",
+      "title": "Minority carrier MIS tunnel diodes and their application to electron- and photo-voltaic energy conversion—I. Theory",
+      "year": 1974,
+      "domain": "Chemistry & Materials",
+      "authors": "Martin Andrew Green; F.D. King; John Shewchun",
+      "doi": "10.1016/0038-1101(74)90172-5",
+      "cited_by_count": 439,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1974, cited=439) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1998561593",
       "title": "The renormalization group in the theory of critical behavior",
       "year": 1974,
@@ -12603,6 +12631,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=776) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W640730565",
+      "title": "Colour and constitution of organic molecules",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "John G. A. Griffiths",
+      "doi": null,
+      "cited_by_count": 613,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1976, cited=613) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7009114117",
       "title": "Digital picture processing",
       "year": 1976,
@@ -13361,6 +13403,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=415) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1654478697",
+      "title": "Merocyanine organic solar cells",
+      "year": 1978,
+      "domain": "Chemistry & Materials",
+      "authors": "Amal K. Ghosh; Tom Feng",
+      "doi": "10.1063/1.324566",
+      "cited_by_count": 467,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1978, cited=467) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W18090057",
       "title": "System Level Concurrency Control for Distributed Database Systems",
       "authors": "Daniel J. Rosenkrantz; Richard Edwin Stearns; Philip Lewis",
@@ -14016,6 +14072,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1979, cited=2,343) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2013483543",
+      "title": "Theory of photogeneration and fluorescence quenching",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "Jaan Noolandi; K. M. Hong",
+      "doi": "10.1063/1.437912",
+      "cited_by_count": 220,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1979, cited=220) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2018605588",
@@ -26775,6 +26845,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=616) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2003284638",
+      "title": "Organic electroluminescent devices with improved stability",
+      "year": 1996,
+      "domain": "Chemistry & Materials",
+      "authors": "Steven A. Van Slyke; C. H. Chen; Ching Wan Tang",
+      "doi": "10.1063/1.117151",
+      "cited_by_count": 1481,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=1,481) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2006941567",
       "title": "Exceptionally high Young's modulus observed for individual carbon nanotubes",
       "year": 1996,
@@ -27261,6 +27345,20 @@
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=34,380); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3102266259",
+      "title": "Transparent organic light emitting devices",
+      "year": 1996,
+      "domain": "Chemistry & Materials",
+      "authors": "G. Gu; Vladimir Bulović; Paul E. Burrows; Stephen R. Forrest; Mark E. Thompson",
+      "doi": "10.1063/1.116196",
+      "cited_by_count": 480,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1996, cited=480) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W34578900",
       "title": "The Role of the Linguistic Environment in Second Language Acquisition",
       "authors": "Michael H. Long",
@@ -27479,6 +27577,20 @@
       "summary": "Round-131 TopAncestor (Hardware; cited_by=3,688); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1964484426",
+      "title": "Highly efficient and bright organic electroluminescent devices with an aluminum cathode",
+      "year": 1997,
+      "domain": "Chemistry & Materials",
+      "authors": "Ghassan Elie Jabbour; Yutaka Kawabe; Sean E. Shaheen; Jiantao Wang; Michael M. Morrell",
+      "doi": "10.1063/1.119392",
+      "cited_by_count": 404,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1997, cited=404) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973613246",
       "title": "Nanocrystalline Titanium Oxide Electrodes for Photovoltaic Applications",
       "year": 1997,
@@ -27496,6 +27608,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1997, cited=1,712) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1974204510",
+      "title": "Fabrication and electroluminescence of double-layered organic light-emitting diodes with the Al2O3/Al cathode",
+      "year": 1997,
+      "domain": "Chemistry & Materials",
+      "authors": "F. Li; Hong X. Tang; James W. Anderegg; Joseph Shinar",
+      "doi": "10.1063/1.118539",
+      "cited_by_count": 283,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1997, cited=283) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975685280",
@@ -27709,6 +27835,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1997, cited=415) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2035486617",
+      "title": "Enhanced electron injection in organic electroluminescence devices using an Al/LiF electrode",
+      "year": 1997,
+      "domain": "Chemistry & Materials",
+      "authors": "L. S. Hung; Ching Wan Tang; M. G. Mason",
+      "doi": "10.1063/1.118344",
+      "cited_by_count": 1673,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1997, cited=1,673) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040008731",
@@ -84384,6 +84524,90 @@
     {
       "source": "OA_W2095343473",
       "target": "OA_W1985349143",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035486617",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003284638",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3102266259",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964484426",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974204510",
+      "target": "OA_W2008283894",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W640730565",
+      "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1654478697",
+      "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997298258",
+      "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004065653",
+      "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976742910",
+      "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013483543",
+      "target": "OA_W1978636515",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -60,6 +60,20 @@ EXTRA_SEEDS = {
         "10.1126/science.1228604", # Perovskite Solar Cells (2012)
         "10.1038/238037a0",      # Fujishima & Honda Photocatalytic Water Splitting (1972)
         "10.1002/anie.199001381", # Lehn Supramolecular Chemistry
+        "10.1038/s41586-023-06735-9", # Merchant et al., GNoME AI for Materials Discovery (Nature 2023)
+        "10.1038/nature26160",        # Cao et al., Magic-Angle Graphene Superconductivity (Nature 2018)
+        "10.1038/nmat3066",           # Kamaya et al., LGPS Lithium Superionic Solid Electrolyte (Nat Mater 2011)
+        "10.1002/anie.200701144",     # Murugan et al., LLZO Garnet Solid-State Electrolyte (Angew Chem 2007)
+        "10.1126/science.1120411",    # Cote & Yaghi, Covalent Organic Frameworks COF (Science 2005)
+        "10.1021/ja809598r",          # Kojima et al., Perovskite Solar Cell Breakthrough (JACS 2009)
+    ],
+    "World Models": [
+        "10.48550/arXiv.2307.15818",  # Brohan et al., RT-2 Vision-Language-Action Embodied AI (2023)
+        "10.1038/s41586-022-05172-4", # Fawzi et al., AlphaTensor RL Algorithm Discovery (Nature 2022)
+        "10.1038/s41586-025-08744-2", # Hafner et al., DreamerV3 World Models (Nature 2025)
+        "10.1038/s41586-020-03051-4", # Schrittwieser et al., MuZero Learned-Model Planning (Nature 2020)
+        "10.1109/JPROC.2021.3058954", # Scholkopf et al., Causal Representation Learning (2021)
+        "10.1038/nrn2787",            # Friston, Free-Energy Principle (Nat Rev Neurosci 2010)
     ],
     "Hardware": [
         "10.1109/JPROC.1998.658762", # Moore / Dennard scaling / CMOS
@@ -70,6 +84,10 @@ EXTRA_SEEDS = {
         "10.1145/266021.266037", # RISC / Hennessy-Patterson
         "10.1109/MICRO.2016.7783723", # Eyeriss DNN Accelerator
         "10.1038/nature14539",   # Photonic / neuromorphic computing
+        "10.1038/nphoton.2017.93",    # Shen et al., Coherent Nanophotonic Deep Learning (Nat Photonics 2017)
+        "10.1038/nature06932",        # Strukov et al., Missing Memristor Found (Nature 2008)
+        "10.1038/s41565-020-0655-z",  # Sebastian et al., In-Memory Computing Devices (Nat Nanotech 2020)
+        "10.1038/s41586-022-05434-1", # Google Quantum AI, Surface Code Logical Qubit QEC (Nature 2023)
     ],
     "Math & GameTheory": [
         "10.2307/1969529",       # Nash Non-Cooperative Games (1951)
@@ -89,6 +107,8 @@ EXTRA_SEEDS = {
         "10.1103/PhysRev.108.1175",  # BCS Theory of Superconductivity (1957)
         "10.1103/PhysRevLett.45.494", # Quantum Hall Effect (von Klitzing 1980)
         "10.1126/science.269.5221.198", # Bose-Einstein Condensation (1995)
+        "10.1103/PhysRevLett.132.065102", # Abu-Shawareb et al., NIF Fusion Ignition Q>1 (PRL 2024)
+        "10.1073/pnas.0705414105",        # Lenton et al., Earth Climate Tipping Elements (PNAS 2008)
     ],
     "Biology & Med": [
         "10.1126/science.1225829", # Doudna & Charpentier CRISPR-Cas9 (2012 Nobel)
@@ -97,6 +117,10 @@ EXTRA_SEEDS = {
         "10.1038/35057062",      # Human Genome Project (2001)
         "10.1056/NEJMoa2034577", # mRNA COVID-19 Vaccine (2020)
         "10.1126/science.1109980", # Next-Gen Sequencing / Single-cell
+        "10.1038/s41586-023-06415-8", # Watson et al., RFdiffusion De Novo Protein Design (Nature 2023)
+        "10.1038/s41586-019-1711-4",  # Anzalone et al., Prime Editing (Nature 2019)
+        "10.1038/s41586-021-03506-2", # Willett et al., Handwriting Brain-Computer Interface (Nature 2021)
+        "10.1038/s41586-023-06377-x", # Willett et al., Speech Neuroprosthesis BCI (Nature 2023)
     ],
     "Systems & Standards": [
         "10.1145/359545.359563", # Lamport Time, Clocks (1978 Turing)

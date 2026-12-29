@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T04:44:27Z",
+  "generatedAt": "2026-12-29T05:04:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3394,
-    "totalEdges": 4365,
+    "totalNodes": 3402,
+    "totalEdges": 4374,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1652,
-    "completedRounds": 306,
-    "lastUpdatedAt": "2026-12-29T04:44:27Z"
+    "swarmNodes": 1660,
+    "completedRounds": 307,
+    "lastUpdatedAt": "2026-12-29T05:04:34Z"
   },
   "nodes": [
     {
@@ -1910,6 +1910,20 @@
       "summary": "Swarm-ingested landmark (1945, cited=167) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1983718136",
+      "title": "Resonance Absorption by Nuclear Magnetic Moments in a Solid",
+      "year": 1946,
+      "domain": "Chemistry & Materials",
+      "authors": "Edward M. Purcell; H. C. Torrey; Robert V. Pound",
+      "doi": "10.1103/physrev.69.37",
+      "cited_by_count": 7949,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1946, cited=7,949) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2062189013",
       "title": "The Pressure Broadening of Spectral Lines",
       "year": 1946,
@@ -1964,6 +1978,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1947, cited=977) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1974634302",
+      "title": "The Absorption of Microwaves by Oxygen",
+      "year": 1947,
+      "domain": "Chemistry & Materials",
+      "authors": "John Hasbrouck Van Vleck",
+      "doi": "10.1103/physrev.71.413",
+      "cited_by_count": 321,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1947, cited=321) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2002729176",
@@ -2326,6 +2354,20 @@
       "evidence_tier": "curated_pillar",
       "crawler_round": 0,
       "cited_by_count": null
+    },
+    {
+      "id": "OA_W1965734251",
+      "title": "A Table of Nuclear Moments, January 1950",
+      "year": 1950,
+      "domain": "Chemistry & Materials",
+      "authors": "J. E. Mack",
+      "doi": "10.1103/revmodphys.22.64",
+      "cited_by_count": 275,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1950, cited=275) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977880014",
@@ -3059,6 +3101,20 @@
       "cited_by_count": 16200,
       "doi": null,
       "summary": "Landmark cross-civilizational history of Chinese science and technology, framing the 'Needham Grand Question'."
+    },
+    {
+      "id": "OA_W1483608598",
+      "title": "Molecular Orbital Theory of Orientation in Aromatic, Heteroaromatic, and Other Conjugated Molecules",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "Kenichi Fukui; Teijiro Yonezawa; Chikayoshi Nagata; Haruo Shingu",
+      "doi": "10.1063/1.1740412",
+      "cited_by_count": 823,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1954, cited=823) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1625910593",
@@ -6498,6 +6554,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=208) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W608850903",
+      "title": "Fundamentals of Carbanion Chemistry",
+      "year": 1965,
+      "domain": "Chemistry & Materials",
+      "authors": "Donald J. Cram",
+      "doi": "10.1016/b978-0-123-95760-3.x5001-0",
+      "cited_by_count": 707,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1965, cited=707) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W626101837",
       "title": "Foundations of plasma dynamics",
       "year": 1965,
@@ -7358,6 +7428,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=307) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1546391509",
+      "title": "Das HMO-Modell und seine Anwendung",
+      "year": 1968,
+      "domain": "Chemistry & Materials",
+      "authors": "Edgar Heilbronner; Hans Bock",
+      "doi": null,
+      "cited_by_count": 317,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Economics, Econometrics and Finance",
+      "summary": "Swarm-ingested landmark (1968, cited=317) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1558446093",
       "title": "THE KINEMATICS OF MANIPULATORS UNDER COMPUTER CONTROL",
       "year": 1968,
@@ -7370,6 +7454,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1968, cited=748) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1588678505",
+      "title": "An introduction to physical organic chemistry",
+      "year": 1968,
+      "domain": "Chemistry & Materials",
+      "authors": "Edward M. Kosower",
+      "doi": null,
+      "cited_by_count": 402,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1968, cited=402) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1602667807",
@@ -7490,6 +7588,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (Computing & AI; OpenAlex cited_by=17,314); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1973505962",
+      "title": "Trimethylene and the addition of methylene to ethylene",
+      "year": 1968,
+      "domain": "Chemistry & Materials",
+      "authors": "Roald Hoffmann",
+      "doi": "10.1021/ja01008a016",
+      "cited_by_count": 509,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1968, cited=509) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979346010",
@@ -82291,6 +82403,69 @@
     {
       "source": "OA_W2068408470",
       "target": "OA_W1492106702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W600163741",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1483608598",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W608850903",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973505962",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1588678505",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1546391509",
+      "target": "OA_W2008844584",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983718136",
+      "target": "OA_W4210980289",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974634302",
+      "target": "OA_W4210980289",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965734251",
+      "target": "OA_W4210980289",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

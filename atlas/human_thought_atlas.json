@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T07:14:59Z",
+  "generatedAt": "2026-12-29T07:34:36Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3498,
-    "totalEdges": 4488,
+    "totalNodes": 3508,
+    "totalEdges": 4500,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1756,
-    "completedRounds": 320,
-    "lastUpdatedAt": "2026-12-29T07:14:59Z"
+    "swarmNodes": 1766,
+    "completedRounds": 321,
+    "lastUpdatedAt": "2026-12-29T07:34:36Z"
   },
   "nodes": [
     {
@@ -13507,6 +13507,20 @@
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=1,458); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1996508547",
+      "title": "On program synthesis knowledge",
+      "year": 1978,
+      "domain": "Hardware",
+      "authors": "Cordell Green; David R. Barstow",
+      "doi": "10.1016/s0004-3702(78)80016-2",
+      "cited_by_count": 82,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=82) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2005975841",
       "title": "Tables of molecular vibrational frequencies",
       "year": 1978,
@@ -17131,6 +17145,20 @@
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=7,844); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2133247167",
+      "title": "Empirical Studies of Programming Knowledge",
+      "year": 1984,
+      "domain": "Hardware",
+      "authors": "Elliot M. Soloway; Kate Ehrlich",
+      "doi": "10.1109/tse.1984.5010283",
+      "cited_by_count": 1052,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=1,052) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W238861864",
       "title": "End-to-end arguments in system design",
       "authors": "Jerome H. Saltzer; David P. Reed; David D. Clark",
@@ -17145,6 +17173,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 18,
       "summary": "Round-18 TopDescendant (Cybersecurity; OpenAlex cited_by=2,012); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W257503886",
+      "title": "A Formal Representation for Plans in the Programmer’s Apprentice",
+      "year": 1984,
+      "domain": "Hardware",
+      "authors": "Charles Rich",
+      "doi": "10.1007/978-1-4612-5196-5_9",
+      "cited_by_count": 79,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=79) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2950884861",
@@ -17512,6 +17554,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1985, cited=600) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2051113166",
+      "title": "The Programmer's Apprentice: A Session with KBEmacs",
+      "year": 1985,
+      "domain": "Hardware",
+      "authors": "Richard C. Waters",
+      "doi": "10.1109/tse.1985.231880",
+      "cited_by_count": 176,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=176) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2056242268",
@@ -18443,6 +18499,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=5,205) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2114875708",
+      "title": "Design Decisions in SPUR",
+      "year": 1986,
+      "domain": "Hardware",
+      "authors": "Mark Hill; Susan J. Eggers; James R. Larus; George Taylor; Glenn Adams",
+      "doi": "10.1109/mc.1986.1663096",
+      "cited_by_count": 176,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=176) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2143457654",
@@ -19994,6 +20064,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=972) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2012426216",
+      "title": "The Sprite network operating system",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "John K. Ousterhout; A.R. Cherenson; Fred Douglis; M.N. Nelson; Brent B. Welch",
+      "doi": "10.1109/2.16",
+      "cited_by_count": 531,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=531) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2014177627",
       "title": "Constructing the political spectacle",
       "year": 1988,
@@ -20036,6 +20120,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=6,669) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2020391296",
+      "title": "Automatic programming: myths and prospects",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Charles Rich; Richard C. Waters",
+      "doi": "10.1109/2.75",
+      "cited_by_count": 184,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=184) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2023502716",
       "title": "Generalization of the Fortuin-Kasteleyn-Swendsen-Wang representation and Monte Carlo algorithm",
       "year": 1988,
@@ -20076,6 +20174,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1988, cited=824) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2032373962",
+      "title": "Program translation via abstraction and reimplementation",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Richard C. Waters",
+      "doi": "10.1109/32.7629",
+      "cited_by_count": 112,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=112) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2033822300",
@@ -20327,6 +20439,20 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=7,223); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2107460938",
+      "title": "Caching in the Sprite network file system",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Michael N. Nelson; Brent B. Welch; John K. Ousterhout",
+      "doi": "10.1145/35037.42183",
+      "cited_by_count": 556,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=556) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2111308925",
       "title": "A Combined Corner and Edge Detector",
       "authors": "Chris Harris; M. Stephens",
@@ -20401,6 +20527,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopAncestor (Computing & AI; OpenAlex cited_by=1,768); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2157737097",
+      "title": "Design and implementation of the Sun network filesystem",
+      "year": 1988,
+      "domain": "Hardware",
+      "authors": "Rebecca Sandberg; D. Golgberg; Steve R. Kleiman; Dennis Walsh; Bob Lyon",
+      "doi": null,
+      "cited_by_count": 583,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1988, cited=583) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2159080219",
@@ -84608,6 +84748,90 @@
     {
       "source": "OA_W2013483543",
       "target": "OA_W1978636515",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005373714",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W19830081",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2157737097",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2107460938",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012426216",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114875708",
+      "target": "OA_W1661326830",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2133247167",
+      "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020391296",
+      "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051113166",
+      "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032373962",
+      "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996508547",
+      "target": "OA_W1975033347",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W257503886",
+      "target": "OA_W1975033347",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

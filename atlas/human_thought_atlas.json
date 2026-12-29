@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T10:49:53Z",
+  "generatedAt": "2026-12-29T10:59:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3653,
-    "totalEdges": 4688,
+    "totalNodes": 3657,
+    "totalEdges": 4696,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1911,
-    "completedRounds": 341,
-    "lastUpdatedAt": "2026-12-29T10:49:53Z"
+    "swarmNodes": 1915,
+    "completedRounds": 342,
+    "lastUpdatedAt": "2026-12-29T10:59:51Z"
   },
   "nodes": [
     {
@@ -13881,6 +13881,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=163) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2115084764",
+      "title": "Towards automatic visual obstacle avoidance",
+      "year": 1977,
+      "domain": "World Models",
+      "authors": "Hans P. Morevec",
+      "doi": null,
+      "cited_by_count": 1018,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=1,018) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2138270253",
       "title": "DNA sequencing with chain-terminating inhibitors",
       "authors": "Frederick Sanger; S. Nicklen; Alan R. Coulson",
@@ -15289,6 +15303,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1980, cited=1,590) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1582269801",
+      "title": "A Compendium of Continuous Lattices",
+      "year": 1980,
+      "domain": "World Models",
+      "authors": "Gerhard Gierz; Karl Heinrich Hofmann; Klaus Keimel; Jimmie Lawson; Michael W. Mislove",
+      "doi": "10.1007/978-3-642-67678-9",
+      "cited_by_count": 1377,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=1,377) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1583497601",
@@ -19075,6 +19103,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=320) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1607161872",
+      "title": "Semirings, Automata, Languages",
+      "year": 1986,
+      "domain": "World Models",
+      "authors": "Werner Kuich; Arto K. Salomaa",
+      "doi": "10.1007/978-3-642-69959-7",
+      "cited_by_count": 718,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=718) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W162128149",
       "title": "The Sociology of an Actor-Network: The Case of the Electric Vehicle",
       "year": 1986,
@@ -20798,6 +20840,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=489) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1547240457",
+      "title": "Game-Theoretical Control Problems",
+      "year": 1988,
+      "domain": "World Models",
+      "authors": "N. N. Krasovskij; A. I. Subbotin; A. I. Subbotin",
+      "doi": "10.1007/978-1-4612-3716-7",
+      "cited_by_count": 1085,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1988, cited=1,085) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1584239299",
@@ -88178,6 +88234,62 @@
     {
       "source": "OA_W1575476631",
       "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487127700",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1887006513",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1506588809",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1582269801",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1547240457",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1607161872",
+      "target": "OA_W1504756454",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2169528473",
+      "target": "OA_W1604766291",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2115084764",
+      "target": "OA_W1604766291",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

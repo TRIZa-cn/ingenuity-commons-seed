@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T14:39:52Z",
+  "generatedAt": "2026-12-29T14:49:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4853,
-    "totalEdges": 6243,
+    "totalNodes": 4861,
+    "totalEdges": 6252,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3111,
-    "completedRounds": 366,
-    "lastUpdatedAt": "2026-12-29T14:39:52Z"
+    "swarmNodes": 3119,
+    "completedRounds": 367,
+    "lastUpdatedAt": "2026-12-29T14:49:34Z"
   },
   "nodes": [
     {
@@ -7294,6 +7294,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=4,983) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3186753013",
+      "title": "Zur Kristallchemie der B-Metalle",
+      "year": 1953,
+      "domain": "Hardware",
+      "authors": "Konrad Schubert; Horst Fricke",
+      "doi": "10.1515/ijmr-1953-441004",
+      "cited_by_count": 91,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1953, cited=91) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3211966597",
       "title": "On some asymptotic properties of maximum likelihood estimates and related Bayes estimates",
       "year": 1953,
@@ -8485,6 +8499,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1956, cited=100) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1963703716",
+      "title": "LXIV. The Chemical Bond in Semiconductors",
+      "year": 1956,
+      "domain": "Hardware",
+      "authors": "Emmanuel Mooser; William B. Pearson",
+      "doi": "10.1080/00207215608961467",
+      "cited_by_count": 119,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1956, cited=119) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965680834",
@@ -10150,6 +10178,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=2,724) via antig-thinkpad."
     },
     {
+      "id": "OA_W4244389201",
+      "title": "Progress in Inorganic Chemistry",
+      "year": 1959,
+      "domain": "Hardware",
+      "authors": "F. Albert Cotton",
+      "doi": "10.1002/9780470166024",
+      "cited_by_count": 58,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1959, cited=58) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4245503216",
       "title": "The mechanism of the Diels-Alder reaction",
       "year": 1959,
@@ -10803,6 +10845,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=2,147) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3214200033",
+      "title": "The Nature of The Chemical Bound",
+      "year": 1960,
+      "domain": "Hardware",
+      "authors": "Linus Carl Pauling",
+      "doi": null,
+      "cited_by_count": 8103,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1960, cited=8,103) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4240374930",
       "title": "An Automatic Method of Solving Discrete Programming Problems",
       "year": 1960,
@@ -11076,6 +11132,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1961, cited=262) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2043141865",
+      "title": "Energy Bands in the Bismuth Structure. I. A Nonellipsoidal Model for Electrons in Bi",
+      "year": 1961,
+      "domain": "Hardware",
+      "authors": "Morrel H. Cohen",
+      "doi": "10.1103/physrev.121.387",
+      "cited_by_count": 316,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1961, cited=316) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2062127035",
@@ -11372,6 +11442,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=4,990) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1985782474",
+      "title": "Interatomic interactions in metals",
+      "year": 1962,
+      "domain": "Hardware",
+      "authors": "Morrel H. Cohen",
+      "doi": "10.1051/jphysrad:019620023010064301",
+      "cited_by_count": 54,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1962, cited=54) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989606342",
       "title": "Temporal lobe epilepsy and the phobic anxiety-depersonalization syndrome. Part I: A comparative study",
       "year": 1962,
@@ -11384,6 +11468,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1962, cited=110) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1992300986",
+      "title": "The crystal structure of Bi and of solid solutions of Pb, Sn, Sb and Te in Bi",
+      "year": 1962,
+      "domain": "Hardware",
+      "authors": "P. Cucka; Charles S. Barrett",
+      "doi": "10.1107/s0365110x62002297",
+      "cited_by_count": 415,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1962, cited=415) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1994211391",
@@ -13375,6 +13473,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1965, cited=2,342) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2005780641",
+      "title": "Electronic Band Structure of Arsenic. I. Pseudopotential Approach",
+      "year": 1965,
+      "domain": "Hardware",
+      "authors": "L. M. Falicov; Stuart Golin",
+      "doi": "10.1103/physrev.137.a871",
+      "cited_by_count": 160,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1965, cited=160) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2009559339",
@@ -115786,6 +115898,69 @@
     {
       "source": "OA_W1963974922",
       "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3214200033",
+      "target": "OA_W1991065470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963703716",
+      "target": "OA_W1991065470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3186753013",
+      "target": "OA_W1991065470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4244389201",
+      "target": "OA_W1991065470",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992300986",
+      "target": "OA_W2081593922",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043141865",
+      "target": "OA_W2081593922",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076580454",
+      "target": "OA_W2081593922",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005780641",
+      "target": "OA_W2081593922",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985782474",
+      "target": "OA_W2081593922",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

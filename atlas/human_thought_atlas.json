@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T04:34:33Z",
+  "generatedAt": "2026-12-29T04:44:27Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3389,
-    "totalEdges": 4358,
+    "totalNodes": 3394,
+    "totalEdges": 4365,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1647,
-    "completedRounds": 305,
-    "lastUpdatedAt": "2026-12-29T04:34:33Z"
+    "swarmNodes": 1652,
+    "completedRounds": 306,
+    "lastUpdatedAt": "2026-12-29T04:44:27Z"
   },
   "nodes": [
     {
@@ -1343,6 +1343,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1937, cited=474) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3214217583",
+      "title": "Angenaherte auflosung von systemen linearer glei-chungen",
+      "year": 1937,
+      "domain": "World Models",
+      "authors": "S. Karczmarz",
+      "doi": null,
+      "cited_by_count": 1539,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1937, cited=1,539) via antig-thinkpad-v2."
     },
     {
       "id": "HS_MERTON_1938",
@@ -4184,6 +4198,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1958, cited=577) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2000558531",
+      "title": "Linear Programming and Economic Analysis",
+      "year": 1958,
+      "domain": "World Models",
+      "authors": "John S. Henderson; Robert Dorfman",
+      "doi": "10.2307/1055268",
+      "cited_by_count": 320,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1958, cited=320) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2009683816",
@@ -7192,6 +7220,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 143,
       "summary": "Round-143 TopAncestor (Computing & AI; cited_by=56); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2144174236",
+      "title": "A learning method for system identification",
+      "year": 1967,
+      "domain": "World Models",
+      "authors": "J. Nagumo; A. Noda",
+      "doi": "10.1109/tac.1967.1098599",
+      "cited_by_count": 649,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1967, cited=649) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W573599649",
@@ -11205,6 +11247,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=607) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2068408470",
+      "title": "Stochastic adaptive control methods: a survey",
+      "year": 1975,
+      "domain": "World Models",
+      "authors": "Björn Wittenmark",
+      "doi": "10.1080/00207177508922026",
+      "cited_by_count": 205,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1975, cited=205) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2071401061",
       "title": "Cooling of gases by laser radiation",
       "year": 1975,
@@ -12047,6 +12103,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopAncestor (Cybersecurity; OpenAlex cited_by=738); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1992309097",
+      "title": "Identification of processes in closed loop—identifiability and accuracy aspects",
+      "year": 1977,
+      "domain": "World Models",
+      "authors": "Ivar Gustavsson; Lennart Ljung; T. Söderström",
+      "doi": "10.1016/0005-1098(77)90009-7",
+      "cited_by_count": 523,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1977, cited=523) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1992595091",
@@ -82172,6 +82242,55 @@
     {
       "source": "OA_W1987905625",
       "target": "OA_W2039175603",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026994686",
+      "target": "OA_W1983449598",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000558531",
+      "target": "OA_W1983449598",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158208985",
+      "target": "OA_W1492106702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3214217583",
+      "target": "OA_W1492106702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144174236",
+      "target": "OA_W1492106702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992309097",
+      "target": "OA_W1492106702",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068408470",
+      "target": "OA_W1492106702",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

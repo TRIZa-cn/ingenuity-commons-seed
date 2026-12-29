@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T23:34:34Z",
+  "generatedAt": "2026-12-29T02:20:43Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3276,
-    "totalEdges": 4210,
+    "totalNodes": 3283,
+    "totalEdges": 4227,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1534,
-    "completedRounds": 290,
-    "lastUpdatedAt": "2026-12-28T23:34:34Z"
+    "swarmNodes": 1541,
+    "completedRounds": 291,
+    "lastUpdatedAt": "2026-12-29T02:20:43Z"
   },
   "nodes": [
     {
@@ -4765,6 +4765,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=5,061) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2053742475",
+      "title": "SEMICONDUCTOR MASER OF GaAs",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "T.M. Quist; Robert H. Rediker; Robert J. Keyes; William E. Krag; Benjamin Lax",
+      "doi": "10.1063/1.1753710",
+      "cited_by_count": 628,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1962, cited=628) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2084312697",
       "title": "Extraction, Purification and Properties of Aequorin, a Bioluminescent Protein from the Luminous Hydromedusan, Aequorea",
       "authors": "Osamu Shimomura; Frank H. Johnson; Yo Saiga",
@@ -6281,6 +6295,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1967, cited=525) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1593507858",
+      "title": "Intervalence‐Transfer Absorption. Part 2. Theoretical Considerations and Spectroscopic Data",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "Noel S. Hush",
+      "doi": "10.1002/9780470166093.ch7",
+      "cited_by_count": 934,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1967, cited=934) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1641408109",
@@ -10619,6 +10647,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=2,176) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1915950",
+      "title": "Photochemical reactions in organized monolayer assemblies. III. Photochemical cleavage of water: a system for solar energy conversion using monolayer-bound transition metal complexes",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "Gerhard Sprintschnik; Hertha W. Sprintschnik; Pierre P. Kirsch; David G. Whitten",
+      "doi": "10.1021/ja00424a057",
+      "cited_by_count": 187,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1976, cited=187) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965001293",
       "title": "Obesity and cardiovascular disease: The Framingham study",
       "year": 1976,
@@ -10631,6 +10673,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1976, cited=191) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1970278219",
+      "title": "Quenching of the luminescence of the tris(2,2'-bipyridine) complexes of ruthenium(II) and osmium(II). Kinetic considerations and photogalvanic effects",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "Chin‐Tung Lin; Norman Sutin",
+      "doi": "10.1021/j100543a002",
+      "cited_by_count": 176,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1976, cited=176) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976798199",
@@ -12126,6 +12182,20 @@
       "summary": "Swarm-ingested landmark (1979, cited=218) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1970143536",
+      "title": "Electrogenerated chemiluminescence. 35. Temperature dependence of the ECL efficiency of tris(2,2'-bipyridine)rubidium(2+) in acetonitrile and evidence for very high excited state yields from electron transfer reactions",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "William L. Wallace; Allen J. Bard",
+      "doi": "10.1021/j100473a022",
+      "cited_by_count": 257,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1979, cited=257) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1971711898",
       "title": "A Model of Innovation, Technology Transfer, and the World Distribution of Income",
       "year": 1979,
@@ -13219,6 +13289,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=2,744); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1969424089",
+      "title": "Rectifying interfaces using two-layer films of electrochemically polymerized vinylpyridine and vinylbipyridine complexes of ruthenium and iron on electrodes",
+      "year": 1981,
+      "domain": "Chemistry & Materials",
+      "authors": "Héctor D. Abruña; Peter Denisevich; M. Umaña; Thomas J. Meyer; Royce W. Murray",
+      "doi": "10.1021/ja00391a001",
+      "cited_by_count": 397,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1981, cited=397) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971751462",
@@ -18612,6 +18696,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1989, cited=1,370) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2009776656",
+      "title": "Fusible Conducting Poly(9-alkylfluorene) and Poly(9,9-dialkylfluorene) and Their Characteristics",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": "Masahiko Fukuda; Keiji Sawada; Katsumi Yoshino",
+      "doi": "10.1143/jjap.28.l1433",
+      "cited_by_count": 166,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1989, cited=166) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014940670",
@@ -79554,6 +79652,125 @@
     {
       "source": "OA_W2003662390",
       "target": "OA_W2085478109",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1593507858",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969424089",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970143536",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1915950",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970278219",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1524975913",
+      "target": "OA_W2087152379",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W1974219338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2163156789",
+      "target": "OA_W1974219338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015197255",
+      "target": "OA_W1974219338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985412529",
+      "target": "OA_W1974219338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031158625",
+      "target": "OA_W1974219338",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3023854223",
+      "target": "OA_W2083942832",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061352573",
+      "target": "OA_W2083942832",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057731465",
+      "target": "OA_W2083942832",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974219338",
+      "target": "OA_W2083942832",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2053742475",
+      "target": "OA_W2083942832",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009776656",
+      "target": "OA_W2083942832",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

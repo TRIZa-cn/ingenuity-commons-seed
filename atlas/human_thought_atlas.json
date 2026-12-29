@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T10:40:06Z",
+  "generatedAt": "2026-12-29T10:49:53Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3646,
-    "totalEdges": 4676,
+    "totalNodes": 3653,
+    "totalEdges": 4688,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1904,
-    "completedRounds": 340,
-    "lastUpdatedAt": "2026-12-29T10:40:06Z"
+    "swarmNodes": 1911,
+    "completedRounds": 341,
+    "lastUpdatedAt": "2026-12-29T10:49:53Z"
   },
   "nodes": [
     {
@@ -7189,6 +7189,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=423) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2003767009",
+      "title": "On Non-Parametric Estimates of Density Functions and Regression Curves",
+      "year": 1965,
+      "domain": "Hardware",
+      "authors": "É. A. Nadaraya",
+      "doi": "10.1137/1110024",
+      "cited_by_count": 850,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=850) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013823004",
       "title": "Randomized Response: A Survey Technique for Eliminating Evasive Answer Bias",
       "authors": "Stanley Leon Warner",
@@ -12804,6 +12818,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=632) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2164500538",
+      "title": "The estimation of the gradient of a density function, with applications in pattern recognition",
+      "year": 1975,
+      "domain": "Hardware",
+      "authors": "Keinosuke Fukunaga; Larry D. Hostetler",
+      "doi": "10.1109/tit.1975.1055330",
+      "cited_by_count": 3659,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1975, cited=3,659) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2165612380",
@@ -22014,6 +22042,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=698) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1980149518",
+      "title": "Multiresolution Approximations and Wavelet Orthonormal Bases of L 2 (R)",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Stephane G. Mallat",
+      "doi": "10.1090/s0002-9947-1989-1008470-5",
+      "cited_by_count": 2936,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=2,936) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981407883",
       "title": "Properties of generalized predictive control",
       "year": 1989,
@@ -22369,6 +22411,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1989, cited=910) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2132984323",
+      "title": "A theory for multiresolution signal decomposition: the wavelet representation",
+      "year": 1989,
+      "domain": "Hardware",
+      "authors": "Stephane G. Mallat",
+      "doi": "10.1109/34.192463",
+      "cited_by_count": 24806,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1989, cited=24,806) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2137983211",
@@ -24819,6 +24875,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1992, cited=747) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2010595692",
+      "title": "Techniques for automatically correcting words in text",
+      "year": 1992,
+      "domain": "Hardware",
+      "authors": "Karen Kukich",
+      "doi": "10.1145/146370.146380",
+      "cited_by_count": 1533,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=1,533) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2018413247",
@@ -28308,6 +28378,20 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=5,590); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1658679052",
+      "title": "Wavelets and filter banks",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Gilbert Strang; Truong Q. Nguyen",
+      "doi": null,
+      "cited_by_count": 3056,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1996, cited=3,056) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1662240627",
       "title": "Attitudes and persuasion : classic and contemporary approaches",
       "year": 1996,
@@ -28906,6 +28990,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1996, cited=249) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2095897464",
+      "title": "BIRCH: an efficient data clustering method for very large databases",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Tian Yao Zhang; Raghu Ramakrishnan; Miron Livny",
+      "doi": "10.1145/233269.233324",
+      "cited_by_count": 4412,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=4,412) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2101838603",
@@ -87996,6 +88094,90 @@
     {
       "source": "OA_W1998187857",
       "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095897464",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2164500538",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1575476631",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1566114229",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010595692",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003767009",
+      "target": "OA_W1660133578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2132984323",
+      "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1493454437",
+      "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2095897464",
+      "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1658679052",
+      "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980149518",
+      "target": "OA_W1633659671",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1575476631",
+      "target": "OA_W1633659671",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

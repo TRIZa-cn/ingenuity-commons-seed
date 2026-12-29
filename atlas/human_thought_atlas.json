@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T15:19:34Z",
+  "generatedAt": "2026-12-29T15:40:37Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4890,
-    "totalEdges": 6287,
+    "totalNodes": 4902,
+    "totalEdges": 6299,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3148,
-    "completedRounds": 370,
-    "lastUpdatedAt": "2026-12-29T15:19:34Z"
+    "swarmNodes": 3160,
+    "completedRounds": 371,
+    "lastUpdatedAt": "2026-12-29T15:40:37Z"
   },
   "nodes": [
     {
@@ -12128,6 +12128,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=1,862) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1977432015",
+      "title": "Interaction Energy in Geometrostatics",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Dieter R. Brill; Richard W. Lindquist",
+      "doi": "10.1103/physrev.131.471",
+      "cited_by_count": 469,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=469) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981458170",
       "title": "An Extended Hückel Theory. I. Hydrocarbons",
       "year": 1963,
@@ -20933,6 +20947,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=828) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2029403139",
+      "title": "The Large Scale Structure of Space-Time",
+      "year": 1973,
+      "domain": "Physics",
+      "authors": "Stephen William Hawking; George Ellis",
+      "doi": "10.1017/cbo9780511524646",
+      "cited_by_count": 12253,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1973, cited=12,253) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2029656838",
       "title": "Carbon from carbon monoxide disproportionation on nickel and iron catalysts: Morphological studies and possible growth mechanisms",
       "year": 1973,
@@ -24984,6 +25012,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=261) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1969468690",
+      "title": "The incomplete Cholesky—conjugate gradient method for the iterative solution of systems of linear equations",
+      "year": 1978,
+      "domain": "Physics",
+      "authors": "David S. Kershaw",
+      "doi": "10.1016/0021-9991(78)90098-0",
+      "cited_by_count": 1078,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=1,078) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970046651",
       "title": "The Importance of Beta, the Type II Error and Sample Size in the Design and Interpretation of the Randomized Control Trial: Survey of 71 Negative Trials",
       "year": 1978,
@@ -27540,6 +27582,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1981, cited=397) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1969800610",
+      "title": "Global approximate Newton methods",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Randolph E. Bank; Donald J. Rose",
+      "doi": "10.1007/bf01398257",
+      "cited_by_count": 303,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1981, cited=303) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971751462",
@@ -41756,6 +41812,20 @@
       "summary": "Round-145 TopAncestor (Cybersecurity; cited_by=1,113); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1582801283",
+      "title": "Bayesian Model Choice Via Markov Chain Monte Carlo Methods",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Bradley P. Carlin; Siddhartha Chib",
+      "doi": "10.1111/j.2517-6161.1995.tb02042.x",
+      "cited_by_count": 1179,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1995, cited=1,179) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1584441531",
       "title": "Quality function deployment : how to make QFD work for you",
       "year": 1995,
@@ -42363,6 +42433,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1995, cited=3,847) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2015749074",
+      "title": "Marginal Likelihood from the Gibbs Output",
+      "year": 1995,
+      "domain": "Physics",
+      "authors": "Siddhartha Chib",
+      "doi": "10.1080/01621459.1995.10476635",
+      "cited_by_count": 2138,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1995, cited=2,138) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017444605",
@@ -44341,6 +44425,20 @@
       "summary": "Round-48 TopDescendant (Biology & Med; OpenAlex cited_by=4,797); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1800261609",
+      "title": "Bayesian Model Averaging for Linear Regression Models",
+      "year": 1997,
+      "domain": "Physics",
+      "authors": "Adrian E. Raftery; David Madigan; Jennifer A. Hoeting",
+      "doi": "10.1080/01621459.1997.10473615",
+      "cited_by_count": 2240,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1997, cited=2,240) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1817561967",
       "title": "Bayesian Network Classifiers",
       "authors": "Nir Friedman; Dan Geiger; Moisés Goldszmidt",
@@ -44714,6 +44812,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1997, cited=1,673) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2038885294",
+      "title": "On Bayesian Analysis of Mixtures with an Unknown Number of Components (with discussion)",
+      "year": 1997,
+      "domain": "Physics",
+      "authors": "Sylvia T. Richardson; Peter J. Green",
+      "doi": "10.1111/1467-9868.00095",
+      "cited_by_count": 2425,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=2,425) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040008731",
@@ -45863,6 +45975,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=364) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2032113267",
+      "title": "Analysis of multivariate probit models",
+      "year": 1998,
+      "domain": "Physics",
+      "authors": "Siddhartha Chib",
+      "doi": "10.1093/biomet/85.2.347",
+      "cited_by_count": 995,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1998, cited=995) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2035413341",
       "title": "Cold Bosonic Atoms in Optical Lattices",
       "year": 1998,
@@ -46791,6 +46917,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (World Models; OpenAlex cited_by=3,537); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979155737",
+      "title": "Isolated horizons: a generalization of black hole mechanics",
+      "year": 1999,
+      "domain": "Physics",
+      "authors": "Abhay Ashtekar; Christopher Beetle; Stephen Fairhurst",
+      "doi": "10.1088/0264-9381/16/2/027",
+      "cited_by_count": 275,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1999, cited=275) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1988561735",
@@ -49248,6 +49388,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=335) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008205728",
+      "title": "Marginal Likelihood From the Metropolis–Hastings Output",
+      "year": 2001,
+      "domain": "Physics",
+      "authors": "Siddhartha Chib; Ivan Jeliazkov",
+      "doi": "10.1198/016214501750332848",
+      "cited_by_count": 1202,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (2001, cited=1,202) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008815323",
       "title": "Review: Automatic Particle Detection in Electron Microscopy",
       "year": 2001,
@@ -50660,6 +50814,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2003, cited=769) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1492406391",
+      "title": "The Cactus Framework and Toolkit: Design and Applications",
+      "year": 2003,
+      "domain": "Physics",
+      "authors": "Tom Goodale; Gabrielle D. Allen; Gerd Lanfermann; Joan Massó; Thomas Radke",
+      "doi": "10.1007/3-540-36569-9_13",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=348) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1499399937",
@@ -116612,6 +116780,90 @@
     {
       "source": "OA_W2049917002",
       "target": "OA_W2397440404",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029403139",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969468690",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977432015",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1492406391",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969800610",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979155737",
+      "target": "OA_W2027683591",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038885294",
+      "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1800261609",
+      "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015749074",
+      "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008205728",
+      "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1582801283",
+      "target": "OA_W1974315578",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032113267",
+      "target": "OA_W1974315578",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

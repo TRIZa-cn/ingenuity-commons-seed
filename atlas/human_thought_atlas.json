@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T11:56:35Z",
+  "generatedAt": "2026-12-29T11:59:23Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3703,
-    "totalEdges": 4755,
+    "totalNodes": 3708,
+    "totalEdges": 4763,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1961,
-    "completedRounds": 348,
-    "lastUpdatedAt": "2026-12-29T11:56:35Z"
+    "swarmNodes": 1966,
+    "completedRounds": 349,
+    "lastUpdatedAt": "2026-12-29T11:59:23Z"
   },
   "nodes": [
     {
@@ -5694,6 +5694,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=180) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1985390286",
+      "title": "Laser Conditions in Semiconductors",
+      "year": 1961,
+      "domain": "Chemistry & Materials",
+      "authors": "Maurice G. A. Bernard; Georges Duraffourg",
+      "doi": "10.1002/pssb.19610010703",
+      "cited_by_count": 428,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1961, cited=428) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991574965",
       "title": "Completeness of Quantum Mechanics and Charge-Conjugation Correlations of Theta Particles",
       "authors": "David Rittenhouse Inglis",
@@ -5997,6 +6011,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=5,061) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008124540",
+      "title": "STIMULATED EMISSION OF RADIATION FROM GaAs p-n JUNCTIONS",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "M. I. Nathan; William P. Dumke; Gerald Burns; Frederick H. Dill Jr.; Gordon J. Lasher",
+      "doi": "10.1063/1.1777371",
+      "cited_by_count": 1042,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1962, cited=1,042) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2034675798",
       "title": "The nature of bonds between carbon atoms how they vary with environment",
       "year": 1962,
@@ -6009,6 +6037,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1962, cited=169) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2036052951",
+      "title": "Interband Transitions and Maser Action",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "William P. Dumke",
+      "doi": "10.1103/physrev.127.1559",
+      "cited_by_count": 175,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=175) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2053742475",
@@ -10412,6 +10454,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1971, cited=531) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2078996162",
+      "title": "A general expression for the thermoelectric power",
+      "year": 1971,
+      "domain": "Chemistry & Materials",
+      "authors": "Hellmut Fritzsche",
+      "doi": "10.1016/0038-1098(71)90096-2",
+      "cited_by_count": 472,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1971, cited=472) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079199322",
@@ -27999,6 +28055,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1995, cited=1,780) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1994725526",
+      "title": "Investigations of n/p-junction photovoltaic cells of perylenetetracarboxylic acid diimides and phthalocyanines",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": "Dieter Wöhrle; Lutz Kreienhoop; Günter Schnurpfeil; Jörg Elbe; Bernd Tennigkeit",
+      "doi": "10.1039/jm9950501819",
+      "cited_by_count": 160,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1995, cited=160) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1999450843",
@@ -89350,6 +89420,62 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-477d68c9"
+    },
+    {
+      "source": "OA_W2008124540",
+      "target": "OA_W2053742475",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985390286",
+      "target": "OA_W2053742475",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036052951",
+      "target": "OA_W2053742475",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W2027763631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016088184",
+      "target": "OA_W2027763631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008283894",
+      "target": "OA_W2027763631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078996162",
+      "target": "OA_W2027763631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994725526",
+      "target": "OA_W2027763631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
     }
   ]
 }

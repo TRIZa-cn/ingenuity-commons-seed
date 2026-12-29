@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T21:19:51Z",
+  "generatedAt": "2026-12-29T21:29:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5166,
-    "totalEdges": 6643,
+    "totalNodes": 5174,
+    "totalEdges": 6653,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3424,
-    "completedRounds": 404,
-    "lastUpdatedAt": "2026-12-29T21:19:51Z"
+    "swarmNodes": 3432,
+    "completedRounds": 405,
+    "lastUpdatedAt": "2026-12-29T21:29:38Z"
   },
   "nodes": [
     {
@@ -985,6 +985,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=418); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2022285050",
+      "title": "Über die Wärmebewegung in festen und flüssigen Körpern",
+      "year": 1926,
+      "domain": "Hardware",
+      "authors": "J. Frenkel",
+      "doi": "10.1007/bf01379812",
+      "cited_by_count": 603,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1926, cited=603) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2046310917",
@@ -2843,6 +2857,20 @@
       "summary": "Swarm-ingested landmark (1937, cited=262) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965530213",
+      "title": "The Deduction of Reaction Mechanisms from the Theory of Absolute Rates",
+      "year": 1937,
+      "domain": "Hardware",
+      "authors": "Allen Edwin Stearn; Henry Eyring",
+      "doi": "10.1063/1.1749988",
+      "cited_by_count": 214,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1937, cited=214) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1995696119",
       "title": "The Structure of Electronic Excitation Levels in Insulating Crystals",
       "year": 1937,
@@ -3469,6 +3497,20 @@
       "summary": "Swarm-ingested landmark (1940, cited=357) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1543001914",
+      "title": "The kinetics of chemical change",
+      "year": 1940,
+      "domain": "Hardware",
+      "authors": "Cyril Norman Hinshelwood",
+      "doi": null,
+      "cited_by_count": 302,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1940, cited=302) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1569506110",
       "title": "How to Read a Book",
       "year": 1940,
@@ -3733,6 +3775,48 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1941, cited=212) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018729763",
+      "title": "Anomalous Dispersion and Dielectric Loss in Polar Polymers",
+      "year": 1941,
+      "domain": "Hardware",
+      "authors": "John G. Kirkwood; Raymond Matthew Fuoss",
+      "doi": "10.1063/1.1750905",
+      "cited_by_count": 161,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1941, cited=161) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2020320444",
+      "title": "Theory of the Transition in KH2PO4",
+      "year": 1941,
+      "domain": "Hardware",
+      "authors": "J. C. Slater",
+      "doi": "10.1063/1.1750821",
+      "cited_by_count": 739,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1941, cited=739) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2026039351",
+      "title": "Dispersion and Absorption in Dielectrics I. Alternating Current Characteristics",
+      "year": 1941,
+      "domain": "Hardware",
+      "authors": "Kenneth S. Cole; Robert H. Cole",
+      "doi": "10.1063/1.1750906",
+      "cited_by_count": 11828,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1941, cited=11,828) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2061167842",
@@ -18702,6 +18786,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1969, cited=100) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2091141915",
+      "title": "Solution of the non-steady state problem in nucleation kinetics",
+      "year": 1969,
+      "domain": "Hardware",
+      "authors": "Dimo Kashchiev",
+      "doi": "10.1016/0039-6028(69)90055-7",
+      "cited_by_count": 527,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1969, cited=527) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2110818662",
@@ -41009,6 +41107,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 47,
       "summary": "Round-47 TopAncestor (Biology & Med; OpenAlex cited_by=3,901); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2089867010",
+      "title": "Rapid-phase transitions of GeTe-Sb2Te3 pseudobinary amorphous thin films for an optical disk memory",
+      "year": 1991,
+      "domain": "Hardware",
+      "authors": "Noboru Yamada; Eiji Ohno; Kenichi Nishiuchi; Nobuo Akahira; Masatoshi Takao",
+      "doi": "10.1063/1.348620",
+      "cited_by_count": 1621,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1991, cited=1,621) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2097780989",
@@ -122968,6 +123080,76 @@
     {
       "source": "OA_W2339010498",
       "target": "OA_W2062462241",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089867010",
+      "target": "OA_W2055506376",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2091141915",
+      "target": "OA_W2055506376",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003132088",
+      "target": "OA_W2055506376",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020718346",
+      "target": "OA_W2055506376",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026039351",
+      "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020320444",
+      "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022285050",
+      "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1543001914",
+      "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965530213",
+      "target": "OA_W1978143158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018729763",
+      "target": "OA_W1978143158",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

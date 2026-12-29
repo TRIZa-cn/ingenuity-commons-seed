@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T20:09:57Z",
+  "generatedAt": "2026-12-29T20:19:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5116,
-    "totalEdges": 6574,
+    "totalNodes": 5119,
+    "totalEdges": 6586,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3374,
-    "completedRounds": 397,
-    "lastUpdatedAt": "2026-12-29T20:09:57Z"
+    "swarmNodes": 3377,
+    "completedRounds": 398,
+    "lastUpdatedAt": "2026-12-29T20:19:28Z"
   },
   "nodes": [
     {
@@ -9740,6 +9740,20 @@
       "summary": "Swarm-ingested landmark (1957, cited=3,850) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2253776861",
+      "title": "MODALITY AND TOPOGRAPHIC PROPERTIES OF SINGLE NEURONS OF CAT'S SOMATIC SENSORY CORTEX",
+      "year": 1957,
+      "domain": "Math & GameTheory",
+      "authors": "Vernon B. Mountcastle",
+      "doi": "10.1152/jn.1957.20.4.408",
+      "cited_by_count": 2767,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1957, cited=2,767) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2313274380",
       "title": "On Curves of Minimal Length with a Constraint on Average Curvature, and with Prescribed Initial and Terminal Positions and Tangents",
       "year": 1957,
@@ -15096,6 +15110,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=13,144) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1829900417",
+      "title": "Spatial and chromatic interactions in the lateral geniculate body of the rhesus monkey.",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Torsten Nils Wiesel; David Hunter Hubel",
+      "doi": "10.1152/jn.1966.29.6.1115",
+      "cited_by_count": 1401,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1966, cited=1,401) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963677960",
       "title": "Antibiotics As Tools for Metabolic Studies. VI. Damped Oscillatory Swelling of Mitochondria Induced by Nonactin, Monactin, Dinactin, and Trinactin",
       "year": 1966,
@@ -19855,6 +19883,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1971, cited=255) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W184868352",
+      "title": "Topics in Multiplicative Number Theory",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Hugh L. Montgomery",
+      "doi": "10.1007/bfb0060851",
+      "cited_by_count": 972,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=972) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1964443486",
@@ -121785,6 +121827,90 @@
     {
       "source": "OA_W1517658874",
       "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2401610261",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036265926",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083368929",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W184868352",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3157578321",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2145964906",
+      "target": "OA_W2012857639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116360511",
+      "target": "OA_W2117731089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103212315",
+      "target": "OA_W2117731089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1594551768",
+      "target": "OA_W2117731089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2253776861",
+      "target": "OA_W2117731089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1829900417",
+      "target": "OA_W2117731089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081360048",
+      "target": "OA_W2117731089",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

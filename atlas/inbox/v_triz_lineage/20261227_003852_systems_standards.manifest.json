@@ -1,0 +1,11 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-triz-lineage",
+  "contributor": "v-triz-lineage",
+  "domain": "Systems & Standards",
+  "created_at_utc": "2026-12-27T00:38:52.665087+00:00",
+  "batch_file": "20261227_003852_systems_standards.jsonl",
+  "batch_sha256": "fe57030451c2ff3c63019f792f28355d0c97d863afaee5be4666827f18b18f34",
+  "new_nodes": 22,
+  "new_edges": 41
+}

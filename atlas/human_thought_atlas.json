@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T23:50:02Z",
+  "generatedAt": "2026-12-29T23:59:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5700,
-    "totalEdges": 7296,
+    "totalNodes": 5708,
+    "totalEdges": 7304,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3958,
-    "completedRounds": 420,
-    "lastUpdatedAt": "2026-12-29T23:50:02Z"
+    "swarmNodes": 3966,
+    "completedRounds": 421,
+    "lastUpdatedAt": "2026-12-29T23:59:38Z"
   },
   "nodes": [
     {
@@ -4281,6 +4281,20 @@
       "summary": "Swarm-ingested landmark (1940, cited=441) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2612749903",
+      "title": "ACTIVITY OF ISOCORTEX AND HIPPOCAMPUS: ELECTRICAL STUDIES WITH MICRO-ELECTRODES",
+      "year": 1940,
+      "domain": "Biology & Med",
+      "authors": "Birdsey Renshaw; A. Forbes; B. R. Morison",
+      "doi": "10.1152/jn.1940.3.1.74",
+      "cited_by_count": 220,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1940, cited=220) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W41943518",
       "title": "THE UTILIZATION OF CARBON DIOXIDE IN THE SYNTHESIS OF α-KETOGLUTARIC ACID",
       "year": 1940,
@@ -6509,6 +6523,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1949, cited=2,645) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1975346322",
+      "title": "The normal membrane potential of frog sartorius fibers",
+      "year": 1949,
+      "domain": "Biology & Med",
+      "authors": "Gilbert Ning Ling; Ralph W. Gerard",
+      "doi": "10.1002/jcp.1030340304",
+      "cited_by_count": 847,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1949, cited=847) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005751635",
@@ -33238,6 +33266,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=1,019) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965267927",
+      "title": "A gel electrophoresis method for quantifying the binding of proteins to specific DNA regions: application to components of the Escherichia coli lactose operon regulatory system",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Mark M. Garner; Arnold Revzin",
+      "doi": "10.1093/nar/9.13.3047",
+      "cited_by_count": 2158,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=2,158) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1967711132",
       "title": "Anderson Localization in Two Dimensions",
       "year": 1981,
@@ -39957,6 +39999,20 @@
       "summary": "Round-40 TopAncestor (World Models; OpenAlex cited_by=1,374); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1557759394",
+      "title": "Glucocorticoids inhibit transcriptional and post-transcriptional expression of interleukin 1 in U937 cells.",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "P J Knudsen; Charles Anthony Dinarello; Terry B. Strom",
+      "doi": "10.4049/jimmunol.139.12.4129",
+      "cited_by_count": 400,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1987, cited=400) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1574312817",
       "title": "Tertiary templates for proteins. Use of packing criteria in the enumeration of allowed sequences for different structural classes",
       "year": 1987,
@@ -41526,6 +41582,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1988, cited=1,934) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1965168699",
+      "title": "Activation of DNA-binding activity in an apparently cytoplasmic precursor of the NF-κB transcription factor",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Patrick A. Baeuerle; David Baltimore",
+      "doi": "10.1016/0092-8674(88)90382-0",
+      "cited_by_count": 1253,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=1,253) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965516292",
@@ -47962,6 +48032,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=286) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1516457342",
+      "title": "Cross‐coupling of the NF‐kappa B p65 and Fos/Jun transcription factors produces potentiated biological function.",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Bernd Stein; Albert S. Baldwin; Dean W. Ballard; Warner C. Greene; Peter E. Angel",
+      "doi": "10.1002/j.1460-2075.1993.tb06066.x",
+      "cited_by_count": 681,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=681) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1517658874",
       "title": "IL-10 inhibits macrophage costimulatory activity by selectively inhibiting the up-regulation of B7 expression.",
       "year": 1993,
@@ -50053,6 +50137,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=232) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W37351408",
+      "title": "A proteasome inhibitor prevents activation of NF‐kappa B and stabilizes a newly phosphorylated form of I kappa B‐alpha that is still bound to NF‐kappa B.",
+      "year": 1994,
+      "domain": "Biology & Med",
+      "authors": "E. Britta-Mareen Traenckner; S. Wilk; Patrick A. Baeuerle",
+      "doi": "10.1002/j.1460-2075.1994.tb06878.x",
+      "cited_by_count": 761,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=761) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4239779753",
       "title": "TCP Vegas: new techniques for congestion detection and avoidance",
       "year": 1994,
@@ -50379,6 +50477,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=3,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1717444875",
+      "title": "Role of Transcriptional Activation of IκBα in Mediation of Immunosuppression by Glucocorticoids",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Robert I. Scheinman; Patricia C. Cogswell; Alan K. Lofquist; Albert S. Baldwin",
+      "doi": "10.1126/science.270.5234.283",
+      "cited_by_count": 1901,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=1,901) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1784965721",
@@ -135015,6 +135127,62 @@
     {
       "source": "OA_W2258851258",
       "target": "OA_W2069427018",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965267927",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1717444875",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965168699",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W37351408",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1516457342",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1557759394",
+      "target": "OA_W1522773084",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975346322",
+      "target": "OA_W1993352479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2612749903",
+      "target": "OA_W1993352479",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

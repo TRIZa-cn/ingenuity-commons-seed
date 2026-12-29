@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T19:39:33Z",
+  "generatedAt": "2026-12-29T19:49:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5086,
-    "totalEdges": 6536,
+    "totalNodes": 5097,
+    "totalEdges": 6550,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3344,
-    "completedRounds": 394,
-    "lastUpdatedAt": "2026-12-29T19:39:33Z"
+    "swarmNodes": 3355,
+    "completedRounds": 395,
+    "lastUpdatedAt": "2026-12-29T19:49:46Z"
   },
   "nodes": [
     {
@@ -5800,6 +5800,20 @@
       "summary": "Swarm-ingested landmark (1949, cited=142) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2326825004",
+      "title": "Some Properties of the Eigenfunctions of The Laplace-Operator on Riemannian Manifolds",
+      "year": 1949,
+      "domain": "Physics",
+      "authors": "S. Minakshisundaram; Åke Pleijel",
+      "doi": "10.4153/cjm-1949-021-5",
+      "cited_by_count": 896,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1949, cited=896) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2333080640",
       "title": "The Discrimination of Visual Number",
       "year": 1949,
@@ -9223,6 +9237,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1956, cited=1,191) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2920142520",
+      "title": "Harmonic Analysis and Discontinuous Groups in Weakly Symmetric Riemannian Spaces With Applications to Dirichlet Series",
+      "year": 1956,
+      "domain": "Physics",
+      "authors": "Atle Selberg",
+      "doi": "10.18311/jims/1956/16985",
+      "cited_by_count": 1806,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1956, cited=1,806) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3133787397",
@@ -14954,6 +14982,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=215) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1504573407",
+      "title": "Lectures on Riemann Surfaces",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "Robert C. Gunning",
+      "doi": null,
+      "cited_by_count": 318,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1966, cited=318) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1505934113",
       "title": "Studies on Myosin from Red and White Skeletal Muscles of the Rabbit",
       "year": 1966,
@@ -19418,6 +19460,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=123) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2149166552",
+      "title": "Electrical resistance of disordered one-dimensional lattices",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "Rolf W. Landauer",
+      "doi": "10.1080/14786437008238472",
+      "cited_by_count": 3572,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=3,572) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2150597085",
       "title": "Ionicity of the Chemical Bond in Crystals",
       "year": 1970,
@@ -20340,6 +20396,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=531) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2074937619",
+      "title": "R-Torsion and the Laplacian on Riemannian manifolds",
+      "year": 1971,
+      "domain": "Physics",
+      "authors": "Daniel Ray; I. M. Singer",
+      "doi": "10.1016/0001-8708(71)90045-4",
+      "cited_by_count": 1238,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=1,238) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2078996162",
       "title": "A general expression for the thermoelectric power",
       "year": 1971,
@@ -21070,6 +21140,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1972, cited=341) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006332263",
+      "title": "Selberg's trace formula as applied to a compact riemann surface",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "Henry P. McKean Jr.",
+      "doi": "10.1002/cpa.3160250302",
+      "cited_by_count": 336,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1972, cited=336) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007233433",
@@ -27189,6 +27273,20 @@
       "summary": "Swarm-ingested landmark (1979, cited=148) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1968136021",
+      "title": "The mobility edge problem: Continuous symmetry and a conjecture",
+      "year": 1979,
+      "domain": "Physics",
+      "authors": "Franz Wegner",
+      "doi": "10.1007/bf01319839",
+      "cited_by_count": 844,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1979, cited=844) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970143536",
       "title": "Electrogenerated chemiluminescence. 35. Temperature dependence of the ECL efficiency of tris(2,2'-bipyridine)rubidium(2+) in acetonitrile and evidence for very high excited state yields from electron transfer reactions",
       "year": 1979,
@@ -27591,6 +27689,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1979, cited=235) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2090813143",
+      "title": "Scaling Theory of Localization: Absence of Quantum Diffusion in Two Dimensions",
+      "year": 1979,
+      "domain": "Physics",
+      "authors": "Elihu Abrahams; Philip Warren Anderson; Donald C. Licciardello; T. V. Ramakrishnan",
+      "doi": "10.1103/physrevlett.42.673",
+      "cited_by_count": 7221,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1979, cited=7,221) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2091327546",
@@ -28213,6 +28325,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1980, cited=8,012) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2005560627",
+      "title": "Magnetoresistance and Hall effect in a disordered two-dimensional electron gas",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "Boris L. Altshuler; D. Khmel'nitzkii; Anatoly I. Larkin; Patrick A. Lee",
+      "doi": "10.1103/physrevb.22.5142",
+      "cited_by_count": 1252,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=1,252) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2005725110",
@@ -29495,6 +29621,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=182) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2121023772",
+      "title": "Relation between conductivity and transmission matrix",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Daniel S. Fisher; Patrick A. Lee",
+      "doi": "10.1103/physrevb.23.6851",
+      "cited_by_count": 2148,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=2,148) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2123878303",
       "title": "Bottleneck Flow Control",
       "year": 1981,
@@ -29565,6 +29705,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1981, cited=2,275) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3009552232",
+      "title": "Anderson localization in a nonlinear- σ -model representation",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Shinobu Hikami",
+      "doi": "10.1103/physrevb.24.2671",
+      "cited_by_count": 445,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=445) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W404149624",
@@ -121099,6 +121253,104 @@
     {
       "source": "OA_W2134598304",
       "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2920142520",
+      "target": "OA_W1965452645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074937619",
+      "target": "OA_W1965452645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2326825004",
+      "target": "OA_W1965452645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006332263",
+      "target": "OA_W1965452645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1504573407",
+      "target": "OA_W1965452645",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076234781",
+      "target": "OA_W1984781886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020875223",
+      "target": "OA_W1984781886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001559653",
+      "target": "OA_W1984781886",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090813143",
+      "target": "OA_W1967711132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2149166552",
+      "target": "OA_W1967711132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121023772",
+      "target": "OA_W1967711132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005560627",
+      "target": "OA_W1967711132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968136021",
+      "target": "OA_W1967711132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3009552232",
+      "target": "OA_W1967711132",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

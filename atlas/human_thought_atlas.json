@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T03:44:30Z",
+  "generatedAt": "2026-12-29T03:54:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3349,
-    "totalEdges": 4304,
+    "totalNodes": 3355,
+    "totalEdges": 4312,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1607,
-    "completedRounds": 300,
-    "lastUpdatedAt": "2026-12-29T03:44:30Z"
+    "swarmNodes": 1613,
+    "completedRounds": 301,
+    "lastUpdatedAt": "2026-12-29T03:54:46Z"
   },
   "nodes": [
     {
@@ -2577,6 +2577,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=1,219) via antig-thinkpad."
     },
     {
+      "id": "OA_W2326954772",
+      "title": "Optimality and Degeneracy in Linear Programming",
+      "year": 1952,
+      "domain": "World Models",
+      "authors": "Abraham Charnes",
+      "doi": "10.2307/1907845",
+      "cited_by_count": 315,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1952, cited=315) via antig-thinkpad-v2."
+    },
+    {
       "id": "B_DNA_1953",
       "title": "Molecular Structure of Nucleic Acids (DNA Double Helix)",
       "authors": "J. D. Watson; F. H. C. Crick",
@@ -2992,6 +3006,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=194) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1996622306",
+      "title": "The dual method of solving the linear programming problem",
+      "year": 1954,
+      "domain": "World Models",
+      "authors": "C. E. Lemke",
+      "doi": "10.1002/nav.3800010107",
+      "cited_by_count": 298,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1954, cited=298) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024085737",
       "title": "Optimal two‐ and three‐stage production schedules with setup times included",
       "year": 1954,
@@ -3218,6 +3246,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (World Models; OpenAlex cited_by=2,155); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971258090",
+      "title": "The generalized simplex method for minimizing a linear form under linear inequality restraints",
+      "year": 1955,
+      "domain": "World Models",
+      "authors": "George Bernard Dantzig; Alex Orden; Philip Wolfe",
+      "doi": "10.2140/pjm.1955.5.183",
+      "cited_by_count": 807,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1955, cited=807) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976064050",
@@ -5140,6 +5182,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,190); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1596496054",
+      "title": "Sensitivity analysis of dynamic systems",
+      "year": 1963,
+      "domain": "World Models",
+      "authors": "Rajko Tomović; David Tornquist",
+      "doi": null,
+      "cited_by_count": 392,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=392) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1649758727",
       "title": "Multiplication of Multidigit Numbers on Automata",
       "authors": "Anatolij A. Karatsuba; Yu. Ofman",
@@ -6956,6 +7012,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=4,347) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W582596868",
+      "title": "Adaptive control and optimization techniques",
+      "year": 1967,
+      "domain": "World Models",
+      "authors": "Virgil W. Eveleigh",
+      "doi": null,
+      "cited_by_count": 175,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1967, cited=175) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W85844224",
       "title": "Organization and environment",
       "year": 1967,
@@ -8333,6 +8403,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1970, cited=1,650) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W578698863",
+      "title": "System identification for self-adaptive control",
+      "year": 1970,
+      "domain": "World Models",
+      "authors": "W.D.T. Davies",
+      "doi": null,
+      "cited_by_count": 319,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1970, cited=319) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W7048070902",
@@ -81234,6 +81318,62 @@
     {
       "source": "OA_W2029793661",
       "target": "OA_W170992918",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971258090",
+      "target": "OA_W2003662390",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2326954772",
+      "target": "OA_W2003662390",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996622306",
+      "target": "OA_W2003662390",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969483458",
+      "target": "OA_W2144717132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108729336",
+      "target": "OA_W2144717132",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1596496054",
+      "target": "OA_W2014556244",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W578698863",
+      "target": "OA_W2014556244",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W582596868",
+      "target": "OA_W2014556244",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T18:29:57Z",
+  "generatedAt": "2026-12-29T18:39:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5036,
-    "totalEdges": 6466,
+    "totalNodes": 5045,
+    "totalEdges": 6477,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3294,
-    "completedRounds": 387,
-    "lastUpdatedAt": "2026-12-29T18:29:57Z"
+    "swarmNodes": 3303,
+    "completedRounds": 388,
+    "lastUpdatedAt": "2026-12-29T18:39:33Z"
   },
   "nodes": [
     {
@@ -22492,6 +22492,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=687) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1984781886",
+      "title": "Theory of Quantum Transport in a Two-Dimensional Electron System under Magnetic Fields. IV. Oscillatory Conductivity",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "Tsuneya Ando",
+      "doi": "10.1143/jpsj.37.1233",
+      "cited_by_count": 376,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=376) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993299482",
       "title": "Improved simulation of liquid water by molecular dynamics",
       "year": 1974,
@@ -22546,6 +22560,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1974, cited=1,799) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2001559653",
+      "title": "Theory of Quantum Transport in a Two-Dimensional Electron System under Magnetic Fields II. Single-Site Approximation under Strong Fields",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "Tsuneya Ando",
+      "doi": "10.1143/jpsj.36.1521",
+      "cited_by_count": 189,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=189) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001928320",
@@ -22731,6 +22759,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1974, cited=3,742) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2076234781",
+      "title": "Theory of Quantum Transport in a Two-Dimensional Electron System under Magnetic Fields. I. Characteristics of Level Broadening and Transport under Strong Fields",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "Tsuneya Ando; Yasutada Uemura",
+      "doi": "10.1143/jpsj.36.959",
+      "cited_by_count": 823,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=823) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082770241",
@@ -23662,6 +23704,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1975, cited=415) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2040913222",
+      "title": "Theory of Cyclotron Resonance Lineshape in a Two-Dimensional Electron System",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Tsuneya Ando",
+      "doi": "10.1143/jpsj.38.989",
+      "cited_by_count": 278,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1975, cited=278) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2045138729",
@@ -27345,6 +27401,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 62,
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=2,695); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2788914749",
+      "title": "Sources of gravitational radiation",
+      "year": 1979,
+      "domain": "Physics",
+      "authors": "Larry L. Smarr",
+      "doi": null,
+      "cited_by_count": 401,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1979, cited=401) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3011865677",
@@ -50026,6 +50096,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=1,190) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2089711430",
+      "title": "Initial Data for Numerical Relativity",
+      "year": 2000,
+      "domain": "Physics",
+      "authors": "Gregory B. Cook",
+      "doi": "10.12942/lrr-2000-5",
+      "cited_by_count": 450,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2000, cited=450) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2095135670",
       "title": "Towards robust distributed systems (abstract)",
       "authors": "Eric A. Brewer",
@@ -54331,6 +54415,20 @@
       "summary": "Swarm-ingested landmark (2004, cited=1,508) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2160511150",
+      "title": "Isolated and Dynamical Horizons and Their Applications",
+      "year": 2004,
+      "domain": "Physics",
+      "authors": "Abhay Ashtekar; Badri Krishnan",
+      "doi": "10.12942/lrr-2004-10",
+      "cited_by_count": 1072,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2004, cited=1,072) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2161151688",
       "title": "Scoring function for automated assessment of protein structure template quality",
       "authors": "Yang Zhang; Jeffrey Skolnick",
@@ -54970,6 +55068,20 @@
       "summary": "Round-154 TopAncestor (Biology & Med; cited_by=680); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2040167847",
+      "title": "Constraint damping in the Z4 formulation and harmonic gauge",
+      "year": 2005,
+      "domain": "Physics",
+      "authors": "Carsten Gundlach; Gioel Calabrese; Ian Hinder; José M. Martín-García",
+      "doi": "10.1088/0264-9381/22/17/025",
+      "cited_by_count": 383,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2005, cited=383) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2043674997",
       "title": "Effect of VKORC1 Haplotypes on Transcriptional Regulation and Warfarin Dose",
       "year": 2005,
@@ -55088,6 +55200,20 @@
       "submitted_by": "v-58ef3f30",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (2005, cited=1,745) via v-58ef3f30."
+    },
+    {
+      "id": "OA_W2091472088",
+      "title": "Numerical relativity using a generalized harmonic decomposition",
+      "year": 2005,
+      "domain": "Physics",
+      "authors": "Frans Pretorius",
+      "doi": "10.1088/0264-9381/22/2/014",
+      "cited_by_count": 495,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2005, cited=495) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2097230269",
@@ -119909,6 +120035,83 @@
     {
       "source": "OA_W2072689087",
       "target": "OA_W2029294123",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2160511150",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2091472088",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089711430",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1632633759",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2788914749",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040167847",
+      "target": "OA_W1989170879",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076234781",
+      "target": "OA_W1978998128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984781886",
+      "target": "OA_W1978998128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040913222",
+      "target": "OA_W1978998128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020875223",
+      "target": "OA_W1978998128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001559653",
+      "target": "OA_W1978998128",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

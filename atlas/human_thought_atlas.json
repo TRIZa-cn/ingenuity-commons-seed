@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T15:59:48Z",
+  "generatedAt": "2026-12-29T16:10:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4919,
-    "totalEdges": 6319,
+    "totalNodes": 4927,
+    "totalEdges": 6329,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3177,
-    "completedRounds": 373,
-    "lastUpdatedAt": "2026-12-29T15:59:48Z"
+    "swarmNodes": 3185,
+    "completedRounds": 374,
+    "lastUpdatedAt": "2026-12-29T16:10:00Z"
   },
   "nodes": [
     {
@@ -2701,6 +2701,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1937, cited=173) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2028944185",
+      "title": "The Theory of the Estimation of Test Reliability",
+      "year": 1937,
+      "domain": "Cybersecurity",
+      "authors": "G. Frederic Kuder; M. W. Richardson",
+      "doi": "10.1007/bf02288391",
+      "cited_by_count": 3134,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1937, cited=3,134) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060255212",
@@ -10402,6 +10416,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=529) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1763311249",
+      "title": "Conflict, arousal, and curiosity.",
+      "year": 1960,
+      "domain": "Cybersecurity",
+      "authors": "D. E. Berlyne",
+      "doi": "10.1037/11164-000",
+      "cited_by_count": 7568,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1960, cited=7,568) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966382716",
       "title": "Modern factor analysis",
       "year": 1960,
@@ -11538,6 +11566,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1962, cited=54) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1989314580",
+      "title": "Statistical principles in experimental design.",
+      "year": 1962,
+      "domain": "Cybersecurity",
+      "authors": "Ben J. Winer",
+      "doi": "10.1037/11774-000",
+      "cited_by_count": 15833,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1962, cited=15,833) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1989606342",
@@ -21905,6 +21947,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1974, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2059372149",
+      "title": "Linear models in decision making.",
+      "year": 1974,
+      "domain": "Cybersecurity",
+      "authors": "Robyn Mason Dawes; Bernard Corrigan",
+      "doi": "10.1037/h0037613",
+      "cited_by_count": 2102,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1974, cited=2,102) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2067520844",
@@ -49171,6 +49227,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=1,155) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1529983430",
+      "title": "Public standards and patients' control: how to keep electronic medical records accessible but private Commentary: Open approaches to electronic patient records Commentary: A patient's viewpoint",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Kenneth D. Mandl; P Szolovits; I S Kohane",
+      "doi": "10.1136/bmj.322.7281.283",
+      "cited_by_count": 407,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Health Professions",
+      "summary": "Swarm-ingested landmark (2001, cited=407) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1534496719",
       "title": "Regulation of Toll-Like Receptors in Human Monocytes and Dendritic Cells",
       "year": 2001,
@@ -60912,6 +60982,20 @@
       "summary": "Round-140 HighImpactSeed (Systems & Standards; cited_by=1,458); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W3151748982",
+      "title": "Ethereum: A Secure Decentralised Generalised Transaction Ledger",
+      "year": 2013,
+      "domain": "Cybersecurity",
+      "authors": "Gavin Wood",
+      "doi": null,
+      "cited_by_count": 8077,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2013, cited=8,077) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W379488513",
       "title": "The Predictive Mind",
       "authors": "Jakob Hohwy",
@@ -62024,6 +62108,20 @@
       "summary": "Round-18 HighImpactSeed (Cybersecurity; OpenAlex cited_by=228); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1559136758",
+      "title": "Decentralizing Privacy: Using Blockchain to Protect Personal Data",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "authors": "Guy Zyskind; Oz Nathan; Alex Pentland",
+      "doi": "10.1109/spw.2015.27",
+      "cited_by_count": 3504,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2015, cited=3,504) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1569778844",
       "title": "VC3: Trustworthy Data Analytics in the Cloud Using SGX",
       "authors": "Félix Schuster; Manuel Costa; Cédric Fournet et al.",
@@ -62070,6 +62168,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 22,
       "summary": "Round-22 TopDescendant (Cybersecurity; OpenAlex cited_by=3,538); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1600506198",
+      "title": "Unpatients—why patients should own their medical data",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "authors": "Leonard J Kish; Eric J. Topol",
+      "doi": "10.1038/nbt.3340",
+      "cited_by_count": 196,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Health Professions",
+      "summary": "Swarm-ingested landmark (2015, cited=196) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1620203002",
@@ -117242,6 +117354,76 @@
     {
       "source": "OA_W1998121841",
       "target": "OA_W1989175805",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989314580",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069736034",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1777859530",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1763311249",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028944185",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2059372149",
+      "target": "OA_W2003653478",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3151748982",
+      "target": "OA_W2522448907",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1559136758",
+      "target": "OA_W2522448907",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529983430",
+      "target": "OA_W2522448907",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1600506198",
+      "target": "OA_W2522448907",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

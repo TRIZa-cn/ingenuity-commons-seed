@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T21:40:02Z",
+  "generatedAt": "2026-12-29T21:49:55Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5185,
-    "totalEdges": 6665,
+    "totalNodes": 5192,
+    "totalEdges": 6677,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3443,
-    "completedRounds": 406,
-    "lastUpdatedAt": "2026-12-29T21:40:02Z"
+    "swarmNodes": 3450,
+    "completedRounds": 407,
+    "lastUpdatedAt": "2026-12-29T21:49:55Z"
   },
   "nodes": [
     {
@@ -41475,6 +41475,20 @@
       "summary": "Round-141 TopAncestor (Physics; cited_by=1,944); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1571844404",
+      "title": "Effect of phorbol esters on protein kinase C-zeta.",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "authors": "D. Kirk Ways; Paul Cook; Carol Brenner Webster; Peter J. Parker",
+      "doi": "10.1016/s0021-9258(18)42903-1",
+      "cited_by_count": 293,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=293) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1589532501",
       "title": "Primary structure and binding activity of the hnRNP U protein: binding RNA through RGG box.",
       "year": 1992,
@@ -42810,6 +42824,20 @@
       "summary": "Koyré Medalist and Tsinghua DHS professor's classic study of Chinese mathematical traditions and cross-cultural knowledge exchange."
     },
     {
+      "id": "OA_W1487365829",
+      "title": "Activation of the zeta isozyme of protein kinase C by phosphatidylinositol 3,4,5-trisphosphate.",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "authors": "Hiroyuki Nakanishi; Kim Brewer; John H. Exton",
+      "doi": "10.1016/s0021-9258(18)54107-7",
+      "cited_by_count": 1023,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=1,023) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1504756454",
       "title": "Models for hybrid systems: Automata, topologies, controllability, observability",
       "year": 1993,
@@ -42868,6 +42896,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=3,918) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1562110281",
+      "title": "Stimulatory effects of the protein tyrosine phosphatase inhibitor, pervanadate, on T-cell activation events.",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "authors": "John Paul Secrist; Leigh Ann Burns; Larry M. Karnitz; Gary A. Koretzky; Robert T. Abraham",
+      "doi": "10.1016/s0021-9258(18)53403-7",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1578237028",
       "title": "Detergent binding as a measure of hydrophobic surface area of integral membrane proteins.",
       "year": 1993,
@@ -42908,6 +42950,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1993, cited=412) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1838131144",
+      "title": "Cloning of a Novel, Ubiquitously Expressed Human Phosphatidylinositol 3-Kinase and Identification of Its Binding Site on p85",
+      "year": 1993,
+      "domain": "Cybersecurity",
+      "authors": "Patrick J Hu; Anna Mondino; Edward Y. Skolnik; Joseph Schlessinger",
+      "doi": "10.1128/mcb.13.12.7677-7688.1993",
+      "cited_by_count": 257,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=257) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1911979586",
@@ -63282,6 +63338,20 @@
       "summary": "Swarm-ingested landmark (2012, cited=3,094) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2022881716",
+      "title": "Planar superconducting resonators with internal quality factors above one million",
+      "year": 2012,
+      "domain": "Cybersecurity",
+      "authors": "Anthony Megrant; Charles Neill; Rami Barends; Ben Chiaro; Yu Chen",
+      "doi": "10.1063/1.3693409",
+      "cited_by_count": 568,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2012, cited=568) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026892459",
       "title": "The Social Internet of Things (SIoT) – When social networks meet the Internet of Things: Concept, architecture and network characterization",
       "authors": "Luigi Atzori; Antonio Iera; Giacomo Morabito et al.",
@@ -64028,6 +64098,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopDescendant (Biology & Med; OpenAlex cited_by=2,479); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1994956962",
+      "title": "Coherent Josephson Qubit Suitable for Scalable Quantum Integrated Circuits",
+      "year": 2013,
+      "domain": "Cybersecurity",
+      "authors": "Rami Barends; Julian Kelly; Anthony Megrant; D. Sank; Evan R. Jeffrey",
+      "doi": "10.1103/physrevlett.111.080502",
+      "cited_by_count": 998,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2013, cited=998) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2000041758",
@@ -64803,6 +64887,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopDescendant (Cybersecurity; OpenAlex cited_by=143); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1968850365",
+      "title": "Superconducting quantum circuits at the surface code threshold for fault tolerance",
+      "year": 2014,
+      "domain": "Cybersecurity",
+      "authors": "Rami Barends; Julian Kelly; Anthony Megrant; Andrzej Veitia; D. Sank",
+      "doi": "10.1038/nature13171",
+      "cited_by_count": 2247,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2014, cited=2,247) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1969469858",
@@ -123388,6 +123486,90 @@
     {
       "source": "OA_W1976188373",
       "target": "OA_W2149140091",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030867075",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963734567",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968850365",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994956962",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965628368",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022881716",
+      "target": "OA_W1530691225",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487365829",
+      "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1490870966",
+      "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1533335323",
+      "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1562110281",
+      "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1571844404",
+      "target": "OA_W1994688157",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1838131144",
+      "target": "OA_W1994688157",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T08:25:32Z",
+  "generatedAt": "2026-12-29T08:34:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3542,
-    "totalEdges": 4539,
+    "totalNodes": 3547,
+    "totalEdges": 4546,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1800,
-    "completedRounds": 326,
-    "lastUpdatedAt": "2026-12-29T08:25:32Z"
+    "swarmNodes": 1805,
+    "completedRounds": 327,
+    "lastUpdatedAt": "2026-12-29T08:34:20Z"
   },
   "nodes": [
     {
@@ -12461,6 +12461,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=1,262) via antig-thinkpad."
     },
     {
+      "id": "OA_W3121011119",
+      "title": "Wave Equations with Logarithmic Nonlinearities",
+      "year": 1975,
+      "domain": "Physics",
+      "authors": "Iwo Białynicki‐Birula; Jerzy Mycielski",
+      "doi": null,
+      "cited_by_count": 219,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1975, cited=219) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W32552433",
       "title": "Efficiency of a Good But Not Linear Set Union Algorithm",
       "year": 1975,
@@ -16838,6 +16852,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=2,596) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2088431067",
+      "title": "Order Parameter for Spin-Glasses",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Giorgio Parisi",
+      "doi": "10.1103/physrevlett.50.1946",
+      "cited_by_count": 1077,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=1,077) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2089876099",
       "title": "Nonlinear Oscillations, Dynamical Systems, and Bifurcations of Vector Fields",
       "authors": "John M. Guckenheimer; Philip J. Holmes",
@@ -17763,6 +17791,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=332) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2010955560",
+      "title": "Dynamics of three-dimensional Ising spin glasses in thermal equilibrium",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "Andrew T. Ogielski",
+      "doi": "10.1103/physrevb.32.7384",
+      "cited_by_count": 873,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=873) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013545053",
       "title": "B Lineage—Specific Interactions of an Immunoglobulin Enhancer with Cellular Factors in Vivo",
       "year": 1985,
@@ -17936,6 +17978,20 @@
       "summary": "Swarm-ingested landmark (1985, cited=1,349) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2067797066",
+      "title": "Search for a transition in the three-dimensional J Ising spin-glass",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "R. N. Bhatt; A. P. Young",
+      "doi": "10.1103/physrevlett.54.924",
+      "cited_by_count": 433,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=433) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2079325629",
       "title": "Fuzzy identification of systems and its applications to modeling and control",
       "authors": "Tomohiro Takagi; Michio Sugeno",
@@ -18080,6 +18136,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 16,
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=1,954); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2145055356",
+      "title": "Critical behavior of three-dimensional Ising spin-glass model",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "Andrew T. Ogielski; Ingo Morgenstern",
+      "doi": "10.1103/physrevlett.54.928",
+      "cited_by_count": 402,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=402) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2148132004",
@@ -85581,6 +85651,55 @@
     {
       "source": "OA_W1985264830",
       "target": "OA_W2088257029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3121011119",
+      "target": "OA_W2088325035",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024060531",
+      "target": "OA_W2013145865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061832930",
+      "target": "OA_W2013145865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088431067",
+      "target": "OA_W2013145865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010955560",
+      "target": "OA_W2013145865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067797066",
+      "target": "OA_W2013145865",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2145055356",
+      "target": "OA_W2013145865",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

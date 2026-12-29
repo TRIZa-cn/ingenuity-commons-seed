@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T14:32:17Z",
+  "generatedAt": "2026-12-29T14:39:52Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4847,
-    "totalEdges": 6234,
+    "totalNodes": 4853,
+    "totalEdges": 6243,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3105,
-    "completedRounds": 365,
-    "lastUpdatedAt": "2026-12-29T14:32:17Z"
+    "swarmNodes": 3111,
+    "completedRounds": 366,
+    "lastUpdatedAt": "2026-12-29T14:39:52Z"
   },
   "nodes": [
     {
@@ -10036,6 +10036,20 @@
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=470); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2149117519",
+      "title": "Calculation of Partition Functions",
+      "year": 1959,
+      "domain": "Physics",
+      "authors": "J. Hubbard",
+      "doi": "10.1103/physrevlett.3.77",
+      "cited_by_count": 1955,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1959, cited=1,955) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2160070901",
       "title": "THE ASSESSMENT OF ANXIETY STATES BY RATING",
       "year": 1959,
@@ -15524,6 +15538,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=197) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2297253696",
+      "title": "Methods in the Quantum Theory of Magnetism",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "Sergei Vladimirovich Tyablikov",
+      "doi": "10.1007/978-1-4899-7182-1",
+      "cited_by_count": 847,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=847) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2312213132",
       "title": "Proteins as Random Coils. I. Intrinsic Viscosities and Sedimentation Coefficients in Concentrated Guanidine Hydrochloride",
       "year": 1967,
@@ -20631,6 +20659,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=241) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2086860422",
+      "title": "Ordering, metastability and phase transitions in two-dimensional systems",
+      "year": 1973,
+      "domain": "Physics",
+      "authors": "John Michael Kosterlitz; D. J. Thouless",
+      "doi": "10.1088/0022-3719/6/7/010",
+      "cited_by_count": 12246,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1973, cited=12,246) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2091498910",
       "title": "The malachite green micromethod for the determination of inorganic phosphate",
       "year": 1973,
@@ -21345,6 +21387,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1974, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2067520844",
+      "title": "The critical properties of the two-dimensional xy model",
+      "year": 1974,
+      "domain": "Physics",
+      "authors": "John Michael Kosterlitz",
+      "doi": "10.1088/0022-3719/7/6/005",
+      "cited_by_count": 3742,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1974, cited=3,742) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082770241",
@@ -26952,6 +27008,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=2,681) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1542370521",
+      "title": "Finite size scaling analysis of ising model block distribution functions",
+      "year": 1981,
+      "domain": "Physics",
+      "authors": "Kurt Binder",
+      "doi": "10.1007/bf01293604",
+      "cited_by_count": 2691,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1981, cited=2,691) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1549386224",
       "title": "Detecting strange attractors in turbulence",
       "year": 1981,
@@ -29727,6 +29797,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1984, cited=749) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1963974922",
+      "title": "Lower critical dimension of Ising spin glasses: a numerical study",
+      "year": 1984,
+      "domain": "Physics",
+      "authors": "Alan J. Bray; M A Moore",
+      "doi": "10.1088/0022-3719/17/18/004",
+      "cited_by_count": 399,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=399) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967741051",
@@ -115642,6 +115726,69 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-1c26c444"
+    },
+    {
+      "source": "OA_W1967084746",
+      "target": "OA_W2013299275",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2149117519",
+      "target": "OA_W2013299275",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2297253696",
+      "target": "OA_W2013299275",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2086860422",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022820481",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067520844",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1542370521",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088431067",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963974922",
+      "target": "OA_W2067797066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
     }
   ]
 }

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T16:59:46Z",
+  "generatedAt": "2026-12-29T17:10:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4955,
-    "totalEdges": 6367,
+    "totalNodes": 4966,
+    "totalEdges": 6379,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3213,
-    "completedRounds": 378,
-    "lastUpdatedAt": "2026-12-29T16:59:46Z"
+    "swarmNodes": 3224,
+    "completedRounds": 379,
+    "lastUpdatedAt": "2026-12-29T17:10:04Z"
   },
   "nodes": [
     {
@@ -10003,6 +10003,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=186) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1691896390",
+      "title": "Genes and Antibodies: Do antigens bear instructions for antibody specificity or do they select cell lines that arise by mutation?",
+      "year": 1959,
+      "domain": "Biology & Med",
+      "authors": "Joshua Lederberg",
+      "doi": "10.1126/science.129.3364.1649",
+      "cited_by_count": 724,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1959, cited=724) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1697596806",
       "title": "Identity and the life cycle: Selected papers.",
       "authors": "Erik Homburger Erikson",
@@ -13462,6 +13476,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=2,466) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2106542606",
+      "title": "Induction of immunological paralysis in two zones of dosage",
+      "year": 1964,
+      "domain": "Biology & Med",
+      "authors": "Nicholas Avrion Mitchison",
+      "doi": "10.1098/rspb.1964.0093",
+      "cited_by_count": 461,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1964, cited=461) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2135830616",
       "title": "On the Einstein Podolsky Rosen paradox",
       "authors": "J. S. Bell",
@@ -13909,6 +13937,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 39,
       "summary": "Round-39 TopAncestor (Math & GameTheory; OpenAlex cited_by=4,099); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2018122289",
+      "title": "Molecular Mechanism of Formation of an Antigen–Antibody Complex",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "authors": "A. Feinstein; Arthur J. Rowe",
+      "doi": "10.1038/205147a0",
+      "cited_by_count": 202,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1965, cited=202) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2018815938",
@@ -15625,6 +15667,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=796) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1998421692",
+      "title": "Electron microscopy of an antibody-hapten complex",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "Robin C. Valentine; N.Michael Green",
+      "doi": "10.1016/0022-2836(67)90063-0",
+      "cited_by_count": 531,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1967, cited=531) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1999088588",
       "title": "Mobility of Charge Carriers in Semiconducting Layer Structures",
       "year": 1967,
@@ -17253,6 +17309,20 @@
       "summary": "Round-128 TopAncestor (Biology & Med; cited_by=5,412); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1971756004",
+      "title": "Specific Inactivation of Antigen-reactive Cells with 125I-Labelled Antigen",
+      "year": 1969,
+      "domain": "Biology & Med",
+      "authors": "Gordon L. Ada; Pauline Byrt",
+      "doi": "10.1038/2221291a0",
+      "cited_by_count": 213,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1969, cited=213) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1979773093",
       "title": "Large sample standard errors of kappa and weighted kappa.",
       "year": 1969,
@@ -17794,6 +17864,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1969, cited=409) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2159845643",
+      "title": "THE REQUIREMENT OF MORE THAN ONE ANTIGENIC DETERMINANT FOR IMMUNOGENICITY",
+      "year": 1969,
+      "domain": "Biology & Med",
+      "authors": "Klaus Rajewsky; Volker Schirrmacher; S. Nase; Niels Kaj Jerne",
+      "doi": "10.1084/jem.129.6.1131",
+      "cited_by_count": 402,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1969, cited=402) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2162041048",
@@ -25881,6 +25965,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1978, cited=1,695) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2108107014",
+      "title": "A discussion of the solution for the best rotation to relate two sets of vectors",
+      "year": 1978,
+      "domain": "Biology & Med",
+      "authors": "Wolfgang Kabsch",
+      "doi": "10.1107/s0567739478001680",
+      "cited_by_count": 1391,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1978, cited=1,391) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2110239514",
@@ -39820,6 +39918,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=707); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2033496784",
+      "title": "A new approach to protein fold recognition",
+      "year": 1992,
+      "domain": "Biology & Med",
+      "authors": "David T. Jones; W. R. Taylort; Janet M. Thornton",
+      "doi": "10.1038/358086a0",
+      "cited_by_count": 1375,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=1,375) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037527248",
       "title": "Polaron-pair generation in poly(phenylene vinylenes)",
       "year": 1992,
@@ -41116,6 +41228,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1993, cited=578) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2065283382",
+      "title": "Comparative Protein Modelling by Satisfaction of Spatial Restraints",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Andrej Šali; Tom L. Blundell",
+      "doi": "10.1006/jmbi.1993.1626",
+      "cited_by_count": 13998,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=13,998) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W206588626",
@@ -43093,6 +43219,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Physics; cited_by=882); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2017727500",
+      "title": "Dali: a network tool for protein structure comparison",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Liisa Holm; Chris Sander",
+      "doi": "10.1016/s0968-0004(00)89105-7",
+      "cited_by_count": 1559,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=1,559) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2023654689",
@@ -49150,6 +49290,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (2000, cited=1,376) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2114520383",
+      "title": "Comparative Protein Structure Modeling of Genes and Genomes",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Marc A. Martí-Renom; Ashley C. Stuart; András Fiser; Roberto Sánchez; Francisco Melo",
+      "doi": "10.1146/annurev.biophys.29.1.291",
+      "cited_by_count": 3583,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=3,583) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2114916156",
@@ -118082,6 +118236,90 @@
     {
       "source": "OA_W1975523774",
       "target": "OA_W2071139396",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065283382",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114520383",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980374511",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017727500",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108107014",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033496784",
+      "target": "OA_W2161151688",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1691896390",
+      "target": "OA_W1652473508",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998421692",
+      "target": "OA_W1652473508",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2106542606",
+      "target": "OA_W1652473508",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2159845643",
+      "target": "OA_W1652473508",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971756004",
+      "target": "OA_W1652473508",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018122289",
+      "target": "OA_W1652473508",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

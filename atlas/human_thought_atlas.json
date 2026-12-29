@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T04:14:36Z",
+  "generatedAt": "2026-12-29T04:24:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3376,
-    "totalEdges": 4336,
+    "totalNodes": 3380,
+    "totalEdges": 4348,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1634,
-    "completedRounds": 303,
-    "lastUpdatedAt": "2026-12-29T04:14:36Z"
+    "swarmNodes": 1638,
+    "completedRounds": 304,
+    "lastUpdatedAt": "2026-12-29T04:24:34Z"
   },
   "nodes": [
     {
@@ -10511,6 +10511,20 @@
       "summary": "Swarm-ingested landmark (1974, cited=224) via antig-thinkpad."
     },
     {
+      "id": "OA_W2040924621",
+      "title": "Approximation algorithms for combinatorial problems",
+      "year": 1974,
+      "domain": "Systems & Standards",
+      "authors": "David S. Johnson",
+      "doi": "10.1016/s0022-0000(74)80044-9",
+      "cited_by_count": 2453,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1974, cited=2,453) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2041799448",
       "title": "cw Self-Focusing and Self-Trapping of Light in Sodium Vapor",
       "year": 1974,
@@ -20555,6 +20569,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1990, cited=726) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2054420170",
+      "title": "Data structures for weighted matching and nearest common ancestors with linking",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "Harold N. Gabow",
+      "doi": null,
+      "cited_by_count": 492,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1990, cited=492) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2055043387",
@@ -30605,6 +30633,20 @@
       "summary": "Swarm-ingested landmark (2002, cited=737) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1966557675",
+      "title": "Task assignment with unknown duration",
+      "year": 2002,
+      "domain": "Systems & Standards",
+      "authors": "Mor Harchol-Balter School",
+      "doi": "10.1145/506147.506154",
+      "cited_by_count": 195,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=195) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1981970632",
       "title": "Videoconferencing-based family counseling for rural teenagers with epilepsy: Phase 1 findings.",
       "year": 2002,
@@ -33579,6 +33621,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 43,
       "summary": "Round-43 TopDescendant (Cybersecurity; OpenAlex cited_by=3,790); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2151089374",
+      "title": "Task assignment in heterogeneous computing systems",
+      "year": 2005,
+      "domain": "Systems & Standards",
+      "authors": "Bora Uçar; Cevdet Aykanat; Kamer Kaya; Murat Ikinci",
+      "doi": "10.1016/j.jpdc.2005.06.014",
+      "cited_by_count": 160,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=160) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2161969291",
@@ -81836,6 +81892,90 @@
     {
       "source": "OA_W2062189013",
       "target": "OA_W2015278484",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965680834",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040924621",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W32552433",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986056047",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054420170",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011823863",
+      "target": "OA_W2001139415",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2173213060",
+      "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4243947286",
+      "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098935637",
+      "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2119714163",
+      "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966557675",
+      "target": "OA_W1861377444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2151089374",
+      "target": "OA_W1861377444",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

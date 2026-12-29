@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T05:54:46Z",
+  "generatedAt": "2026-12-29T06:04:50Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3440,
-    "totalEdges": 4418,
+    "totalNodes": 3447,
+    "totalEdges": 4429,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1698,
-    "completedRounds": 312,
-    "lastUpdatedAt": "2026-12-29T05:54:46Z"
+    "swarmNodes": 1705,
+    "completedRounds": 313,
+    "lastUpdatedAt": "2026-12-29T06:04:50Z"
   },
   "nodes": [
     {
@@ -306,6 +306,20 @@
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=15); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2326473677",
+      "title": "A mathematical Examination of the Methods of determining the Accuracy of Observation by the Mean Error, and by the Mean Square Error",
+      "year": 1920,
+      "domain": "Hardware",
+      "authors": "Ronald Aylmer Fisher",
+      "doi": "10.1093/mnras/80.8.758",
+      "cited_by_count": 359,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1920, cited=359) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001676859",
       "title": "Die Berechnung optischer und elektrostatischer Gitterpotentiale",
       "year": 1921,
@@ -366,6 +380,20 @@
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=3); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2084840427",
+      "title": "On the mathematical foundations of theoretical statistics",
+      "year": 1922,
+      "domain": "Hardware",
+      "authors": "Ronald Aylmer Fisher",
+      "doi": "10.1098/rsta.1922.0009",
+      "cited_by_count": 5631,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1922, cited=5,631) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2126163471",
       "title": "The Theory of Probability",
       "authors": "Harold Jeffreys; P. A. P. Moran; C. Chatfield",
@@ -394,6 +422,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1923, cited=691) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2590078798",
+      "title": "034: The Conditions Under Which x2 Measures the Discrepancy Between Observation and Hypothesis.",
+      "year": 1924,
+      "domain": "Hardware",
+      "authors": "Ronald Aylmer Fisher",
+      "doi": null,
+      "cited_by_count": 94,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1924, cited=94) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1568868224",
@@ -23678,6 +23720,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=659) via antig-thinkpad."
     },
     {
+      "id": "OA_W1990389345",
+      "title": "Thin-film CdS/CdTe solar cell with 15.8% efficiency",
+      "year": 1993,
+      "domain": "Hardware",
+      "authors": "J. Britt; Chris S. Ferekides",
+      "doi": "10.1063/1.109629",
+      "cited_by_count": 1377,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=1,377) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991148746",
       "title": "Vaccination with irradiated tumor cells engineered to secrete murine granulocyte-macrophage colony-stimulating factor stimulates potent, spe",
       "authors": "Glenn Dranoff; Elizabeth M. Jaffee; Audrey J. Lazenby et al.",
@@ -29051,6 +29107,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=7,083) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2035397082",
+      "title": "Organic-Inorganic Hybrid Materials as Semiconducting Channels in Thin-Film Field-Effect Transistors",
+      "year": 1999,
+      "domain": "Hardware",
+      "authors": "Cherie R. Kagan; David B. Mitzi; Christos D. Dimitrakopoulos",
+      "doi": "10.1126/science.286.5441.945",
+      "cited_by_count": 2318,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1999, cited=2,318) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2036170029",
       "title": "Zeolite-like crystal structure of an empty microporous molecular framework",
       "year": 1999,
@@ -29893,6 +29963,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2000, cited=871) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1999043089",
+      "title": "A soluble and air-stable organic semiconductor with high electron mobility",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Howard Edan Katz; Andrew J. Lovinger; J. M. Johnson; Christian Kloc; Theo Siegrist",
+      "doi": "10.1038/35006603",
+      "cited_by_count": 1188,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2000, cited=1,188) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001141328",
@@ -32422,6 +32506,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2003, cited=1,755) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2037520542",
+      "title": "High-performance thin-film transistors using semiconductor nanowires and nanoribbons",
+      "year": 2003,
+      "domain": "Hardware",
+      "authors": "Xiangfeng Duan; Chunming Niu; Vijendra Sahi; Jian Chen; J. Wallace Parce",
+      "doi": "10.1038/nature01996",
+      "cited_by_count": 1029,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2003, cited=1,029) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2039207728",
@@ -83306,6 +83404,83 @@
     {
       "source": "OA_W73782397",
       "target": "OA_W1971998222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2084840427",
+      "target": "OA_W2053565514",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2326473677",
+      "target": "OA_W2053565514",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2590078798",
+      "target": "OA_W2053565514",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2059342964",
+      "target": "OA_W2542028439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2155595876",
+      "target": "OA_W2542028439",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035397082",
+      "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990389345",
+      "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999043089",
+      "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037520542",
+      "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999665858",
+      "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999252429",
+      "target": "OA_W1993110198",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

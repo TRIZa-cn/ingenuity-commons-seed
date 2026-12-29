@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T16:29:28Z",
+  "generatedAt": "2026-12-29T16:49:52Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4937,
-    "totalEdges": 6343,
+    "totalNodes": 4946,
+    "totalEdges": 6355,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3195,
-    "completedRounds": 376,
-    "lastUpdatedAt": "2026-12-29T16:29:28Z"
+    "swarmNodes": 3204,
+    "completedRounds": 377,
+    "lastUpdatedAt": "2026-12-29T16:49:52Z"
   },
   "nodes": [
     {
@@ -21073,6 +21073,20 @@
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=7,432); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1995189093",
+      "title": "Amorphous germanium I. A model for the structural and optical properties",
+      "year": 1973,
+      "domain": "Hardware",
+      "authors": "William Paul; G. A. N. Connell; Richard J. Temkin",
+      "doi": "10.1080/00018737300101339",
+      "cited_by_count": 165,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1973, cited=165) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1997630751",
       "title": "Self-diffusion in normal and heavy water in the range 1-45.deg.",
       "year": 1973,
@@ -21085,6 +21099,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1973, cited=1,958) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2002697775",
+      "title": "Atomic Radial Distribution Functions of As-Se Glasses",
+      "year": 1973,
+      "domain": "Hardware",
+      "authors": "A. L. Renninger; B. L. Averbach",
+      "doi": "10.1103/physrevb.8.1507",
+      "cited_by_count": 111,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1973, cited=111) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2002792285",
@@ -21713,6 +21741,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 136,
       "summary": "Round-136 TopAncestor (Physics; cited_by=3,255); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1635348246",
+      "title": "Diffraction studies of glass structure",
+      "year": 1974,
+      "domain": "Hardware",
+      "authors": "A. J. Leadbetter; A.J. Apling",
+      "doi": "10.1016/0022-3093(74)90052-0",
+      "cited_by_count": 125,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1974, cited=125) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1650431508",
@@ -27021,6 +27063,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=385) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1982056763",
+      "title": "A topological-dynamical model of amorphycity",
+      "year": 1980,
+      "domain": "Hardware",
+      "authors": "Gottfried H. Döhler; Rossen Dandoloff; Heinz Bilz",
+      "doi": "10.1016/0022-3093(80)90010-1",
+      "cited_by_count": 148,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1980, cited=148) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1987437594",
       "title": "Electrical and photoelectrical transport properties of Langmuir-Blodgett films and a discussion of possible device applications",
       "year": 1980,
@@ -29534,6 +29590,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 98,
       "summary": "Round-98 TopAncestor (Systems & Standards; OpenAlex cited_by=8,077); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1963650746",
+      "title": "Electronic structure of amorphous semiconductors",
+      "year": 1983,
+      "domain": "Hardware",
+      "authors": "John Robertson",
+      "doi": "10.1080/00018738300101571",
+      "cited_by_count": 174,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1983, cited=174) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1963826472",
@@ -44109,6 +44179,20 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=8,513); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2033909248",
+      "title": "Concentrating partial entanglement by local operations",
+      "year": 1996,
+      "domain": "Hardware",
+      "authors": "Charles H. Bennett; Herbert Joseph Bernstein; Sandu Popescu; Benjamin W. Schumacher",
+      "doi": "10.1103/physreva.53.2046",
+      "cited_by_count": 3784,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1996, cited=3,784) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037498077",
       "title": "Silk from a sow's ear: extracting usable structures from the Web",
       "year": 1996,
@@ -48267,6 +48351,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=426) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1625244613",
+      "title": "Quantum superposition of distinct macroscopic states",
+      "year": 2000,
+      "domain": "Hardware",
+      "authors": "Jonathan R. Friedman; Vijay Patel; W. Chen; Sergey K. Tolpygo; James E. Lukens",
+      "doi": "10.1038/35017505",
+      "cited_by_count": 1471,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2000, cited=1,471) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1626854854",
       "title": "Nano-sized transition-metal oxides as negative-electrode materials for lithium-ion batteries",
       "authors": "Philippe Poizot; Stéphane Laruelle; Sylvie Grugeon et al.",
@@ -49938,6 +50036,20 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=9,568); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2057357428",
+      "title": "Quantum-state engineering with Josephson-junction devices",
+      "year": 2001,
+      "domain": "Hardware",
+      "authors": "Yuriy Makhlin; Gerd Schön; Alexander Shnirman",
+      "doi": "10.1103/revmodphys.73.357",
+      "cited_by_count": 2995,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2001, cited=2,995) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2099641086",
       "title": "Uncertainty principles and ideal atomic decomposition",
       "year": 2001,
@@ -50905,6 +51017,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2002, cited=2,515) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2108067022",
+      "title": "Manipulating the Quantum State of an Electrical Circuit",
+      "year": 2002,
+      "domain": "Hardware",
+      "authors": "Denis Vion; Abdelhanin Aassime; Audrey Cottet; Philippe Joyez; Hugues Pothier",
+      "doi": "10.1126/science.1069372",
+      "cited_by_count": 1971,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2002, cited=1,971) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2114579022",
@@ -117662,6 +117788,90 @@
     {
       "source": "OA_W1019198162",
       "target": "OA_W2082656177",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033909248",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1586616006",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057357428",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108067022",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1625244613",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047606184",
+      "target": "OA_W2046251754",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963650746",
+      "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995189093",
+      "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982056763",
+      "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008758010",
+      "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1635348246",
+      "target": "OA_W2040484346",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002697775",
+      "target": "OA_W2040484346",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

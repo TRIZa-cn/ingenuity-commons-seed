@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T14:59:58Z",
+  "generatedAt": "2026-12-29T15:09:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 4872,
-    "totalEdges": 6264,
+    "totalNodes": 4880,
+    "totalEdges": 6276,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3130,
-    "completedRounds": 368,
-    "lastUpdatedAt": "2026-12-29T14:59:58Z"
+    "swarmNodes": 3138,
+    "completedRounds": 369,
+    "lastUpdatedAt": "2026-12-29T15:09:40Z"
   },
   "nodes": [
     {
@@ -41719,6 +41719,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=289) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1966533239",
+      "title": "Demonstration of a Fundamental Quantum Logic Gate",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "authors": "Christopher R. Monroe; D. M. Meekhof; B. E. King; Wayne M. Itano; David J. Wineland",
+      "doi": "10.1103/physrevlett.75.4714",
+      "cited_by_count": 2085,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=2,085) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1967045838",
       "title": "Maintaining coherence in quantum computers",
       "authors": "William George Unruh",
@@ -42020,6 +42034,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1995, cited=1,009) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2003992904",
+      "title": "Measurement of Conditional Phase Shifts for Quantum Logic",
+      "year": 1995,
+      "domain": "Cybersecurity",
+      "authors": "Q. A. Turchette; Christina J. Hood; W. Lange; Hideo Mabuchi; Harry J. Kimble",
+      "doi": "10.1103/physrevlett.75.4710",
+      "cited_by_count": 1681,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1995, cited=1,681) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2004278384",
@@ -47279,6 +47307,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=2,690) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1489870404",
+      "title": "Induction of cytotoxic T cell responses and tumor immunity against unrelated tumors using telomerase reverse transcriptase RNA transfected dendritic cells.",
+      "year": 2000,
+      "domain": "Cybersecurity",
+      "authors": "Smita K. Nair; Axel Heiser; David Boczkowski; Anish Sen Majumdar; Michio Naoe",
+      "doi": "10.1038/79519",
+      "cited_by_count": 378,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2000, cited=378) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1493217831",
       "title": "Biclustering of expression data.",
       "authors": "Yao Cheng; George McDonald Church",
@@ -47633,6 +47675,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=6,107); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1934712179",
+      "title": "Differential Expression and Regulation of Toll-Like Receptors (TLR) in Human Leukocytes: Selective Expression of TLR3 in Dendritic Cells",
+      "year": 2000,
+      "domain": "Cybersecurity",
+      "authors": "Marta Muzio; Daniela Bosisio; Nadia Polentarutti; Giovanna D’Amico; Antonella Stoppacciaro",
+      "doi": "10.4049/jimmunol.164.11.5998",
+      "cited_by_count": 1281,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2000, cited=1,281) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1963584517",
@@ -48481,6 +48537,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=19,477) via antig-thinkpad."
     },
     {
+      "id": "OA_W1498368498",
+      "title": "Mutation of DNASE1 in people with systemic lupus erythematosus",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Koji Yasutomo; Takahiko Horiuchi; Shoji Kagami; Hiroshi Tsukamoto; Chinami Hashimura",
+      "doi": "10.1038/91070",
+      "cited_by_count": 671,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2001, cited=671) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1499934958",
       "title": "Universally composable security: a new paradigm for cryptographic protocols",
       "authors": "Ran Canetti",
@@ -48567,6 +48637,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (2001, cited=1,911) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1519843522",
+      "title": "TIRAP: an adapter molecule in the Toll signaling pathway",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Tiffany Horng; Gregory M. Barton; Ruslan M. Medzhitov",
+      "doi": "10.1038/ni0901-835",
+      "cited_by_count": 1155,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2001, cited=1,155) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1534496719",
+      "title": "Regulation of Toll-Like Receptors in Human Monocytes and Dendritic Cells",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Alberto Visintin; Alessandra Mazzoni; Jessica H. Spitzer; D H Wyllie; Steven K. Dower",
+      "doi": "10.4049/jimmunol.166.1.249",
+      "cited_by_count": 716,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2001, cited=716) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1540007258",
@@ -49407,6 +49505,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2001, cited=7,641) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1488196937",
+      "title": "Receptor-Mediated Monitoring of Tissue Well-Being Via Detection of Soluble Heparan Sulfate by Toll-Like Receptor 4",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "authors": "Geoffrey Bates Johnson; Gregory J. Brunn; Yuzo Kodaira; Jeffrey L. Platt",
+      "doi": "10.4049/jimmunol.168.10.5233",
+      "cited_by_count": 744,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (2002, cited=744) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1510384301",
@@ -116199,6 +116311,90 @@
     {
       "source": "OA_W1966539012",
       "target": "OA_W2062294426",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1934712179",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1519843522",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1488196937",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1534496719",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1498368498",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1489870404",
+      "target": "OA_W1986178107",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999706070",
+      "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966533239",
+      "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012206667",
+      "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003992904",
+      "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993248778",
+      "target": "OA_W2040792108",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964777250",
+      "target": "OA_W2040792108",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

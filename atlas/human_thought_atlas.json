@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T13:30:00Z",
+  "generatedAt": "2026-12-29T13:39:35Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3774,
-    "totalEdges": 4851,
+    "totalNodes": 3783,
+    "totalEdges": 4860,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 2032,
-    "completedRounds": 358,
-    "lastUpdatedAt": "2026-12-29T13:30:00Z"
+    "swarmNodes": 2041,
+    "completedRounds": 359,
+    "lastUpdatedAt": "2026-12-29T13:39:35Z"
   },
   "nodes": [
     {
@@ -4315,6 +4315,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=31,650) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2150550688",
+      "title": "An Axiomatization of Utility Based on the Notion of Utility Differences",
+      "year": 1955,
+      "domain": "Math & GameTheory",
+      "authors": "Patrick Suppes; Muriel Winet",
+      "doi": "10.1287/mnsc.1.3-4.259",
+      "cited_by_count": 225,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1955, cited=225) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2222512263",
       "title": "The Hungarian method for the assignment problem",
       "year": 1955,
@@ -5314,6 +5328,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1959, cited=3,547) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2002070320",
+      "title": "A general theory of measurement applications to utility",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "Johann Pfanzag",
+      "doi": "10.1002/nav.3800060404",
+      "cited_by_count": 150,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1959, cited=150) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040156526",
@@ -7188,6 +7216,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=529) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2072378281",
+      "title": "Conjoint measurement: The Luce-Tukey axiomatization and some extensions",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "David H. Krantz",
+      "doi": "10.1016/0022-2496(64)90003-3",
+      "cited_by_count": 195,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=195) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2076086013",
       "title": "A new approach to the sensitivity problem in multivariable feedback system design",
       "year": 1964,
@@ -8455,6 +8497,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1967, cited=196) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2026393324",
+      "title": "Quasi-Newton methods and their application to function minimisation",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "C. G. Broyden",
+      "doi": "10.1090/s0025-5718-1967-0224273-2",
+      "cited_by_count": 865,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1967, cited=865) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029363644",
@@ -10048,6 +10104,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=429) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2005136695",
+      "title": "Conditioning of quasi-Newton methods for function minimization",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "David F. Shanno",
+      "doi": "10.1090/s0025-5718-1970-0274029-x",
+      "cited_by_count": 5119,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=5,119) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008625057",
       "title": "Development of the Brain depends on the Visual Environment",
       "year": 1970,
@@ -10074,6 +10144,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1970, cited=474) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2038210983",
+      "title": "A family of variable-metric methods derived by variational means",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Donald Goldfarb",
+      "doi": "10.1090/s0025-5718-1970-0258249-6",
+      "cited_by_count": 4532,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=4,532) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2039804807",
@@ -10104,6 +10188,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=281) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2056641273",
+      "title": "The Convergence of a Class of Double-rank Minimization Algorithms: 2. The New Algorithm",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "C. G. Broyden",
+      "doi": "10.1093/imamat/6.3.222",
+      "cited_by_count": 1555,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=1,555) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2060519194",
       "title": "Acceleration and Trapping of Particles by Radiation Pressure",
       "year": 1970,
@@ -10132,6 +10230,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Biology & Med; OpenAlex cited_by=13,462); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2078409719",
+      "title": "A new approach to variable metric algorithms",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Roger Fletcher",
+      "doi": "10.1093/comjnl/13.3.317",
+      "cited_by_count": 5336,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=5,336) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2098644398",
@@ -14453,6 +14565,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=8,907); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2062294426",
+      "title": "Quasi-Newton Methods, Motivation and Theory",
+      "year": 1977,
+      "domain": "Math & GameTheory",
+      "authors": "John E. Dennis Jr.; Jorge J. Morè",
+      "doi": "10.1137/1019005",
+      "cited_by_count": 1920,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1977, cited=1,920) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2064349031",
@@ -91013,6 +91139,69 @@
     {
       "source": "OA_W2088940257",
       "target": "OA_W1980525158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078409719",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005136695",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038210983",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062294426",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056641273",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026393324",
+      "target": "OA_W2035079355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2150550688",
+      "target": "OA_W2101713682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2072378281",
+      "target": "OA_W2101713682",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002070320",
+      "target": "OA_W2101713682",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

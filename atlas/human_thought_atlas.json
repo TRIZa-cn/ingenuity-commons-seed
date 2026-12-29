@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T09:49:49Z",
+  "generatedAt": "2026-12-29T10:00:41Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3610,
-    "totalEdges": 4628,
+    "totalNodes": 3615,
+    "totalEdges": 4636,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1868,
-    "completedRounds": 335,
-    "lastUpdatedAt": "2026-12-29T09:49:49Z"
+    "swarmNodes": 1873,
+    "completedRounds": 336,
+    "lastUpdatedAt": "2026-12-29T10:00:41Z"
   },
   "nodes": [
     {
@@ -8270,6 +8270,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1967, cited=613) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W567930972",
+      "title": "Dynamical Systems: Stability Theory and Applications",
+      "year": 1967,
+      "domain": "World Models",
+      "authors": "Nam Parshad Bhatia; G. P. Szegö",
+      "doi": "10.1007/bfb0080630",
+      "cited_by_count": 343,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1967, cited=343) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W573599649",
@@ -23253,6 +23267,20 @@
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=6,960); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1487127700",
+      "title": "Applied Nonlinear Control",
+      "year": 1991,
+      "domain": "World Models",
+      "authors": "Jean-Jacques E. Slotine; Weiping Li",
+      "doi": null,
+      "cited_by_count": 16994,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=16,994) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1533335323",
       "title": "CTLA-4 and CD28 activated lymphocyte molecules are closely related in both mouse and human as to sequence, message expression, gene structur",
       "authors": "K Harper; Christine Balzano; Éric Rouvier et al.",
@@ -24116,6 +24144,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 52,
       "summary": "Round-52 TopAncestor (Biology & Med; OpenAlex cited_by=1,302); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1506588809",
+      "title": "The Temporal Logic of Reactive and Concurrent Systems",
+      "year": 1992,
+      "domain": "World Models",
+      "authors": "Zohar Manna; Amir Pnueli",
+      "doi": "10.1007/978-1-4612-0931-7",
+      "cited_by_count": 2564,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=2,564) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1511843655",
@@ -25161,6 +25203,20 @@
       "cited_by_count": 890,
       "doi": null,
       "summary": "Koyré Medalist and Tsinghua DHS professor's classic study of Chinese mathematical traditions and cross-cultural knowledge exchange."
+    },
+    {
+      "id": "OA_W1504756454",
+      "title": "Models for hybrid systems: Automata, topologies, controllability, observability",
+      "year": 1993,
+      "domain": "World Models",
+      "authors": "Anil Nerode; Wolf Kohn",
+      "doi": "10.1007/3-540-57318-6_35",
+      "cited_by_count": 286,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=286) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1524326598",
@@ -39033,6 +39089,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 26,
       "summary": "Round-26 TopAncestor (Cybersecurity; OpenAlex cited_by=847); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4206380309",
+      "title": "Integrated Computational Materials Engineering: A Transformational Discipline for Improved Competitiveness and National Security",
+      "year": 2008,
+      "domain": "World Models",
+      "authors": "National Research Council",
+      "doi": "10.17226/12199",
+      "cited_by_count": 593,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2008, cited=593) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W57065274",
@@ -87156,6 +87226,62 @@
     {
       "source": "OA_W206588626",
       "target": "OA_W1985233638",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487127700",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1506588809",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1524099673",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1598634407",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W567930972",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1504756454",
+      "target": "OA_W1606563312",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108366027",
+      "target": "OA_W2046074714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4206380309",
+      "target": "OA_W2046074714",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

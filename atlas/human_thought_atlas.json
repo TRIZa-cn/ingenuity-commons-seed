@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T12:09:23Z",
+  "generatedAt": "2026-12-29T12:20:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3716,
-    "totalEdges": 4774,
+    "totalNodes": 3723,
+    "totalEdges": 4782,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1974,
-    "completedRounds": 350,
-    "lastUpdatedAt": "2026-12-29T12:09:23Z"
+    "swarmNodes": 1981,
+    "completedRounds": 351,
+    "lastUpdatedAt": "2026-12-29T12:20:11Z"
   },
   "nodes": [
     {
@@ -3277,6 +3277,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=1,219) via antig-thinkpad."
     },
     {
+      "id": "OA_W2316564661",
+      "title": "Methods of conjugate gradients for solving linear systems",
+      "year": 1952,
+      "domain": "Math & GameTheory",
+      "authors": "Magnus Rudolph Hestenes; Eduard L. Stiefel",
+      "doi": "10.6028/jres.049.044",
+      "cited_by_count": 10710,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1952, cited=10,710) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2326954772",
       "title": "Optimality and Degeneracy in Linear Programming",
       "year": 1952,
@@ -6486,6 +6500,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=175) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2022772618",
+      "title": "A Rapidly Convergent Descent Method for Minimization",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Roger Fletcher; M. J. D. Powell",
+      "doi": "10.1093/comjnl/6.2.163",
+      "cited_by_count": 5463,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=5,463) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2025739397",
       "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
       "year": 1963,
@@ -6901,6 +6929,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1964, cited=481) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2012231377",
+      "title": "Function minimization by conjugate gradients",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Roger Fletcher",
+      "doi": "10.1093/comjnl/7.2.149",
+      "cited_by_count": 6121,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1964, cited=6,121) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014208555",
@@ -13413,6 +13455,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=238) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2061054410",
+      "title": "Optimal conditioning of self-scaling variable Metric algorithms",
+      "year": 1976,
+      "domain": "Math & GameTheory",
+      "authors": "Shmuel S. Oren; Emilio Spedicato",
+      "doi": "10.1007/bf01580654",
+      "cited_by_count": 225,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1976, cited=225) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2061832930",
       "title": "Percolation and cluster distribution. I. Cluster multiple labeling technique and critical concentration algorithm",
       "year": 1976,
@@ -14629,6 +14685,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1978, cited=9,503) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2035079355",
+      "title": "Matrix conditioning and nonlinear optimization",
+      "year": 1978,
+      "domain": "Math & GameTheory",
+      "authors": "David F. Shanno; Kang Hoh Phua",
+      "doi": "10.1007/bf01588962",
+      "cited_by_count": 270,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1978, cited=270) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2039107287",
@@ -17693,6 +17763,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=348) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008403862",
+      "title": "Failure of dobutamine to increase exercise capacity despite hemodynamic improvement in severe chronic heart failure",
+      "year": 1983,
+      "domain": "Math & GameTheory",
+      "authors": "Carol S. Maskin; Robert F. Forman; Edmund H. Sonnenblick; William H. Frishman; Thierry H. LeJemtel",
+      "doi": "10.1016/s0002-9149(83)80032-0",
+      "cited_by_count": 187,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1983, cited=187) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2009428216",
       "title": "Maintaining the time in a distributed system",
       "authors": "Keith Marzullo; Susan S. Owicki",
@@ -17725,6 +17809,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1983, cited=397) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2011482126",
+      "title": "Cardiotonic Activity of Milrinone, a New and Potent Cardiac Bipyridine, on the Normal and Failing Heart of Experimental Animals",
+      "year": 1983,
+      "domain": "Math & GameTheory",
+      "authors": "Adawia A. Alousi; Jay M. Canter; Maria J. Montenaro; Dorothy J. Fort; Richard A. Ferrari",
+      "doi": "10.1097/00005344-198309000-00014",
+      "cited_by_count": 227,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=227) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013362167",
@@ -89662,6 +89760,62 @@
     {
       "source": "OA_W2323950924",
       "target": "OA_W1525536549",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2316564661",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012231377",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022772618",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043382734",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035079355",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061054410",
+      "target": "OA_W2122565324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011482126",
+      "target": "OA_W1584994490",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008403862",
+      "target": "OA_W1584994490",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

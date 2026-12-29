@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T10:29:35Z",
+  "generatedAt": "2026-12-29T10:40:06Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3634,
-    "totalEdges": 4664,
+    "totalNodes": 3646,
+    "totalEdges": 4676,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1892,
-    "completedRounds": 339,
-    "lastUpdatedAt": "2026-12-29T10:29:35Z"
+    "swarmNodes": 1904,
+    "completedRounds": 340,
+    "lastUpdatedAt": "2026-12-29T10:40:06Z"
   },
   "nodes": [
     {
@@ -376,6 +376,20 @@
       "summary": "Swarm-ingested landmark (1921, cited=7,157) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3080213028",
+      "title": "Das Temperaturabhangigkeitsgesetz der Viskositat von Flussigkeiten",
+      "year": 1921,
+      "domain": "Physics",
+      "authors": "Heiner Vogel",
+      "doi": null,
+      "cited_by_count": 4261,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1921, cited=4,261) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1982976258",
       "title": "Tables of the Incomplete Gamma-Function",
       "year": 1922,
@@ -521,6 +535,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1925, cited=284) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2090627946",
+      "title": "ANALYSIS OF RECENT MEASUREMENTS OF THE VISCOSITY OF GLASSES",
+      "year": 1925,
+      "domain": "Physics",
+      "authors": "Gordon Scott Fulcher",
+      "doi": "10.1111/j.1151-2916.1925.tb16731.x",
+      "cited_by_count": 4961,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1925, cited=4,961) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1884836326",
@@ -9641,6 +9669,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=272) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1992755218",
+      "title": "Non-symmetrical dielectric relaxation behaviour arising from a simple empirical decay function",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "Graham J. Williams; David Christopher Watts",
+      "doi": "10.1039/tf9706600080",
+      "cited_by_count": 4981,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1970, cited=4,981) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1992812527",
       "title": "FIRST ORDER QUASILINEAR EQUATIONS IN SEVERAL INDEPENDENT VARIABLES",
       "year": 1970,
@@ -13363,6 +13405,20 @@
       "summary": "Round-51 TopAncestor (Biology & Med; OpenAlex cited_by=5,361); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1556177135",
+      "title": "The ‘universal’ dielectric response",
+      "year": 1977,
+      "domain": "Physics",
+      "authors": "Andrew K. Jonscher",
+      "doi": "10.1038/267673a0",
+      "cited_by_count": 6113,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1977, cited=6,113) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1566410171",
       "title": "Every planar map is four colorable. Part II: Reducibility",
       "year": 1977,
@@ -15388,6 +15444,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=593) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1995061453",
+      "title": "Massive black hole binaries in active galactic nuclei",
+      "year": 1980,
+      "domain": "Physics",
+      "authors": "Mitchell C. Begelman; Roger D. Blandford; Martin John Rees",
+      "doi": "10.1038/287307a0",
+      "cited_by_count": 2344,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1980, cited=2,344) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2001076178",
       "title": "Special-Purpose Devices For Signal And Image Processing: An Opportunity In Very Large Scale Integration (VLSI)",
       "authors": "H. T. Kung",
@@ -16848,6 +16918,20 @@
       "summary": "Round-16 TopAncestor (Cybersecurity; OpenAlex cited_by=1,709); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W4253531794",
+      "title": "Broken ergodicity",
+      "year": 1982,
+      "domain": "Physics",
+      "authors": "Richard G. Palmer",
+      "doi": "10.1080/00018738200101438",
+      "cited_by_count": 714,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1982, cited=714) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W112089985",
       "title": "Designing for usability---key principles and what designers think",
       "year": 1983,
@@ -17877,6 +17961,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=2,974) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2024919557",
+      "title": "Time Decay of the Remanent Magnetization in Spin-Glasses",
+      "year": 1984,
+      "domain": "Physics",
+      "authors": "R. V. Chamberlin; George Mozurkewich; Raymond L. Orbach",
+      "doi": "10.1103/physrevlett.52.867",
+      "cited_by_count": 476,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1984, cited=476) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2039853888",
       "title": "Protocol Verification via Projections",
       "authors": "Simon S. Lam; A. Udaya Shankar",
@@ -18220,6 +18318,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1985, cited=3,006) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1968369949",
+      "title": "An analytic representation for the quasi-normal modes of Kerr black holes",
+      "year": 1985,
+      "domain": "Physics",
+      "authors": "Edward W. Leaver",
+      "doi": "10.1098/rspa.1985.0119",
+      "cited_by_count": 1843,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1985, cited=1,843) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977606140",
@@ -20961,6 +21073,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1988, cited=296) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1986132467",
+      "title": "OJ 287 - Binary pair of supermassive black holes",
+      "year": 1988,
+      "domain": "Physics",
+      "authors": "Aimo Sillanpää; S. Haarala; Mauri J. Valtonen; Björn Sundelius; Gene G. Byrd",
+      "doi": "10.1086/166033",
+      "cited_by_count": 765,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1988, cited=765) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986503880",
@@ -23760,6 +23886,20 @@
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=2,130); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1996114156",
+      "title": "Nonlinear nature of gravitation and gravitational-wave experiments",
+      "year": 1991,
+      "domain": "Physics",
+      "authors": "Demetrios Christodoulou",
+      "doi": "10.1103/physrevlett.67.1486",
+      "cited_by_count": 957,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1991, cited=957) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996174552",
       "title": "A new congestion control scheme: slow start and search (Tri-S)",
       "year": 1991,
@@ -24618,6 +24758,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1992, cited=287) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1998187857",
+      "title": "Gravitational-wave bursts with memory: The Christodoulou effect",
+      "year": 1992,
+      "domain": "Physics",
+      "authors": "Kip S. Thorne",
+      "doi": "10.1103/physrevd.45.520",
+      "cited_by_count": 508,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1992, cited=508) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2001154320",
@@ -25503,6 +25657,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1993, cited=486) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1978411982",
+      "title": "The last three minutes: Issues in gravitational-wave measurements of coalescing compact binaries",
+      "year": 1993,
+      "domain": "Physics",
+      "authors": "Curt J Cutler; Theocharis A. Apostolatos; Lars Bildsten; Lee Samuel Finn; Éanna É. Flanagan",
+      "doi": "10.1103/physrevlett.70.2984",
+      "cited_by_count": 629,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1993, cited=629) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1978553093",
@@ -87744,6 +87912,90 @@
     {
       "source": "OA_W2051440630",
       "target": "OA_W2170780561",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1556177135",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992755218",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090627946",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3080213028",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4253531794",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024919557",
+      "target": "OA_W2069836644",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995061453",
+      "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968369949",
+      "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996114156",
+      "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986132467",
+      "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978411982",
+      "target": "OA_W2140973976",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998187857",
+      "target": "OA_W2140973976",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

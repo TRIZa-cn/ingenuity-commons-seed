@@ -34,6 +34,16 @@ class Handoff(unittest.TestCase):
         with self.assertRaises(ValueError):
             receive(archive,"0"*64,self.root/"invalid")
 
+    def test_optional_doi_count(self):
+        m=json.loads(self.meta.read_text())
+        m["missing_doi_count"] += 1
+        self.meta.write_text(json.dumps(m))
+        with self.assertRaisesRegex(ValueError,"DOI"):
+            read_batch(self.meta)
+        del m["missing_doi_count"]
+        self.meta.write_text(json.dumps(m))
+        read_batch(self.meta)
+
     def test_exact_bytes(self):
         self.path.write_bytes(self.path.read_bytes().replace(b"\n",b"\r\n"))
         with self.assertRaisesRegex(ValueError,"SHA"):
@@ -163,3 +173,27 @@ class Handoff(unittest.TestCase):
         rec=json.loads((self.root/".tic-volunteer"/"claims"/(key+".json")).read_text())
         self.assertNotIn(rec["local_secret"],m.read_text())
         self.assertEqual(rec["claim_commitment"],read_batch(m)[0]["claim_commitment"])
+
+class Volunteer26(unittest.TestCase):
+    def test_sharding(self):
+        people = [f"v-{n:08x}" for n in range(100)]
+        counts = {k: v for k,v in w.DOMAIN_QUOTAS.items()}
+        weakest = list(counts)[:3]
+        counts.update(dict.fromkeys(weakest,0))
+        self.assertEqual({w.pick_domain('auto',counts,p) for p in people},set(weakest))
+        self.assertEqual(w.pick_domain('Physics',counts,people[0]),'Physics')
+        seeds = list(map(str,range(50)))
+        orders = [w.seed_order(seeds,p,"Physics") for p in people]
+        self.assertGreater(len({o[0] for o in orders}),30)
+        self.assertEqual(orders[0],w.seed_order(seeds[::-1],people[0],"Physics"))
+        self.assertTrue(all(sorted(o)==sorted(seeds) for o in orders))
+
+    def test_short_names(self):
+        from importlib.util import module_from_spec,spec_from_file_location
+        spec = spec_from_file_location('runner',w.REPO_ROOT/'tools/tic-volunteer/run.py')
+        app = module_from_spec(spec)
+        spec.loader.exec_module(app)
+        for alias in ('v-477d68c9','w'*48):
+            name = app.output_name(alias,dict(batch_file="20261229_111010_physics.jsonl",batch_sha256="abcdef"*10))
+            self.assertLessEqual(len(name+'.sha256'),48)
+            self.assertIn("261229_111010", name)

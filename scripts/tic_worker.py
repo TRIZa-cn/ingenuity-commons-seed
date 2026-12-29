@@ -239,13 +239,32 @@ def load_existing_state() -> tuple[dict[str, dict], set[str], dict[str, int]]:
     return nodes_by_id, existing_edges, domain_counts
 
 
-def pick_domain(requested: str, domain_counts: dict[str, int]) -> str:
+def pick_domain(requested: str, domain_counts: dict[str, int], worker_id: str = "") -> str:
     if requested != "auto":
         if canonical_domain(requested) not in DOMAIN_QUOTAS:
             raise ValueError("Unknown domain")
         return canonical_domain(requested)
-    # Pick domain with lowest completion ratio (count / quota)
-    return min(DOMAIN_QUOTAS.keys(), key=lambda d: domain_counts.get(d, 0) / DOMAIN_QUOTAS[d])
+    ranked = sorted(DOMAIN_QUOTAS, key=lambda d: domain_counts.get(d, 0) / DOMAIN_QUOTAS[d])
+    weak = [d for d in ranked if domain_counts.get(d, 0) < DOMAIN_QUOTAS[d]][:3]
+    if not worker_id or not weak:
+        return ranked[0]
+    return weak[shard(worker_id, "domain", len(weak))]
+
+
+def shard(worker_id, namespace, size):
+    key = f"tic26:{namespace}:{worker_id}".encode()
+    return int.from_bytes(hashlib.sha256(key).digest()[:8], "big") % size
+
+
+def seed_order(items, worker_id, domain):
+    # Offset within each priority tier. Keep first tries evenly spaced,
+    # even when the number of leaves is smaller than the cohort.
+    ordered = sorted(items)
+    if len(ordered) < 2:
+        return ordered
+    offset = shard(worker_id, domain, len(ordered))
+    first = ordered.pop(offset)
+    return [first] + sorted(ordered, key=lambda k: hashlib.sha256(f"{worker_id}:{k}".encode()).digest())
 
 
 def run_one_batch(
@@ -271,7 +290,7 @@ def run_one_batch(
         for n in prior_nodes:
             nodes_by_id.setdefault(n["id"], n)
         existing_edges.update(f"{e['source']}->{e['target']}" for e in prior_edges)
-    target_domain = pick_domain(domain, domain_counts)
+    target_domain = pick_domain(domain, domain_counts, worker_id)
     if domain_counts.get(target_domain, 0) >= DOMAIN_QUOTAS.get(target_domain, 1200):
         print(f"[SKIP] Domain {target_domain} already met quota ({domain_counts[target_domain]}).")
         return None, 0, 0
@@ -280,15 +299,16 @@ def run_one_batch(
     degree = Counter(edge.split("->")[-1] for edge in existing_edges)
     snapshot = REPO_ROOT / "atlas/expanded_global.json"
     blocked = set(json.loads(snapshot.read_text())) if snapshot.exists() else set()
-    def rank(key):
-        return hashlib.sha256(f"{worker_id}:{key}".encode()).digest()
     known = {str(n.get("doi")).lower().removeprefix("https://doi.org/"): n["id"]
              for n in nodes_by_id.values() if n.get("doi")}
     leaves = [i for i,n in nodes_by_id.items() if canonical_domain(n.get("domain"))==target_domain
               and i.startswith("OA_W") and i not in blocked and i not in expanded_set and degree[i]<2]
     seeds = [doi for doi in EXTRA_SEEDS.get(target_domain,[]) if doi not in expanded_set
              and known.get(doi.lower()) not in nodes_by_id]
-    candidates = sorted(leaves,key=lambda i:(degree[i],rank(i)))+sorted(seeds,key=rank)
+    candidates = []
+    for tier in (0, 1):
+        candidates.extend(seed_order([i for i in leaves if degree[i] == tier], worker_id, target_domain))
+    candidates.extend(seed_order(seeds, worker_id, target_domain))
     if target_domain in ("Hardware","Humanities, Education & Policy"):
         min_cites=min(min_cites,50)
     new_nodes: dict[str, dict] = {}
@@ -386,6 +406,7 @@ def run_one_batch(
         "created_at_utc": datetime.now(timezone.utc).isoformat(),
         "batch_file": batch_path.name,
         "batch_sha256": sha,
+        "missing_doi_count": sum(not n.get("doi") for n in new_nodes.values()),
         "new_nodes": len(new_nodes),
         "new_edges": len(new_edges),
     }
@@ -443,7 +464,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description="TIC Zero-Conflict Swarm Worker")
     ap.add_argument("--worker-id", required=True, help="Unique worker slug, e.g. mac-liu, hyh-codex, anqi-win")
     ap.add_argument("--contributor", default="TIC Volunteer", help="Human contributor name for Byline ledger")
-    ap.add_argument("--domain", default="auto", help="Domain name or 'auto' for thinnest quota")
+    ap.add_argument("--domain", default="auto", help="Domain name or 'auto' to shard across the three least complete domains")
     ap.add_argument("--mailto", default=None, help="Polite pool email for OpenAlex/Crossref")
     ap.add_argument("--rounds", type=int, default=1, help="Number of batches to run")
     ap.add_argument("--seeds-per-round", type=int, default=2)

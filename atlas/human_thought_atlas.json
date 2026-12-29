@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T10:10:20Z",
+  "generatedAt": "2026-12-29T10:21:30Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3622,
-    "totalEdges": 4648,
+    "totalNodes": 3627,
+    "totalEdges": 4653,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1880,
-    "completedRounds": 337,
-    "lastUpdatedAt": "2026-12-29T10:10:20Z"
+    "swarmNodes": 1885,
+    "completedRounds": 338,
+    "lastUpdatedAt": "2026-12-29T10:21:30Z"
   },
   "nodes": [
     {
@@ -635,6 +635,20 @@
       "summary": "Swarm-ingested landmark (1927, cited=4,440) via antig-thinkpad."
     },
     {
+      "id": "OA_W2042169876",
+      "title": "CARDIAC INFARCTION AND CORONARY THROMBOSIS.",
+      "year": 1928,
+      "domain": "Math & GameTheory",
+      "authors": "John Parkinson; D. Evan Bedford",
+      "doi": "10.1016/s0140-6736(00)96049-5",
+      "cited_by_count": 210,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1928, cited=210) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049723054",
       "title": "Theorie der Beugung von Elektronen an Kristallen",
       "year": 1928,
@@ -677,6 +691,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1928, cited=730) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1987889845",
+      "title": "CORONARY THROMBOSIS: ITS VARIOUS CLINICAL FEATURES",
+      "year": 1929,
+      "domain": "Math & GameTheory",
+      "authors": "Samuel A. Levine",
+      "doi": "10.1097/00005792-192909000-00001",
+      "cited_by_count": 363,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1929, cited=363) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2016980290",
@@ -2232,6 +2260,20 @@
       "summary": "Swarm-ingested landmark (1947, cited=1,796) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2093805650",
+      "title": "RECENT MYOCARDIAL INFARCTION: An Analysis of Five Hundred and Seventy-Two Cases",
+      "year": 1947,
+      "domain": "Math & GameTheory",
+      "authors": "Solomon S. Mintz; L N Katz",
+      "doi": "10.1001/archinte.1947.00220140061007",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1947, cited=180) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2318057694",
       "title": "Ion Exchange as a Separations Method. IV. A Theoretical Analysis of the Column Separations Process",
       "year": 1947,
@@ -2314,6 +2356,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1948, cited=3,597) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1570096835",
+      "title": "Report of the committee for the evaluation of anticoagulants in the treatment of coronary thrombosis with myocardial infarction; A progress report on the statistical analysis of the first 800 cases studied by this committee",
+      "year": 1948,
+      "domain": "Math & GameTheory",
+      "authors": "Irving Sherwood Wright; Charles D. Marple; Dorothy Fahs Beck",
+      "doi": "10.1016/0002-8703(48)90278-6",
+      "cited_by_count": 212,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1948, cited=212) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1994131512",
@@ -2942,6 +2998,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1951, cited=300) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2171242212",
+      "title": "The Control of Dicumarol Therapy and the Quantitative Determination of Prothrombin and Proconvertin",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "Paul A. Owren; K. Aas",
+      "doi": "10.3109/00365515109060600",
+      "cited_by_count": 766,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1951, cited=766) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2619609791",
@@ -87464,6 +87534,41 @@
     {
       "source": "OA_W2034675798",
       "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2171242212",
+      "target": "OA_W2134854124",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1570096835",
+      "target": "OA_W2134854124",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987889845",
+      "target": "OA_W2093286019",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042169876",
+      "target": "OA_W2093286019",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093805650",
+      "target": "OA_W2093286019",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

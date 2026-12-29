@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T18:39:33Z",
+  "generatedAt": "2026-12-29T18:49:42Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5045,
-    "totalEdges": 6477,
+    "totalNodes": 5051,
+    "totalEdges": 6490,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3303,
-    "completedRounds": 388,
-    "lastUpdatedAt": "2026-12-29T18:39:33Z"
+    "swarmNodes": 3309,
+    "completedRounds": 389,
+    "lastUpdatedAt": "2026-12-29T18:49:42Z"
   },
   "nodes": [
     {
@@ -40222,6 +40222,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=363) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1965272462",
+      "title": "Observation of normal-mode splitting for an atom in an optical cavity",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "authors": "Robert J. Thompson; Gerhard Rempe; Harry J. Kimble",
+      "doi": "10.1103/physrevlett.68.1132",
+      "cited_by_count": 1317,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1992, cited=1,317) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966186271",
       "title": "Growth model for carbon nanotubes",
       "year": 1992,
@@ -57398,6 +57412,20 @@
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=3,659); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1576185228",
+      "title": "Nmap network scanning : official Nmap project guide to network discovery and security scanning",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "authors": "Gordon Fyodor Lyon",
+      "doi": null,
+      "cited_by_count": 645,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=645) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1710734607",
       "title": "KLEE: unassisted and automatic generation of high-coverage tests for complex systems programs",
       "authors": "Cristian Cadar; Daniel Dunbar; Dawson R. Engler",
@@ -57798,6 +57826,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2008, cited=426) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2067117154",
+      "title": "Census and survey of the visible internet",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "authors": "John Heidemann; Yuri Pradkin; Ramesh Govindan; Christos Papadopoulos; Genevieve Bartlett",
+      "doi": "10.1145/1452520.1452542",
+      "cited_by_count": 200,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2008, cited=200) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2072973641",
@@ -59773,6 +59815,20 @@
       "summary": "Round-58 TopDescendant (World Models; OpenAlex cited_by=1,220); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2111734949",
+      "title": "PacketShader: a GPU-accelerated software router",
+      "year": 2010,
+      "domain": "Cybersecurity",
+      "authors": "Sangjin Han; Keon Jang; KyoungSoo Park; Sue B. Moon",
+      "doi": "10.1145/1851182.1851207",
+      "cited_by_count": 498,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2010, cited=498) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2112730149",
       "title": "SEARCHES FOR GRAVITATIONAL WAVES FROM KNOWN PULSARS WITH SCIENCE RUN 5 LIGO DATA",
       "year": 2010,
@@ -60691,6 +60747,20 @@
       "summary": "Auto-crawled Round-1 foundational ancestor (OpenAlex cited_by=3,288); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2130867912",
+      "title": "The SSL landscape: a thorough analysis of the x.509 PKI using active and passive measurements",
+      "year": 2011,
+      "domain": "Cybersecurity",
+      "authors": "Ralph Holz; Lothar Braun; Nils Kammenhuber; Georg Carle",
+      "doi": "10.1145/2068816.2068856",
+      "cited_by_count": 267,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2011, cited=267) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2137530017",
       "title": "S2E: a platform for in-vivo multi-path analysis of software systems",
       "authors": "Vitaly Chipounov; Volodymyr Kuznetsov; George Candea",
@@ -60962,6 +61032,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=400); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1633306738",
+      "title": "Netmap: a novel framework for fast packet I/O",
+      "year": 2012,
+      "domain": "Cybersecurity",
+      "authors": "Luigi Rizzo",
+      "doi": null,
+      "cited_by_count": 879,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=879) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1858542512",
@@ -120112,6 +120196,97 @@
     {
       "source": "OA_W2001559653",
       "target": "OA_W1978998128",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041280856",
+      "target": "OA_W1970104171",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1633306738",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1576185228",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111734949",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1578627459",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2130867912",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067117154",
+      "target": "OA_W2114398364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028815089",
+      "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148132004",
+      "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067763535",
+      "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012206667",
+      "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101088258",
+      "target": "OA_W2003992904",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965272462",
+      "target": "OA_W2003992904",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

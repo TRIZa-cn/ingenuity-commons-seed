@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T06:04:50Z",
+  "generatedAt": "2026-12-29T06:15:08Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3447,
-    "totalEdges": 4429,
+    "totalNodes": 3455,
+    "totalEdges": 4438,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1705,
-    "completedRounds": 313,
-    "lastUpdatedAt": "2026-12-29T06:04:50Z"
+    "swarmNodes": 1713,
+    "completedRounds": 314,
+    "lastUpdatedAt": "2026-12-29T06:15:08Z"
   },
   "nodes": [
     {
@@ -947,6 +947,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1933, cited=2,081) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2035550723",
+      "title": "Afferent impulses in the vagus and their effect on respiration",
+      "year": 1933,
+      "domain": "Math & GameTheory",
+      "authors": "E. D. Adrian",
+      "doi": "10.1113/jphysiol.1933.sp003053",
+      "cited_by_count": 491,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1933, cited=491) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2053843075",
@@ -2646,6 +2660,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=14,123); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2067351897",
+      "title": "Stretch receptor discharges during muscle contraction",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "Carlton C. Hunt; Stephen William Kuffler",
+      "doi": "10.1113/jphysiol.1951.sp004573",
+      "cited_by_count": 262,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1951, cited=262) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079145130",
@@ -5176,6 +5204,34 @@
       "summary": "Swarm-ingested landmark (1961, cited=569) via antig-thinkpad."
     },
     {
+      "id": "OA_W1965123407",
+      "title": "The Carotid Sinus: Clinical Value of Its Stimulation",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Bernard Lown; Samuel A. Levine",
+      "doi": "10.1161/01.cir.23.5.766",
+      "cited_by_count": 242,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1961, cited=242) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1977678755",
+      "title": "Myocardial Infarction and Atrial Arrhythmias",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Thomas N. James",
+      "doi": "10.1161/01.cir.24.4.761",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1961, cited=180) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991574965",
       "title": "Completeness of Quantum Mechanics and Charge-Conjugation Correlations of Theta Particles",
       "authors": "David Rittenhouse Inglis",
@@ -5772,6 +5828,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=5,107) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1986665958",
+      "title": "Acute Myocardial Infarction in a Large Industrial Population: Report of a 6-Year Study of 1,356 Cases",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Sidney Pell; C. A. DʼAlonzo",
+      "doi": "10.1001/jama.1963.03060110035014",
+      "cited_by_count": 175,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1963, cited=175) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2025739397",
       "title": "Morphological Stability of a Particle Growing by Diffusion or Heat Flow",
       "year": 1963,
@@ -6113,6 +6183,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1964, cited=615) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1994743625",
+      "title": "THE SUPPRESSION OF ARRHYTHMIAS BY ARTIFICIAL PACEMAKING",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Edgar Sowton; Aubrey Leatham; Peter Carson",
+      "doi": "10.1016/s0140-6736(64)92615-7",
+      "cited_by_count": 182,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1964, cited=182) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1996413343",
@@ -6501,6 +6585,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1965, cited=786) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1983902487",
+      "title": "Catecholamine excretion and cardiac stores of norepinephrine in congestive heart failure",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "Charles A. Chidsey; Eugene Braunwald; Andrew G. Morrow",
+      "doi": "10.1016/0002-9343(65)90211-1",
+      "cited_by_count": 606,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1965, cited=606) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1989941945",
@@ -7261,6 +7359,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1967, cited=1,279) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1974818732",
+      "title": "Unresolved problems in coronary care",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Bernard Lown; Carlos Vassaux; William B. Hood; Ali M. Fakhro; Eliezer Kaplinsky",
+      "doi": "10.1016/0002-9149(67)90027-6",
+      "cited_by_count": 297,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1967, cited=297) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1984386576",
@@ -83481,6 +83593,69 @@
     {
       "source": "OA_W1999252429",
       "target": "OA_W1993110198",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035550723",
+      "target": "OA_W2123429421",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067351897",
+      "target": "OA_W2123429421",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2102734012",
+      "target": "OA_W2123429421",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983902487",
+      "target": "OA_W2008472511",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1974818732",
+      "target": "OA_W2008472511",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965123407",
+      "target": "OA_W2008472511",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994743625",
+      "target": "OA_W2008472511",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977678755",
+      "target": "OA_W2008472511",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986665958",
+      "target": "OA_W2008472511",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

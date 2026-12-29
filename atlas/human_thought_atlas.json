@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T13:59:27Z",
+  "generatedAt": "2026-12-29T14:10:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3796,
-    "totalEdges": 4876,
+    "totalNodes": 3807,
+    "totalEdges": 4888,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 2054,
-    "completedRounds": 361,
-    "lastUpdatedAt": "2026-12-29T13:59:27Z"
+    "swarmNodes": 2065,
+    "completedRounds": 362,
+    "lastUpdatedAt": "2026-12-29T14:10:00Z"
   },
   "nodes": [
     {
@@ -10773,6 +10773,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=348) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1999349631",
+      "title": "The bogus pipeline: A new paradigm for measuring affect and attitude.",
+      "year": 1971,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Edward Ellsworth Jones; Harold Sigall",
+      "doi": "10.1037/h0031617",
+      "cited_by_count": 704,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1971, cited=704) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008758010",
       "title": "Properties and Structure of Glasses in the System Ge‐S",
       "year": 1971,
@@ -13882,6 +13896,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=2,224) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2004731820",
+      "title": "Semantic priming and retrieval from lexical memory: Evidence for facilitatory and inhibitory processes",
+      "year": 1976,
+      "domain": "Humanities, Education & Policy",
+      "authors": "James H. Neely",
+      "doi": "10.3758/bf03213230",
+      "cited_by_count": 609,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1976, cited=609) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2012056301",
       "title": "SEQUEL: A structured English query language",
       "year": 1976,
@@ -14497,6 +14525,20 @@
       "summary": "Round-38 TopAncestor (Math & GameTheory; OpenAlex cited_by=3,523); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1986010321",
+      "title": "Semantic priming and retrieval from lexical memory: Roles of inhibitionless spreading activation and limited-capacity attention.",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": "James H. Neely",
+      "doi": "10.1037/0096-3445.106.3.226",
+      "cited_by_count": 3254,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1977, cited=3,254) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990755770",
       "title": "Solution of 'Solvable model of a spin glass'",
       "year": 1977,
@@ -14585,6 +14627,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,601); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2013068849",
+      "title": "Controlled and automatic human information processing: I. Detection, search, and attention.",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Walter Schneider; Richard M. Shiffrin",
+      "doi": "10.1037/0033-295x.84.1.1",
+      "cited_by_count": 7517,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1977, cited=7,517) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014197416",
@@ -17730,6 +17786,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=24,600) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1984175981",
+      "title": "Affective and semantic components in political person perception.",
+      "year": 1982,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Robert P. Abelson; Donald R. Kinder; Mark D. Peters; Susan Tufts Fiske",
+      "doi": "10.1037/0022-3514.42.4.619",
+      "cited_by_count": 845,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1982, cited=845) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1986346567",
       "title": "Infection and diabetes: The case for glucose control",
       "year": 1982,
@@ -17758,6 +17828,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 90,
       "summary": "Round-90 TopAncestor (World Models; OpenAlex cited_by=1,762); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1989304657",
+      "title": "Memory and cognition",
+      "year": 1982,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Walter Kintsch",
+      "doi": null,
+      "cited_by_count": 1336,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1982, cited=1,336) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013892304",
@@ -33182,6 +33266,20 @@
       "summary": "Round-136 TopAncestor (Physics; cited_by=466); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1558206554",
+      "title": "Eukaryotic type II chaperonin CCT interacts with actin through specific subunits",
+      "year": 1999,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Óscar Llorca; Elizabeth A. McCormack; Gillian M. Hynes; Julie Grantham; Jacqueline Cordell",
+      "doi": "10.1038/45294",
+      "cited_by_count": 313,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=313) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1576520375",
       "title": "Making Large-Scale SVM Learning Practical",
       "authors": "Thorsten Joachims",
@@ -37972,6 +38070,20 @@
       "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,083); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1999032458",
+      "title": "Mechanism of the eukaryotic chaperonin: protein folding in the chamber of secrets",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Christoph Spiess; Anne S. Meyer; Stefanie Reißmann; Judith Frydman",
+      "doi": "10.1016/j.tcb.2004.09.015",
+      "cited_by_count": 442,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2004, cited=442) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000530877",
       "title": "Observation of Resonance Condensation of Fermionic Atom Pairs",
       "year": 2004,
@@ -39551,6 +39663,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2006, cited=377) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018272940",
+      "title": "Chemical cross‐linking and mass spectrometry to map three‐dimensional protein structures and protein–protein interactions",
+      "year": 2006,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Andrea Sinz",
+      "doi": "10.1002/mas.20082",
+      "cited_by_count": 752,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (2006, cited=752) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026843999",
@@ -41136,6 +41262,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 145,
       "summary": "Round-145 TopAncestor (Systems & Standards; cited_by=2,619); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2023115652",
+      "title": "Identification of cross-linked peptides from large sequence databases",
+      "year": 2008,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Oliver Rinner; Jan Seebacher; Thomas Walzthoeni; Lukas N. Mueller; Martin Beck",
+      "doi": "10.1038/nmeth.1192",
+      "cited_by_count": 448,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (2008, cited=448) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2040073285",
@@ -43340,6 +43480,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 140,
       "summary": "Round-140 TopAncestor (Systems & Standards; cited_by=488); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971108880",
+      "title": "Molecular chaperones in protein folding and proteostasis",
+      "year": 2011,
+      "domain": "Humanities, Education & Policy",
+      "authors": "F. Ulrich Hartl; Andreas Bracher; Manajit K. Hayer-Hartl",
+      "doi": "10.1038/nature10317",
+      "cited_by_count": 4315,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2011, cited=4,315) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1972012147",
@@ -91496,6 +91650,90 @@
     {
       "source": "OA_W4234362502",
       "target": "OA_W1990755770",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971108880",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018272940",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967086556",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023115652",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999032458",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1558206554",
+      "target": "OA_W1985408089",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013068849",
+      "target": "OA_W2024168339",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986010321",
+      "target": "OA_W2024168339",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989304657",
+      "target": "OA_W2024168339",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984175981",
+      "target": "OA_W2024168339",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999349631",
+      "target": "OA_W2024168339",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004731820",
+      "target": "OA_W2024168339",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

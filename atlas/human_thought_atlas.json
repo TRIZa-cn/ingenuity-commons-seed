@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T08:44:45Z",
+  "generatedAt": "2026-12-29T08:49:54Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3551,
-    "totalEdges": 4556,
+    "totalNodes": 3558,
+    "totalEdges": 4564,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1809,
-    "completedRounds": 328,
-    "lastUpdatedAt": "2026-12-29T08:44:45Z"
+    "swarmNodes": 1816,
+    "completedRounds": 329,
+    "lastUpdatedAt": "2026-12-29T08:49:54Z"
   },
   "nodes": [
     {
@@ -2671,6 +2671,20 @@
       "summary": "Round-134 HighImpactSeed (Math & GameTheory; cited_by=2,786); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2045384647",
+      "title": "The partial differential equation u t + uu x = μ xx",
+      "year": 1950,
+      "domain": "Math & GameTheory",
+      "authors": "Eberhard Hopf",
+      "doi": "10.1002/cpa.3160030302",
+      "cited_by_count": 2648,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1950, cited=2,648) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2062829500",
       "title": "Isotope Effect in the Superconductivity of Mercury",
       "year": 1950,
@@ -3580,6 +3594,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=2,407) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2027087330",
+      "title": "Weak solutions of nonlinear hyperbolic equations and their numerical computation",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Peter D. Lax",
+      "doi": "10.1002/cpa.3160070112",
+      "cited_by_count": 2251,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1954, cited=2,251) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2032231305",
       "title": "Methods of Theoretical Physics",
       "year": 1954,
@@ -3692,6 +3720,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1954, cited=334) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2093286019",
+      "title": "The Long-Term Prognosis Following Myocardial Infarction, and Some Factors which Affect It",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "DAVID R. COLE; E B Singian; Louis N. Katz",
+      "doi": "10.1161/01.cir.9.3.321",
+      "cited_by_count": 172,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=172) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2119359259",
@@ -5564,6 +5606,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=7,890) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2134854124",
+      "title": "ANTICOAGULANTS IN ACUTE MYOCARDIAL INFARCTION",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Tage Hilden; Flemming Raaschou; Kurt Iversen; Michael Hunter Schwartz",
+      "doi": "10.1016/s0140-6736(61)90629-8",
+      "cited_by_count": 168,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1961, cited=168) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2144946856",
       "title": "A Linear Programming Approach to the Cutting-Stock Problem",
       "year": 1961,
@@ -6167,6 +6223,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=1,065) via antig-thinkpad."
     },
     {
+      "id": "OA_W2040742917",
+      "title": "Applications of functional analysis in mathematical physics",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "С. Л. Соболев",
+      "doi": "10.1090/mmono/007",
+      "cited_by_count": 751,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=751) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2041685353",
       "title": "Percolation Processes and Related Topics",
       "year": 1963,
@@ -6716,6 +6786,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=6,067); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2339561284",
+      "title": "Immediate Mortality and Five-Year Survival of Employed Men with a First Myocardial Infarction",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Sidney Pell; G. A. D'Alonzo",
+      "doi": "10.1056/nejm196404302701801",
+      "cited_by_count": 214,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1964, cited=214) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W285749399",
@@ -7926,6 +8010,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1967, cited=291) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2049266244",
+      "title": "THE SPACES $ BV$ AND QUASILINEAR EQUATIONS",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Aizik Volpert",
+      "doi": "10.1070/sm1967v002n02abeh002340",
+      "cited_by_count": 735,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1967, cited=735) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058730894",
@@ -85829,6 +85927,62 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-58ef3f30"
+    },
+    {
+      "source": "OA_W2013252264",
+      "target": "OA_W2332762551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2339561284",
+      "target": "OA_W2332762551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093286019",
+      "target": "OA_W2332762551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2134854124",
+      "target": "OA_W2332762551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045384647",
+      "target": "OA_W1992812527",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027087330",
+      "target": "OA_W1992812527",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040742917",
+      "target": "OA_W1992812527",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049266244",
+      "target": "OA_W1992812527",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
     }
   ]
 }

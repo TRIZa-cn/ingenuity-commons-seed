@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-28T23:25:05Z",
+  "generatedAt": "2026-12-28T23:34:34Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3268,
-    "totalEdges": 4197,
+    "totalNodes": 3276,
+    "totalEdges": 4210,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1526,
-    "completedRounds": 289,
-    "lastUpdatedAt": "2026-12-28T23:25:05Z"
+    "swarmNodes": 1534,
+    "completedRounds": 290,
+    "lastUpdatedAt": "2026-12-28T23:34:34Z"
   },
   "nodes": [
     {
@@ -865,6 +865,20 @@
       "summary": "Swarm-ingested landmark (1933, cited=343) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2062503756",
+      "title": "VESTIBULO-OCULAR REFLEX ARC",
+      "year": 1933,
+      "domain": "World Models",
+      "authors": "R. Lorente de Nó",
+      "doi": "10.1001/archneurpsyc.1933.02240140009001",
+      "cited_by_count": 637,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1933, cited=637) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2071128523",
       "title": "Analysis of a complex of statistical variables into principal components.",
       "authors": "Harold Hotelling",
@@ -1457,6 +1471,20 @@
       "summary": "Swarm-ingested landmark (1941, cited=2,406) via antig-thinkpad."
     },
     {
+      "id": "OA_W2501930684",
+      "title": "THE PRODUCTION OF RHYTHMICALLY RECURRENT CORTICAL POTENTIALS AFTER LOCALIZED THALAMIC STIMULATION",
+      "year": 1941,
+      "domain": "World Models",
+      "authors": "Edward W. Dempsey; Robert S. Morison",
+      "doi": "10.1152/ajplegacy.1941.135.2.293",
+      "cited_by_count": 533,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1941, cited=533) via antig-thinkpad-v2."
+    },
+    {
       "id": "H_MERTON_1942",
       "title": "The Normative Structure of Science (A Note on Science and Democracy)",
       "authors": "Robert K. Merton",
@@ -1632,6 +1660,34 @@
       "summary": "Swarm-ingested landmark (1943, cited=9,405) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2602148597",
+      "title": "THE ELECTRICAL ACTIVITY OF A THALAMOCORTICAL RELAY SYSTEM",
+      "year": 1943,
+      "domain": "World Models",
+      "authors": "Edward W. Dempsey; Robert S. Morison",
+      "doi": "10.1152/ajplegacy.1943.138.2.283",
+      "cited_by_count": 217,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1943, cited=217) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2621989522",
+      "title": "MECHANISM OF THALAMOCORTICAL AUGMENTATION AND REPETITION",
+      "year": 1943,
+      "domain": "World Models",
+      "authors": "Robert S. Morison; Edward W. Dempsey",
+      "doi": "10.1152/ajplegacy.1943.138.2.297",
+      "cited_by_count": 264,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1943, cited=264) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4234096190",
       "title": "Molecular Weights and Intrinsic Viscosities of Polyisobutylenes",
       "year": 1943,
@@ -1686,6 +1742,20 @@
       "summary": "Swarm-ingested landmark (1945, cited=3,324) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2284207506",
+      "title": "PROJECTION OF THE RETINA ON SUPERIOR COLLICULUS OF CATS",
+      "year": 1945,
+      "domain": "World Models",
+      "authors": "Julia T. Apter",
+      "doi": "10.1152/jn.1945.8.2.123",
+      "cited_by_count": 167,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1945, cited=167) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2088860967",
       "title": "The Measurement of Thermal Radiation at Microwave Frequencies",
       "year": 1946,
@@ -1698,6 +1768,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2343012150",
+      "title": "EYE MOVEMENTS FOLLOWING STRYCHNINIZATION OF THE SUPERIOR COLLICULUS OF CATS",
+      "year": 1946,
+      "domain": "World Models",
+      "authors": "Julia T. Apter",
+      "doi": "10.1152/jn.1946.9.2.73",
+      "cited_by_count": 275,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1946, cited=275) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W118296737",
@@ -3092,6 +3176,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1955, cited=1,478) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2003662390",
+      "title": "Upper Bounds, Secondary Constraints, and Block Triangularity in Linear Programming",
+      "year": 1955,
+      "domain": "World Models",
+      "authors": "George Bernard Dantzig",
+      "doi": "10.2307/1907876",
+      "cited_by_count": 163,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1955, cited=163) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008951355",
@@ -4697,6 +4795,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 94,
       "summary": "Round-94 TopAncestor (Biology & Med; OpenAlex cited_by=16,100); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2156577211",
+      "title": "Programming with linear fractional functionals",
+      "year": 1962,
+      "domain": "World Models",
+      "authors": "Abraham Charnes; W. W. Cooper",
+      "doi": "10.1002/nav.3800090303",
+      "cited_by_count": 3449,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1962, cited=3,449) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W3121707495",
@@ -79351,6 +79463,97 @@
     {
       "source": "OA_W1580005782",
       "target": "OA_W1964583968",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2108729336",
+      "target": "OA_W1972885239",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144717132",
+      "target": "OA_W1972885239",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062503756",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2501930684",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2343012150",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2621989522",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2602148597",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2284207506",
+      "target": "OA_W118296737",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2156577211",
+      "target": "OA_W2085478109",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144946856",
+      "target": "OA_W2085478109",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009683816",
+      "target": "OA_W2085478109",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060322444",
+      "target": "OA_W2085478109",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003662390",
+      "target": "OA_W2085478109",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T19:29:42Z",
+  "generatedAt": "2026-12-29T19:39:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5080,
-    "totalEdges": 6529,
+    "totalNodes": 5086,
+    "totalEdges": 6536,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3338,
-    "completedRounds": 393,
-    "lastUpdatedAt": "2026-12-29T19:29:42Z"
+    "swarmNodes": 3344,
+    "completedRounds": 394,
+    "lastUpdatedAt": "2026-12-29T19:39:33Z"
   },
   "nodes": [
     {
@@ -11752,6 +11752,20 @@
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=138); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2081360048",
+      "title": "The representation of the visual field on the cerebral cortex in monkeys",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Peter Maxwell Daniel; David Whitteridge",
+      "doi": "10.1113/jphysiol.1961.sp006803",
+      "cited_by_count": 1290,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1961, cited=1,290) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2083402998",
       "title": "New Results in Linear Filtering and Prediction Theory",
       "year": 1961,
@@ -11921,6 +11935,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1961, cited=1,163) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4321001350",
+      "title": "CORRECTION OF COMPLETE HEART BLOCK BY A SELF-CONTAINED AND SUBCUTANEOUSLY IMPLANTED PACEMAKER",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "William M. Chardack; Andrew A. Gage; Wilson Greatbatch",
+      "doi": "10.1016/s0022-5223(19)32549-8",
+      "cited_by_count": 155,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1961, cited=155) via antig-thinkpad-v2."
     },
     {
       "id": "H_KUHN_1962",
@@ -14017,6 +14045,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1965, cited=433) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1594551768",
+      "title": "RECEPTIVE FIELDS AND FUNCTIONAL ARCHITECTURE IN TWO NONSTRIATE VISUAL AREAS (18 AND 19) OF THE CAT",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1152/jn.1965.28.2.229",
+      "cited_by_count": 2925,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=2,925) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1647671624",
@@ -17443,6 +17485,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=466) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2117731089",
+      "title": "Receptive fields and functional architecture of monkey striate cortex",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1113/jphysiol.1968.sp008455",
+      "cited_by_count": 7900,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1968, cited=7,900) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2123369785",
       "title": "Pharmacological Modifications of the Sodium Channels of Frog Nerve",
       "year": 1968,
@@ -18682,6 +18738,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1970, cited=520) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1561541164",
+      "title": "The structural organization of layer IV in the somatosensory region (S I) of mouse cerebral cortex. The description of a cortical field composed of discrete cytoarchitectonic units",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Thomas A. Woolsey; Hendrik Van der Loos",
+      "doi": "10.1016/0006-8993(70)90079-x",
+      "cited_by_count": 2550,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1970, cited=2,550) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1574514837",
@@ -21323,6 +21393,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1972, cited=404) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2134598304",
+      "title": "Laminar and columnar distribution of geniculo‐cortical fibers in the macaque monkey",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "David Hunter Hubel; Torsten Nils Wiesel",
+      "doi": "10.1002/cne.901460402",
+      "cited_by_count": 1052,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1972, cited=1,052) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2144211451",
@@ -120966,6 +121050,55 @@
     {
       "source": "OA_W1964848908",
       "target": "OA_W1986240433",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4321001350",
+      "target": "OA_W1994743625",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116360511",
+      "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2117731089",
+      "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1594551768",
+      "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1561541164",
+      "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081360048",
+      "target": "OA_W2047496335",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2134598304",
+      "target": "OA_W2047496335",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

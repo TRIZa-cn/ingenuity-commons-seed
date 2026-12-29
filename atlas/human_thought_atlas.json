@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T06:44:41Z",
+  "generatedAt": "2026-12-29T06:54:45Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3471,
-    "totalEdges": 4456,
+    "totalNodes": 3482,
+    "totalEdges": 4468,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1729,
-    "completedRounds": 317,
-    "lastUpdatedAt": "2026-12-29T06:44:41Z"
+    "swarmNodes": 1740,
+    "completedRounds": 318,
+    "lastUpdatedAt": "2026-12-29T06:54:45Z"
   },
   "nodes": [
     {
@@ -18554,6 +18554,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=1,735) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1952906612",
+      "title": "Purification of the ryanodine receptor and identity with feet structures of junctional terminal cisternae of sarcoplasmic reticulum from fast skeletal muscle.",
+      "year": 1987,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Makoto Inui; Akitsugu Saito; Sidney Fleischer",
+      "doi": "10.1016/s0021-9258(19)75701-9",
+      "cited_by_count": 650,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=650) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965324089",
       "title": "System Identification: Theory for the User",
       "authors": "Lennart Ljung",
@@ -19587,6 +19601,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=218) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1976257073",
+      "title": "Conserved organization of the human and murine T-cell receptor β-gene families",
+      "year": 1988,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Eric Lai; Patrick J. Concannon; Leroy Hood",
+      "doi": "10.1038/331543a0",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1988, cited=348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1978762857",
       "title": "Solitons in conducting polymers",
       "year": 1988,
@@ -20560,6 +20588,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=690) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1989105619",
+      "title": "Putative receptor for inositol 1,4,5-trisphosphate similar to ryanodine receptor",
+      "year": 1989,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Gregory A. Mignery; Thomas Christian Südhof; Kohji Takei; Pietro V. De Camilli",
+      "doi": "10.1038/342192a0",
+      "cited_by_count": 580,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1989, cited=580) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007018190",
       "title": "Catalytic growth of carbon filaments",
       "year": 1989,
@@ -21094,6 +21136,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Math & GameTheory; cited_by=698); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1525891657",
+      "title": "Molecular cloning of cDNA encoding human and rabbit forms of the Ca2+ release channel (ryanodine receptor) of skeletal muscle sarcoplasmic reticulum.",
+      "year": 1990,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Francesco Zorzato; Junichi Fujii; Kinya Otsu; M Phillips; N M Green",
+      "doi": "10.1016/s0021-9258(19)39968-5",
+      "cited_by_count": 723,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=723) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1627054999",
@@ -27388,6 +27444,20 @@
       "summary": "Auto-crawled Round-4 foundational ancestor (Computing & AI; cited_by=18,441); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1985233638",
+      "title": "SPRY domains in ryanodine receptors (Ca2+-release channels)",
+      "year": 1997,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Chris P. Ponting; J Schultz; P Bork",
+      "doi": "10.1016/s0968-0004(97)01049-9",
+      "cited_by_count": 230,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=230) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990313671",
       "title": "Approximation Algorithms for NP-Hard Problems",
       "year": 1997,
@@ -30179,6 +30249,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=10,462); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1980374511",
+      "title": "Modeling of loops in protein structures",
+      "year": 2000,
+      "domain": "Humanities, Education & Policy",
+      "authors": "András Fiser; Richard Kinh Gian; Andrej Šali",
+      "doi": "10.1110/ps.9.9.1753",
+      "cited_by_count": 2358,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=2,358) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980516378",
@@ -33566,6 +33650,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopDescendant (World Models; OpenAlex cited_by=2,100); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1983710068",
+      "title": "RyR2 mutations linked to ventricular tachycardia and sudden death reduce the threshold for store-overload-induced Ca 2+ release (SOICR)",
+      "year": 2004,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Dawei Jiang; Bailong Xiao; Dongmei Yang; Ruiwu Wang; Philip M. C. Choi",
+      "doi": "10.1073/pnas.0402388101",
+      "cited_by_count": 506,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2004, cited=506) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986178107",
@@ -37299,6 +37397,20 @@
       "summary": "Swarm-ingested landmark (2009, cited=4,254) via antig-thinkpad."
     },
     {
+      "id": "OA_W1598629441",
+      "title": "Reconstitution of Membrane Proteins in Phospholipid Bilayer Nanodiscs",
+      "year": 2009,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Tasha K. Ritchie; Yelena V. Grinkova; Timothy H. Bayburt; Ilia G. Denisov; Joseph Krisjanis Zolnerciks",
+      "doi": "10.1016/s0076-6879(09)64011-8",
+      "cited_by_count": 1029,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2009, cited=1,029) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W176894625",
       "title": "The Long Wavelength Array",
       "year": 2009,
@@ -39691,6 +39803,20 @@
       "summary": "Swarm-ingested landmark (2012, cited=11,757) via antig-thinkpad."
     },
     {
+      "id": "OA_W1975057169",
+      "title": "False discovery rate estimation for cross-linked peptides identified by mass spectrometry",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Thomas Walzthoeni; Manfred Claassen; Alexander Leitner; Franz Herzog; Stefan Bohn",
+      "doi": "10.1038/nmeth.2103",
+      "cited_by_count": 330,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (2012, cited=330) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1978288593",
       "title": "Beam-induced motion of vitrified specimen on holey carbon film",
       "year": 2012,
@@ -40444,6 +40570,20 @@
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=49,935); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1963679398",
+      "title": "Lysine-specific chemical cross-linking of protein complexes and identification of cross-linking sites using LC-MS/MS and the xQuest/xProphet software pipeline",
+      "year": 2013,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Alexander Leitner; Thomas Walzthoeni; Ruedi H. Aebersold",
+      "doi": "10.1038/nprot.2013.168",
+      "cited_by_count": 308,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (2013, cited=308) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963947298",
       "title": "Just-In-Time Code Reuse: On the Effectiveness of Fine-Grained Address Space Layout Randomization",
       "authors": "Kevin Z. Snow; Fabian Monrose; Lucas Vincenzo Davi et al.",
@@ -40458,6 +40598,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=651); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1973796039",
+      "title": "TRPV1 structures in distinct conformations reveal activation mechanisms",
+      "year": 2013,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Erhu Cao; Maofu Liao; Yifan Cheng; David J. Julius",
+      "doi": "10.1038/nature12823",
+      "cited_by_count": 1115,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (2013, cited=1,115) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976821017",
@@ -84006,6 +84160,90 @@
     {
       "source": "OA_W1987437594",
       "target": "OA_W2066208051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980374511",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1598629441",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1525891657",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975057169",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963679398",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985233638",
+      "target": "OA_W1989402738",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973796039",
+      "target": "OA_W1972772651",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1525891657",
+      "target": "OA_W1972772651",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1952906612",
+      "target": "OA_W1972772651",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989105619",
+      "target": "OA_W1972772651",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983710068",
+      "target": "OA_W1972772651",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976257073",
+      "target": "OA_W1972772651",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

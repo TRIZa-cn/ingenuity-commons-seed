@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T11:30:13Z",
+  "generatedAt": "2026-12-29T11:39:46Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3683,
-    "totalEdges": 4730,
+    "totalNodes": 3693,
+    "totalEdges": 4742,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1941,
-    "completedRounds": 345,
-    "lastUpdatedAt": "2026-12-29T11:30:13Z"
+    "swarmNodes": 1951,
+    "completedRounds": 346,
+    "lastUpdatedAt": "2026-12-29T11:39:46Z"
   },
   "nodes": [
     {
@@ -13098,6 +13098,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=7,205) via antig-thinkpad."
     },
     {
+      "id": "OA_W1983062801",
+      "title": "Ca++-induced fusion of fragmented sarcoplasmic reticulum with artificial planar bilayers",
+      "year": 1976,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Christopher Miller; Efraim Racker",
+      "doi": "10.1007/bf01869673",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1976, cited=232) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991199257",
       "title": "The notions of consistency and predicate locks in a database system",
       "year": 1976,
@@ -13536,6 +13550,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 93,
       "summary": "Round-93 TopAncestor (Cybersecurity; OpenAlex cited_by=805); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1956859188",
+      "title": "Calcium release from the sarcoplasmic reticulum",
+      "year": 1977,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Makoto Endo",
+      "doi": "10.1152/physrev.1977.57.1.71",
+      "cited_by_count": 1700,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1977, cited=1,700) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1964053266",
@@ -15345,6 +15373,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=1,799) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1539661565",
+      "title": "31P NMR studies of intracellular free Mg2+ in intact frog skeletal muscle.",
+      "year": 1980,
+      "domain": "Humanities, Education & Policy",
+      "authors": "R.K. Gupta; R.D. Moore",
+      "doi": "10.1016/s0021-9258(19)85622-3",
+      "cited_by_count": 283,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1980, cited=283) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1567885833",
       "title": "Markov Random Fields and Their Applications",
       "year": 1980,
@@ -17086,6 +17128,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=2,497) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W125040153",
+      "title": "Kinetic studies of calcium release from sarcoplasmic reticulum in vitro.",
+      "year": 1983,
+      "domain": "Humanities, Education & Policy",
+      "authors": "D H Kim; S. Tsuyoshi Ohnishi; Noriaki Ikemoto",
+      "doi": "10.1016/s0021-9258(17)44548-0",
+      "cited_by_count": 188,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=188) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1573450855",
       "title": "DE 102: a numerically integrated ephemeris of the moon and planets spanning forty-four centuries.",
       "year": 1983,
@@ -17185,6 +17241,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1983, cited=318) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1890043375",
+      "title": "Fast Release of Calcium from Sarcoplasmic Reticulum Vesicles Monitored by Chlortetracycline Fluorescence1",
+      "year": 1983,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Kazuo Nagasaki; Michiki Kasai",
+      "doi": "10.1093/oxfordjournals.jbchem.a134453",
+      "cited_by_count": 123,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=123) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1956559956",
@@ -41109,6 +41179,20 @@
       "summary": "Round-102 TopAncestor (Computing & AI; OpenAlex cited_by=127); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1967086556",
+      "title": "The beginning of a beautiful friendship: Cross-linking/mass spectrometry and modelling of proteins and multi-protein complexes",
+      "year": 2010,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Juri Rappsilber",
+      "doi": "10.1016/j.jsb.2010.10.014",
+      "cited_by_count": 486,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (2010, cited=486) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1974420955",
       "title": "A 48-Core IA-32 message-passing processor with DVFS in 45nm CMOS",
       "authors": "Jason Howard; Saurabh Dighe; Yatin Hoskote et al.",
@@ -42645,6 +42729,20 @@
       "summary": "Swarm-ingested landmark (2012, cited=499) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1978496023",
+      "title": "Putting the Pieces Together: Integrative Modeling Platform Software for Structure Determination of Macromolecular Assemblies",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Daniel Russel; Keren Lasker; Benjamin M. Webb; Javier A. Velázquez-Muriel; Elina Tjioe",
+      "doi": "10.1371/journal.pbio.1001244",
+      "cited_by_count": 535,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2012, cited=535) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983485726",
       "title": "The economy of brain network organization",
       "authors": "Edward Thomas Bullmore; Olaf Sporns",
@@ -42659,6 +42757,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopDescendant (Biology & Med; OpenAlex cited_by=3,783); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1985408089",
+      "title": "The Molecular Architecture of the Eukaryotic Chaperonin TRiC/CCT",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Alexander Leitner; Łukasz A. Joachimiak; Andreas Bracher; Leonie Mönkemeyer; Thomas Walzthoeni",
+      "doi": "10.1016/j.str.2012.03.007",
+      "cited_by_count": 349,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2012, cited=349) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1987905625",
@@ -42785,6 +42897,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 105,
       "summary": "Round-105 TopAncestor (Computing & AI; OpenAlex cited_by=619); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2019842414",
+      "title": "Subunit order of eukaryotic TRiC/CCT chaperonin by cross-linking, mass spectrometry, and combinatorial homology modeling",
+      "year": 2012,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Nir Kalisman; Christopher M. Adams; Michael Levitt",
+      "doi": "10.1073/pnas.1119472109",
+      "cited_by_count": 189,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2012, cited=189) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022508996",
@@ -43412,6 +43538,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 25,
       "summary": "Round-25 TopDescendant (Cybersecurity; OpenAlex cited_by=651); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1970290111",
+      "title": "Integrative Structural Biology",
+      "year": 2013,
+      "domain": "Humanities, Education & Policy",
+      "authors": "Andrew B. Ward; Andrej Šali; Ian A. Wilson",
+      "doi": "10.1126/science.1228565",
+      "cited_by_count": 272,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2013, cited=272) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1973796039",
@@ -88892,6 +89032,90 @@
     {
       "source": "OA_W2077967211",
       "target": "OA_W2126540423",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1956859188",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1563253655",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1539661565",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983062801",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W125040153",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1890043375",
+      "target": "OA_W113046133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978496023",
+      "target": "OA_W1963679398",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967086556",
+      "target": "OA_W1963679398",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985408089",
+      "target": "OA_W1963679398",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975057169",
+      "target": "OA_W1963679398",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970290111",
+      "target": "OA_W1963679398",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019842414",
+      "target": "OA_W1963679398",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

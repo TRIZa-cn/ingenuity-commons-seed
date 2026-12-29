@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T19:59:53Z",
+  "generatedAt": "2026-12-29T20:09:57Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5109,
-    "totalEdges": 6562,
+    "totalNodes": 5116,
+    "totalEdges": 6574,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3367,
-    "completedRounds": 396,
-    "lastUpdatedAt": "2026-12-29T19:59:53Z"
+    "swarmNodes": 3374,
+    "completedRounds": 397,
+    "lastUpdatedAt": "2026-12-29T20:09:57Z"
   },
   "nodes": [
     {
@@ -10950,6 +10950,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=840) via antig-thinkpad."
     },
     {
+      "id": "OA_W1992897439",
+      "title": "Principles and procedures of statistics.",
+      "year": 1960,
+      "domain": "Biology & Med",
+      "authors": "Robert G. D. Steel; James Hiram Torrie",
+      "doi": null,
+      "cited_by_count": 16813,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1960, cited=16,813) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1995809198",
       "title": "Comparative Social Mobility",
       "year": 1960,
@@ -14059,6 +14073,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 99,
       "summary": "Round-99 TopAncestor (Cybersecurity; OpenAlex cited_by=1,360); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W148261105",
+      "title": "COMPARISON OF THE EFFECTS OF UNILATERAL AND BILATERAL EYE CLOSURE ON CORTICAL UNIT RESPONSES IN KITTENS",
+      "year": 1965,
+      "domain": "Biology & Med",
+      "authors": "Torsten Nils Wiesel; David Hunter Hubel",
+      "doi": "10.1152/jn.1965.28.6.1029",
+      "cited_by_count": 1755,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=1,755) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1535144613",
@@ -38452,6 +38480,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=2,782) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1634158134",
+      "title": "IL-4 directs the development of Th2-like helper effectors.",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Susan L. Swain; Andrew D. Weinberg; Michele English; Gail E. Huston",
+      "doi": "10.4049/jimmunol.145.11.3796",
+      "cited_by_count": 1420,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1990, cited=1,420) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1661326830",
       "title": "Why Aren't Operating Systems Getting Faster As Fast as Hardware?",
       "authors": "John K. Ousterhout",
@@ -38466,6 +38508,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 145,
       "summary": "Round-145 TopAncestor (Hardware; cited_by=413); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1845629018",
+      "title": "Generation of interleukin 4 (IL-4)-producing cells in vivo and in vitro: IL-2 and IL-4 are required for in vitro generation of IL-4-producing cells.",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "Graham S Le Gros; Shlomo Zalman Ben-Sasson; Robert A. Seder; Fred D. Finkelman; William E. Paul",
+      "doi": "10.1084/jem.172.3.921",
+      "cited_by_count": 1124,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1990, cited=1,124) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1960623258",
@@ -39514,6 +39570,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-triz-lineage",
       "summary": "TRIZ lineage (design-root-ancestor, 1991, cited=1,880) via v-triz-lineage."
+    },
+    {
+      "id": "OA_W1515615230",
+      "title": "IL-10 acts on the antigen-presenting cell to inhibit cytokine production by Th1 cells",
+      "year": 1991,
+      "domain": "Biology & Med",
+      "authors": "David Franklin Fiorentino; Albert Zlotnik; Paulo Vieira; Tim R. Mosmann; Maureen Howard",
+      "doi": "10.4049/jimmunol.146.10.3444",
+      "cited_by_count": 2097,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1991, cited=2,097) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1533335323",
@@ -42082,6 +42152,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=286) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1517658874",
+      "title": "IL-10 inhibits macrophage costimulatory activity by selectively inhibiting the up-regulation of B7 expression.",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Linna Ding; Peter S. Linsley; L Y Huang; Ronald N. Germain; Ethan M. Shevach",
+      "doi": "10.4049/jimmunol.151.3.1224",
+      "cited_by_count": 893,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1993, cited=893) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1524326598",
       "title": "Causation, Prediction, and Search",
       "authors": "Peter L. Spirtes; Clark N. Glymour; Richard Scheines",
@@ -42297,6 +42381,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141,
       "summary": "Round-141 HighImpactSeed (Physics; cited_by=16,866); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979514172",
+      "title": "Development of T H 1 CD4 + T Cells Through IL-12 Produced by Listeria -Induced Macrophages",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Chyi‐Song Hsieh; S E Macatonia; Catherine S. Tripp; Stanley F. Wolf; Anne O’Garra",
+      "doi": "10.1126/science.8097338",
+      "cited_by_count": 3639,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Immunology and Microbiology",
+      "summary": "Swarm-ingested landmark (1993, cited=3,639) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1979723177",
@@ -121603,6 +121701,90 @@
     {
       "source": "OA_W2010026582",
       "target": "OA_W2071307076",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992897439",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116360511",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1870538900",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W148261105",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1839558765",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1757333299",
+      "target": "OA_W1964848908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979514172",
+      "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1515615230",
+      "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1634158134",
+      "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1845629018",
+      "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978416272",
+      "target": "OA_W1998121841",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1517658874",
+      "target": "OA_W1998121841",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

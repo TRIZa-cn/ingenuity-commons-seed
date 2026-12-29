@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T10:00:41Z",
+  "generatedAt": "2026-12-29T10:10:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3615,
-    "totalEdges": 4636,
+    "totalNodes": 3622,
+    "totalEdges": 4648,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1873,
-    "completedRounds": 336,
-    "lastUpdatedAt": "2026-12-29T10:00:41Z"
+    "swarmNodes": 1880,
+    "completedRounds": 337,
+    "lastUpdatedAt": "2026-12-29T10:10:20Z"
   },
   "nodes": [
     {
@@ -5885,6 +5885,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=5,061) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2034675798",
+      "title": "The nature of bonds between carbon atoms how they vary with environment",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "Otto Bastiansen; Marit Trætteberg",
+      "doi": "10.1016/s0040-4020(01)99014-3",
+      "cited_by_count": 169,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=169) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053742475",
       "title": "SEMICONDUCTOR MASER OF GaAs",
       "year": 1962,
@@ -11113,6 +11127,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,353); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1447159446",
+      "title": "The Oxidation of Monocyclic Pyrroles",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "G. P. Gardini",
+      "doi": "10.1016/s0065-2725(08)60432-8",
+      "cited_by_count": 204,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1973, cited=204) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1487184349",
       "title": "Operating systems theory",
       "year": 1973,
@@ -14632,6 +14660,20 @@
       "summary": "Swarm-ingested landmark (1979, cited=301) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1996322474",
+      "title": "Electrochemical polymerization of pyrrole",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "A. F. Diaz; K. Keiji Kanazawa; G. P. Gardini",
+      "doi": "10.1039/c39790000635",
+      "cited_by_count": 1404,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1979, cited=1,404) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2006813793",
       "title": "The Application of Model-Referenced Adaptive Control to Robotic Manipulators",
       "year": 1979,
@@ -15366,6 +15408,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=455) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2024668825",
+      "title": "Preparation of thermostable and electric‐conducting poly(2,5‐thienylene)",
+      "year": 1980,
+      "domain": "Chemistry & Materials",
+      "authors": "Takakazu Yamamoto; Kenichi Sanechika; Akio Yamamoto",
+      "doi": "10.1002/pol.1980.130180103",
+      "cited_by_count": 647,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1980, cited=647) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053170335",
       "title": "Gravitation, gauge theories and differential geometry",
       "year": 1980,
@@ -15856,6 +15912,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1981, cited=247) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2008261043",
+      "title": "Electrochemistry of conducting polypyrrole films",
+      "year": 1981,
+      "domain": "Chemistry & Materials",
+      "authors": "A.F. Diaz; Juan I. Castillo; John Logan; Wen‐Yaung Lee",
+      "doi": "10.1016/s0022-0728(81)80008-3",
+      "cited_by_count": 1167,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1981, cited=1,167) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008633193",
@@ -16474,6 +16544,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1982, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2037157126",
+      "title": "High-resolution NMR in solids: the CPMAS experiment",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "Costantino S. Yannoni",
+      "doi": "10.1021/ar00079a003",
+      "cited_by_count": 374,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1982, cited=374) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2037807652",
@@ -27149,6 +27233,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1995, cited=1,009) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2004278384",
+      "title": "Multilayer White Light-Emitting Organic Electroluminescent Device",
+      "year": 1995,
+      "domain": "Chemistry & Materials",
+      "authors": "Junji Kido; Masato Kimura; Katsutoshi Nagai",
+      "doi": "10.1126/science.267.5202.1332",
+      "cited_by_count": 2007,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1995, cited=2,007) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2004844714",
@@ -87282,6 +87380,90 @@
     {
       "source": "OA_W4206380309",
       "target": "OA_W2046074714",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077188122",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3023854223",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061352573",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001154320",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2004278384",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993759905",
+      "target": "OA_W1974204510",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996322474",
+      "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008261043",
+      "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024668825",
+      "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037157126",
+      "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1447159446",
+      "target": "OA_W1966802938",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034675798",
+      "target": "OA_W1966802938",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T23:39:39Z",
+  "generatedAt": "2026-12-29T23:50:02Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5692,
-    "totalEdges": 7288,
+    "totalNodes": 5700,
+    "totalEdges": 7296,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3950,
-    "completedRounds": 419,
-    "lastUpdatedAt": "2026-12-29T23:39:39Z"
+    "swarmNodes": 3958,
+    "completedRounds": 420,
+    "lastUpdatedAt": "2026-12-29T23:50:02Z"
   },
   "nodes": [
     {
@@ -1053,6 +1053,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1925, cited=21,468) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2258851258",
+      "title": "THE MUSCULAR REACTIONS OF THE MAMMALIAN VENTRICLES TO ARTIFICIAL SURFACE STIMULI",
+      "year": 1925,
+      "domain": "Math & GameTheory",
+      "authors": "Carl J. Wiggers",
+      "doi": "10.1152/ajplegacy.1925.73.2.346",
+      "cited_by_count": 336,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1925, cited=336) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1568028271",
@@ -4251,6 +4265,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1940, cited=61) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2588434764",
+      "title": "VENTRICULAR FIBRILLATION DUE TO SINGLE, LOCALIZED INDUCTION AND CONDENSER SHOCKS APPLIED DURING THE VULNERABLE PHASE OF VENTRICULAR SYSTOLE",
+      "year": 1940,
+      "domain": "Math & GameTheory",
+      "authors": "Carl J. Wiggers; René Wégria",
+      "doi": "10.1152/ajplegacy.1940.128.3.500",
+      "cited_by_count": 441,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1940, cited=441) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W41943518",
@@ -14135,6 +14163,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=900) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2401917239",
+      "title": "Blood volume, cardiac output, and distribution of systemic blood flow in extreme obesity.",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "James K. Alexander; Edward W. Dennis; W G SMITH; Kamel H. Amad; W C DUNCAN",
+      "doi": null,
+      "cited_by_count": 293,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1962, cited=293) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3121707495",
       "title": "Economic Welfare and the Allocation of Resources for Invention",
       "year": 1962,
@@ -14903,6 +14945,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=698) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2327065050",
+      "title": "Hemodynamic determinants of the maximal rate of rise of left ventricular pressure",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Andrew G. Wallace; N. Sheldon Skinner; Jere H. Mitchell",
+      "doi": "10.1152/ajplegacy.1963.205.1.30",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1963, cited=348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2396159587",
       "title": "The Sequence of Amino Acid Residues in Bovine Pancreatic Ribonuclease: Revisions and Confirmations",
       "year": 1963,
@@ -15343,6 +15399,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1964, cited=3,341) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2017701178",
+      "title": "The Study of Left Ventricular Function in Man by Increasing Resistance to Ventricular Ejection with Angiotensin",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "John Ross; Eugene Braunwald",
+      "doi": "10.1161/01.cir.29.5.739",
+      "cited_by_count": 301,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1964, cited=301) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026715452",
@@ -20678,6 +20748,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=2,498) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2083847661",
+      "title": "Usefulness and limitations of the rate of rise of intraventricular pressure (dp/dt) in the evaluation of myocardial contractility in man∗",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Dean T. Mason",
+      "doi": "10.1016/0002-9149(69)90005-8",
+      "cited_by_count": 499,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1969, cited=499) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2088028416",
       "title": "Scientific Research and the Innovative Process",
       "year": 1969,
@@ -21062,6 +21146,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1970, cited=84) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1506631985",
+      "title": "Quantification of the contractile state of the intact human heart. Maximal velocity of contractile element shortening determined by the instantaneous relation between the rate of pressure rise and pressure in the left ventricle during isovolumic systole",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "Dean T. Mason; James F. Spann; Robert F. Zelis",
+      "doi": "10.1016/0002-9149(70)90791-5",
+      "cited_by_count": 235,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1970, cited=235) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1507842415",
@@ -25979,6 +26077,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1974, cited=1,143) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2054047910",
+      "title": "Comparison of Isovolumic and Ejection Phase Indices of Myocardial Performance in Man",
+      "year": 1974,
+      "domain": "Math & GameTheory",
+      "authors": "Kirk L. Peterson; DAVID SKLOVEN; Philip A. Ludbrook; John B. Uther; John Ross",
+      "doi": "10.1161/01.cir.49.6.1088",
+      "cited_by_count": 206,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1974, cited=206) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2059372149",
@@ -134847,6 +134959,62 @@
     {
       "source": "OA_W1760544772",
       "target": "OA_W2014935324",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2083847661",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2327065050",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2017701178",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2401917239",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1506631985",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054047910",
+      "target": "OA_W1971751462",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2588434764",
+      "target": "OA_W2069427018",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2258851258",
+      "target": "OA_W2069427018",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T13:20:04Z",
+  "generatedAt": "2026-12-29T13:30:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3768,
-    "totalEdges": 4840,
+    "totalNodes": 3774,
+    "totalEdges": 4851,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 2026,
-    "completedRounds": 357,
-    "lastUpdatedAt": "2026-12-29T13:20:04Z"
+    "swarmNodes": 2032,
+    "completedRounds": 358,
+    "lastUpdatedAt": "2026-12-29T13:30:00Z"
   },
   "nodes": [
     {
@@ -13081,6 +13081,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=782) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2039654385",
+      "title": "Host Phase of a Strange Xenon Component in Allende",
+      "year": 1975,
+      "domain": "Chemistry & Materials",
+      "authors": "Roy S. Lewis; B. Srinivasan; Edward Anders",
+      "doi": "10.1126/science.190.4221.1251",
+      "cited_by_count": 415,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1975, cited=415) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2046322505",
       "title": "Limitations of the Electrocardiographic Response to Exercise in Predicting Coronary-Artery Disease",
       "year": 1975,
@@ -14143,6 +14157,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=1,874) via antig-thinkpad."
     },
     {
+      "id": "OA_W1983159276",
+      "title": "The supernova trigger for formation of the solar system",
+      "year": 1977,
+      "domain": "Chemistry & Materials",
+      "authors": "A. G. W. Cameron; James W. Truran",
+      "doi": "10.1016/0019-1035(77)90101-4",
+      "cited_by_count": 521,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1977, cited=521) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1984607710",
       "title": "Microelectronics and Computer Science",
       "authors": "Ivan Edward Sutherland; Carver Mead",
@@ -15104,6 +15132,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=1,695) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2110239514",
+      "title": "On trapped noble gases in ureilites",
+      "year": 1978,
+      "domain": "Chemistry & Materials",
+      "authors": "R. Göbel; Ulrich Ott; Friedrich Begemann",
+      "doi": "10.1029/jb083ib02p00855",
+      "cited_by_count": 189,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1978, cited=189) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2122565324",
       "title": "Conjugate Gradient Methods with Inexact Searches",
       "year": 1978,
@@ -15634,6 +15676,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Cybersecurity; OpenAlex cited_by=2,279); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2061579194",
+      "title": "The role of carbon and oxygen in cosmic gases: some applications to the chemistry and mineralogy of enstatite chondrites",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "John W. Larimer; Mary Bartholomay",
+      "doi": "10.1016/0016-7037(79)90140-6",
+      "cited_by_count": 220,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1979, cited=220) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071264748",
@@ -18320,6 +18376,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1983, cited=1,077) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2088940257",
+      "title": "Interstellar Carbon in Meteorites",
+      "year": 1983,
+      "domain": "Chemistry & Materials",
+      "authors": "Peter Koenraad Swart; Monica M. Grady; Colin Trevor Pillinger; Roy S. Lewis; Edward Anders",
+      "doi": "10.1126/science.220.4595.406",
+      "cited_by_count": 156,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1983, cited=156) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2089876099",
@@ -24856,6 +24926,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1991, cited=1,120) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1965058351",
+      "title": "Three-layered organic solar cell with a photoactive interlayer of codeposited pigments",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "Masahiro Hiramoto; Hiroshi Fujiwara; Masaaki Yokoyama",
+      "doi": "10.1063/1.104423",
+      "cited_by_count": 686,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=686) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967263393",
@@ -90852,6 +90936,83 @@
     {
       "source": "OA_W2159307101",
       "target": "OA_W2053862301",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016088184",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998602715",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965058351",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978636515",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060400975",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078824085",
+      "target": "OA_W1981967809",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983159276",
+      "target": "OA_W1980525158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039654385",
+      "target": "OA_W1980525158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061579194",
+      "target": "OA_W1980525158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2110239514",
+      "target": "OA_W1980525158",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088940257",
+      "target": "OA_W1980525158",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T08:15:01Z",
+  "generatedAt": "2026-12-29T08:25:32Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 3537,
-    "totalEdges": 4534,
+    "totalNodes": 3542,
+    "totalEdges": 4539,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 1795,
-    "completedRounds": 325,
-    "lastUpdatedAt": "2026-12-29T08:15:01Z"
+    "swarmNodes": 1800,
+    "completedRounds": 326,
+    "lastUpdatedAt": "2026-12-29T08:25:32Z"
   },
   "nodes": [
     {
@@ -7326,6 +7326,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=295) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1987225815",
+      "title": "A study of replacement algorithms for a virtual-storage computer",
+      "year": 1966,
+      "domain": "Systems & Standards",
+      "authors": "Laszlo A. Belady",
+      "doi": "10.1147/sj.52.0078",
+      "cited_by_count": 2140,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=2,140) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000995703",
       "title": "Characteristic Linear Sequences and Their Coset Functions",
       "authors": "Robert Gold",
@@ -9779,6 +9793,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=155) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1985264830",
+      "title": "Principles of Optimal Page Replacement",
+      "year": 1971,
+      "domain": "Systems & Standards",
+      "authors": "Alfred V. Aho; Peter James Denning; Jeffrey David Ullman",
+      "doi": "10.1145/321623.321632",
+      "cited_by_count": 348,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1971, cited=348) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008758010",
       "title": "Properties and Structure of Glasses in the System Ge‐S",
       "year": 1971,
@@ -10845,6 +10873,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=1,353); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1487184349",
+      "title": "Operating systems theory",
+      "year": 1973,
+      "domain": "Systems & Standards",
+      "authors": "Edward G. Coffman; Peter James Denning",
+      "doi": null,
+      "cited_by_count": 678,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1973, cited=678) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1514875444",
@@ -17982,6 +18024,20 @@
       "summary": "Round-62 TopAncestor (World Models; OpenAlex cited_by=1,530); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2118891797",
+      "title": "Synchronizing clocks in the presence of faults",
+      "year": 1985,
+      "domain": "Systems & Standards",
+      "authors": "Leslie Lamport; Peter Michael Melliar-Smith",
+      "doi": "10.1145/2455.2457",
+      "cited_by_count": 596,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=596) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2131053137",
       "title": "Distributed snapshots: determining global states of distributed systems",
       "year": 1985,
@@ -18470,6 +18526,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=472) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2002477558",
+      "title": "Distributed agreement in the presence of processor and communication faults",
+      "year": 1986,
+      "domain": "Systems & Standards",
+      "authors": "Kenneth J. Perry; Sam Toueg",
+      "doi": "10.1109/tse.1986.6312888",
+      "cited_by_count": 170,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=170) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2003132088",
@@ -85476,6 +85546,41 @@
     {
       "source": "OA_W2038651998",
       "target": "OA_W2076417631",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2118891797",
+      "target": "OA_W2095343473",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002477558",
+      "target": "OA_W2095343473",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987225815",
+      "target": "OA_W2088257029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1487184349",
+      "target": "OA_W2088257029",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985264830",
+      "target": "OA_W2088257029",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

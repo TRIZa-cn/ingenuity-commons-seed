@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T04:20:01Z",
+  "generatedAt": "2026-12-30T04:30:32Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5883,
-    "totalEdges": 7557,
+    "totalNodes": 5890,
+    "totalEdges": 7564,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4141,
-    "completedRounds": 446,
-    "lastUpdatedAt": "2026-12-30T04:20:01Z"
+    "swarmNodes": 4148,
+    "completedRounds": 447,
+    "lastUpdatedAt": "2026-12-30T04:30:32Z"
   },
   "nodes": [
     {
@@ -47210,6 +47210,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=1,060) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2973218851",
+      "title": "The principles of design",
+      "year": 1990,
+      "domain": "Systems & Standards",
+      "authors": "Nam Pyo Suh",
+      "doi": null,
+      "cited_by_count": 2957,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1990, cited=2,957) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3023854223",
       "title": "Light-emitting diodes based on conjugated polymers",
       "year": 1990,
@@ -55630,6 +55644,20 @@
       "summary": "Swarm-ingested landmark (1997, cited=2,563) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1656678770",
+      "title": "HMAC: Keyed-Hashing for Message Authentication",
+      "year": 1997,
+      "domain": "Systems & Standards",
+      "authors": "Hugo Krawczyk; Mihir Bellare; Ran Canetti",
+      "doi": "10.17487/rfc2104",
+      "cited_by_count": 2941,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=2,941) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1660562555",
       "title": "Handbook of applied cryptography",
       "authors": "Alfred Menezes; Paul C. van Oorschot; Scott A. Vanstone et al.",
@@ -56442,6 +56470,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1997, cited=1,016) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2117264435",
+      "title": "The performance of TCP/IP for networks with high bandwidth-delay products and random loss",
+      "year": 1997,
+      "domain": "Systems & Standards",
+      "authors": "T. V. Lakshman; Upamanyu Madhow",
+      "doi": "10.1109/90.611099",
+      "cited_by_count": 1021,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=1,021) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2120240539",
@@ -59051,6 +59093,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 155,
       "summary": "Round-155 TopAncestor (Biology & Med; cited_by=1,387); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2116015365",
+      "title": "The computer for the 21 st century",
+      "year": 1999,
+      "domain": "Systems & Standards",
+      "authors": "Mark Weiser",
+      "doi": "10.1145/329124.329126",
+      "cited_by_count": 2007,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1999, cited=2,007) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2121821841",
@@ -62837,6 +62893,20 @@
       "summary": "Swarm-ingested landmark (2002, cited=6,258) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2116269350",
+      "title": "A key-management scheme for distributed sensor networks",
+      "year": 2002,
+      "domain": "Systems & Standards",
+      "authors": "Laurent Eschenauer; Virgil D. Gligor",
+      "doi": "10.1145/586110.586117",
+      "cited_by_count": 3767,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=3,767) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2120409145",
       "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING: A Review with Implications for Theories of Implicit and Explicit Language Acquisition",
       "authors": "Nick C. Ellis",
@@ -64346,6 +64416,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (2004, cited=7,398) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1514141030",
+      "title": "Strong Authentication for RFID Systems Using the AES Algorithm",
+      "year": 2004,
+      "domain": "Systems & Standards",
+      "authors": "Martin Feldhofer; Sandra Dominikus; Johannes Wolkerstorfer",
+      "doi": "10.1007/978-3-540-28632-5_26",
+      "cited_by_count": 794,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=794) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1556261887",
@@ -66913,6 +66997,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-triz-lineage",
       "summary": "TRIZ lineage (core:core_triz_title_abs, 2006, cited=166) via v-triz-lineage."
+    },
+    {
+      "id": "OA_W2096356985",
+      "title": "RFID security and privacy: a research survey",
+      "year": 2006,
+      "domain": "Systems & Standards",
+      "authors": "Ari Juels",
+      "doi": "10.1109/jsac.2005.861395",
+      "cited_by_count": 2115,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=2,115) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2100495367",
@@ -139404,6 +139502,55 @@
     {
       "source": "OA_W2060282804",
       "target": "OA_W2049089672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116269350",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1656678770",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2096356985",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2116015365",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2117264435",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1514141030",
+      "target": "OA_W2105103777",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2973218851",
+      "target": "OA_W2048555809",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

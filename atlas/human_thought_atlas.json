@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T15:50:40Z",
+  "generatedAt": "2026-12-30T16:00:01Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6287,
-    "totalEdges": 8088,
+    "totalNodes": 6290,
+    "totalEdges": 8094,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4545,
-    "completedRounds": 498,
-    "lastUpdatedAt": "2026-12-30T15:50:40Z"
+    "swarmNodes": 4548,
+    "completedRounds": 499,
+    "lastUpdatedAt": "2026-12-30T16:00:01Z"
   },
   "nodes": [
     {
@@ -1038,6 +1038,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1923, cited=691) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2031451961",
+      "title": "Bakerian Lecture: The distortion of an aluminium crystal during a tensile test",
+      "year": 1923,
+      "domain": "Chemistry & Materials",
+      "authors": "Geoffrey Ingram Taylor; Constance F. Elam",
+      "doi": "10.1098/rspa.1923.0023",
+      "cited_by_count": 291,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1923, cited=291) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1615932296",
@@ -2903,6 +2917,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1934, cited=905) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006405770",
+      "title": "A theory of the electrical breakdown of solid dielectrics",
+      "year": 1934,
+      "domain": "Chemistry & Materials",
+      "authors": "Clarence Zener",
+      "doi": "10.1098/rspa.1934.0116",
+      "cited_by_count": 1752,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1934, cited=1,752) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021217596",
@@ -8834,6 +8862,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1951, cited=224) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2002780934",
+      "title": "Consequences of Guage Invariance for Radiative Transitions",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "R. G. Sachs; Norman Austern",
+      "doi": "10.1103/physrev.81.705",
+      "cited_by_count": 168,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1951, cited=168) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2025567657",
@@ -148777,6 +148819,48 @@
     {
       "source": "OA_W59209658",
       "target": "OA_W1982304503",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995696119",
+      "target": "OA_W1991328494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986508321",
+      "target": "OA_W1991328494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006405770",
+      "target": "OA_W1991328494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005751635",
+      "target": "OA_W1991328494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002780934",
+      "target": "OA_W1991328494",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031451961",
+      "target": "OA_W1998453954",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

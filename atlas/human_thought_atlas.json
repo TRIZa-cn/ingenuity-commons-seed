@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T06:00:08Z",
+  "generatedAt": "2026-12-30T06:11:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5945,
-    "totalEdges": 7644,
+    "totalNodes": 5957,
+    "totalEdges": 7658,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4203,
-    "completedRounds": 455,
-    "lastUpdatedAt": "2026-12-30T06:00:08Z"
+    "swarmNodes": 4215,
+    "completedRounds": 456,
+    "lastUpdatedAt": "2026-12-30T06:11:11Z"
   },
   "nodes": [
     {
@@ -11207,6 +11207,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=256) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2062282234",
+      "title": "Studies on the electron transfer system IV. The electron transfer particle",
+      "year": 1956,
+      "domain": "Chemistry & Materials",
+      "authors": "F.L. Crane; J.L. Glenn; David E. Green",
+      "doi": "10.1016/0006-3002(56)90058-0",
+      "cited_by_count": 596,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1956, cited=596) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2076303102",
       "title": "Detection by Phenylalanine Tolerance Tests of Heterozygous Carriers of Phenylketonuria",
       "year": 1956,
@@ -15223,6 +15237,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=2,394) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2061734875",
+      "title": "Measurement of protein-binding phenomena by gel filtration",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "J.P. Hummel; William J. Dreyer",
+      "doi": "10.1016/0006-3002(62)90124-5",
+      "cited_by_count": 1361,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1962, cited=1,361) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2064884047",
       "title": "The effect of oligomycin, gramicidin and other antibiotics on reversal of mitochondrial swelling by adenosine triphosphate",
       "year": 1962,
@@ -15892,6 +15920,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1963, cited=2,413) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2000457835",
+      "title": "Chelation of iron by sugars",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "Philip Charley; Bibudhendra Sarkar; Clyde Stitt; Paul D. Saltman",
+      "doi": "10.1016/0006-3002(63)91264-2",
+      "cited_by_count": 210,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1963, cited=210) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007993714",
@@ -19541,6 +19583,20 @@
       "summary": "Round-120 HighImpactSeed (Hardware; OpenAlex cited_by=1,123); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1528809082",
+      "title": "Mechanism of Aconitase Action",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "Irwin A. Rose; Edward L. O'Connell",
+      "doi": "10.1016/s0021-9258(18)96082-5",
+      "cited_by_count": 199,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1967, cited=199) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1533312831",
       "title": "Interpretation of Electron Diffraction Patterns",
       "year": 1967,
@@ -22265,6 +22321,20 @@
       "summary": "Swarm-ingested landmark (1969, cited=170) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2007097118",
+      "title": "The effect of saturation on velocity in low porosity rocks",
+      "year": 1969,
+      "domain": "Chemistry & Materials",
+      "authors": "Amos M. Nur; Gene Simmons",
+      "doi": "10.1016/0012-821x(69)90035-1",
+      "cited_by_count": 753,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1969, cited=753) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008472511",
       "title": "Coronary and precoronary care",
       "year": 1969,
@@ -24307,6 +24377,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1971, cited=280) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1604427421",
+      "title": "Single crystal elastic constants and calculated aggregate properties : a handbook",
+      "year": 1971,
+      "domain": "Chemistry & Materials",
+      "authors": "Gene Simmons; Herbert F. Wang",
+      "doi": null,
+      "cited_by_count": 1842,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1971, cited=1,842) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1832068852",
@@ -31033,6 +31117,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=2,464) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1604233325",
+      "title": "Reversible binding of Pi by beef heart mitochondrial adenosine triphosphatase.",
+      "year": 1977,
+      "domain": "Chemistry & Materials",
+      "authors": "Harvey S. Penefsky",
+      "doi": "10.1016/s0021-9258(17)40446-7",
+      "cited_by_count": 1573,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1977, cited=1,573) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1605987851",
       "title": "Sequential Location among Firms with Foresight",
       "year": 1977,
@@ -37037,6 +37135,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=432) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1999818329",
+      "title": "Mössbauer studies of beef heart aconitase: evidence for facile interconversions of iron-sulfur clusters.",
+      "year": 1982,
+      "domain": "Chemistry & Materials",
+      "authors": "Thomas A. Kent; J.-L. Dreyer; Mary Claire Kennedy; Boi Hanh Huynh; Mark H. Emptage",
+      "doi": "10.1073/pnas.79.4.1096",
+      "cited_by_count": 204,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1982, cited=204) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000122627",
       "title": "Electron microscopy of frozen water and aqueous solutions",
       "year": 1982,
@@ -41864,6 +41976,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=286) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008855763",
+      "title": "Experimental microelasticity of two porous solids",
+      "year": 1986,
+      "domain": "Chemistry & Materials",
+      "authors": "R.S. Lakes",
+      "doi": "10.1016/0020-7683(86)90103-4",
+      "cited_by_count": 486,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1986, cited=486) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008944526",
       "title": "Highly Transparent and Conducting Polypyrrole–Poly(vinyl alcohol) Composite Films Prepared by Gas State Polymerization",
       "year": 1986,
@@ -45642,6 +45768,20 @@
       "summary": "Round-16 HighImpactSeed (Cybersecurity; OpenAlex cited_by=4,014); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1971430652",
+      "title": "Two-dimensional isotropic system with a negative poisson ratio",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": "Krzysztof Witold Wojciechowski",
+      "doi": "10.1016/0375-9601(89)90971-7",
+      "cited_by_count": 627,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1989, cited=627) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1971851470",
       "title": "From “future perfect”: Mass customizing",
       "year": 1989,
@@ -45810,6 +45950,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1989, cited=166) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2013979832",
+      "title": "Thermally induced microcracking in granites: characterization and analysis",
+      "year": 1989,
+      "domain": "Chemistry & Materials",
+      "authors": "Françoise Homand; R. Houpert",
+      "doi": "10.1016/0148-9062(89)90001-6",
+      "cited_by_count": 439,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1989, cited=439) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014940670",
@@ -48063,6 +48217,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1991, cited=686) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1966886741",
+      "title": "Deformation mechanisms in negative Poisson's ratio materials: structural aspects",
+      "year": 1991,
+      "domain": "Chemistry & Materials",
+      "authors": "Roderic S. Lakes",
+      "doi": "10.1007/bf01130170",
+      "cited_by_count": 583,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1991, cited=583) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1967263393",
@@ -140881,6 +141049,104 @@
     {
       "source": "OA_W2077725911",
       "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1604233325",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061734875",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062282234",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000457835",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999818329",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1528809082",
+      "target": "OA_W1592463355",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068674173",
+      "target": "OA_W2141470568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2113487168",
+      "target": "OA_W2141470568",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1604427421",
+      "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007097118",
+      "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971430652",
+      "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966886741",
+      "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008855763",
+      "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013979832",
+      "target": "OA_W2044948088",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T03:30:37Z",
+  "generatedAt": "2026-12-30T03:40:19Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5853,
-    "totalEdges": 7511,
+    "totalNodes": 5858,
+    "totalEdges": 7518,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4111,
-    "completedRounds": 441,
-    "lastUpdatedAt": "2026-12-30T03:30:37Z"
+    "swarmNodes": 4116,
+    "completedRounds": 442,
+    "lastUpdatedAt": "2026-12-30T03:40:19Z"
   },
   "nodes": [
     {
@@ -1139,6 +1139,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1926, cited=603) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029572169",
+      "title": "Zwei Bemerkungen über die Zerstreuung korpuskularer Strahlen als Beugungserscheinung",
+      "year": 1926,
+      "domain": "Chemistry & Materials",
+      "authors": "Gregor Wentzel",
+      "doi": "10.1007/bf01390457",
+      "cited_by_count": 244,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1926, cited=244) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2046310917",
@@ -7712,6 +7726,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1951, cited=340) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1652940046",
+      "title": "Collision probability with the planets and the distribution of planetary matter",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "Ernst Julius Öpik",
+      "doi": null,
+      "cited_by_count": 501,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1951, cited=501) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1756039870",
@@ -16312,6 +16340,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=724) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2040447742",
+      "title": "Origin, age, and composition of meteorites",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Edward Anders",
+      "doi": "10.1007/bf00177954",
+      "cited_by_count": 777,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=777) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2040518118",
       "title": "The Bakerian Lecture, 1962 The structure of liquids",
       "year": 1964,
@@ -17994,6 +18036,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=335) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1652157179",
+      "title": "RARE GAS MEASUREMENTS IN 30 STONE METEORITES",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "Peter Eberhardt; Otto Eugster; J. Geiss; Kilian Marti",
+      "doi": null,
+      "cited_by_count": 229,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1966, cited=229) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1784695092",
       "title": "Signal detection theory and psychophysics",
       "year": 1966,
@@ -19434,6 +19490,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1967, cited=776) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2035191326",
+      "title": "On the origin of hypersthene chondrites: Ages and shock effects of black chondrites",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "Dieter Heymann",
+      "doi": "10.1016/0019-1035(67)90017-6",
+      "cited_by_count": 393,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1967, cited=393) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2037459166",
@@ -138662,6 +138732,55 @@
     {
       "source": "OA_W4210393991",
       "target": "OA_W2021217596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040447742",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1652940046",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035191326",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1652157179",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W162305144",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970409124",
+      "target": "OA_W1970508912",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029572169",
+      "target": "OA_W4210393991",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

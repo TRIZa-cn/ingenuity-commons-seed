@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T16:00:01Z",
+  "generatedAt": "2026-12-30T16:10:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6290,
-    "totalEdges": 8094,
+    "totalNodes": 6298,
+    "totalEdges": 8106,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4548,
-    "completedRounds": 499,
-    "lastUpdatedAt": "2026-12-30T16:00:01Z"
+    "swarmNodes": 4556,
+    "completedRounds": 500,
+    "lastUpdatedAt": "2026-12-30T16:10:47Z"
   },
   "nodes": [
     {
@@ -3247,6 +3247,20 @@
       "summary": "Round-11 high-impact landmark seed (Physics; cited_by=22,164); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1996191676",
+      "title": "Energy Bands in Cooper",
+      "year": 1935,
+      "domain": "Physics",
+      "authors": "Harry M. Krutter",
+      "doi": "10.1103/physrev.48.664",
+      "cited_by_count": 190,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1935, cited=190) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2063292248",
       "title": "On Representatives of Subsets",
       "year": 1935,
@@ -3567,6 +3581,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1936, cited=340) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2084103782",
+      "title": "The Electrical Resistance of Dilute Solid Solutions",
+      "year": 1936,
+      "domain": "Physics",
+      "authors": "N. F. Mott",
+      "doi": "10.1017/s0305004100001845",
+      "cited_by_count": 306,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1936, cited=306) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2086727636",
@@ -4126,6 +4154,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1938, cited=874) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1985797529",
+      "title": "Künstliche Grenzbedingungen beim Keplerproblem",
+      "year": 1938,
+      "domain": "Physics",
+      "authors": "Arnold Sommerfeld; Heinrich Welker",
+      "doi": "10.1002/andp.19384240109",
+      "cited_by_count": 275,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1938, cited=275) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1987920328",
@@ -4783,6 +4825,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1940, cited=721) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2065063620",
+      "title": "The soft x-ray spectroscopy of solids",
+      "year": 1940,
+      "domain": "Physics",
+      "authors": "H. W. B. Skinner",
+      "doi": "10.1098/rsta.1940.0009",
+      "cited_by_count": 271,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1940, cited=271) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2069427018",
@@ -14136,6 +14192,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=59) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2036293827",
+      "title": "Stabilization of Silicon Surfaces by Thermally Grown Oxides",
+      "year": 1959,
+      "domain": "Physics",
+      "authors": "Mena Atalla; Eileen Tannenbaum; E. J. Scheibner",
+      "doi": "10.1002/j.1538-7305.1959.tb03907.x",
+      "cited_by_count": 380,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1959, cited=380) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037252822",
       "title": "The effect of severity of initiation on liking for a group.",
       "year": 1959,
@@ -16272,6 +16342,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=932) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1566520945",
+      "title": "Color centers in solids",
+      "year": 1962,
+      "domain": "Physics",
+      "authors": "James H. Schulman; W. Dale Compton",
+      "doi": null,
+      "cited_by_count": 618,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1962, cited=618) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1572453332",
       "title": "The postexercise electrocardiogram∗. Its value in the diagnosis and prognosis of coronary arterial disease",
       "year": 1962,
@@ -16705,6 +16789,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1962, cited=1,225) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2068800752",
+      "title": "Trap Density Determination by Space-Charge-Limited Currents",
+      "year": 1962,
+      "domain": "Physics",
+      "authors": "Richard H. Bube",
+      "doi": "10.1063/1.1728818",
+      "cited_by_count": 853,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1962, cited=853) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2073158944",
@@ -17390,6 +17488,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1963, cited=163) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1991658085",
+      "title": "The silicon insulated-gate field-effect transistor",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "S.R. Hofstein; Fred P. Heiman",
+      "doi": "10.1109/proc.1963.2488",
+      "cited_by_count": 380,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=380) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991919829",
@@ -148861,6 +148973,90 @@
     {
       "source": "OA_W2031451961",
       "target": "OA_W1998453954",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060501150",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995696119",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2084103782",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985797529",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065063620",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996191676",
+      "target": "OA_W2065022163",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057870893",
+      "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049804458",
+      "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2068800752",
+      "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1566520945",
+      "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991658085",
+      "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036293827",
+      "target": "OA_W2065073135",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

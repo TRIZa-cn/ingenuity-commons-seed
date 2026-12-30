@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T05:40:55Z",
+  "generatedAt": "2026-12-30T05:56:15Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5928,
-    "totalEdges": 7618,
+    "totalNodes": 5939,
+    "totalEdges": 7634,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4186,
-    "completedRounds": 453,
-    "lastUpdatedAt": "2026-12-30T05:40:55Z"
+    "swarmNodes": 4197,
+    "completedRounds": 454,
+    "lastUpdatedAt": "2026-12-30T05:56:15Z"
   },
   "nodes": [
     {
@@ -11081,6 +11081,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=303) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2035989480",
+      "title": "Optical and Photoelectric Analog of the Eye",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Otto H. Schade",
+      "doi": "10.1364/josa.46.000721",
+      "cited_by_count": 581,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=581) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2041254829",
       "title": "Barriers to New Competition: Their Character and Consequences in Manufacturing Industries",
       "year": 1956,
@@ -13482,6 +13496,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1960, cited=490) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2031864849",
+      "title": "Receptive fields of ganglion cells in the cat's retina",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "Torsten Nils Wiesel",
+      "doi": "10.1113/jphysiol.1960.sp006557",
+      "cited_by_count": 224,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1960, cited=224) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2032938251",
@@ -17605,6 +17633,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=698) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2002811662",
+      "title": "Equation of State in the Neighborhood of the Critical Point",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "B. Widom",
+      "doi": "10.1063/1.1696618",
+      "cited_by_count": 1584,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1965, cited=1,584) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2003767009",
       "title": "On Non-Parametric Estimates of Density Functions and Regression Curves",
       "year": 1965,
@@ -18097,6 +18139,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1965, cited=1,010) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2153782322",
+      "title": "Optical and retinal factors affecting visual resolution.",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "Fergus William Campbell; D G Green",
+      "doi": "10.1113/jphysiol.1965.sp007784",
+      "cited_by_count": 1731,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=1,731) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2160533741",
@@ -18708,6 +18764,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=2,140) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1988849438",
+      "title": "The contrast sensitivity of retinal ganglion cells of the cat",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Christina Enroth‐Cugell; John G. Robson",
+      "doi": "10.1113/jphysiol.1966.sp008107",
+      "cited_by_count": 2876,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1966, cited=2,876) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989616852",
       "title": "Curiosity and Exploration",
       "year": 1966,
@@ -18806,6 +18876,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1966, cited=333) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2003198209",
+      "title": "Optical quality of the human eye",
+      "year": 1966,
+      "domain": "Math & GameTheory",
+      "authors": "Fergus William Campbell; R. W. Gubisch",
+      "doi": "10.1113/jphysiol.1966.sp008056",
+      "cited_by_count": 890,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1966, cited=890) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008317504",
@@ -19952,6 +20036,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=393) via antig-thinkpad."
     },
     {
+      "id": "OA_W2030046989",
+      "title": "The theory of equilibrium critical phenomena",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Michael Ellis Fisher",
+      "doi": "10.1088/0034-4885/30/2/306",
+      "cited_by_count": 2766,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=2,766) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2030558978",
       "title": "Additivity, utility, and subjective probability",
       "authors": "Amos Tversky",
@@ -20122,6 +20220,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1967, cited=804) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2061925772",
+      "title": "Static Phenomena Near Critical Points: Theory and Experiment",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Leo P. Kadanoff; W. Götze; David G. Hamblen; Robert Hecht; Edwin A. S. Lewis",
+      "doi": "10.1103/revmodphys.39.395",
+      "cited_by_count": 1771,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=1,771) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2065627978",
@@ -24778,6 +24890,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=336) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2067605114",
+      "title": "Modèle de fonction aléatoire de couverture applicable aux phénomènes de filiation à base poissonnienne",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Pierre-Yves Arqués",
+      "doi": "10.1051/jphys:019710032010100",
+      "cited_by_count": 992,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=992) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2069448237",
       "title": "The fast Fourier transform in a finite field",
       "year": 1971,
@@ -24862,6 +24988,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1971, cited=2,104) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2079216472",
+      "title": "Renormalization Group and Critical Phenomena. II. Phase-Space Cell Analysis of Critical Behavior",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Kenneth G. Wilson",
+      "doi": "10.1103/physrevb.4.3184",
+      "cited_by_count": 1907,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1971, cited=1,907) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079275582",
@@ -25704,6 +25844,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1972, cited=336) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006881137",
+      "title": "Critical Exponents in 3.99 Dimensions",
+      "year": 1972,
+      "domain": "Math & GameTheory",
+      "authors": "Kenneth G. Wilson; Michael Ellis Fisher",
+      "doi": "10.1103/physrevlett.28.240",
+      "cited_by_count": 2119,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1972, cited=2,119) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007233433",
@@ -140461,6 +140615,118 @@
     {
       "source": "OA_W1836039892",
       "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030046989",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006881137",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079216472",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061925772",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002811662",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067605114",
+      "target": "OA_W1964387479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046033161",
+      "target": "OA_W2099756352",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034767804",
+      "target": "OA_W2099756352",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003370853",
+      "target": "OA_W2074163268",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968245656",
+      "target": "OA_W2074163268",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2033266778",
+      "target": "OA_W2074163268",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988849438",
+      "target": "OA_W1999908130",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2153782322",
+      "target": "OA_W1999908130",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2003198209",
+      "target": "OA_W1999908130",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035989480",
+      "target": "OA_W1999908130",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2031864849",
+      "target": "OA_W1999908130",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

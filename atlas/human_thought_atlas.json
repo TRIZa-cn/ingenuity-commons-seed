@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T13:00:26Z",
+  "generatedAt": "2026-12-30T13:12:17Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6151,
-    "totalEdges": 7925,
+    "totalNodes": 6154,
+    "totalEdges": 7928,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4409,
-    "completedRounds": 481,
-    "lastUpdatedAt": "2026-12-30T13:00:26Z"
+    "swarmNodes": 4412,
+    "completedRounds": 482,
+    "lastUpdatedAt": "2026-12-30T13:12:17Z"
   },
   "nodes": [
     {
@@ -4449,6 +4449,20 @@
       "summary": "Swarm-ingested landmark (1940, cited=165) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1529001666",
+      "title": "Electronic Processes in Ionic Crystals",
+      "year": 1940,
+      "domain": "Physics",
+      "authors": "N. F. Mott; Ronald W. Gurney",
+      "doi": null,
+      "cited_by_count": 979,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1940, cited=979) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1529550009",
       "title": "The Genuine Works of Hippocrates.",
       "year": 1940,
@@ -6066,6 +6080,34 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1946, cited=4,841) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2007474766",
+      "title": "A method of calculating the field over a plane aperture required to produce a given polar diagram",
+      "year": 1946,
+      "domain": "Physics",
+      "authors": "P.M. Woodward",
+      "doi": "10.1049/ji-3a-1.1946.0262",
+      "cited_by_count": 311,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1946, cited=311) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2021179524",
+      "title": "A Current Distribution for Broadside Arrays Which Optimizes the Relationship between Beam Width and Side-Lobe Level",
+      "year": 1946,
+      "domain": "Physics",
+      "authors": "C. L. Dolph",
+      "doi": "10.1109/jrproc.1946.225956",
+      "cited_by_count": 1406,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1946, cited=1,406) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2041765783",
@@ -145732,6 +145774,27 @@
     {
       "source": "OA_W47305359",
       "target": "OA_W1965372133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021179524",
+      "target": "OA_W2083392146",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2007474766",
+      "target": "OA_W2083392146",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529001666",
+      "target": "OA_W2026237155",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

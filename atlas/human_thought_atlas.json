@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T16:30:25Z",
+  "generatedAt": "2026-12-30T16:40:20Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6315,
-    "totalEdges": 8129,
+    "totalNodes": 6322,
+    "totalEdges": 8139,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4573,
-    "completedRounds": 502,
-    "lastUpdatedAt": "2026-12-30T16:30:25Z"
+    "swarmNodes": 4580,
+    "completedRounds": 503,
+    "lastUpdatedAt": "2026-12-30T16:40:20Z"
   },
   "nodes": [
     {
@@ -6922,6 +6922,20 @@
       "summary": "Swarm-ingested landmark (1947, cited=91) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W8453633",
+      "title": "Activity of the cytochrome system in heart muscle preparations",
+      "year": 1947,
+      "domain": "Chemistry & Materials",
+      "authors": "David Keilin; Edward F. Hartree",
+      "doi": "10.1042/bj0410500",
+      "cited_by_count": 251,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1947, cited=251) via antig-thinkpad-v2."
+    },
+    {
       "id": "C_SHANNON_1948",
       "title": "A Mathematical Theory of Communication (Information Theory)",
       "authors": "Claude E. Shannon",
@@ -7954,6 +7968,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1949, cited=1,021) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W331823990",
+      "title": "Activity of the succinic dehydrogenase-cytochrome system in different tissue preparations",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "David Keilin; Edward F. Hartree",
+      "doi": "10.1042/bj0440205",
+      "cited_by_count": 183,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1949, cited=183) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W41770334",
@@ -9372,6 +9400,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=314) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1975842693",
+      "title": "A Method of Synthesis of the Statistical and Impact Theories of Pressure Broadening",
+      "year": 1952,
+      "domain": "Chemistry & Materials",
+      "authors": "Philip Warren Anderson",
+      "doi": "10.1103/physrev.86.809",
+      "cited_by_count": 158,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1952, cited=158) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1977023253",
       "title": "An Analysis of Some Failure Data",
       "year": 1952,
@@ -10226,6 +10268,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1953, cited=108) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2035579953",
+      "title": "A Theory of Sensitized Luminescence in Solids",
+      "year": 1953,
+      "domain": "Chemistry & Materials",
+      "authors": "David L. Dexter",
+      "doi": "10.1063/1.1699044",
+      "cited_by_count": 10433,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1953, cited=10,433) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2036330621",
@@ -11903,6 +11959,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=239) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W73811941",
+      "title": "STUDIES ON THE TERMINAL ELECTRON TRANSPORT SYSTEM",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "David E. Green; S. Mii; P.M. Kohout; Howard D. Tisdale",
+      "doi": "10.1016/s0021-9258(18)65920-4",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1955, cited=443) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W96717503",
       "title": "Sequential tests for the detection of linkage.",
       "year": 1955,
@@ -13524,6 +13594,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1958, cited=10,369) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2019427213",
+      "title": "Sur la relaxation nucleaire dans les cristaux ioniques",
+      "year": 1958,
+      "domain": "Chemistry & Materials",
+      "authors": "Pierre Gilles de Gennes",
+      "doi": "10.1016/0022-3697(58)90284-1",
+      "cited_by_count": 251,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1958, cited=251) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2035178202",
@@ -18862,6 +18946,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1964, cited=138) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2093910195",
+      "title": "Influence of Resonance Transfer on Luminescence Decay",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Kenneth B. Eisenthal; Seymour Siegel",
+      "doi": "10.1063/1.1725941",
+      "cited_by_count": 219,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1964, cited=219) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2096825367",
@@ -149456,6 +149554,76 @@
     {
       "source": "OA_W96717503",
       "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2035579953",
+      "target": "OA_W1991333116",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019427213",
+      "target": "OA_W1991333116",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093910195",
+      "target": "OA_W1991333116",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975842693",
+      "target": "OA_W1991333116",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087385869",
+      "target": "OA_W2034650016",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079570587",
+      "target": "OA_W2034650016",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W87354709",
+      "target": "OA_W2062282234",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W73811941",
+      "target": "OA_W2062282234",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W8453633",
+      "target": "OA_W2062282234",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W331823990",
+      "target": "OA_W2062282234",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -7473,3 +7473,9 @@
 {"source": "OA_W1978935961", "target": "OA_W2094333654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
 {"source": "OA_W2002514707", "target": "OA_W2094333654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
 {"source": "OA_W2029906664", "target": "OA_W2094333654", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2074976376", "target": "OA_W2060310070", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2021217596", "target": "OA_W2060310070", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W1533466233", "target": "OA_W2058262009", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2002514707", "target": "OA_W2029239033", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2141470568", "target": "OA_W2029239033", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}
+{"source": "OA_W2607907873", "target": "OA_W2029239033", "relation": "cites_landmark", "evidence_tier": "E0_swarm_worker", "submitted_by": "antig-thinkpad-v2"}

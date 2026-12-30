@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T00:50:57Z",
+  "generatedAt": "2026-12-30T00:59:52Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5737,
-    "totalEdges": 7355,
+    "totalNodes": 5744,
+    "totalEdges": 7362,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3995,
-    "completedRounds": 425,
-    "lastUpdatedAt": "2026-12-30T00:50:57Z"
+    "swarmNodes": 4002,
+    "completedRounds": 426,
+    "lastUpdatedAt": "2026-12-30T00:59:52Z"
   },
   "nodes": [
     {
@@ -14564,6 +14564,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=3,002) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1945529346",
+      "title": "Caudal Fin and Body Movement in the Propulsion of Some Fish",
+      "year": 1963,
+      "domain": "Systems & Standards",
+      "authors": "Richard Bainbridge",
+      "doi": "10.1242/jeb.40.1.23",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1963, cited=232) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963811960",
       "title": "Comparison of quantum and semiclassical radiation theories with application to the beam maser",
       "year": 1963,
@@ -22102,6 +22116,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1970, cited=157) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2121285128",
+      "title": "Aquatic animal propulsion of high hydromechanical efficiency",
+      "year": 1970,
+      "domain": "Systems & Standards",
+      "authors": "Michael James Lighthill",
+      "doi": "10.1017/s0022112070001830",
+      "cited_by_count": 880,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1970, cited=880) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2123845384",
@@ -37595,6 +37623,20 @@
       "summary": "TRIZ lineage (anchor:triz-classic, 1984, cited=1,386) via v-triz-lineage."
     },
     {
+      "id": "OA_W2101974582",
+      "title": "The Effect of Size and Swimming Speed on Locomotor Kinematics of Rainbow Trout",
+      "year": 1984,
+      "domain": "Systems & Standards",
+      "authors": "Paul W. Webb; Paul T. Kostecki; E. Don Stevens",
+      "doi": "10.1242/jeb.109.1.77",
+      "cited_by_count": 272,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1984, cited=272) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2106035061",
       "title": "Implementing remote procedure calls",
       "year": 1984,
@@ -41565,6 +41607,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1988, cited=388) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1498924612",
+      "title": "Biology and the Mechanics of the Wave-Swept Environment",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "Mark W. Denny",
+      "doi": "10.1515/9781400852888",
+      "cited_by_count": 994,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1988, cited=994) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1506691924",
@@ -49196,6 +49252,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=421) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2072168817",
+      "title": "How Fish Power Swimming",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Lawrence C. Rome; Douglas M. Swank; David M. Corda",
+      "doi": "10.1126/science.8332898",
+      "cited_by_count": 237,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1993, cited=237) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2079029390",
       "title": "Efficient software-based fault isolation",
       "authors": "Robert Wahbe; Steven E. Lucco; Thomas E. Anderson et al.",
@@ -49486,6 +49556,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1993, cited=224) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4210291279",
+      "title": "Fish Swimming",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "John J. Videler",
+      "doi": "10.1007/978-94-011-1580-3",
+      "cited_by_count": 1248,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (1993, cited=1,248) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W7071028350",
@@ -61863,6 +61947,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2003, cited=955) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2073965851",
+      "title": "Web search for a planet: the google cluster architecture",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Luiz André Barroso; Jeff Dean; Urs Hölzle",
+      "doi": "10.1109/mm.2003.1196112",
+      "cited_by_count": 1203,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=1,203) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2080285119",
@@ -135946,6 +136044,55 @@
     {
       "source": "OA_W2048892347",
       "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073965851",
+      "target": "OA_W2001276096",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4210291279",
+      "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1498924612",
+      "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121285128",
+      "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101974582",
+      "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2072168817",
+      "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1945529346",
+      "target": "OA_W2144814097",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T06:11:11Z",
+  "generatedAt": "2026-12-30T06:21:08Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5957,
-    "totalEdges": 7658,
+    "totalNodes": 5968,
+    "totalEdges": 7670,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4215,
-    "completedRounds": 456,
-    "lastUpdatedAt": "2026-12-30T06:11:11Z"
+    "swarmNodes": 4226,
+    "completedRounds": 457,
+    "lastUpdatedAt": "2026-12-30T06:21:08Z"
   },
   "nodes": [
     {
@@ -39545,6 +39545,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=4,748) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1990230630",
+      "title": "Sequence of a Drosophila segmentation gene: protein structure homology with DNA-binding proteins",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Allen S. Laughon; Matthew P. Scott",
+      "doi": "10.1038/310025a0",
+      "cited_by_count": 738,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=738) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990360714",
       "title": "Sectoral patterns of technical change: Towards a taxonomy and a theory",
       "year": 1984,
@@ -39558,6 +39572,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1984, cited=8,297) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1992134392",
+      "title": "Cloning of an X. laevis gene expressed during early embryogenesis coding for a peptide region homologous to Drosophila homeotic genes",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Andrés E. Carrasco; William J. McGinnis; Walter J. Gehring; Edward M. De Robertis",
+      "doi": "10.1016/0092-8674(84)90371-4",
+      "cited_by_count": 393,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=393) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1995785876",
@@ -42814,6 +42842,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=280) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1816187765",
+      "title": "Identification and purification of a polypeptide that binds to the c‐fos serum response element.",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "Richard Treisman",
+      "doi": "10.1002/j.1460-2075.1987.tb02564.x",
+      "cited_by_count": 421,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=421) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1821591339",
       "title": "New Connectivity and MSF Algorithms for Shuffle-Exchange Network and PRAM",
       "year": 1987,
@@ -42868,6 +42910,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1987, cited=650) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1954929088",
+      "title": "High-Efficiency Transformation of Mammalian Cells by Plasmid DNA",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "C Chen; Hiroto Okayama",
+      "doi": "10.1128/mcb.7.8.2745-2752.1987",
+      "cited_by_count": 5840,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=5,840) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1965324089",
@@ -42986,6 +43042,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1987, cited=424) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1975538460",
+      "title": "Homeo Boxes in the Study of Development",
+      "year": 1987,
+      "domain": "Biology & Med",
+      "authors": "Walter J. Gehring",
+      "doi": "10.1126/science.2884726",
+      "cited_by_count": 992,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=992) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977025966",
@@ -44445,6 +44515,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 2,
       "summary": "Auto-crawled Round-2 foundational ancestor (OpenAlex cited_by=1,258); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1971170993",
+      "title": "Divergent homeo box proteins recognize similar DNA sequences in Drosophila",
+      "year": 1988,
+      "domain": "Biology & Med",
+      "authors": "Timothy Hoey; Michael Levine",
+      "doi": "10.1038/332858a0",
+      "cited_by_count": 536,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=536) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971285042",
@@ -53433,6 +53517,20 @@
       "summary": "Swarm-ingested landmark (1995, cited=577) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1891283710",
+      "title": "Maximum-likelihood estimation of molecular haplotype frequencies in a diploid population.",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Laurent Excoffier; Montgomery Slatkin",
+      "doi": "10.1093/oxfordjournals.molbev.a040269",
+      "cited_by_count": 2085,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=2,085) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1891977032",
       "title": "Cognitive therapy : basics and beyond",
       "year": 1995,
@@ -60739,6 +60837,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=316) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1965278426",
+      "title": "Complex promoter and coding region β 2 -adrenergic receptor haplotypes alter receptor expression and predict in vivo responsiveness",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Connie Marie Drysdale; Dennis W. McGraw; Catharine B. Stack; J. Claiborne Stephens; Richard Judson",
+      "doi": "10.1073/pnas.97.19.10483",
+      "cited_by_count": 1046,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=1,046) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966015622",
       "title": "Should All Literature Reviews be Systematic?",
       "year": 2000,
@@ -61948,6 +62060,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=7,257) via v-1c26c444."
     },
     {
+      "id": "OA_W1583476286",
+      "title": "Haplotype tagging for the identification of common disease genes",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Gillian C.L. Johnson; Laura Esposito; Bryan J. Barratt; Annabel N. Smith; Joanne M. Heward",
+      "doi": "10.1038/ng1001-233",
+      "cited_by_count": 1304,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=1,304) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1603307924",
       "title": "The brainweb: Phase synchronization and large-scale integration",
       "authors": "Francisco J. Varela; J.-P. Lachaux; Eugenio Rodríguez et al.",
@@ -62424,6 +62550,20 @@
       "summary": "Round-50 TopDescendant (Biology & Med; OpenAlex cited_by=6,267); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2025306791",
+      "title": "Linkage disequilibrium in the human genome",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "David Reich; Michele Cargill; Stacey Gabriel; James S. Ireland; Pardis C. Sabeti",
+      "doi": "10.1038/35075590",
+      "cited_by_count": 2060,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=2,060) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2033299989",
       "title": "Dynamic Optimization of Human Walking",
       "year": 2001,
@@ -62480,6 +62620,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2001, cited=2,995) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2061008984",
+      "title": "A map of human genome sequence variation containing 1.42 million single nucleotide polymorphisms",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "The International SNP Map Working Group; Ravi Sachidanandam; David Weissman; Steven C. Schmidt; Jerzy M. Kakol",
+      "doi": "10.1038/35057149",
+      "cited_by_count": 3689,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=3,689) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2069981713",
@@ -141147,6 +141301,90 @@
     {
       "source": "OA_W2013979832",
       "target": "OA_W2044948088",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1954929088",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975538460",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990230630",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971170993",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1816187765",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992134392",
+      "target": "OA_W1970132032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049633694",
+      "target": "OA_W1508985588",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061008984",
+      "target": "OA_W1508985588",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1891283710",
+      "target": "OA_W1508985588",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025306791",
+      "target": "OA_W1508985588",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1583476286",
+      "target": "OA_W1508985588",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965278426",
+      "target": "OA_W1508985588",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

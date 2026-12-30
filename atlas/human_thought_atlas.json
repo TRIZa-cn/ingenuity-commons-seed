@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T22:10:31Z",
+  "generatedAt": "2026-12-30T22:21:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6455,
-    "totalEdges": 8337,
+    "totalNodes": 6463,
+    "totalEdges": 8349,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4713,
-    "completedRounds": 520,
-    "lastUpdatedAt": "2026-12-30T22:10:31Z"
+    "swarmNodes": 4721,
+    "completedRounds": 521,
+    "lastUpdatedAt": "2026-12-30T22:21:04Z"
   },
   "nodes": [
     {
@@ -6516,6 +6516,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=1,750) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1970162144",
+      "title": "Membrane potentials and excitation of impaled single muscle fibers",
+      "year": 1946,
+      "domain": "Biology & Med",
+      "authors": "Judith Graham; Ralph W. Gerard",
+      "doi": "10.1002/jcp.1030280106",
+      "cited_by_count": 160,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1946, cited=160) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983718136",
       "title": "Resonance Absorption by Nuclear Magnetic Moments in a Solid",
       "year": 1946,
@@ -8602,6 +8616,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1950, cited=68) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2015560407",
+      "title": "The electrical activity of single muscle fibers",
+      "year": 1950,
+      "domain": "Biology & Med",
+      "authors": "William L. Nastuk; Alan Lloyd Hodgkin",
+      "doi": "10.1002/jcp.1030350105",
+      "cited_by_count": 487,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1950, cited=487) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017990047",
@@ -12124,6 +12152,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=281) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1999239216",
+      "title": "Potentials recorded from the spinal cord with microelectrodes",
+      "year": 1955,
+      "domain": "Biology & Med",
+      "authors": "Karl Frank; M. G. F. Fuortes",
+      "doi": "10.1113/jphysiol.1955.sp005432",
+      "cited_by_count": 201,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1955, cited=201) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2003662390",
       "title": "Upper Bounds, Secondary Constraints, and Block Triangularity in Linear Programming",
       "year": 1955,
@@ -13241,6 +13283,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1956, cited=1,191) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2414888802",
+      "title": "Spectral response curves from single cones.",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "authors": "Gunnar Svaetichin",
+      "doi": null,
+      "cited_by_count": 243,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=243) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2920142520",
@@ -19037,6 +19093,20 @@
       "summary": "Round-137 TopAncestor (Biology & Med; cited_by=2,739); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1618719257",
+      "title": "Mechanical Properties of the Red Cell Membrane. I. MEMBRANE STIFFNESS AND INTRACELLULAR PRESSURE",
+      "year": 1964,
+      "domain": "Biology & Med",
+      "authors": "R. Peter Rand; Alan C. Burton",
+      "doi": "10.1016/s0006-3495(64)86773-4",
+      "cited_by_count": 489,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1964, cited=489) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1900424145",
       "title": "Factors affecting regional distribution of ventilation and perfusion in the lung",
       "year": 1964,
@@ -22721,6 +22791,20 @@
       "summary": "Round-137 TopAncestor (Cybersecurity; cited_by=1,252); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1985380750",
+      "title": "Effects of high electric fields on microorganismsII. Mechanism of action of the lethal effect",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "William Trevor Hamilton; A. J. H. Sale",
+      "doi": "10.1016/0304-4165(67)90053-0",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1967, cited=443) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1985560168",
       "title": "A Follow-up Study of Obsessional Neurotics in Hong Kong Chinese",
       "year": 1967,
@@ -23001,6 +23085,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1967, cited=196) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2023839087",
+      "title": "Effects of high electric fields on microorganismsI. Killing of bacteria and yeasts",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "A. J. H. Sale; William Trevor Hamilton",
+      "doi": "10.1016/0304-4165(67)90052-9",
+      "cited_by_count": 930,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1967, cited=930) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026393324",
@@ -30309,6 +30407,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1973, cited=536) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1979443037",
+      "title": "Measurement of the Elastic Modulus for Red Cell Membrane Using a Fluid Mechanical Technique",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "Robert M. Hochmuth; Narla Mohandas; Perry L. Blackshear",
+      "doi": "10.1016/s0006-3495(73)86021-7",
+      "cited_by_count": 363,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1973, cited=363) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980054641",
@@ -152872,6 +152984,90 @@
     {
       "source": "OA_W2099587183",
       "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1678355425",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015560407",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057191168",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2414888802",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999239216",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970162144",
+      "target": "OA_W2086487914",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054693124",
+      "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023839087",
+      "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1618719257",
+      "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060953888",
+      "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985380750",
+      "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979443037",
+      "target": "OA_W2047209444",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

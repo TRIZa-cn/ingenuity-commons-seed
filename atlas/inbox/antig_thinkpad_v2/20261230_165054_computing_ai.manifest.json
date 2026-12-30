@@ -1,0 +1,12 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Computing & AI",
+  "created_at_utc": "2026-12-30T16:50:54.589895+00:00",
+  "batch_file": "20261230_165054_computing_ai.jsonl",
+  "batch_sha256": "47e3b931ef895059d1af11e8c03db6b71fe779ee819467ad58d709b8e37fec38",
+  "missing_doi_count": 1,
+  "new_nodes": 9,
+  "new_edges": 12
+}

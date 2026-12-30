@@ -167,6 +167,17 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
         return None
 
 
+_TRANSIENT_BACKOFFS = (3.0, 9.0)
+
+
+def _sanitize_net_reason(exc: BaseException) -> str:
+    raw = getattr(exc, "reason", None)
+    text = f"{type(raw).__name__}: {raw}" if isinstance(raw, BaseException) else str(raw or exc)
+    text = re.sub(r"https?://\S+", "<url>", text)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text[:96] or "network error"
+
+
 def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dict | None:
     headers = {"User-Agent": f"TIC-Swarm-Worker/1.0 (mailto:{mailto or 'tic-commons@triza.cn'})"}
     req = urllib.request.Request(url, headers=headers)
@@ -178,26 +189,35 @@ def http_get_json(url: str, mailto: str | None = None, timeout: int = 20) -> dic
             raise SystemExit("Invalid OpenAlex endpoint or key format.")
         req.add_unredirected_header("Authorization","Bearer "+key)
         opener=urllib.request.build_opener(NoRedirect()).open
-    try:
-        _budget.meter.requests += 1
-        with opener(req, timeout=timeout) as resp:
-            _budget.meter.charge(getattr(resp,"headers",None))
-            value=json.loads(resp.read().decode("utf-8"))
-            if not isinstance(value,dict) or not re.fullmatch(r"W[0-9]+",str(value.get("id","")).rsplit("/",1)[-1]):
-                raise SystemExit("OpenAlex returned an invalid work. No complete round.")
-            return value
-    except urllib.error.HTTPError as exc:
-        _budget.meter.charge(exc.headers)
-        if exc.code == 429:
-            raise
-        if exc.code in (401,403):
-            raise SystemExit(f"OpenAlex HTTP {exc.code}. Stop this round and check access/quota.")
-        if exc.code in (404,410):
-            print(f"[SKIP] OpenAlex HTTP {exc.code}: record unavailable.")
-            return None
-        raise SystemExit(f"OpenAlex HTTP {exc.code}. No complete round.")
-    except (OSError,UnicodeError,json.JSONDecodeError) as exc:
-        raise SystemExit(f"OpenAlex query failed ({type(exc).__name__}). No complete round.")
+    for attempt in range(len(_TRANSIENT_BACKOFFS) + 1):
+        try:
+            _budget.meter.requests += 1
+            with opener(req, timeout=timeout) as resp:
+                _budget.meter.charge(getattr(resp,"headers",None))
+                value=json.loads(resp.read().decode("utf-8"))
+                if not isinstance(value,dict) or not re.fullmatch(r"W[0-9]+",str(value.get("id","")).rsplit("/",1)[-1]):
+                    raise SystemExit("OpenAlex returned an invalid work. No complete round.")
+                return value
+        except urllib.error.HTTPError as exc:
+            _budget.meter.charge(exc.headers)
+            if exc.code == 429:
+                raise
+            if exc.code in (401,403):
+                raise SystemExit(f"OpenAlex HTTP {exc.code}. Stop this round and check access/quota.")
+            if exc.code in (404,410):
+                print(f"[SKIP] OpenAlex HTTP {exc.code}: record unavailable.")
+                return None
+            raise SystemExit(f"OpenAlex HTTP {exc.code}. No complete round.")
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+            reason = _sanitize_net_reason(exc)
+            if attempt < len(_TRANSIENT_BACKOFFS):
+                wait_s = _TRANSIENT_BACKOFFS[attempt]
+                print(f"[RETRY {attempt + 1}/{len(_TRANSIENT_BACKOFFS)}] Transient {type(exc).__name__} ({reason}); waiting {wait_s:.0f}s...")
+                time.sleep(wait_s)
+                continue
+            raise SystemExit(f"OpenAlex query failed ({type(exc).__name__}: {reason}). No complete round.")
+        except (OSError,UnicodeError,json.JSONDecodeError) as exc:
+            raise SystemExit(f"OpenAlex query failed ({type(exc).__name__}). No complete round.")
 
 
 def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None:

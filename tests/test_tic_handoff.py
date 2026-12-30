@@ -116,8 +116,36 @@ class Handoff(unittest.TestCase):
         import urllib.error
         for reason in (TimeoutError(),urllib.error.HTTPError("url",429,"limit",{},None),
                        urllib.error.HTTPError("url",503,"gateway",{},None)):
-            with patch.object(w,"_budget",w.Budget(self.root/str(id(reason)))),patch.object(w.urllib.request,"urlopen",side_effect=reason),self.assertRaises(SystemExit):
+            with patch.object(w,"_budget",w.Budget(self.root/str(id(reason)))),patch.object(w.time,"sleep"),patch.object(w.urllib.request,"urlopen",side_effect=reason),self.assertRaises(SystemExit):
                 w.fetch_oa_work("W1234")
+
+    def test_transient_urlerror_retries_and_no_429_retry(self):
+        import io, urllib.error
+        from unittest.mock import MagicMock
+        ok_resp = MagicMock()
+        ok_resp.__enter__.return_value = ok_resp
+        ok_resp.headers = {}
+        ok_resp.read.return_value = json.dumps({"id": "https://openalex.org/W99999"}).encode("utf-8")
+        # Transient URLError fails twice, succeeds on 3rd attempt with 2 polite backoffs
+        calls = [urllib.error.URLError("timed out"), urllib.error.URLError("EOF"), ok_resp]
+        sleeps = []
+        with patch.object(w, "_budget", w.Budget(self.root / "retry_ok")), \
+             patch.object(w.time, "sleep", side_effect=sleeps.append), \
+             patch.object(w.urllib.request, "urlopen", side_effect=calls) as mock_open:
+            val = w.fetch_oa_work("W99999")
+        self.assertEqual(val["id"], "https://openalex.org/W99999")
+        self.assertEqual(mock_open.call_count, 3)
+        self.assertEqual([s for s in sleeps if s > 0], [3.0, 9.0])
+        # HTTP 429 must NEVER retry (call_count == 1)
+        err_429 = urllib.error.HTTPError("url", 429, "limit", {}, None)
+        sleeps429 = []
+        with patch.object(w, "_budget", w.Budget(self.root / "no_retry_429")), \
+             patch.object(w.time, "sleep", side_effect=sleeps429.append), \
+             patch.object(w.urllib.request, "urlopen", side_effect=err_429) as mock_open429, \
+             self.assertRaises(SystemExit):
+            w.fetch_oa_work("W88888")
+        self.assertEqual(mock_open429.call_count, 1)
+        self.assertEqual([s for s in sleeps429 if s > 0], [])
 
     def test_seams_do_not_count_islands_or_reverse_time(self):
         from scripts.tic_seam_check import review

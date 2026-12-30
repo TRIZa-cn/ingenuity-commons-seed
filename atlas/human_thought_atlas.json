@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T22:00:58Z",
+  "generatedAt": "2026-12-30T22:10:31Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6446,
-    "totalEdges": 8325,
+    "totalNodes": 6455,
+    "totalEdges": 8337,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4704,
-    "completedRounds": 519,
-    "lastUpdatedAt": "2026-12-30T22:00:58Z"
+    "swarmNodes": 4713,
+    "completedRounds": 520,
+    "lastUpdatedAt": "2026-12-30T22:10:31Z"
   },
   "nodes": [
     {
@@ -8486,6 +8486,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1950, cited=306) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1970647289",
+      "title": "XXII. Programming a computer for playing chess",
+      "year": 1950,
+      "domain": "Computing & AI",
+      "authors": "Claude E. Shannon",
+      "doi": "10.1080/14786445008521796",
+      "cited_by_count": 1607,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1950, cited=1,607) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977880014",
@@ -23490,6 +23504,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=649) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2161608691",
+      "title": "Some Studies in Machine Learning Using the Game of Checkers. II—Recent Progress",
+      "year": 1967,
+      "domain": "Computing & AI",
+      "authors": "Arthur L. Samuel",
+      "doi": "10.1147/rd.116.0601",
+      "cited_by_count": 867,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1967, cited=867) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2173374097",
       "title": "Troponin as the Ca++-receptive Protein in the Contractile System",
       "year": 1967,
@@ -33285,6 +33313,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1975, cited=632) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2157803532",
+      "title": "An analysis of alpha-beta pruning",
+      "year": 1975,
+      "domain": "Computing & AI",
+      "authors": "Donald Ervin Knuth; Ronald W. Moore",
+      "doi": "10.1016/0004-3702(75)90019-3",
+      "cited_by_count": 1281,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1975, cited=1,281) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2160795898",
@@ -58255,6 +58297,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=878) via antig-thinkpad."
     },
     {
+      "id": "OA_W2041367235",
+      "title": "TD-Gammon, a Self-Teaching Backgammon Program, Achieves Master-Level Play",
+      "year": 1994,
+      "domain": "Computing & AI",
+      "authors": "Gerald J. Tesauro",
+      "doi": "10.1162/neco.1994.6.2.215",
+      "cited_by_count": 1096,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=1,096) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047226031",
       "title": "ATOM: a system for building customized program analysis tools",
       "year": 1994,
@@ -60272,6 +60328,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 63,
       "summary": "Round-63 TopDescendant (World Models; OpenAlex cited_by=1,333); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2133013156",
+      "title": "Is Learning The n-th Thing Any Easier Than Learning The First?",
+      "year": 1995,
+      "domain": "Computing & AI",
+      "authors": "Sebastian B. Thrun",
+      "doi": null,
+      "cited_by_count": 777,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1995, cited=777) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2133109597",
@@ -71810,6 +71880,20 @@
       "summary": "Swarm-ingested landmark (2004, cited=700) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1625255723",
+      "title": "Visual categorization with bags of keypoints",
+      "year": 2004,
+      "domain": "Computing & AI",
+      "authors": "Gabriella Csurka",
+      "doi": null,
+      "cited_by_count": 4765,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=4,765) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1641250615",
       "title": "Observation of the Spin Hall Effect in Semiconductors",
       "year": 2004,
@@ -72503,6 +72587,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2004, cited=278) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2124404372",
+      "title": "Robust wide-baseline stereo from maximally stable extremal regions",
+      "year": 2004,
+      "domain": "Computing & AI",
+      "authors": "Jiří Matas; Ondřej Chum; Martin Urban; Tomáš Pajdla",
+      "doi": "10.1016/j.imavis.2004.02.006",
+      "cited_by_count": 3413,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=3,413) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2129538349",
@@ -73544,6 +73642,20 @@
       "summary": "Swarm-ingested landmark (2005, cited=513) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2099587183",
+      "title": "General Game Playing: Overview of the AAAI Competition",
+      "year": 2005,
+      "domain": "Computing & AI",
+      "authors": "Michael R. Genesereth; Nathaniel Love; Barney Pell",
+      "doi": "10.1609/aimag.v26i2.1813",
+      "cited_by_count": 661,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=661) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2103658758",
       "title": "Discovering objects and their location in images",
       "year": 2005,
@@ -73556,6 +73668,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2005, cited=1,059) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2107034620",
+      "title": "A Bayesian Hierarchical Model for Learning Natural Scene Categories",
+      "year": 2005,
+      "domain": "Computing & AI",
+      "authors": "Li Fei-Fei; Pietro Perona",
+      "doi": "10.1109/cvpr.2005.16",
+      "cited_by_count": 4077,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=4,077) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2109097876",
@@ -152662,6 +152788,90 @@
     {
       "source": "OA_W1563405664",
       "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1880262756",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2124386111",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1566135517",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1625255723",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2107034620",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2124404372",
+      "target": "OA_W2103658758",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970647289",
+      "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2157803532",
+      "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041367235",
+      "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2161608691",
+      "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2133013156",
+      "target": "OA_W2902907165",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2099587183",
+      "target": "OA_W2902907165",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

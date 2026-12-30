@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T14:30:51Z",
+  "generatedAt": "2026-12-30T14:40:30Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6226,
-    "totalEdges": 8013,
+    "totalNodes": 6237,
+    "totalEdges": 8025,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4484,
-    "completedRounds": 490,
-    "lastUpdatedAt": "2026-12-30T14:30:51Z"
+    "swarmNodes": 4495,
+    "completedRounds": 491,
+    "lastUpdatedAt": "2026-12-30T14:40:30Z"
   },
   "nodes": [
     {
@@ -21053,6 +21053,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=525) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1586810339",
+      "title": "Neuronal Spike Trains and Stochastic Point Processes. II. Simultaneous spike trains",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "Donald H. Perkel; George L. Gerstein; George P. Moore",
+      "doi": "10.1016/s0006-3495(67)86597-4",
+      "cited_by_count": 1429,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1967, cited=1,429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1593507858",
       "title": "Intervalence‐Transfer Absorption. Part 2. Theoretical Considerations and Spectroscopic Data",
       "year": 1967,
@@ -22420,6 +22434,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1968, cited=170) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1556018645",
+      "title": "Effects of high electric fields on micro-organisms. 3. Lysis of erythrocytes and protoplasts",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "authors": "A. J. H. Sale; W. Allan Hamilton",
+      "doi": "10.1016/0005-2736(68)90030-8",
+      "cited_by_count": 526,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1968, cited=526) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1558446093",
@@ -29003,6 +29031,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=760) via antig-thinkpad."
     },
     {
+      "id": "OA_W2060953888",
+      "title": "Electrical Breakdown of Bimolecular Lipid Membranes as an Electromechanical Instability",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "Joseph M. Crowley",
+      "doi": "10.1016/s0006-3495(73)86017-5",
+      "cited_by_count": 460,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1973, cited=460) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2077791698",
       "title": "The Pricing of Options and Corporate Liabilities",
       "year": 1973,
@@ -32929,6 +32971,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=105) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1972647868",
+      "title": "Voltage-induced pore formation and hemolysis of human erythrocytes",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "authors": "Kazuhiko Kinosita; Tian Yow Tsong",
+      "doi": "10.1016/0005-2736(77)90252-8",
+      "cited_by_count": 436,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1977, cited=436) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1973315504",
       "title": "Exceptional Paper—Location of Bank Accounts to Optimize Float: An Analytic Study of Exact and Approximate Algorithms",
       "year": 1977,
@@ -36276,6 +36332,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=1,590) via antig-thinkpad."
     },
     {
+      "id": "OA_W1568769949",
+      "title": "Introduction of liposome-encapsulated SV40 DNA into cells.",
+      "year": 1980,
+      "domain": "Biology & Med",
+      "authors": "R.T. Fraley; Suresh Ellappa Subramani; Paul R. Berg; D. Papahadjopoulos",
+      "doi": "10.1016/s0021-9258(19)70482-7",
+      "cited_by_count": 486,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1980, cited=486) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1582269801",
       "title": "A Compendium of Continuous Lattices",
       "year": 1980,
@@ -39223,6 +39293,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1982, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2032783816",
+      "title": "Electric field mediated gene transfer",
+      "year": 1982,
+      "domain": "Biology & Med",
+      "authors": "T. T. L. Wong; Eberhard Neumann",
+      "doi": "10.1016/0006-291x(82)91531-5",
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1982, cited=429) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2037157126",
@@ -59420,6 +59504,20 @@
       "summary": "Swarm-ingested landmark (1997, cited=650) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1590824729",
+      "title": "Impaired odour discrimination on desynchronization of odour-encoding neural assemblies",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Mark A. Stopfer; Seetha Bhagavan; Brian H. Smith; Gilles Laurent",
+      "doi": "10.1038/36335",
+      "cited_by_count": 1033,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1997, cited=1,033) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1595159159",
       "title": "Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces",
       "authors": "Rainer Storn; Kenneth V. Price",
@@ -60174,6 +60272,20 @@
       "summary": "Swarm-ingested landmark (1997, cited=201) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W206280282",
+      "title": "EEG coherency",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Paul L. Nunez; Ramesh Srinivasan; Andrew F. Westdorp; Ranjith S. Wijesinghe; Don M. Tucker",
+      "doi": "10.1016/s0013-4694(97)00066-7",
+      "cited_by_count": 1447,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1997, cited=1,447) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2064152568",
       "title": "An Efficient Implementation Of Reactivity For Modeling Hardware In The Scenic Design Environment",
       "year": 1997,
@@ -60794,6 +60906,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=4,134) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1610511020",
+      "title": "Cortical feedback improves discrimination between figure and background by V1, V2 and V3 neurons",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Jean‐Michel Hupé; Andrew C. James; Bertram R. Payne; Stephen G. Lomber; Pascal Girard",
+      "doi": "10.1038/29537",
+      "cited_by_count": 989,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1998, cited=989) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1611682757",
       "title": "Refining Initial Points for K-Means Clustering",
       "year": 1998,
@@ -61013,6 +61139,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1998, cited=1,492) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1799123644",
+      "title": "Consciousness and Complexity",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Giulio Tononi; Gerald M. Edelman",
+      "doi": "10.1126/science.282.5395.1846",
+      "cited_by_count": 1788,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (1998, cited=1,788) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W180076453",
@@ -62200,6 +62340,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1999, cited=534) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1500295349",
+      "title": "Perception's shadow: long-distance synchronization of human brain activity",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Eugenio Rodríguez; Nathalie George; Jean-Philippe Lachaux; Jacques M. Martinerie; Bernard Renault",
+      "doi": "10.1038/17120",
+      "cited_by_count": 2148,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1999, cited=2,148) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1508065865",
@@ -147398,6 +147552,90 @@
     {
       "source": "OA_W1816187765",
       "target": "OA_W1760280961",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1500295349",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1799123644",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W206280282",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1586810339",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1590824729",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1610511020",
+      "target": "OA_W1603307924",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965372133",
+      "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1556018645",
+      "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1568769949",
+      "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060953888",
+      "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972647868",
+      "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032783816",
+      "target": "OA_W1490324405",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

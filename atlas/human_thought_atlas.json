@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T02:50:51Z",
+  "generatedAt": "2026-12-30T03:00:31Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5814,
-    "totalEdges": 7459,
+    "totalNodes": 5818,
+    "totalEdges": 7463,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4072,
-    "completedRounds": 436,
-    "lastUpdatedAt": "2026-12-30T02:50:51Z"
+    "swarmNodes": 4076,
+    "completedRounds": 437,
+    "lastUpdatedAt": "2026-12-30T03:00:31Z"
   },
   "nodes": [
     {
@@ -3021,6 +3021,20 @@
       "summary": "Swarm-ingested landmark (1936, cited=184) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965903659",
+      "title": "On the Magnetic Scattering of Neutrons",
+      "year": 1936,
+      "domain": "Chemistry & Materials",
+      "authors": "Felix Bloch",
+      "doi": "10.1103/physrev.50.259",
+      "cited_by_count": 150,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1936, cited=150) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1974948097",
       "title": "Testability and Meaning",
       "year": 1936,
@@ -3134,6 +3148,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1936, cited=530) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2147919390",
+      "title": "34. Optical activity dependent on co-ordinated bivalent ruthenium",
+      "year": 1936,
+      "domain": "Chemistry & Materials",
+      "authors": "Francis Hereward Burstall",
+      "doi": "10.1039/jr9360000173",
+      "cited_by_count": 171,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1936, cited=171) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2315929257",
@@ -8212,6 +8240,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1952, cited=2,242) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2021847442",
+      "title": "681. Studies in co-ordination chemistry. Part XIII. Magnetic moments and bond types of transition-metal complexes",
+      "year": 1952,
+      "domain": "Chemistry & Materials",
+      "authors": "Francis Hereward Burstall; Ronald Sydney Nyholm",
+      "doi": "10.1039/jr9520003570",
+      "cited_by_count": 297,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1952, cited=297) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2027479614",
@@ -24582,6 +24624,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1972, cited=352) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1982589409",
+      "title": "Electrogenerated chemiluminescence. IX. Electrochemistry and emission from systems containing tris(2,2'-bipyridine)ruthenium(II) dichloride",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "Nurhan E. Tokel; Allen J. Bard",
+      "doi": "10.1021/ja00763a056",
+      "cited_by_count": 608,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1972, cited=608) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990451873",
@@ -137752,6 +137808,34 @@
     {
       "source": "OA_W2020306973",
       "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982589409",
+      "target": "OA_W1524975913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021847442",
+      "target": "OA_W1524975913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2147919390",
+      "target": "OA_W1524975913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965903659",
+      "target": "OA_W2002514707",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

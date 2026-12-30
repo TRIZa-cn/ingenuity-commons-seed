@@ -1,0 +1,12 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Biology & Med",
+  "created_at_utc": "2026-12-30T21:10:12.224498+00:00",
+  "batch_file": "20261230_211012_biology_med.jsonl",
+  "batch_sha256": "70c28d7287f8c924e225270e87a9251e6bebbb7ae6b6665d798d2d97f271eb54",
+  "missing_doi_count": 0,
+  "new_nodes": 10,
+  "new_edges": 11
+}

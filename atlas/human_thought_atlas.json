@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T13:20:45Z",
+  "generatedAt": "2026-12-30T13:30:48Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6165,
-    "totalEdges": 7939,
+    "totalNodes": 6174,
+    "totalEdges": 7951,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4423,
-    "completedRounds": 483,
-    "lastUpdatedAt": "2026-12-30T13:20:45Z"
+    "swarmNodes": 4432,
+    "completedRounds": 484,
+    "lastUpdatedAt": "2026-12-30T13:30:48Z"
   },
   "nodes": [
     {
@@ -9110,6 +9110,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=774) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2034612530",
+      "title": "A Combinatorial Solution of the Two-Dimensional Ising Model",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "Mark Kac; John Ward",
+      "doi": "10.1103/physrev.88.1332",
+      "cited_by_count": 435,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1952, cited=435) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2046586101",
       "title": "The use of the „studentized range” in connection with an analysis of variance",
       "year": 1952,
@@ -12238,6 +12252,34 @@
       "summary": "Swarm-ingested landmark (1957, cited=5,731) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2018763953",
+      "title": "Statistical-Mechanical Theory of Irreversible Processes. I. General Theory and Simple Applications to Magnetic and Conduction Problems",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "Ryogo Kubo",
+      "doi": "10.1143/jpsj.12.570",
+      "cited_by_count": 11882,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1957, cited=11,882) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2026534382",
+      "title": "Preliminary Results from a Recalculation of the Monte Carlo Equation of State of Hard Spheres",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "William W. Wood; J. D. Jacobson",
+      "doi": "10.1063/1.1743956",
+      "cited_by_count": 696,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1957, cited=696) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026994686",
       "title": "On the Solution of Discrete Programming Problems",
       "year": 1957,
@@ -12868,6 +12910,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=19,990); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2045463928",
+      "title": "Toeplitz Forms and Their Applications",
+      "year": 1958,
+      "domain": "Physics",
+      "authors": "Mark Kac",
+      "doi": "10.1063/1.3062237",
+      "cited_by_count": 721,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1958, cited=721) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2052956262",
@@ -19177,6 +19233,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=35,158) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2211096333",
+      "title": "Quantum Theory of Galvanomagnetic Effect at Extremely Strong Magnetic Fields",
+      "year": 1965,
+      "domain": "Physics",
+      "authors": "Ryogo Kubo; Satoru J. Miyake; Natsuki Hashitsume",
+      "doi": "10.1016/s0081-1947(08)60413-0",
+      "cited_by_count": 265,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1965, cited=265) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2230728100",
       "title": "Self-Consistent Equations Including Exchange and Correlation Effects",
       "year": 1965,
@@ -20038,6 +20108,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1966, cited=416) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2051546608",
+      "title": "Negative Field-Effect Mobility on (100) Si Surfaces",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "Frank F. Fang; Webster E. Howard",
+      "doi": "10.1103/physrevlett.16.797",
+      "cited_by_count": 586,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=586) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2053040706",
@@ -21184,6 +21268,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1967, cited=521) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2040559176",
+      "title": "Properties of Semiconductor Surface Inversion Layers in the Electric Quantum Limit",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "Frank Stern; Webster E. Howard",
+      "doi": "10.1103/physrev.163.816",
+      "cited_by_count": 2089,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1967, cited=2,089) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2042617557",
@@ -22408,6 +22506,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 137,
       "summary": "Round-137 HighImpactSeed (Math & GameTheory; cited_by=882); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2025111298",
+      "title": "Effects of a Tilted Magnetic Field on a Two-Dimensional Electron Gas",
+      "year": 1968,
+      "domain": "Physics",
+      "authors": "Frank F. Fang; P. J. Stiles",
+      "doi": "10.1103/physrev.174.823",
+      "cited_by_count": 544,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1968, cited=544) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2034270729",
@@ -27411,6 +27523,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1972, cited=1,418) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2094484501",
+      "title": "Self-Consistent Results for n -Type Si Inversion Layers",
+      "year": 1972,
+      "domain": "Physics",
+      "authors": "Frank Stern",
+      "doi": "10.1103/physrevb.5.4891",
+      "cited_by_count": 1287,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1972, cited=1,287) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2095477585",
@@ -146026,6 +146152,90 @@
     {
       "source": "OA_W1561726411",
       "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018763953",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040559176",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094484501",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051546608",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025111298",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2211096333",
+      "target": "OA_W2076234781",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965571863",
+      "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970973025",
+      "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045463928",
+      "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026534382",
+      "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990811265",
+      "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034612530",
+      "target": "OA_W4236672535",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

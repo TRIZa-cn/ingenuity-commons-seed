@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T15:20:14Z",
+  "generatedAt": "2026-12-30T15:30:07Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6264,
-    "totalEdges": 8059,
+    "totalNodes": 6268,
+    "totalEdges": 8064,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4522,
-    "completedRounds": 495,
-    "lastUpdatedAt": "2026-12-30T15:20:14Z"
+    "swarmNodes": 4526,
+    "completedRounds": 496,
+    "lastUpdatedAt": "2026-12-30T15:30:07Z"
   },
   "nodes": [
     {
@@ -7128,6 +7128,20 @@
       "summary": "Swarm-ingested landmark (1948, cited=240) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2085818659",
+      "title": "A Note on Saturation in Microwave Spectroscopy",
+      "year": 1948,
+      "domain": "Physics",
+      "authors": "Robert Karplus; Julian Seymour Schwinger",
+      "doi": "10.1103/physrev.73.1020",
+      "cited_by_count": 448,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1948, cited=448) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2131904845",
       "title": "Relaxation Effects in Nuclear Magnetic Resonance Absorption",
       "year": 1948,
@@ -10566,6 +10580,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=2,095) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1979076588",
+      "title": "Quantum-mechanical perturbations giving rise to a statistical transport equation",
+      "year": 1954,
+      "domain": "Physics",
+      "authors": "Léon Van Hove",
+      "doi": "10.1016/s0031-8914(54)92646-4",
+      "cited_by_count": 743,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=743) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980366548",
       "title": "Hall Effect in Ferromagnetics",
       "year": 1954,
@@ -11649,6 +11677,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1955, cited=1,024) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W4243807898",
+      "title": "The spontaneous hall effect in ferromagnetics I",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "Jan Smit",
+      "doi": "10.1016/s0031-8914(55)92596-9",
+      "cited_by_count": 956,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=956) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W69257807",
@@ -45217,6 +45259,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 3,
       "summary": "Auto-crawled Round-3 foundational ancestor (OpenAlex cited_by=16,234); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W7039795524",
+      "title": "Lasers",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "A. E. Siegman",
+      "doi": null,
+      "cited_by_count": 7876,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1986, cited=7,876) via antig-thinkpad-v2."
     },
     {
       "id": "H_LATOUR_1987",
@@ -148252,6 +148308,41 @@
     {
       "source": "OA_W2288628880",
       "target": "OA_W2013962820",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7039795524",
+      "target": "OA_W1992794118",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980366548",
+      "target": "OA_W1993095706",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4243807898",
+      "target": "OA_W1993095706",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979076588",
+      "target": "OA_W1993095706",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085818659",
+      "target": "OA_W1993095706",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

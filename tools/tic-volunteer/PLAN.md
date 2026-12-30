@@ -28,3 +28,7 @@ Biology & Medicine 归 Biology & Med，Engineering & Hardware 归 Hardware。仅
 cites_landmark 的 source 是被引作品，target 是施引作品。请在 target 的参考文献中查找 source。年份仅辅助核对。
 doi=null 表示缺 DOI。保留 OpenAlex ID，用题名、作者、年份和原文确认版本，无法确认则暂缓，切勿编造 DOI。
 在 https://triza.cn/tic/#upload 交结果包。回执 pending 表示待核，recorded 表示已记账。每个浏览器席位滚动 24 小时最多交 24 份，请按小时或更慢安排。遇 429 停下，保留包和缓存。
+
+### RC2.7.1 多人协作试用
+自愿参加时运行 python -B run.py --auto --lease（Windows 可用 run.bat --auto --lease）。只向 triza.cn 发送最多 96 个公开候选论文编号和本机随机席位标识。官网为本席保留至多两个起点 30 分钟。同机并行会话共享席位，请串行运行。未领到时等下一轮。断网或超额请停下，遵守原 OpenAlex 限流。采集结果仍由你手动提交。
+同一论文的不同参考文献可能交叉。收件后以回执为准，审核按净新增记录。默认运行保持本地选题。

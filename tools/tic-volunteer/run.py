@@ -35,6 +35,7 @@ def main():
     parser=argparse.ArgumentParser()
     parser.add_argument("--worker")
     parser.add_argument("--domain",choices=range(len(DOMAIN_QUOTAS)+1),type=int)
+    parser.add_argument("--lease", action="store_true", help="Reserve up to two public seed IDs on triza.cn for 30 minutes")
     parser.add_argument("--auto",action="store_true")
     parser.add_argument("--key",action="store_true")
     args=parser.parse_args()
@@ -73,11 +74,12 @@ def main():
         if not key:
             raise SystemExit("No key entered.")
         os.environ["OPENALEX_API_KEY"]=key
+    if args.lease: print("Sharing candidate work IDs and anonymous seat with triza.cn for this round.")
     print("One round, no uploads. Ctrl+C stops.")
     folder=ROOT/"atlas"/"inbox"/slugify(worker)
     before=set(folder.glob("*.manifest.json"))
     subprocess.run([sys.executable,"-B",str(ROOT/"scripts"/"tic_worker.py"),"--worker-id",worker,
-                    "--contributor",worker,"--domain",options[int(choice)],"--rounds","1"],cwd=ROOT,check=True,env=dict(os.environ,TIC_LOCAL_CLAIM="1"))
+                    "--contributor",worker,"--domain",options[int(choice)],"--rounds","1"],cwd=ROOT,check=True,env=dict(os.environ,TIC_LOCAL_CLAIM="1",TIC_LEASE_SEEDS="1" if args.lease else "0"))
     manifests=set(folder.glob("*.manifest.json"))-before
     if not manifests:
         print("No qualifying new records. Nothing to send.")

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T01:40:25Z",
+  "generatedAt": "2026-12-30T01:50:08Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5777,
-    "totalEdges": 7407,
+    "totalNodes": 5782,
+    "totalEdges": 7412,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4035,
-    "completedRounds": 430,
-    "lastUpdatedAt": "2026-12-30T01:40:25Z"
+    "swarmNodes": 4040,
+    "completedRounds": 431,
+    "lastUpdatedAt": "2026-12-30T01:50:08Z"
   },
   "nodes": [
     {
@@ -6286,6 +6286,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1948, cited=973) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2055989793",
+      "title": "Physical Adsorption on Non-Uniform Surfaces",
+      "year": 1948,
+      "domain": "Chemistry & Materials",
+      "authors": "George D. Halsey Jr.",
+      "doi": "10.1063/1.1746689",
+      "cited_by_count": 1775,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1948, cited=1,775) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082940665",
@@ -14916,6 +14930,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=2,750) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2036169339",
+      "title": "Polyhedral Clathrate Hydrates. V. Structure of the Tetra-n-butyl Ammonium Fluoride Hydrate",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "Richard K. McMullan; M. Bonamico; George A. Jeffrey",
+      "doi": "10.1063/1.1734193",
+      "cited_by_count": 166,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1963, cited=166) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2037230458",
       "title": "The preparation and properties of some vanadium spinels",
       "year": 1963,
@@ -15908,6 +15936,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1964, cited=218) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2082419639",
+      "title": "An improved method for the calculation of pore size distribution from adsorption data",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "David Dollimore; G.R. Heal",
+      "doi": "10.1002/jctb.5010140302",
+      "cited_by_count": 1018,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1964, cited=1,018) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2087102669",
@@ -28483,6 +28525,20 @@
       "summary": "Swarm-ingested landmark (1976, cited=232) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1990316238",
+      "title": "Adsorption in slit-like and cylindrical micropores in the henry's law region. A model for the microporosity of carbons",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "Douglas Hugh Everett; John C. Powl",
+      "doi": "10.1039/f19767200619",
+      "cited_by_count": 723,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1976, cited=723) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991199257",
       "title": "The notions of consistency and predicate locks in a database system",
       "year": 1976,
@@ -28698,6 +28754,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1976, cited=210) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2052177521",
+      "title": "Hydrophobic properties of zeolites",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "N. Y. Chen",
+      "doi": "10.1021/j100542a013",
+      "cited_by_count": 383,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1976, cited=383) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058662585",
@@ -136870,6 +136940,41 @@
     {
       "source": "OA_W1554104582",
       "target": "OA_W2026774609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055989793",
+      "target": "OA_W2042272880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082419639",
+      "target": "OA_W2042272880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990316238",
+      "target": "OA_W2042272880",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2052177521",
+      "target": "OA_W1972334364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036169339",
+      "target": "OA_W1972334364",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Chemistry & Materials",
+  "created_at_utc": "2026-12-30T12:54:41.297008+00:00",
+  "batch_file": "20261230_125441_chemistry_materials.jsonl",
+  "batch_sha256": "c69b5ab8ed6a846e164184a048a653e83a82ed1ae766628659e8d216071fca6a",
+  "missing_doi_count": 0,
+  "new_nodes": 8,
+  "new_edges": 12,
+  "claim_commitment": "99edc25df390c13a728cfd6254cf630a2f50df7e7a3f3a2d8c4054d85d89912e",
+  "claim_scheme": "tic-claim-v1"
+}

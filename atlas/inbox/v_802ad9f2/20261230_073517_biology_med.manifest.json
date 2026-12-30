@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Biology & Med",
+  "created_at_utc": "2026-12-30T07:35:17.042385+00:00",
+  "batch_file": "20261230_073517_biology_med.jsonl",
+  "batch_sha256": "4b3de688c4d60d2b46f30734e69e8863128852ef5785ec6750f6131990b94a21",
+  "missing_doi_count": 3,
+  "new_nodes": 11,
+  "new_edges": 12,
+  "claim_commitment": "e4f417b5e2aa6e67712bc32dcfe36851e5741a0eaedd266670168cb4c595bc32",
+  "claim_scheme": "tic-claim-v1"
+}

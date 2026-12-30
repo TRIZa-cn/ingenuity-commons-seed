@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Hardware",
+  "created_at_utc": "2026-12-30T03:45:32.280159+00:00",
+  "batch_file": "20261230_034529_hardware.jsonl",
+  "batch_sha256": "b8986f6e673dedeac230714adc7e0c1bd850a5a257d8138de48a5854d47862c1",
+  "missing_doi_count": 1,
+  "new_nodes": 6,
+  "new_edges": 20,
+  "claim_commitment": "30910506fc02438627384065b51c04bf1d24f1301768855e338defdb2eaed5df",
+  "claim_scheme": "tic-claim-v1"
+}

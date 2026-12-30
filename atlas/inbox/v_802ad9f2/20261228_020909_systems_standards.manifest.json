@@ -1,0 +1,13 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Systems & Standards",
+  "created_at_utc": "2026-12-28T02:09:09.221330+00:00",
+  "batch_file": "20261228_020909_systems_standards.jsonl",
+  "batch_sha256": "d239cf4af14d011bb3b10828a8aeaa5f48eada2c5e1fcce1b5d55b0e6611610a",
+  "claim_scheme": "tic-claim-v1",
+  "claim_commitment": "1f2022fa3c550ef67630a965b808ddbe73823344e311c0d3d18caa2e25dec2bc",
+  "new_nodes": 12,
+  "new_edges": 12
+}

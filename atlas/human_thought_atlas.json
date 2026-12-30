@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T02:45:13Z",
+  "generatedAt": "2026-12-30T02:50:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5805,
-    "totalEdges": 7450,
+    "totalNodes": 5814,
+    "totalEdges": 7459,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4063,
-    "completedRounds": 435,
-    "lastUpdatedAt": "2026-12-30T02:45:13Z"
+    "swarmNodes": 4072,
+    "completedRounds": 436,
+    "lastUpdatedAt": "2026-12-30T02:50:51Z"
   },
   "nodes": [
     {
@@ -3861,6 +3861,20 @@
       "summary": "Swarm-ingested landmark (1939, cited=116) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2002514707",
+      "title": "On the Magnetic Scattering of Neutrons",
+      "year": 1939,
+      "domain": "Chemistry & Materials",
+      "authors": "Otto Halpern; Montgomery H. Johnson",
+      "doi": "10.1103/physrev.55.898",
+      "cited_by_count": 422,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1939, cited=422) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2015321871",
       "title": "Van der waals forces",
       "year": 1939,
@@ -7546,6 +7560,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=6,450) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1970822797",
+      "title": "Neutron Diffraction by Paramagnetic and Antiferromagnetic Substances",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "C. G. Shull; W. A. Strauser; E.O. eds. Wollan",
+      "doi": "10.1103/physrev.83.333",
+      "cited_by_count": 1312,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1951, cited=1,312) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1972540241",
       "title": "Magnetic Effects and the Hartree-Fock Equation",
       "year": 1951,
@@ -7688,6 +7716,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 146,
       "summary": "Round-146 TopAncestor (Cybersecurity; cited_by=3,501); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2094333654",
+      "title": "Neutron Scattering and Polarization by Ferromagnetic Materials",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "C. G. Shull; E.O. eds. Wollan; W. C. Koehler",
+      "doi": "10.1103/physrev.84.912",
+      "cited_by_count": 276,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1951, cited=276) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2119748171",
@@ -12826,6 +12868,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=204) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2030411161",
+      "title": "The exciton spectrum of zinc oxide",
+      "year": 1960,
+      "domain": "Chemistry & Materials",
+      "authors": "D. G. Thomas",
+      "doi": "10.1016/0022-3697(60)90104-9",
+      "cited_by_count": 937,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1960, cited=937) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2030942926",
       "title": "Report on the algorithmic language ALGOL 60",
       "year": 1960,
@@ -13067,6 +13123,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1960, cited=1,655) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2090231933",
+      "title": "Fine structure in the optical absorption edge of anisotropic crystals",
+      "year": 1960,
+      "domain": "Chemistry & Materials",
+      "authors": "J.J. Hopfdeld",
+      "doi": "10.1016/0022-3697(60)90105-0",
+      "cited_by_count": 541,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1960, cited=541) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090670432",
@@ -14395,6 +14465,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1962, cited=81) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2065178945",
+      "title": "Optical Absorption of Gallium Arsenide between 0.6 and 2.75 eV",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "Michael D. Sturge",
+      "doi": "10.1103/physrev.127.768",
+      "cited_by_count": 1225,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=1,225) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2073158944",
@@ -17982,6 +18066,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=1,118) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2020306973",
+      "title": "Exciton Spectrum of ZnO",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "Y. S. Park; Cole W. Litton; Thomas C. Collins; Donald C. Reynolds",
+      "doi": "10.1103/physrev.143.512",
+      "cited_by_count": 282,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=282) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2021328726",
       "title": "The Theory and Computation of Knapsack Functions",
       "year": 1966,
@@ -18134,6 +18232,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1966, cited=1,252) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2060009161",
+      "title": "Raman Effect in Zinc Oxide",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "Theo C. Damen; Sergio P. S. Porto; Benjamin Tell",
+      "doi": "10.1103/physrev.142.570",
+      "cited_by_count": 2280,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=2,280) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071249181",
@@ -19240,6 +19352,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1967, cited=610) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2079162340",
+      "title": "Electronic Spectrum and Ultraviolet Optical Properties of Crystalline MgO",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "David M. Roessler; William C. Walker",
+      "doi": "10.1103/physrev.159.733",
+      "cited_by_count": 549,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1967, cited=549) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2082004064",
@@ -137563,6 +137689,69 @@
     {
       "source": "OA_W2321467441",
       "target": "OA_W2082419639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970822797",
+      "target": "OA_W2013812098",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002514707",
+      "target": "OA_W2013812098",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094333654",
+      "target": "OA_W2013812098",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060009161",
+      "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065178945",
+      "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030411161",
+      "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079162340",
+      "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2090231933",
+      "target": "OA_W1965905917",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020306973",
+      "target": "OA_W1965905917",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

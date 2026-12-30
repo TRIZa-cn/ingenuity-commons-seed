@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T07:40:56Z",
+  "generatedAt": "2026-12-30T07:51:02Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6027,
-    "totalEdges": 7755,
+    "totalNodes": 6035,
+    "totalEdges": 7767,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4285,
-    "completedRounds": 465,
-    "lastUpdatedAt": "2026-12-30T07:40:56Z"
+    "swarmNodes": 4293,
+    "completedRounds": 466,
+    "lastUpdatedAt": "2026-12-30T07:51:02Z"
   },
   "nodes": [
     {
@@ -10484,6 +10484,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=235) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1948296410",
+      "title": "On the Graphite ‐ Diamond Equilibrium",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "R. Berman; Franz Eugen Simon",
+      "doi": "10.1002/bbpc.19550590503",
+      "cited_by_count": 225,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1955, cited=225) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970533835",
       "title": "An Analysis of Perceptual Confusions Among Some English Consonants",
       "authors": "George Armitage Miller; Patricia E. Nicely",
@@ -15040,6 +15054,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=54) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1987741147",
+      "title": "Relationship between Absorption Intensity and Fluorescence Lifetime of Molecules",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "S. J. Strickler; Robert A. Berg",
+      "doi": "10.1063/1.1733166",
+      "cited_by_count": 2882,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1962, cited=2,882) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989314580",
       "title": "Statistical principles in experimental design.",
       "year": 1962,
@@ -15637,6 +15665,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=316) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W72652670",
+      "title": "The Properties and Problems of T Tauri Stars and Related Objects",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "George H. Herbig",
+      "doi": "10.1016/b978-1-4831-9919-1.50006-6",
+      "cited_by_count": 364,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1962, cited=364) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W73369377",
       "title": "Some Difficulties in Measuring Inventive Activity",
       "year": 1962,
@@ -15864,6 +15906,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1963, cited=1,862) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1972692802",
+      "title": "Direct Conversion of Graphite to Diamond in Static Pressure Apparatus",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "Francis P. Bundy",
+      "doi": "10.1063/1.1733716",
+      "cited_by_count": 483,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1963, cited=483) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1974779247",
@@ -16697,6 +16753,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1964, cited=983) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1970051611",
+      "title": "Relative Contributions of Uranium, Thorium, and Potassium to Heat Production in the Earth",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "Gerald J. Wasserburg; Gordon J. F. MacDonald; Fred Hoyle; William Alfred Fowler",
+      "doi": "10.1126/science.143.3605.465",
+      "cited_by_count": 364,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=364) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971355769",
@@ -52299,6 +52369,20 @@
       "summary": "Round-16 TopDescendant (Cybersecurity; OpenAlex cited_by=5,623); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2052605469",
+      "title": "Design, synthesis, and control of conducting polymer architectures: structurally homogeneous poly(3-alkylthiophenes)",
+      "year": 1993,
+      "domain": "Chemistry & Materials",
+      "authors": "Richard D. McCullough; Renae D. Lowe; Manikandan Jayaraman; Deborah L. Anderson",
+      "doi": "10.1021/jo00056a024",
+      "cited_by_count": 1124,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1993, cited=1,124) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053691921",
       "title": "Embedded image coding using zerotrees of wavelet coefficients",
       "authors": "J.M. Shapiro",
@@ -53330,6 +53414,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=1,787) via antig-thinkpad."
     },
     {
+      "id": "OA_W2024308440",
+      "title": "Spatially indirect excitons as primary photoexcitations in conjugated polymers",
+      "year": 1994,
+      "domain": "Chemistry & Materials",
+      "authors": "M. Yan; Lewis J. Rothberg; Fotios Papadimitrakopoulos; Mary E. Galvin; Timothy M. Miller",
+      "doi": "10.1103/physrevlett.72.1104",
+      "cited_by_count": 434,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1994, cited=434) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024793089",
       "title": "Fast photoconduction in the highly ordered columnar phase of a discotic liquid crystal",
       "year": 1994,
@@ -53428,6 +53526,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1994, cited=814) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2058717312",
+      "title": "Angular Dependence of the Emission from a Conjugated Polymer Light‐Emitting Diode: Implications for efficiency calculations",
+      "year": 1994,
+      "domain": "Chemistry & Materials",
+      "authors": "Neil C. Greenham; Richard Henry Friend; Donal D. C. Bradley",
+      "doi": "10.1002/adma.19940060612",
+      "cited_by_count": 702,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1994, cited=702) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058839679",
@@ -142806,6 +142918,90 @@
     {
       "source": "OA_W1508065865",
       "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987741147",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057731465",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993759905",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2052605469",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058717312",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024308440",
+      "target": "OA_W2005222477",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1652940046",
+      "target": "OA_W2040447742",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972692802",
+      "target": "OA_W2040447742",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W72652670",
+      "target": "OA_W2040447742",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970051611",
+      "target": "OA_W2040447742",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1948296410",
+      "target": "OA_W2040447742",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W162305144",
+      "target": "OA_W2040447742",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

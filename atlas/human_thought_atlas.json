@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T00:40:12Z",
+  "generatedAt": "2026-12-30T00:50:57Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5731,
-    "totalEdges": 7343,
+    "totalNodes": 5737,
+    "totalEdges": 7355,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3989,
-    "completedRounds": 424,
-    "lastUpdatedAt": "2026-12-30T00:40:12Z"
+    "swarmNodes": 3995,
+    "completedRounds": 425,
+    "lastUpdatedAt": "2026-12-30T00:50:57Z"
   },
   "nodes": [
     {
@@ -13643,6 +13643,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=207) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2983183399",
+      "title": "Behavioral Decision Theory",
+      "year": 1961,
+      "domain": "Biology & Med",
+      "authors": "Ward Edwards",
+      "doi": "10.1146/annurev.ps.12.020161.002353",
+      "cited_by_count": 1001,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1961, cited=1,001) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4239022279",
       "title": "𝜀-entropy and 𝜀-capacity of sets in functional spaces",
       "authors": "A. N. Kolmogorov",
@@ -14045,6 +14059,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1962, cited=5,139) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2048892347",
+      "title": "Subjective probabilities inferred from decisions.",
+      "year": 1962,
+      "domain": "Biology & Med",
+      "authors": "Ward Edwards",
+      "doi": "10.1037/h0038674",
+      "cited_by_count": 397,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1962, cited=397) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050608818",
@@ -15553,6 +15581,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Arts and Humanities",
       "summary": "Swarm-ingested landmark (1964, cited=137) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2029350946",
+      "title": "Measuring utility by a single-response sequential method",
+      "year": 1964,
+      "domain": "Biology & Med",
+      "authors": "Gordon M. Becker; Morris H. DeGroot; Jacob Marschak",
+      "doi": "10.1002/bs.3830090304",
+      "cited_by_count": 3378,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=3,378) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2030841140",
@@ -27158,6 +27200,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=209) via antig-thinkpad."
     },
     {
+      "id": "OA_W2006130293",
+      "title": "Electron microscopical reconstruction of the anterior sensory anatomy of the nematode caenorhabditis elegans",
+      "year": 1975,
+      "domain": "Biology & Med",
+      "authors": "Samuel F Ward; Nichol Thomson; John Graham White; Sydney Brenner",
+      "doi": "10.1002/cne.901600305",
+      "cited_by_count": 903,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1975, cited=903) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2006868529",
       "title": "Self-tuning controller",
       "authors": "David W. Clarke; Peter J. Gawthrop",
@@ -33595,6 +33651,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=1,167) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2008290466",
+      "title": "Developmental genetics of the mechanosensory neurons of Caenorhabditis elegans",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Martin Chalfie; John Sulston",
+      "doi": "10.1016/0012-1606(81)90459-0",
+      "cited_by_count": 840,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=840) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008633193",
       "title": "Operating system support for database management",
       "year": 1981,
@@ -33636,6 +33706,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1981, cited=517) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018264362",
+      "title": "On the control of germ cell development in Caenorhabditis elegans",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Judith E. Kimble; John Graham White",
+      "doi": "10.1016/0012-1606(81)90284-0",
+      "cited_by_count": 725,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=725) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2027501230",
@@ -135778,6 +135862,90 @@
     {
       "source": "OA_W1974779247",
       "target": "OA_W2017701178",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1944127002",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986006829",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984944970",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006130293",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008290466",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018264362",
+      "target": "OA_W1989952069",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985876015",
+      "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029350946",
+      "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101713682",
+      "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2983183399",
+      "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054959741",
+      "target": "OA_W2030558978",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048892347",
+      "target": "OA_W2030558978",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

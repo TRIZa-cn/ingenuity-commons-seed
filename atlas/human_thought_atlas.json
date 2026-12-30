@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T07:21:00Z",
+  "generatedAt": "2026-12-30T07:31:04Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6006,
-    "totalEdges": 7731,
+    "totalNodes": 6015,
+    "totalEdges": 7743,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4264,
-    "completedRounds": 463,
-    "lastUpdatedAt": "2026-12-30T07:21:00Z"
+    "swarmNodes": 4273,
+    "completedRounds": 464,
+    "lastUpdatedAt": "2026-12-30T07:31:04Z"
   },
   "nodes": [
     {
@@ -43322,6 +43322,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=692) via antig-thinkpad."
     },
     {
+      "id": "OA_W1967004332",
+      "title": "Phorbol ester-inducible genes contain a common cis element recognized by a TPA-modulated trans-acting factor",
+      "year": 1987,
+      "domain": "Cybersecurity",
+      "authors": "Peter E. Angel; Masayoshi Imagawa; Robert Chiu; Bernd Stein; Richard J. Imbra",
+      "doi": "10.1016/0092-8674(87)90611-8",
+      "cited_by_count": 3168,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1987, cited=3,168) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1967489089",
       "title": "Angular reconstitution: A posteriori assignment of projection directions for 3D reconstruction",
       "year": 1987,
@@ -43334,6 +43348,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1987, cited=698) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1967536905",
+      "title": "Two-level states in glasses",
+      "year": 1987,
+      "domain": "Cybersecurity",
+      "authors": "W. A. Phillips",
+      "doi": "10.1088/0034-4885/50/12/003",
+      "cited_by_count": 1086,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1987, cited=1,086) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1969166509",
@@ -48873,6 +48901,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=1,017) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1987453246",
+      "title": "The role of Jun, Fos and the AP-1 complex in cell-proliferation and transformation",
+      "year": 1991,
+      "domain": "Cybersecurity",
+      "authors": "Peter E. Angel; Michael Karin",
+      "doi": "10.1016/0304-419x(91)90011-9",
+      "cited_by_count": 3893,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1991, cited=3,893) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1988316236",
       "title": "Gap junctions: New tools, new answers, new questions",
       "year": 1991,
@@ -50477,6 +50519,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 141,
       "summary": "Round-141 TopAncestor (Cybersecurity; cited_by=6,517); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2021263701",
+      "title": "TGFβ signals through a heteromeric protein kinase receptor complex",
+      "year": 1992,
+      "domain": "Cybersecurity",
+      "authors": "Jeffrey L. Wrana; Liliana Attisano; Juan M. Cárcamo; Alejandro Zentella‐Dehesa; Jacqueline F. Doody",
+      "doi": "10.1016/0092-8674(92)90395-s",
+      "cited_by_count": 1735,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=1,735) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2024700735",
@@ -55908,6 +55964,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=182) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1988942273",
+      "title": "Partnership between DPC4 and SMAD proteins in TGF-β signalling pathways",
+      "year": 1996,
+      "domain": "Cybersecurity",
+      "authors": "Giorgio Lagna; Akiko Hata; Ali Hemmati‐Brivanlou; Joan Massagué",
+      "doi": "10.1038/383832a0",
+      "cited_by_count": 1026,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=1,026) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996294374",
       "title": "Social network thresholds in the diffusion of innovations",
       "year": 1996,
@@ -56930,6 +57000,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1997, cited=2,469) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1609684706",
+      "title": "Opposing BMP and EGF signalling pathways converge on the TGF-β family mediator Smad1",
+      "year": 1997,
+      "domain": "Cybersecurity",
+      "authors": "Marcus Kretzschmar; Jacqueline F. Doody; Joan Massagué",
+      "doi": "10.1038/39348",
+      "cited_by_count": 1015,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=1,015) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1623047895",
@@ -70426,6 +70510,20 @@
       "summary": "Swarm-ingested landmark (2008, cited=1,159) via antig-thinkpad."
     },
     {
+      "id": "OA_W1992217095",
+      "title": "Controlling the Spontaneous Emission of a Superconducting Transmon Qubit",
+      "year": 2008,
+      "domain": "Cybersecurity",
+      "authors": "Andrew A. Houck; J. A. Schreier; Blake R. Johnson; Jerry M. Chow; Jens Koch",
+      "doi": "10.1103/physrevlett.101.080502",
+      "cited_by_count": 688,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2008, cited=688) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1995298384",
       "title": "A New Era of Minimal Effects? The Changing Foundations of Political Communication",
       "year": 2008,
@@ -73416,6 +73514,20 @@
       "summary": "Round-29 TopAncestor (Cybersecurity; OpenAlex cited_by=1,154); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1992629111",
+      "title": "Noise spectroscopy through dynamical decoupling with a superconducting flux qubit",
+      "year": 2011,
+      "domain": "Cybersecurity",
+      "authors": "Jonas Bylander; Simon Gustavsson; Fei Yan; Fumiki Yoshihara; Khalil Harrabi",
+      "doi": "10.1038/nphys1994",
+      "cited_by_count": 1213,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2011, cited=1,213) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993882792",
       "title": "Acoustic Modeling Using Deep Belief Networks",
       "year": 2011,
@@ -74136,6 +74248,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2012, cited=879) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W180510765",
+      "title": "Superconducting qubit in a waveguide cavity with a coherence time approaching 0.1 ms",
+      "year": 2012,
+      "domain": "Cybersecurity",
+      "authors": "Chad T. Rigetti; Jay M. Gambetta; Stefano Poletto; B. L. T. Plourde; Jerry M. Chow",
+      "doi": "10.1103/physrevb.86.100506",
+      "cited_by_count": 679,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2012, cited=679) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1858542512",
@@ -142344,6 +142470,90 @@
     {
       "source": "OA_W1983046674",
       "target": "OA_W2102586032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1663371441",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987453246",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967004332",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021263701",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988942273",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1609684706",
+      "target": "OA_W1533133582",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1963734567",
+      "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992629111",
+      "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967536905",
+      "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992217095",
+      "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W180510765",
+      "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022881716",
+      "target": "OA_W1994956962",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

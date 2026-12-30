@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T11:50:29Z",
+  "generatedAt": "2026-12-30T12:00:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6099,
-    "totalEdges": 7849,
+    "totalNodes": 6106,
+    "totalEdges": 7861,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4357,
-    "completedRounds": 474,
-    "lastUpdatedAt": "2026-12-30T11:50:29Z"
+    "swarmNodes": 4364,
+    "completedRounds": 475,
+    "lastUpdatedAt": "2026-12-30T12:00:26Z"
   },
   "nodes": [
     {
@@ -6472,6 +6472,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1947, cited=66) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2283688205",
+      "title": "Factorial Experiments Derivable from Combinatorial Arrangements of Arrays",
+      "year": 1947,
+      "domain": "Systems & Standards",
+      "authors": "C. Radhakrishna Rao",
+      "doi": "10.2307/2983576",
+      "cited_by_count": 593,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1947, cited=593) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2318057694",
@@ -14694,6 +14708,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1961, cited=1,358) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1977193551",
+      "title": "The 2 k-p Fractional Factorial Designs Part I",
+      "year": 1961,
+      "domain": "Systems & Standards",
+      "authors": "George E. P. Box; J. Stuart Hunter",
+      "doi": "10.1080/00401706.1961.10489951",
+      "cited_by_count": 728,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1961, cited=728) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977678755",
@@ -35264,6 +35292,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1980, cited=952) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1526262927",
+      "title": "Sampling and Bayes' Inference in Scientific Modelling and Robustness",
+      "year": 1980,
+      "domain": "Systems & Standards",
+      "authors": "George E. P. Box",
+      "doi": "10.2307/2982063",
+      "cited_by_count": 1130,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1980, cited=1,130) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W153048087",
@@ -57058,6 +57100,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=1,981) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2021512083",
+      "title": "Simulation-based comparisons of Tahoe, Reno and SACK TCP",
+      "year": 1996,
+      "domain": "Systems & Standards",
+      "authors": "Kevin Fall; Sally Floyd",
+      "doi": "10.1145/235160.235162",
+      "cited_by_count": 1262,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1996, cited=1,262) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2021706207",
       "title": "Mapping of a susceptibility locus for Crohn's disease on chromosome 16",
       "year": 1996,
@@ -58880,6 +58936,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1997, cited=548) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2129994716",
+      "title": "Dummynet: a simple approach to the evaluation of network protocols",
+      "year": 1997,
+      "domain": "Systems & Standards",
+      "authors": "Luigi Rizzo",
+      "doi": "10.1145/251007.251012",
+      "cited_by_count": 986,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1997, cited=986) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2152565070",
@@ -60896,6 +60966,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=1,075) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1627919342",
+      "title": "TCP Congestion Control",
+      "year": 1999,
+      "domain": "Systems & Standards",
+      "authors": "Mark Allman; Vern Paxson; W. Stevens",
+      "doi": "10.17487/rfc2581",
+      "cited_by_count": 2607,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1999, cited=2,607) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1659541576",
       "title": "Accessibility of information on the web",
       "authors": "Steve Lawrence; Clyde Lee Giles",
@@ -61675,6 +61759,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 12,
       "summary": "Round-12 TopDescendant (Cybersecurity; OpenAlex cited_by=6,045); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2126880366",
+      "title": "Promoting the use of end-to-end congestion control in the Internet",
+      "year": 1999,
+      "domain": "Systems & Standards",
+      "authors": "Sally Floyd; Kevin Fall",
+      "doi": "10.1109/90.793002",
+      "cited_by_count": 1783,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1999, cited=1,783) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134230545",
@@ -144472,6 +144570,90 @@
     {
       "source": "OA_W3216388472",
       "target": "OA_W1990529769",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1627919342",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2126880366",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021512083",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970131865",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2117264435",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2129994716",
+      "target": "OA_W2118760020",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4242186041",
+      "target": "OA_W1964105999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006901874",
+      "target": "OA_W1964105999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1526262927",
+      "target": "OA_W1964105999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984597404",
+      "target": "OA_W1964105999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977193551",
+      "target": "OA_W1964105999",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2283688205",
+      "target": "OA_W1964105999",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

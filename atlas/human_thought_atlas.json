@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T02:10:14Z",
+  "generatedAt": "2026-12-30T02:20:32Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5795,
-    "totalEdges": 7432,
+    "totalNodes": 5800,
+    "totalEdges": 7441,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4053,
-    "completedRounds": 433,
-    "lastUpdatedAt": "2026-12-30T02:10:14Z"
+    "swarmNodes": 4058,
+    "completedRounds": 434,
+    "lastUpdatedAt": "2026-12-30T02:20:32Z"
   },
   "nodes": [
     {
@@ -9418,6 +9418,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1954, cited=307) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2075966481",
+      "title": "Simplified LCAO Method for the Periodic Potential Problem",
+      "year": 1954,
+      "domain": "Chemistry & Materials",
+      "authors": "J. C. Slater; G. F. Koster",
+      "doi": "10.1103/physrev.94.1498",
+      "cited_by_count": 6180,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=6,180) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2077046253",
@@ -22284,6 +22298,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=474) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2032801190",
+      "title": "A Numerical Example of the Collapse of a Rotating Magnetized Star",
+      "year": 1970,
+      "domain": "Chemistry & Materials",
+      "authors": "James M. LeBlanc; J. R. Wilson",
+      "doi": "10.1086/150558",
+      "cited_by_count": 536,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1970, cited=536) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2038210983",
       "title": "A family of variable-metric methods derived by variational means",
       "year": 1970,
@@ -25425,6 +25453,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=294) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1975337371",
+      "title": "Abundances of the elements in the solar system",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "A. G. W. Cameron",
+      "doi": "10.1007/bf00172440",
+      "cited_by_count": 536,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1973, cited=536) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1980054641",
       "title": "On the psychology of prediction.",
       "authors": "Daniel J. Kahneman; Amos Tversky",
@@ -25565,6 +25607,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1973, cited=702) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2019036027",
+      "title": "A Numerical Model of the Structure and Evolution of Young Supernova Remnants",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "Stephen F Gull; Malcolm S. Longair",
+      "doi": "10.1093/mnras/161.1.47",
+      "cited_by_count": 258,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1973, cited=258) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2019203033",
@@ -28892,6 +28948,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1976, cited=5,573) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2026896312",
+      "title": "Correction [to “Demonstration of 26Mg excess in Allende and evidence for 26Al”]",
+      "year": 1976,
+      "domain": "Chemistry & Materials",
+      "authors": "Typhoon Lee; Dimitri A. Papanastassiou; Gerald J. Wasserburg",
+      "doi": "10.1029/gl003i002p00109",
+      "cited_by_count": 378,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1976, cited=378) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2027173184",
@@ -137297,6 +137367,69 @@
     {
       "source": "OA_W2005816545",
       "target": "OA_W2054186940",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2075966481",
+      "target": "OA_W4241967703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995696119",
+      "target": "OA_W4241967703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005751635",
+      "target": "OA_W4241967703",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970203885",
+      "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975337371",
+      "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2032801190",
+      "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039654385",
+      "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026896312",
+      "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019036027",
+      "target": "OA_W1983159276",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

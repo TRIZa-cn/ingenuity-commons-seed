@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T01:50:08Z",
+  "generatedAt": "2026-12-30T02:00:51Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5782,
-    "totalEdges": 7412,
+    "totalNodes": 5791,
+    "totalEdges": 7424,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4040,
-    "completedRounds": 431,
-    "lastUpdatedAt": "2026-12-30T01:50:08Z"
+    "swarmNodes": 4049,
+    "completedRounds": 432,
+    "lastUpdatedAt": "2026-12-30T02:00:51Z"
   },
   "nodes": [
     {
@@ -9814,6 +9814,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=302) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2005816545",
+      "title": "Space-Charge-Limited Currents in Single Crystals of Cadmium Sulfide",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "Roland W. Smith; Albert Rose",
+      "doi": "10.1103/physrev.97.1531",
+      "cited_by_count": 316,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1955, cited=316) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008951355",
       "title": "Electron-Phonon Interaction in Metals",
       "authors": "J. Bardeen; David Pines",
@@ -9899,6 +9913,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1955, cited=176) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2057870893",
+      "title": "Space-Charge-Limited Currents in Solids",
+      "year": 1955,
+      "domain": "Chemistry & Materials",
+      "authors": "Albert Rose",
+      "doi": "10.1103/physrev.97.1538",
+      "cited_by_count": 2020,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1955, cited=2,020) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058348392",
@@ -10379,6 +10407,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1956, cited=307) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2049804458",
+      "title": "Simplified Theory of Space-Charge-Limited Currents in an Insulator with Traps",
+      "year": 1956,
+      "domain": "Chemistry & Materials",
+      "authors": "Murray A. Lampert",
+      "doi": "10.1103/physrev.103.1648",
+      "cited_by_count": 1516,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1956, cited=1,516) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058686061",
@@ -12048,6 +12090,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1959, cited=293) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2054186940",
+      "title": "Two-Carrier Space-Charge-Limited Current in a Trap-Free Insulator",
+      "year": 1959,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert H. Parmenter; Wolfgang Ruppel",
+      "doi": "10.1063/1.1734999",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1959, cited=180) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2054191565",
@@ -15281,6 +15337,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=6,292) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W617322716",
+      "title": "Theory of excitons",
+      "year": 1963,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert S. Knox",
+      "doi": null,
+      "cited_by_count": 1190,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=1,190) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W61918926",
       "title": "The Use of Cyanate for the Determination of NH2-terminal Residues in Proteins",
       "year": 1963,
@@ -15479,6 +15549,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1964, cited=328) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1973797811",
+      "title": "Preparation and Crystallinity of Molybdenum and Tungsten Sulfides",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "J. C. Wildervanck; Franz Jellinek",
+      "doi": "10.1002/zaac.19643280514",
+      "cited_by_count": 274,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1964, cited=274) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975523774",
@@ -17432,6 +17516,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1966, cited=1,021) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1618836367",
+      "title": "Fundamental Optical Absorption in Sn S2 and Sn Se2",
+      "year": 1966,
+      "domain": "Chemistry & Materials",
+      "authors": "George Domingo; R.S. Itoga; Carl R. Kannewurf",
+      "doi": "10.1103/physrev.143.536",
+      "cited_by_count": 335,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1966, cited=335) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1784695092",
@@ -19654,6 +19752,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=170) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965905917",
+      "title": "Transmission Spectra of ZnO Single Crystals",
+      "year": 1968,
+      "domain": "Chemistry & Materials",
+      "authors": "Wenyao Liang; Abraham D. Yoffe",
+      "doi": "10.1103/physrevlett.20.59",
+      "cited_by_count": 518,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1968, cited=518) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1966048734",
       "title": "An analysis-of-variance model for the assessment of configural cue utilization in clinical judgment.",
       "year": 1968,
@@ -20441,6 +20553,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1969, cited=576) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1538634562",
+      "title": "Dielectric Classification of Crystal Structures, Ionization Potentials, and Band Structures",
+      "year": 1969,
+      "domain": "Chemistry & Materials",
+      "authors": "J. C. Phillips; James A. Van Vechten",
+      "doi": "10.1103/physrevlett.22.705",
+      "cited_by_count": 360,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1969, cited=360) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1539416494",
@@ -136975,6 +137101,90 @@
     {
       "source": "OA_W2036169339",
       "target": "OA_W1972334364",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W617322716",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965905917",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1538634562",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1618836367",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1641408109",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973797811",
+      "target": "OA_W2034050716",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057870893",
+      "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049804458",
+      "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993508430",
+      "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005816545",
+      "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028372575",
+      "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054186940",
+      "target": "OA_W2042629363",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

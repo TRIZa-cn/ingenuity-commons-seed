@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T14:10:11Z",
+  "generatedAt": "2026-12-30T14:20:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6209,
-    "totalEdges": 7990,
+    "totalNodes": 6216,
+    "totalEdges": 8002,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4467,
-    "completedRounds": 488,
-    "lastUpdatedAt": "2026-12-30T14:10:11Z"
+    "swarmNodes": 4474,
+    "completedRounds": 489,
+    "lastUpdatedAt": "2026-12-30T14:20:33Z"
   },
   "nodes": [
     {
@@ -722,6 +722,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1919, cited=7,078) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2028934585",
+      "title": "Über die Verbreiterung von Spektrallinien",
+      "year": 1919,
+      "domain": "Physics",
+      "authors": "J. Holtsmark",
+      "doi": "10.1002/andp.19193630702",
+      "cited_by_count": 606,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1919, cited=606) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2073406286",
@@ -7295,6 +7309,20 @@
       "summary": "Swarm-ingested landmark (1949, cited=2,645) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1973736387",
+      "title": "On the interaction of nuclear spins in a crystalline lattice",
+      "year": 1949,
+      "domain": "Physics",
+      "authors": "Nicolaas Bloembergen",
+      "doi": "10.1016/0031-8914(49)90114-7",
+      "cited_by_count": 1147,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1949, cited=1,147) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975346322",
       "title": "The normal membrane potential of frog sartorius fibers",
       "year": 1949,
@@ -9948,6 +9976,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=172) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2050385840",
+      "title": "Electronic Structure of F Centers: Saturation of the Electron Spin Resonance",
+      "year": 1953,
+      "domain": "Physics",
+      "authors": "Alan M. Portis",
+      "doi": "10.1103/physrev.91.1071",
+      "cited_by_count": 663,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1953, cited=663) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053475172",
       "title": "Ein Beitrag zur Frage der Zwangskrankheit, insbesondere ihrer hereditären Beziehungen",
       "year": 1953,
@@ -12357,6 +12399,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1957, cited=236) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1993095706",
+      "title": "Quantum Theory of Electrical Transport Phenomena",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "Walter Kohn; J. M. Luttinger",
+      "doi": "10.1103/physrev.108.590",
+      "cited_by_count": 866,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1957, cited=866) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2000446942",
@@ -19313,6 +19369,20 @@
       "summary": "Round-130 HighImpactSeed (Hardware; cited_by=3); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2065073135",
+      "title": "Photoemission of Electrons from Silicon into Silicon Dioxide",
+      "year": 1965,
+      "domain": "Physics",
+      "authors": "Richard Hays Williams",
+      "doi": "10.1103/physrev.140.a569",
+      "cited_by_count": 473,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1965, cited=473) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2065322206",
       "title": "Corporate Inventive Output, Profits, and Growth",
       "year": 1965,
@@ -20290,6 +20360,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1966, cited=10,304) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2010704195",
+      "title": "Magneto-Oscillatory Conductance in Silicon Surfaces",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "Alan B. Fowler; Frank F. Fang; Webster E. Howard; Phillip J. Stiles",
+      "doi": "10.1103/physrevlett.16.901",
+      "cited_by_count": 444,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1966, cited=444) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013243898",
@@ -25222,6 +25306,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1970, cited=1,555) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2057861578",
+      "title": "Iteration methods for calculating self-consistent fields in semiconductor inversion layers",
+      "year": 1970,
+      "domain": "Physics",
+      "authors": "Frank Stern",
+      "doi": "10.1016/0021-9991(70)90004-5",
+      "cited_by_count": 154,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1970, cited=154) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060519194",
@@ -146999,6 +147097,90 @@
     {
       "source": "OA_W2059108815",
       "target": "OA_W2086639504",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2040559176",
+      "target": "OA_W2094484501",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051546608",
+      "target": "OA_W2094484501",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2065073135",
+      "target": "OA_W2094484501",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010704195",
+      "target": "OA_W2094484501",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057861578",
+      "target": "OA_W2094484501",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984839087",
+      "target": "OA_W2051546608",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2162488624",
+      "target": "OA_W2264002775",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1610677200",
+      "target": "OA_W2264002775",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973736387",
+      "target": "OA_W2264002775",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1993095706",
+      "target": "OA_W2264002775",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050385840",
+      "target": "OA_W2264002775",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028934585",
+      "target": "OA_W2264002775",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

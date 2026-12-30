@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T12:40:40Z",
+  "generatedAt": "2026-12-30T12:50:07Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6140,
-    "totalEdges": 7908,
+    "totalNodes": 6147,
+    "totalEdges": 7916,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4398,
-    "completedRounds": 479,
-    "lastUpdatedAt": "2026-12-30T12:40:40Z"
+    "swarmNodes": 4405,
+    "completedRounds": 480,
+    "lastUpdatedAt": "2026-12-30T12:50:07Z"
   },
   "nodes": [
     {
@@ -412,6 +412,20 @@
       "cited_by_count": null
     },
     {
+      "id": "OA_W2051687132",
+      "title": "Eine neue Bestimmung der Moleküldimensionen",
+      "year": 1906,
+      "domain": "Chemistry & Materials",
+      "authors": "Albert Einstein",
+      "doi": "10.1002/andp.19063240204",
+      "cited_by_count": 5501,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1906, cited=5,501) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1956843844",
       "title": "The Form and Nature of the Muscular Connections between the Primary Divisions of the Vertebrate Heart.",
       "year": 1907,
@@ -510,6 +524,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1911, cited=466) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2105674459",
+      "title": "Berichtigung zu meiner Arbeit: „Eine neue Bestimmung der Moleküldimensionen”︁",
+      "year": 1911,
+      "domain": "Chemistry & Materials",
+      "authors": "Albert Einstein",
+      "doi": "10.1002/andp.19113390313",
+      "cited_by_count": 1872,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1911, cited=1,872) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W70874781",
@@ -2289,6 +2317,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1932, cited=165) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2115472437",
+      "title": "The viscosity of a fluid containing small drops of another fluid",
+      "year": 1932,
+      "domain": "Chemistry & Materials",
+      "authors": "Geoffrey Ingram Taylor",
+      "doi": "10.1098/rspa.1932.0169",
+      "cited_by_count": 2321,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1932, cited=2,321) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2116865149",
@@ -6026,6 +6068,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=4,841) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2041765783",
+      "title": "Theory of the rheological properties of dispersions",
+      "year": 1946,
+      "domain": "Chemistry & Materials",
+      "authors": "Albrecht Fröhlich; R A Sack",
+      "doi": "10.1098/rspa.1946.0028",
+      "cited_by_count": 225,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1946, cited=225) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050275369",
       "title": "A contribution to the theory of statistical estimation",
       "year": 1946,
@@ -7280,6 +7336,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1949, cited=1,331) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2066406674",
+      "title": "A Phenomenological Theory of Sintering",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "J.K. MacKenzie; R Shuttleworth",
+      "doi": "10.1088/0370-1301/62/12/310",
+      "cited_by_count": 765,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1949, cited=765) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W207768927",
@@ -33824,6 +33894,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=9,503) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2034650016",
+      "title": "Synthesis and structure of synthetic zeolite ZSM-11",
+      "year": 1978,
+      "domain": "Chemistry & Materials",
+      "authors": "George T. Kokotailo; P. Chu; Stephen L. Lawton; W.M. Meier",
+      "doi": "10.1038/275119a0",
+      "cited_by_count": 310,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1978, cited=310) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2035079355",
       "title": "Matrix conditioning and nonlinear optimization",
       "year": 1978,
@@ -33987,6 +34071,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1978, cited=400) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2079570587",
+      "title": "Structure of synthetic zeolite ZSM-5",
+      "year": 1978,
+      "domain": "Chemistry & Materials",
+      "authors": "George T. Kokotailo; Stephen L. Lawton; David H. L. Olson; W.M. Meier",
+      "doi": "10.1038/272437a0",
+      "cited_by_count": 1209,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1978, cited=1,209) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2081845494",
@@ -145459,6 +145557,62 @@
     {
       "source": "OA_W6983732295",
       "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972334364",
+      "target": "OA_W2023182525",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079570587",
+      "target": "OA_W2023182525",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034650016",
+      "target": "OA_W2023182525",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051687132",
+      "target": "OA_W2019208665",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2115472437",
+      "target": "OA_W2019208665",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2105674459",
+      "target": "OA_W2019208665",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2066406674",
+      "target": "OA_W2019208665",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2041765783",
+      "target": "OA_W2019208665",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

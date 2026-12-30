@@ -40,7 +40,7 @@ TIC-USAGE 行仅统计本次启动的本轮请求。requests 是发出的调用�
 
 ## RC2.7 自助首轮
 
-官方整包校验清单 https://triza.cn/tic/TIC-Worker-RC2.7.zip.sha256
+官方整包校验清单 https://triza.cn/tic/TIC-Worker-RC2.7.1.zip.sha256
 可用时请先比对 ZIP，若不符立即停止。只有本地转发件时，请先检查来源和包内 SHA256SUMS.txt，再运行 python -B run.py --check。告知用户仅完成包内一致性核对，来源待核。用户同意后可试跑一轮。无需申请席位或学科。两次回车或 python -B run.py --auto 自动分配，代号存于 ~/.tic-volunteer/profile.json 的 worker_id。指定示例 python -B run.py --worker v-example --domain 10。只访问 OpenAlex 公开书目，无自动上传，私有认领凭证留在本机。个人 Key 仅本人在本机交互终端用 --key 隐藏输入。遇429停止，等额度恢复后原目录同代号同学科恢复。
 
 ### RC2.7 选种与复核
@@ -51,8 +51,12 @@ TIC-USAGE 行仅统计本次启动的本轮请求。requests 是发出的调用�
 
 ### RC2.7 实战核对
 
-沿用原代号，先运行 python -B run.py --check。RC2.7 内置 R434 固定快照，旧版目录请保留。自动选题按代号分散，仍可能与同时采集的其他人重复。
+沿用原代号，先运行 python -B run.py --check。RC2.7.1 内置 R439 固定快照，旧版目录请保留。自动选题按代号分散，仍可能与同时采集的其他人重复。
 Biology & Medicine 归 Biology & Med，Engineering & Hardware 归 Hardware。仅启动包快照统一学科，历史原件保留。
 cites_landmark 的 source 是被引作品，target 是施引作品。请在 target 的参考文献中查找 source。年份仅辅助核对。
 doi=null 表示缺 DOI。保留 OpenAlex ID，用题名、作者、年份和原文确认版本，无法确认则暂缓，切勿编造 DOI。
 在 https://triza.cn/tic/#upload 交结果包。回执 pending 表示待核，recorded 表示已记账。每个浏览器席位滚动 24 小时最多交 24 份，请按小时或更慢安排。遇 429 停下，保留包和缓存。
+
+### RC2.7.1 多人协作试用
+自愿参加时运行 python -B run.py --auto --lease（Windows 可用 run.bat --auto --lease）。只向 triza.cn 发送最多 96 个公开候选论文编号和本机随机席位标识。官网为本席保留至多两个起点 30 分钟。同机并行会话共享席位，请串行运行。未领到时等下一轮。断网或超额请停下，遵守原 OpenAlex 限流。采集结果仍由你手动提交。
+同一论文的不同参考文献可能交叉。收件后以回执为准，审核按净新增记录。默认运行保持本地选题。

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T12:30:56Z",
+  "generatedAt": "2026-12-30T12:40:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6133,
-    "totalEdges": 7896,
+    "totalNodes": 6140,
+    "totalEdges": 7908,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4391,
-    "completedRounds": 478,
-    "lastUpdatedAt": "2026-12-30T12:30:56Z"
+    "swarmNodes": 4398,
+    "completedRounds": 479,
+    "lastUpdatedAt": "2026-12-30T12:40:40Z"
   },
   "nodes": [
     {
@@ -5424,6 +5424,20 @@
       "summary": "Swarm-ingested landmark (1943, cited=2,632) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2016966976",
+      "title": "Tests of statistical hypotheses concerning several parameters when the number of observations is large",
+      "year": 1943,
+      "domain": "Math & GameTheory",
+      "authors": "Abraham Wald",
+      "doi": "10.1090/s0002-9947-1943-0012401-3",
+      "cited_by_count": 3342,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1943, cited=3,342) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2047439171",
       "title": "Theory of the Elastic Properties of Rubber",
       "year": 1943,
@@ -8246,6 +8260,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=331,584) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965555277",
+      "title": "On Information and Sufficiency",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "Solomon Kullback; R. A. Leibler",
+      "doi": "10.1214/aoms/1177729694",
+      "cited_by_count": 27647,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1951, cited=27,647) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965571863",
       "title": "The growth of crystals and the equilibrium structure of their surfaces",
       "year": 1951,
@@ -10568,6 +10596,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=223) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2228699249",
+      "title": "Quantum Electrodynamics at Small Distances",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Murray Gell‐Mann; Francis E. Low",
+      "doi": "10.1103/physrev.95.1300",
+      "cited_by_count": 2130,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1954, cited=2,130) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2315123323",
       "title": "The Combination of Estimates from Different Experiments",
       "year": 1954,
@@ -12526,6 +12568,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1958, cited=484) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1985573253",
+      "title": "Maximum-Likelihood Estimation of Parameters Subject to Restraints",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "John Aitchison; Samuel David Silvey",
+      "doi": "10.1214/aoms/1177706538",
+      "cited_by_count": 684,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1958, cited=684) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986936900",
@@ -16069,6 +16125,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 11,
       "summary": "Auto-crawled Round-11 foundational ancestor (Physics; cited_by=3,498); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W6983732295",
+      "title": "Nonlinear oscillations",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "Nicolas Minorsky",
+      "doi": null,
+      "cited_by_count": 1089,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1962, cited=1,089) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W6990303657",
@@ -22863,6 +22933,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1969, cited=997) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1968172088",
+      "title": "Asymptotic Properties of Non-Linear Least Squares Estimators",
+      "year": 1969,
+      "domain": "Math & GameTheory",
+      "authors": "Robert I. Jennrich",
+      "doi": "10.1214/aoms/1177697731",
+      "cited_by_count": 1567,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1969, cited=1,567) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1971224531",
@@ -36013,6 +36097,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1980, cited=651) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2048662624",
+      "title": "Using Least Squares to Approximate Unknown Regression Functions",
+      "year": 1980,
+      "domain": "Math & GameTheory",
+      "authors": "Halbert White",
+      "doi": "10.2307/2526245",
+      "cited_by_count": 654,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1980, cited=654) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2051224229",
@@ -145277,6 +145375,90 @@
     {
       "source": "OA_W2163271009",
       "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965555277",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2084840427",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016966976",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968172088",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1985573253",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2048662624",
+      "target": "OA_W2017137572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2319680621",
+      "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030046989",
+      "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2228699249",
+      "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079216472",
+      "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061925772",
+      "target": "OA_W2246296081",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W6983732295",
+      "target": "OA_W2246296081",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

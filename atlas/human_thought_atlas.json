@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T12:20:22Z",
+  "generatedAt": "2026-12-30T12:30:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6124,
-    "totalEdges": 7884,
+    "totalNodes": 6133,
+    "totalEdges": 7896,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4382,
-    "completedRounds": 477,
-    "lastUpdatedAt": "2026-12-30T12:20:22Z"
+    "swarmNodes": 4391,
+    "completedRounds": 478,
+    "lastUpdatedAt": "2026-12-30T12:30:56Z"
   },
   "nodes": [
     {
@@ -48066,6 +48066,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=640) via antig-thinkpad."
     },
     {
+      "id": "OA_W2163271009",
+      "title": "Stable, distributed, real-time scheduling of flexible manufacturing/assembly/diassembly systems",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "James R. Perkins; P.R. Kumark",
+      "doi": "10.1109/9.21085",
+      "cited_by_count": 355,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1989, cited=355) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2165758113",
       "title": "What Size Net Gives Valid Generalization?",
       "authors": "Eric B. Baum; David H. Haussler",
@@ -50049,6 +50063,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=1,017) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1986632072",
+      "title": "A calculus for network delay. II. Network analysis",
+      "year": 1991,
+      "domain": "Systems & Standards",
+      "authors": "Rene L. Cruz",
+      "doi": "10.1109/18.61110",
+      "cited_by_count": 1160,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1991, cited=1,160) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1987453246",
       "title": "The role of Jun, Fos and the AP-1 complex in cell-proliferation and transformation",
       "year": 1991,
@@ -50807,6 +50835,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1991, cited=64) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2155303087",
+      "title": "A calculus for network delay. I. Network elements in isolation",
+      "year": 1991,
+      "domain": "Systems & Standards",
+      "authors": "Rene L. Cruz",
+      "doi": "10.1109/18.61109",
+      "cited_by_count": 2164,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1991, cited=2,164) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2157089032",
@@ -53840,6 +53882,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1993, cited=209) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2176566884",
+      "title": "A generalized processor sharing approach to flow control in integrated services networks: the single-node case",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Abhay K. Parekh; Robert G. Gallager",
+      "doi": "10.1109/90.234856",
+      "cited_by_count": 3371,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=3,371) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2179025976",
@@ -76053,6 +76109,34 @@
       "summary": "TRIZ lineage (core:core_triz_title_abs, 2012, cited=167) via v-triz-lineage."
     },
     {
+      "id": "OA_W1992386785",
+      "title": "RDDS: A Real-Time Data Distribution Service for Cyber-Physical Systems",
+      "year": 2012,
+      "domain": "Systems & Standards",
+      "authors": "Woochul Kang; Krasimira Kapitanova; Sang Hyuk Son",
+      "doi": "10.1109/tii.2012.2183878",
+      "cited_by_count": 165,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=165) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1994531552",
+      "title": "Toward Ubiquitous Healthcare Services With a Novel Efficient Cloud Platform",
+      "year": 2012,
+      "domain": "Systems & Standards",
+      "authors": "Chenguang He; Xiaomao Fan; Ye Li",
+      "doi": "10.1109/tbme.2012.2222404",
+      "cited_by_count": 216,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Health Professions",
+      "summary": "Swarm-ingested landmark (2012, cited=216) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1996665163",
       "title": "Detecting Hoaxes, Frauds, and Deception in Writing Style Online",
       "authors": "Sadia Afroz; Michael Brennan; Rachel Greenstadt",
@@ -76083,6 +76167,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 17,
       "summary": "Round-17 TopDescendant (Computing & AI; OpenAlex cited_by=13,617); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2006366823",
+      "title": "Effects of enterprise technology on supply chain collaboration: analysis of China-linked supply chain",
+      "year": 2012,
+      "domain": "Systems & Standards",
+      "authors": "Ling Li",
+      "doi": "10.1080/17517575.2011.639904",
+      "cited_by_count": 174,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (2012, cited=174) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2006612639",
@@ -76160,6 +76258,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (2012, cited=189) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2020443422",
+      "title": "Integration of hybrid wireless networks in cloud services oriented enterprise information systems",
+      "year": 2012,
+      "domain": "Systems & Standards",
+      "authors": "Shancang Li; Lida Xu; Xinheng Wang; Jue Wang",
+      "doi": "10.1080/17517575.2011.654266",
+      "cited_by_count": 217,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=217) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2022508996",
@@ -76250,6 +76362,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 96,
       "summary": "Round-96 TopAncestor (World Models; OpenAlex cited_by=3,713); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2051593024",
+      "title": "Technology designed to combat fakes in the global supply chain",
+      "year": 2012,
+      "domain": "Systems & Standards",
+      "authors": "Ling Li",
+      "doi": "10.1016/j.bushor.2012.11.010",
+      "cited_by_count": 276,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2012, cited=276) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2055555756",
@@ -145067,6 +145193,90 @@
     {
       "source": "OA_W1760280961",
       "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2038194220",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2051593024",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020443422",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1994531552",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006366823",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992386785",
+      "target": "OA_W1963489908",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2176566884",
+      "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2155303087",
+      "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073440460",
+      "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986632072",
+      "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2104820473",
+      "target": "OA_W4238270389",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2163271009",
+      "target": "OA_W4238270389",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

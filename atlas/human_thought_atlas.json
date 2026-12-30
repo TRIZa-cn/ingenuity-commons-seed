@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T07:10:40Z",
+  "generatedAt": "2026-12-30T07:21:00Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5997,
-    "totalEdges": 7722,
+    "totalNodes": 6006,
+    "totalEdges": 7731,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4255,
-    "completedRounds": 462,
-    "lastUpdatedAt": "2026-12-30T07:10:40Z"
+    "swarmNodes": 4264,
+    "completedRounds": 463,
+    "lastUpdatedAt": "2026-12-30T07:21:00Z"
   },
   "nodes": [
     {
@@ -9659,6 +9659,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1953, cited=825) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W631995869",
+      "title": "Applied imagination : principles and procedures of creative thinking",
+      "year": 1953,
+      "domain": "Systems & Standards",
+      "authors": "Alexander Faickney Osborn",
+      "doi": null,
+      "cited_by_count": 1003,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1953, cited=1,003) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W7033318409",
@@ -26082,6 +26096,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=608) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1989326931",
+      "title": "Can We Teach Children To Think Creatively?*",
+      "year": 1972,
+      "domain": "Systems & Standards",
+      "authors": "E. Paul Torrance",
+      "doi": "10.1002/j.2162-6057.1972.tb00923.x",
+      "cited_by_count": 659,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1972, cited=659) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1990451873",
       "title": "Levels of processing: A framework for memory research",
       "authors": "Fergus I. M. Craik; Robert S. Lockhart",
@@ -32596,6 +32624,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1562658656",
+      "title": "Teaching Students Through Their Individual Learning Styles: A Practical Approach",
+      "year": 1978,
+      "domain": "Systems & Standards",
+      "authors": "Rita Stafford Dunn; Kenneth Dunn",
+      "doi": null,
+      "cited_by_count": 959,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1978, cited=959) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1572586719",
       "title": "Entry Deterrence in the Ready-to-Eat Breakfast Cereal Industry",
       "year": 1978,
@@ -37755,6 +37797,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1982, cited=1,223) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2085816674",
+      "title": "Training in creative problem solving: Effects on ideation and problem finding and solving in an industrial research organization",
+      "year": 1982,
+      "domain": "Systems & Standards",
+      "authors": "Min Basadur; George Bear Graen; Stephen G. Green",
+      "doi": "10.1016/0030-5073(82)90233-1",
+      "cited_by_count": 549,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Psychology",
+      "summary": "Swarm-ingested landmark (1982, cited=549) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2087152379",
@@ -43467,6 +43523,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=556) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1984338173",
+      "title": "Service Positioning through Structural Change",
+      "year": 1987,
+      "domain": "Systems & Standards",
+      "authors": "G. Lynn Shostack",
+      "doi": "10.1177/002224298705100103",
+      "cited_by_count": 1152,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1987, cited=1,152) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1984565341",
       "title": "The vocabulary problem in human-system communication",
       "year": 1987,
@@ -46692,6 +46762,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 35,
       "summary": "Round-35 TopAncestor (Cybersecurity; OpenAlex cited_by=298); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2094358701",
+      "title": "A perspective on thinking.",
+      "year": 1989,
+      "domain": "Systems & Standards",
+      "authors": "James G. Greeno",
+      "doi": "10.1037/0003-066x.44.2.134",
+      "cited_by_count": 461,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1989, cited=461) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2101088258",
@@ -50108,6 +50192,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=12,507) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1983046674",
+      "title": "Service Breakdowns: A Study of Critical Incidents in an Airline",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Bo Edvardsson",
+      "doi": "10.1108/09564239210019450",
+      "cited_by_count": 447,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1992, cited=447) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983628095",
       "title": "Simulated Tempering: A New Monte Carlo Scheme",
       "year": 1992,
@@ -51227,6 +51325,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=1,135) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W623001696",
+      "title": "Juran on Quality by Design: The New Steps for Planning Quality into Goods and Services",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Joseph M. Juran",
+      "doi": null,
+      "cited_by_count": 1403,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Business, Management and Accounting",
+      "summary": "Swarm-ingested landmark (1992, cited=1,403) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7024500352",
       "title": "Shaping technology, building society studies in sociotechnical change",
       "year": 1992,
@@ -51336,6 +51448,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 129,
       "summary": "Round-129 TopAncestor (Computing & AI; cited_by=2,614); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1542582877",
+      "title": "In Search of Understanding: The Case for Constructivist Classrooms",
+      "year": 1993,
+      "domain": "Systems & Standards",
+      "authors": "Jacqueline Grennon Brooks; Martin G. Brooks",
+      "doi": null,
+      "cited_by_count": 2755,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Social Sciences",
+      "summary": "Swarm-ingested landmark (1993, cited=2,755) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1543868019",
@@ -142155,6 +142281,69 @@
     {
       "source": "OA_W2088593317",
       "target": "OA_W2079216472",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1542582877",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W631995869",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1562658656",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989326931",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085816674",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2094358701",
+      "target": "OA_W2154705572",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W623001696",
+      "target": "OA_W2102586032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984338173",
+      "target": "OA_W2102586032",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983046674",
+      "target": "OA_W2102586032",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

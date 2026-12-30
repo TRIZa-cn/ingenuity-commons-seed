@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T12:50:07Z",
+  "generatedAt": "2026-12-30T13:00:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6147,
-    "totalEdges": 7916,
+    "totalNodes": 6151,
+    "totalEdges": 7925,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4405,
-    "completedRounds": 480,
-    "lastUpdatedAt": "2026-12-30T12:50:07Z"
+    "swarmNodes": 4409,
+    "completedRounds": 481,
+    "lastUpdatedAt": "2026-12-30T13:00:26Z"
   },
   "nodes": [
     {
@@ -17129,6 +17129,20 @@
       "summary": "Swarm-ingested landmark (1963, cited=6,292) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W47305359",
+      "title": "Biochemical studies on adenovirus multiplication. IV. Isolation, purification, and chemical analysis of adenovirus",
+      "year": 1963,
+      "domain": "Biology & Med",
+      "authors": "Maurice Green; Magdalena Piña",
+      "doi": "10.1016/0042-6822(63)90157-0",
+      "cited_by_count": 339,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1963, cited=339) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W617322716",
       "title": "Theory of excitons",
       "year": 1963,
@@ -22720,6 +22734,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1968, cited=40,314) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2292552118",
+      "title": "Enhancement of the Infectivity of Simian Virus 40 Deoxyribonucleic Acid With Diethylaminoethyl-Dextran 2",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "authors": "James H. McCutchan; Joseph Stephen Pagano",
+      "doi": "10.1093/jnci/41.2.351",
+      "cited_by_count": 650,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1968, cited=650) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2397053285",
@@ -64388,6 +64416,20 @@
       "summary": "Round-21 TopAncestor (Computing & AI; OpenAlex cited_by=42,728); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1730861791",
+      "title": "Intensely punctate meiotic recombination in the class II region of the major histocompatibility complex",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Alec John Jeffreys; Liisa Kauppi; Rita Neumann",
+      "doi": "10.1038/ng1001-217",
+      "cited_by_count": 935,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=935) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W186268426",
       "title": "Systematic Reviews in Health Care: Meta‐Analysis in Context",
       "year": 2001,
@@ -64716,6 +64758,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 144,
       "summary": "Round-144 TopAncestor (Biology & Med; cited_by=4,938); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2005935256",
+      "title": "Linkage Disequilibrium in Humans: Models and Data",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Jonathan K. Pritchard; Molly Przeworski",
+      "doi": "10.1086/321275",
+      "cited_by_count": 1482,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=1,482) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2007767168",
@@ -145613,6 +145669,69 @@
     {
       "source": "OA_W2041765783",
       "target": "OA_W2019208665",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1642457845",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1670573097",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508985588",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005935256",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965278426",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1730861791",
+      "target": "OA_W1583476286",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1775749144",
+      "target": "OA_W1965372133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2292552118",
+      "target": "OA_W1965372133",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W47305359",
+      "target": "OA_W1965372133",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

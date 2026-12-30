@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T14:50:55Z",
+  "generatedAt": "2026-12-30T15:00:03Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6244,
-    "totalEdges": 8034,
+    "totalNodes": 6250,
+    "totalEdges": 8041,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4502,
-    "completedRounds": 492,
-    "lastUpdatedAt": "2026-12-30T14:50:55Z"
+    "swarmNodes": 4508,
+    "completedRounds": 493,
+    "lastUpdatedAt": "2026-12-30T15:00:03Z"
   },
   "nodes": [
     {
@@ -1825,6 +1825,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1929, cited=1,106) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2147699377",
+      "title": "Berechnung der Fließgrenze von Mischkristallen auf Grund der Plastizitätsbedingung für Einkristalle .",
+      "year": 1929,
+      "domain": "Chemistry & Materials",
+      "authors": "A. Reuss",
+      "doi": "10.1002/zamm.19290090104",
+      "cited_by_count": 8521,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1929, cited=8,521) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2331322161",
@@ -6278,6 +6292,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2093666824",
+      "title": "The Elastic Constants of Anisotropic Materials",
+      "year": 1946,
+      "domain": "Chemistry & Materials",
+      "authors": "R. F. S. Hearmon",
+      "doi": "10.1103/revmodphys.18.409",
+      "cited_by_count": 561,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1946, cited=561) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2343012150",
       "title": "EYE MOVEMENTS FOLLOWING STRYCHNINIZATION OF THE SUPERIOR COLLICULUS OF CATS",
       "year": 1946,
@@ -7321,6 +7349,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1949, cited=2,645) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1972510192",
+      "title": "The Variation of the Adiabatic Elastic Constants of KCl, NaCl, CuZn, Cu, and Al with Pressure to 10,000 Bars",
+      "year": 1949,
+      "domain": "Chemistry & Materials",
+      "authors": "David Lazarus",
+      "doi": "10.1103/physrev.76.545",
+      "cited_by_count": 398,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1949, cited=398) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1973736387",
@@ -8610,6 +8652,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=1,732) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1990673485",
+      "title": "CXXVIII. A theoretical derivation of the plastic properties of a polycrystalline face-centred metal",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "J.F.W. Bishop; R. Hill",
+      "doi": "10.1080/14786444108561385",
+      "cited_by_count": 971,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1951, cited=971) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1991328494",
       "title": "The Effect of a Magnetic Field on Electrons in a Periodic Potential",
       "year": 1951,
@@ -8638,6 +8694,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 30,
       "summary": "Round-30 TopAncestor (Cybersecurity; OpenAlex cited_by=14,123); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1998453954",
+      "title": "XLVI. A theory of the plastic distortion of a polycrystalline aggregate under combined stresses.",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "J.F.W. Bishop; R. Hill",
+      "doi": "10.1080/14786445108561065",
+      "cited_by_count": 1609,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1951, cited=1,609) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2000636171",
@@ -33702,6 +33772,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1977, cited=163) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2087385869",
+      "title": "The conversion of methanol and other O-compounds to hydrocarbons over zeolite catalysts",
+      "year": 1977,
+      "domain": "Chemistry & Materials",
+      "authors": "Clarence D. Chang",
+      "doi": "10.1016/0021-9517(77)90172-5",
+      "cited_by_count": 1590,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1977, cited=1,590) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090186532",
@@ -147797,6 +147881,55 @@
     {
       "source": "OA_W1976695667",
       "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087385869",
+      "target": "OA_W2079570587",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103913284",
+      "target": "OA_W2070149438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2147699377",
+      "target": "OA_W1984003326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998453954",
+      "target": "OA_W1984003326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990673485",
+      "target": "OA_W1984003326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093666824",
+      "target": "OA_W1984003326",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972510192",
+      "target": "OA_W1984003326",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

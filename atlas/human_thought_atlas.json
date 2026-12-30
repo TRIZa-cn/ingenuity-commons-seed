@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T22:30:40Z",
+  "generatedAt": "2026-12-30T22:40:26Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6472,
-    "totalEdges": 8361,
+    "totalNodes": 6483,
+    "totalEdges": 8375,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4730,
-    "completedRounds": 522,
-    "lastUpdatedAt": "2026-12-30T22:30:40Z"
+    "swarmNodes": 4741,
+    "completedRounds": 523,
+    "lastUpdatedAt": "2026-12-30T22:40:26Z"
   },
   "nodes": [
     {
@@ -498,6 +498,20 @@
       "summary": "Swarm-ingested landmark (1909, cited=60) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2158707833",
+      "title": "The morphology of the forebrain in amphibia and reptilia",
+      "year": 1910,
+      "domain": "Math & GameTheory",
+      "authors": "C. Judson Herrick",
+      "doi": "10.1002/cne.920200502",
+      "cited_by_count": 393,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1910, cited=393) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1579894740",
       "title": "The Analysis of Proteins by Determination of the Chemical Groups Characteristic of the Different Amino-Acids",
       "year": 1911,
@@ -721,6 +735,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1917, cited=616) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2034412771",
+      "title": "The forebrain of alligator mississippiensis",
+      "year": 1917,
+      "domain": "Math & GameTheory",
+      "authors": "Elizabeth Caroline Crosby",
+      "doi": "10.1002/cne.900270304",
+      "cited_by_count": 218,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1917, cited=218) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1973795823",
@@ -1040,6 +1068,20 @@
       "summary": "Swarm-ingested landmark (1923, cited=691) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2021178076",
+      "title": "Further contributions to the study of the evolution of the forebrain",
+      "year": 1923,
+      "domain": "Math & GameTheory",
+      "authors": "John Black Johnston",
+      "doi": "10.1002/cne.900350502",
+      "cited_by_count": 749,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1923, cited=749) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2031451961",
       "title": "Bakerian Lecture: The distortion of an aluminium crystal during a tensile test",
       "year": 1923,
@@ -1138,6 +1180,20 @@
       "summary": "Swarm-ingested landmark (1925, cited=2,123) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1968722545",
+      "title": "Olfactory connections in the albino rat, with special reference to the stria medullaris and the anterior commissure",
+      "year": 1925,
+      "domain": "Math & GameTheory",
+      "authors": "Elisha Stephens Gurdjian",
+      "doi": "10.1002/cne.900380202",
+      "cited_by_count": 159,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1925, cited=159) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053565514",
       "title": "Theory of Statistical Estimation",
       "year": 1925,
@@ -1179,6 +1235,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1925, cited=284) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2079916821",
+      "title": "The optic tracts and centers of the opossum. Didelphis virginiana",
+      "year": 1925,
+      "domain": "Math & GameTheory",
+      "authors": "Chiao Tsai",
+      "doi": "10.1002/cne.900390202",
+      "cited_by_count": 202,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1925, cited=202) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2090627946",
@@ -1335,6 +1405,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1926, cited=372) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2062826689",
+      "title": "On thalamic and tectal nuclei and fiber paths in the brain of the American alligator",
+      "year": 1926,
+      "domain": "Math & GameTheory",
+      "authors": "G. Carl Huber; Elizabeth Caroline Crosby",
+      "doi": "10.1002/cne.900400107",
+      "cited_by_count": 180,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1926, cited=180) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2079324866",
@@ -2291,6 +2375,20 @@
       "summary": "Swarm-ingested landmark (1931, cited=640) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2145314751",
+      "title": "The forebrain of the opossum, didelphis virginiana. Part II. Histology",
+      "year": 1931,
+      "domain": "Math & GameTheory",
+      "authors": "Y. T. Loo",
+      "doi": "10.1002/cne.900520102",
+      "cited_by_count": 247,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1931, cited=247) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2168890118",
       "title": "Potential changes in the isolated brain stem of the goldfish",
       "year": 1931,
@@ -3185,6 +3283,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1934, cited=165) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W3215599244",
+      "title": "Studies on the structure of the cerebral cortex. II. Continuation of the study of the ammonic system.",
+      "year": 1934,
+      "domain": "Math & GameTheory",
+      "authors": "R. Lorente de Nó",
+      "doi": null,
+      "cited_by_count": 2358,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1934, cited=2,358) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4252721808",
@@ -5303,6 +5415,20 @@
       "summary": "Swarm-ingested landmark (1941, cited=739) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2022265601",
+      "title": "Structure of the area striata of the cat",
+      "year": 1941,
+      "domain": "Math & GameTheory",
+      "authors": "James Lee O'Leary",
+      "doi": "10.1002/cne.900750107",
+      "cited_by_count": 274,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1941, cited=274) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2026039351",
       "title": "Dispersion and Absorption in Dielectrics I. Alternating Current Characteristics",
       "year": 1941,
@@ -5343,6 +5469,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1941, cited=201) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2077285296",
+      "title": "Thalamo‐cortical connections of the rat's brain",
+      "year": 1941,
+      "domain": "Math & GameTheory",
+      "authors": "Karl Spencer Lashley",
+      "doi": "10.1002/cne.900750105",
+      "cited_by_count": 192,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1941, cited=192) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2084312524",
@@ -6738,6 +6878,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1946, cited=275) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2397012828",
+      "title": "Accurate placement of minute lesions in the brain of the albino rat.",
+      "year": 1946,
+      "domain": "Math & GameTheory",
+      "authors": "Wendell J. S. Krieg",
+      "doi": null,
+      "cited_by_count": 178,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1946, cited=178) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2404097658",
@@ -153278,6 +153432,104 @@
     {
       "source": "OA_W2055851003",
       "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021178076",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158707833",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034412771",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079916821",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062826689",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968722545",
+      "target": "OA_W2012600555",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2316564661",
+      "target": "OA_W3089552053",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2171369888",
+      "target": "OA_W3089552053",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3215599244",
+      "target": "OA_W2019402991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021178076",
+      "target": "OA_W2019402991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022265601",
+      "target": "OA_W2019402991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2145314751",
+      "target": "OA_W2019402991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077285296",
+      "target": "OA_W2019402991",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2397012828",
+      "target": "OA_W2019402991",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

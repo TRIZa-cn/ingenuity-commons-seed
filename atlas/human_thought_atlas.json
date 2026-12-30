@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T03:50:52Z",
+  "generatedAt": "2026-12-30T04:00:24Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5868,
-    "totalEdges": 7530,
+    "totalNodes": 5872,
+    "totalEdges": 7541,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4126,
-    "completedRounds": 443,
-    "lastUpdatedAt": "2026-12-30T03:50:52Z"
+    "swarmNodes": 4130,
+    "completedRounds": 444,
+    "lastUpdatedAt": "2026-12-30T04:00:24Z"
   },
   "nodes": [
     {
@@ -9628,6 +9628,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=124) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2002107072",
+      "title": "LONE AURICULAR FIBRILLATION",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "William Evans; Peter Swann",
+      "doi": "10.1136/hrt.16.2.189",
+      "cited_by_count": 253,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=253) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2013183591",
       "title": "Aging Changes in the Human Sinoatrial Node",
       "year": 1954,
@@ -12566,6 +12580,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemical Engineering",
       "summary": "Swarm-ingested landmark (1959, cited=156) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2055366521",
+      "title": "Atrial fibrillation as a self-sustaining arrhythmia independent of focal discharge",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "Gordon Kenneth Moe; J.A. Abildskov",
+      "doi": "10.1016/0002-8703(59)90274-1",
+      "cited_by_count": 1118,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1959, cited=1,118) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2055898626",
@@ -19660,6 +19688,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=291) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2049089672",
+      "title": "Extension of Panum’s Fusional Area in Binocularly Stabilized Vision",
+      "year": 1967,
+      "domain": "Math & GameTheory",
+      "authors": "Derek H. Fender; Béla Julesz",
+      "doi": "10.1364/josa.57.000819",
+      "cited_by_count": 349,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1967, cited=349) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2049266244",
       "title": "THE SPACES $ BV$ AND QUASILINEAR EQUATIONS",
       "year": 1967,
@@ -20264,6 +20306,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Psychology",
       "summary": "Swarm-ingested landmark (1968, cited=1,023) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1494482350",
+      "title": "Systems and transforms with applications in optics",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "authors": "Athanasios Papoulis",
+      "doi": null,
+      "cited_by_count": 1006,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1968, cited=1,006) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1514274214",
@@ -139005,6 +139061,83 @@
     {
       "source": "OA_W1993255105",
       "target": "OA_W2008317504",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1999908130",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047496335",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1494482350",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1248929600",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964415410",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049089672",
+      "target": "OA_W1995756857",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055366521",
+      "target": "OA_W2133916744",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2341753595",
+      "target": "OA_W2133916744",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069427018",
+      "target": "OA_W2133916744",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2399565558",
+      "target": "OA_W2133916744",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002107072",
+      "target": "OA_W2133916744",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

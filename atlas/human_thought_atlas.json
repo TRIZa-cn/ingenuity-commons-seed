@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T21:10:12Z",
+  "generatedAt": "2026-12-30T21:20:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6403,
-    "totalEdges": 8263,
+    "totalNodes": 6412,
+    "totalEdges": 8275,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4661,
-    "completedRounds": 514,
-    "lastUpdatedAt": "2026-12-30T21:10:12Z"
+    "swarmNodes": 4670,
+    "completedRounds": 515,
+    "lastUpdatedAt": "2026-12-30T21:20:25Z"
   },
   "nodes": [
     {
@@ -1542,6 +1542,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1927, cited=1,478) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2012600555",
+      "title": "The diencephalon of the albino rat. Studies on the brain of the rat. No. 2",
+      "year": 1927,
+      "domain": "Math & GameTheory",
+      "authors": "Elisha Stephens Gurdjian",
+      "doi": "10.1002/cne.900430102",
+      "cited_by_count": 497,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1927, cited=497) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2033442452",
@@ -6446,6 +6460,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=311) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2019402991",
+      "title": "Connections of the cerebral cortex. I. The albino rat. A. Topography of the cortical areas",
+      "year": 1946,
+      "domain": "Math & GameTheory",
+      "authors": "Wendell J. S. Krieg",
+      "doi": "10.1002/cne.900840205",
+      "cited_by_count": 1057,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1946, cited=1,057) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2021179524",
       "title": "A Current Distribution for Broadside Arrays Which Optimizes the Relationship between Beam Width and Side-Lobe Level",
       "year": 1946,
@@ -6528,6 +6556,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1946, cited=349) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2082281194",
+      "title": "Connections of the cerebral cortex. I. The albino rat. B. Structure of the cortical areas",
+      "year": 1946,
+      "domain": "Math & GameTheory",
+      "authors": "Wendell J. S. Krieg",
+      "doi": "10.1002/cne.900840302",
+      "cited_by_count": 462,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1946, cited=462) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2088860967",
@@ -7868,6 +7910,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1949, cited=1,480) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2056596865",
+      "title": "Organization of the mammalian thalamus and its relationships to the cerebral cortex",
+      "year": 1949,
+      "domain": "Math & GameTheory",
+      "authors": "Jerzy E. Rose; Clinton N. Woolsey",
+      "doi": "10.1016/0013-4694(49)90212-6",
+      "cited_by_count": 268,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1949, cited=268) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2060066782",
@@ -11378,6 +11434,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1954, cited=334) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2078251990",
+      "title": "Efferent connections of the striate cortex in the albino rat",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Walle J. H. Nauta; Verena M. Bucher",
+      "doi": "10.1002/cne.901000203",
+      "cited_by_count": 269,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1954, cited=269) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2078396157",
@@ -14895,6 +14965,20 @@
       "summary": "Swarm-ingested landmark (1959, cited=180) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3089552053",
+      "title": "VARIABLE METRIC METHOD FOR MINIMIZATION",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "William C. Davidon",
+      "doi": "10.2172/4252678",
+      "cited_by_count": 485,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1959, cited=485) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W3126561637",
       "title": "Optimal asymptotic tests of composite hypotheses",
       "year": 1959,
@@ -17555,6 +17639,20 @@
       "summary": "Swarm-ingested landmark (1962, cited=316) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W7093361167",
+      "title": "Matrix Iterative Analysis",
+      "year": 1962,
+      "domain": "Math & GameTheory",
+      "authors": "VARGA Richard S.",
+      "doi": "10.71655/uvcibv.t0jsp-9vr08",
+      "cited_by_count": 877,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1962, cited=877) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W72652670",
       "title": "The Properties and Problems of T Tauri Stars and Related Objects",
       "year": 1962,
@@ -17824,6 +17922,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1963, cited=228) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976464801",
+      "title": "Numerical Solution of Systems of Nonlinear Equations",
+      "year": 1963,
+      "domain": "Math & GameTheory",
+      "authors": "Ferdinand Freudenstein; Bernhard Wilhelm Roth",
+      "doi": "10.1145/321186.321200",
+      "cited_by_count": 154,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1963, cited=154) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977432015",
@@ -20491,6 +20603,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1965, cited=3,504) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2145045474",
+      "title": "A Method for Minimizing a Sum of Squares of Non-Linear Functions Without Calculating Derivatives",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "M. J. D. Powell",
+      "doi": "10.1093/comjnl/7.4.303",
+      "cited_by_count": 812,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1965, cited=812) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2145520874",
@@ -151626,6 +151752,90 @@
     {
       "source": "OA_W2053396666",
       "target": "OA_W2006903713",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114013702",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022772618",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7093361167",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2145045474",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3089552053",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976464801",
+      "target": "OA_W1977822596",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2019402991",
+      "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012600555",
+      "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2082281194",
+      "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093299029",
+      "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2078251990",
+      "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2056596865",
+      "target": "OA_W2167181852",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

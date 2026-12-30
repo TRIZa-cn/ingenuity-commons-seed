@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T00:19:50Z",
+  "generatedAt": "2026-12-30T00:30:29Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5716,
-    "totalEdges": 7316,
+    "totalNodes": 5724,
+    "totalEdges": 7331,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3974,
-    "completedRounds": 422,
-    "lastUpdatedAt": "2026-12-30T00:19:50Z"
+    "swarmNodes": 3982,
+    "completedRounds": 423,
+    "lastUpdatedAt": "2026-12-30T00:30:29Z"
   },
   "nodes": [
     {
@@ -7460,6 +7460,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1951, cited=331,584) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1965571863",
+      "title": "The growth of crystals and the equilibrium structure of their surfaces",
+      "year": 1951,
+      "domain": "Physics",
+      "authors": "W. K. Burton; N. Cabrera; Frederick Charles Frank",
+      "doi": "10.1098/rsta.1951.0006",
+      "cited_by_count": 6450,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1951, cited=6,450) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1977402675",
@@ -17420,6 +17434,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1966, cited=333) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2008317504",
+      "title": "Absence of Ferromagnetism or Antiferromagnetism in One- or Two-Dimensional Isotropic Heisenberg Models",
+      "year": 1966,
+      "domain": "Physics",
+      "authors": "N. David Mermin; H. Wagner",
+      "doi": "10.1103/physrevlett.17.1133",
+      "cited_by_count": 10304,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1966, cited=10,304) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013243898",
@@ -27810,6 +27838,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=758); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1529364542",
+      "title": "Growth on imperfect crystal faces",
+      "year": 1976,
+      "domain": "Physics",
+      "authors": "George H. Gilmer",
+      "doi": "10.1016/0022-0248(76)90209-8",
+      "cited_by_count": 177,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1976, cited=177) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1535347731",
       "title": "Coroutines and networks of parallel processes",
       "year": 1976,
@@ -29874,6 +29916,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 50,
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=538); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1498328260",
+      "title": "Crystal growth kinetics in (GaAs)n−(AlAs)m superlattices deposited by molecular beam epitaxy",
+      "year": 1978,
+      "domain": "Physics",
+      "authors": "Pierre M. Petroff; Arthur C. Gossard; W. Wiegmann; A. Savage",
+      "doi": "10.1016/0022-0248(78)90321-4",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1978, cited=157) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W150223756",
@@ -39431,6 +39487,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1986, cited=2,555) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2014094922",
+      "title": "Electron correlation in semiconductors and insulators: Band gaps and quasiparticle energies",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Mark S. Hybertsen; Steven G. Louie",
+      "doi": "10.1103/physrevb.34.5390",
+      "cited_by_count": 4490,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=4,490) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2016088184",
@@ -56511,6 +56581,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=1,737) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1992330719",
+      "title": "Electronic and magnetic properties of nanographite ribbons",
+      "year": 1999,
+      "domain": "Physics",
+      "authors": "Katsunori Wakabayashi; Mitsutaka Fujita; Hiroshi Ajiki; Manfred Sigrist",
+      "doi": "10.1103/physrevb.59.8271",
+      "cited_by_count": 1384,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1999, cited=1,384) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1992554273",
       "title": "Treating anxiety disorders in children with group cognitive-behavioral therapy: A randomized clinical trial.",
       "year": 1999,
@@ -60234,6 +60318,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 128,
       "summary": "Round-128 TopAncestor (Computing & AI; cited_by=304); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2021867088",
+      "title": "Ferromagnetism in one-dimensional monatomic metal chains",
+      "year": 2002,
+      "domain": "Physics",
+      "authors": "Pietro Gambardella; A. Dallmeyer; Kalobaran Maiti; M. C. Malagoli; Wolfgang Eberhardt",
+      "doi": "10.1038/416301a",
+      "cited_by_count": 974,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2002, cited=974) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021881716",
@@ -64556,6 +64654,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 38,
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=691); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2030628997",
+      "title": "Half-metallic graphene nanoribbons",
+      "year": 2006,
+      "domain": "Physics",
+      "authors": "Young‐Woo Son; Marvin Lou Cohen; Steven G. Louie",
+      "doi": "10.1038/nature05180",
+      "cited_by_count": 4482,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (2006, cited=4,482) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2031743861",
@@ -135379,6 +135491,111 @@
     {
       "source": "OA_W1515180657",
       "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978553093",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2179731956",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148132004",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020725861",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050334794",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2101088258",
+      "target": "OA_W2054388650",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008317504",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014094922",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030628997",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1491016379",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992330719",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021867088",
+      "target": "OA_W1983208835",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965571863",
+      "target": "OA_W1983421851",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529364542",
+      "target": "OA_W1983421851",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1498328260",
+      "target": "OA_W1983421851",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

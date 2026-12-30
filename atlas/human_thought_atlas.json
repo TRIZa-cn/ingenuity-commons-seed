@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T05:30:36Z",
+  "generatedAt": "2026-12-30T05:40:55Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5920,
-    "totalEdges": 7606,
+    "totalNodes": 5928,
+    "totalEdges": 7618,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4178,
-    "completedRounds": 452,
-    "lastUpdatedAt": "2026-12-30T05:30:36Z"
+    "swarmNodes": 4186,
+    "completedRounds": 453,
+    "lastUpdatedAt": "2026-12-30T05:40:55Z"
   },
   "nodes": [
     {
@@ -50401,6 +50401,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=234) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W4292106049",
+      "title": "TCP Extensions for High Performance",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Van L. Jacobson; Robert T. Braden; D. Borman",
+      "doi": "10.17487/rfc1323",
+      "cited_by_count": 1135,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=1,135) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W7024500352",
       "title": "Shaping technology, building society studies in sociotechnical change",
       "year": 1992,
@@ -52641,6 +52655,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1994, cited=761) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W4238270389",
+      "title": "A generalized processor sharing approach to flow control in integrated services networks: the multiple node case",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Abhay K. Parekh; Robert G. Gallager",
+      "doi": "10.1109/90.298432",
+      "cited_by_count": 986,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1994, cited=986) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4239779753",
@@ -57399,6 +57427,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1998, cited=2,696) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1675339804",
+      "title": "NTRU: A ring-based public key cryptosystem",
+      "year": 1998,
+      "domain": "Systems & Standards",
+      "authors": "Jeffrey Hoffstein; Jill C. Pipher; Joseph H. Silverman",
+      "doi": "10.1007/bfb0054868",
+      "cited_by_count": 2557,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1998, cited=2,557) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1758624913",
@@ -63847,6 +63889,20 @@
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,176); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1836039892",
+      "title": "Very Compact FPGA Implementation of the AES Algorithm",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Paweł Chodowiec; Kris Gaj",
+      "doi": "10.1007/978-3-540-45238-6_26",
+      "cited_by_count": 369,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=369) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1867902620",
       "title": "HighSpeed TCP for Large Congestion Windows",
       "year": 2003,
@@ -64167,6 +64223,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (2003, cited=1,755) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2036534296",
+      "title": "The blocker tag: selective blocking of RFID tags for consumer privacy",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Ari Juels; Ronald L. Rivest; Michael Szydlo",
+      "doi": "10.1145/948109.948126",
+      "cited_by_count": 884,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=884) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2037520542",
@@ -64647,6 +64717,20 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=405); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2167654758",
+      "title": "RFID Systems and Security and Privacy Implications",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Sanjay Emani Sarma; Stephen A. Weis; Daniel W. Engels",
+      "doi": "10.1007/3-540-36400-5_33",
+      "cited_by_count": 616,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=616) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2169347809",
       "title": "Statistical process monitoring: basics and beyond",
       "authors": "Si-Zhao Joe Qin",
@@ -64690,6 +64774,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 37,
       "summary": "Round-37 TopAncestor (Cybersecurity; OpenAlex cited_by=726); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W4235547147",
+      "title": "RFID Handbook: Fundamentals and Applications in Contactless Smart Cards and Identification",
+      "year": 2003,
+      "domain": "Systems & Standards",
+      "authors": "Klaus Finkenzeller",
+      "doi": "10.1002/0470868023",
+      "cited_by_count": 3231,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2003, cited=3,231) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4238584892",
@@ -65457,6 +65555,20 @@
       "submitted_by": "v-58ef3f30",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (2004, cited=421) via v-58ef3f30."
+    },
+    {
+      "id": "OA_W2112137829",
+      "title": "Security and Privacy Aspects of Low-Cost Radio Frequency Identification Systems",
+      "year": 2004,
+      "domain": "Systems & Standards",
+      "authors": "Stephen A. Weis; Sanjay Emani Sarma; Ronald L. Rivest; Daniel W. Engels",
+      "doi": "10.1007/978-3-540-39881-3_18",
+      "cited_by_count": 1333,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2004, cited=1,333) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2112422413",
@@ -140265,6 +140377,90 @@
     {
       "source": "OA_W4210768801",
       "target": "OA_W2153624323",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2158733823",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4231918747",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073440460",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4239779753",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4292106049",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4238270389",
+      "target": "OA_W2117264435",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4235547147",
+      "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1675339804",
+      "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2112137829",
+      "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036534296",
+      "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2167654758",
+      "target": "OA_W1514141030",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1836039892",
+      "target": "OA_W1514141030",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T21:20:25Z",
+  "generatedAt": "2026-12-30T21:30:39Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6412,
-    "totalEdges": 8275,
+    "totalNodes": 6421,
+    "totalEdges": 8292,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4670,
-    "completedRounds": 515,
-    "lastUpdatedAt": "2026-12-30T21:20:25Z"
+    "swarmNodes": 4679,
+    "completedRounds": 516,
+    "lastUpdatedAt": "2026-12-30T21:30:39Z"
   },
   "nodes": [
     {
@@ -6894,6 +6894,20 @@
       "summary": "Swarm-ingested landmark (1947, cited=7,060) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2029526589",
+      "title": "Surface States and Rectification at a Metal Semi-Conductor Contact",
+      "year": 1947,
+      "domain": "Physics",
+      "authors": "J. Bardeen",
+      "doi": "10.1103/physrev.71.717",
+      "cited_by_count": 2774,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1947, cited=2,774) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2045472305",
       "title": "Some remarks on the theory of graphs",
       "year": 1947,
@@ -8276,6 +8290,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1950, cited=1,516) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1497296005",
+      "title": "Electrons and Holes in Semiconductors with Applications to Transistor Electronics",
+      "year": 1950,
+      "domain": "Physics",
+      "authors": "W. Shockley",
+      "doi": null,
+      "cited_by_count": 901,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1950, cited=901) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1554289400",
@@ -9896,6 +9924,20 @@
       "summary": "Auto-crawled Round-10 foundational ancestor (Computing & AI; cited_by=89); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2055309078",
+      "title": "Statistics of the Recombinations of Holes and Electrons",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "W. Shockley; W. T. Read",
+      "doi": "10.1103/physrev.87.835",
+      "cited_by_count": 9143,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1952, cited=9,143) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2056653303",
       "title": "On the Theory of Dynamic Programming",
       "year": 1952,
@@ -9995,6 +10037,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1952, cited=162) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2087977424",
+      "title": "Interpretation of the de Haas-van Alphen effect",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "Lars Onsager",
+      "doi": "10.1080/14786440908521019",
+      "cited_by_count": 854,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1952, cited=854) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2088593317",
@@ -11800,6 +11856,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=225) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1968051875",
+      "title": "Calculation of the Space Charge, Electric Field, and Free Carrier Concentration at the Surface of a Semiconductor",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "Robert H. Kingston; S. F. Neustadter",
+      "doi": "10.1063/1.1722077",
+      "cited_by_count": 433,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1955, cited=433) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970533835",
       "title": "An Analysis of Perceptual Confusions Among Some English Consonants",
       "authors": "George Armitage Miller; Patricia E. Nicely",
@@ -11898,6 +11968,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1955, cited=1,478) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1998056920",
+      "title": "The General Motion of Conduction Electrons in a Uniform Magnetic Field, with Application to the Diamagnetism of Metals",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "Philip G. Harper",
+      "doi": "10.1088/0370-1298/68/10/305",
+      "cited_by_count": 281,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1955, cited=281) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2003662390",
@@ -12027,6 +12111,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1955, cited=176) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2039730104",
+      "title": "Physical Theory of Semiconductor Surfaces",
+      "year": 1955,
+      "domain": "Physics",
+      "authors": "C. G. B. Garrett; W. H. Brattain",
+      "doi": "10.1103/physrev.99.376",
+      "cited_by_count": 647,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1955, cited=647) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2057870893",
@@ -12961,6 +13059,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=2,264) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2224635334",
+      "title": "Quantum Theory of Cyclotron Resonance in Semiconductors: General Theory",
+      "year": 1956,
+      "domain": "Physics",
+      "authors": "J. M. Luttinger",
+      "doi": "10.1103/physrev.102.1030",
+      "cited_by_count": 2621,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1956, cited=2,621) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2230232462",
       "title": "Structure of the Proton",
       "authors": "E. E. Chambers; Robert Hofstadter",
@@ -13586,6 +13698,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1957, cited=887) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2084465580",
+      "title": "Carrier Generation and Recombination in P-N Junctions and P-N Junction Characteristics",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "Chih‐Tang Sah; Robert N. Noyce; W. Shockley",
+      "doi": "10.1109/jrproc.1957.278528",
+      "cited_by_count": 2727,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1957, cited=2,727) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2096105657",
@@ -151836,6 +151962,125 @@
     {
       "source": "OA_W2056596865",
       "target": "OA_W2167181852",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018763953",
+      "target": "OA_W2040913222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2076234781",
+      "target": "OA_W2040913222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984781886",
+      "target": "OA_W2040913222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020875223",
+      "target": "OA_W2040913222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2001559653",
+      "target": "OA_W2040913222",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026237155",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984839087",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2224635334",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986508321",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087977424",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998056920",
+      "target": "OA_W1991855909",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055309078",
+      "target": "OA_W2036293827",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029526589",
+      "target": "OA_W2036293827",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2084465580",
+      "target": "OA_W2036293827",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1497296005",
+      "target": "OA_W2036293827",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2039730104",
+      "target": "OA_W2036293827",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1968051875",
+      "target": "OA_W2036293827",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

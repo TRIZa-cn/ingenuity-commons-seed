@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T01:19:31Z",
+  "generatedAt": "2026-12-30T01:30:28Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5757,
-    "totalEdges": 7386,
+    "totalNodes": 5767,
+    "totalEdges": 7397,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4015,
-    "completedRounds": 428,
-    "lastUpdatedAt": "2026-12-30T01:19:31Z"
+    "swarmNodes": 4025,
+    "completedRounds": 429,
+    "lastUpdatedAt": "2026-12-30T01:30:28Z"
   },
   "nodes": [
     {
@@ -15467,6 +15467,20 @@
       "summary": "Swarm-ingested landmark (1964, cited=615) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1988931901",
+      "title": "Rare gases in the chondrite Renazzo",
+      "year": 1964,
+      "domain": "Chemistry & Materials",
+      "authors": "John Hamilton Reynolds; G. Turner",
+      "doi": "10.1029/jz069i015p03263",
+      "cited_by_count": 317,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1964, cited=317) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1994743625",
       "title": "THE SUPPRESSION OF ARRHYTHMIAS BY ARTIFICIAL PACEMAKING",
       "year": 1964,
@@ -21878,6 +21892,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=413) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2026774609",
+      "title": "Noble gases in carbonaceous chondrites",
+      "year": 1970,
+      "domain": "Chemistry & Materials",
+      "authors": "Emanuel Mazor; Dieter Heymann; Edward Anders",
+      "doi": "10.1016/0016-7037(70)90031-1",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1970, cited=443) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2031498913",
       "title": "Thin Film Phenomena",
       "year": 1970,
@@ -22769,6 +22797,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1971, cited=288) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1980448959",
+      "title": "Lunar chronology and evolution from RbSr studies of Apollo 11 and 12 samples",
+      "year": 1971,
+      "domain": "Chemistry & Materials",
+      "authors": "Dimitri A. Papanastassiou; Gerald J. Wasserburg",
+      "doi": "10.1016/0012-821x(71)90139-7",
+      "cited_by_count": 224,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1971, cited=224) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982387893",
@@ -23725,6 +23767,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1972, cited=2,111) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1595370171",
+      "title": "TRAPPED SOLAR WIND NOBLE GASES IN APOLLO 12 LUNAR FINES 12001 AND APOLLO 11 BRECCIA 10046.",
+      "year": 1972,
+      "domain": "Chemistry & Materials",
+      "authors": "P. Eberhardt; J. Geiss; Hans Anton Graf; N. Groegler; Mendia",
+      "doi": null,
+      "cited_by_count": 215,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1972, cited=215) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1675757446",
@@ -24891,6 +24947,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=513) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1967822922",
+      "title": "Organic Compounds in Meteorites",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "Edward Anders; Ryoichi Hayatsu; Martin H. Studier",
+      "doi": "10.1126/science.182.4114.781",
+      "cited_by_count": 242,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1973, cited=242) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1967829443",
       "title": "The Logic of Animal Conflict",
       "authors": "John Maynard Smith; George Price",
@@ -24905,6 +24975,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 40,
       "summary": "Round-40 TopAncestor (Math & GameTheory; OpenAlex cited_by=7,627); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1970203885",
+      "title": "A Component of Primitive Nuclear Composition in Carbonaceous Meteorites",
+      "year": 1973,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Norman Clayton; Lawrence Grossman; T. K. Mayeda",
+      "doi": "10.1126/science.182.4111.485",
+      "cited_by_count": 936,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Earth and Planetary Sciences",
+      "summary": "Swarm-ingested landmark (1973, cited=936) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1970406880",
@@ -30332,6 +30416,20 @@
       "summary": "Swarm-ingested landmark (1978, cited=733) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1972334364",
+      "title": "Silicalite, a new hydrophobic crystalline silica molecular sieve",
+      "year": 1978,
+      "domain": "Chemistry & Materials",
+      "authors": "Edith M. Flanigen; J. M. Bennett; Robert W. Grose; Jayson Cohen; Regan L. Patton",
+      "doi": "10.1038/271512a0",
+      "cited_by_count": 1472,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1978, cited=1,472) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1972897119",
       "title": "New Parallel-Sorting Schemes",
       "year": 1978,
@@ -31699,6 +31797,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1979, cited=2,282) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2023182525",
+      "title": "Silicalite-2, a silica analogue of the aluminosilicate zeolite ZSM-11",
+      "year": 1979,
+      "domain": "Chemistry & Materials",
+      "authors": "David M. Bibby; Neil Brennan Milestone; Laurence P. Aldridge",
+      "doi": "10.1038/280664a0",
+      "cited_by_count": 169,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1979, cited=169) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2028211630",
@@ -36507,6 +36619,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=783) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2042272880",
+      "title": "Method for the calculation of effective pore size distribution in molecular sieve carbon.",
+      "year": 1983,
+      "domain": "Chemistry & Materials",
+      "authors": "Géza Horváth; Kunitaro Kawazoe",
+      "doi": "10.1252/jcej.16.470",
+      "cited_by_count": 2209,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1983, cited=2,209) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2042425292",
       "title": "A Process Model of Internal Corporate Venturing in the Diversified Major Firm",
       "year": 1983,
@@ -38140,6 +38266,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1985, cited=748) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1987116946",
+      "title": "Synthesis of silica-sodalite from non-aqueous systems",
+      "year": 1985,
+      "domain": "Chemistry & Materials",
+      "authors": "David M. Bibby; M. P. Dale",
+      "doi": "10.1038/317157a0",
+      "cited_by_count": 425,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1985, cited=425) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1991794210",
@@ -136443,6 +136583,83 @@
     {
       "source": "OA_W2011389479",
       "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042272880",
+      "target": "OA_W2076581609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1975190552",
+      "target": "OA_W2076581609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972334364",
+      "target": "OA_W2076581609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1987116946",
+      "target": "OA_W2076581609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023182525",
+      "target": "OA_W2076581609",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1970203885",
+      "target": "OA_W2039654385",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026774609",
+      "target": "OA_W2039654385",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1988931901",
+      "target": "OA_W2039654385",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967822922",
+      "target": "OA_W2039654385",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1980448959",
+      "target": "OA_W2039654385",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1595370171",
+      "target": "OA_W2039654385",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

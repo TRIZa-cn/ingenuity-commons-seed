@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T06:50:01Z",
+  "generatedAt": "2026-12-30T07:00:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5979,
-    "totalEdges": 7698,
+    "totalNodes": 5989,
+    "totalEdges": 7710,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4237,
-    "completedRounds": 460,
-    "lastUpdatedAt": "2026-12-30T06:50:01Z"
+    "swarmNodes": 4247,
+    "completedRounds": 461,
+    "lastUpdatedAt": "2026-12-30T07:00:40Z"
   },
   "nodes": [
     {
@@ -1501,6 +1501,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1928, cited=75) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1663839511",
+      "title": "Über das Paulische Äquivalenzverbot",
+      "year": 1928,
+      "domain": "Physics",
+      "authors": "P. Jordan; Eugene Paul Wigner",
+      "doi": "10.1007/bf01331938",
+      "cited_by_count": 3912,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1928, cited=3,912) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2016280381",
@@ -12136,6 +12150,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=1,994) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1982358147",
+      "title": "On a new method in the theory of superconductivity",
+      "year": 1958,
+      "domain": "Physics",
+      "authors": "Nikolaĭ Nikolaevich Bogolyubov",
+      "doi": "10.1007/bf02745585",
+      "cited_by_count": 1235,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1958, cited=1,235) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983449598",
       "title": "Programming of Economic Lot Sizes",
       "year": 1958,
@@ -12250,6 +12278,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1958, cited=344) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2015686922",
+      "title": "Random-Phase Approximation in the Theory of Superconductivity",
+      "year": 1958,
+      "domain": "Physics",
+      "authors": "Philip Warren Anderson",
+      "doi": "10.1103/physrev.112.1900",
+      "cited_by_count": 1656,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1958, cited=1,656) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2017470279",
@@ -15822,6 +15864,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1963, cited=5,107) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1982250981",
+      "title": "Dimer Statistics and Phase Transitions",
+      "year": 1963,
+      "domain": "Physics",
+      "authors": "Piet Kasteleyn",
+      "doi": "10.1063/1.1703953",
+      "cited_by_count": 1123,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1963, cited=1,123) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1983272724",
@@ -38594,6 +38650,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=348) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2005798029",
+      "title": "Scanning tunneling microscopy",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Gerd K. Binnig; Heinrich Rohrer",
+      "doi": "10.1016/0039-6028(83)90716-1",
+      "cited_by_count": 1727,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=1,727) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2008054800",
       "title": "Absorption and noise in cesium iodide x‐ray image intensifiers",
       "year": 1983,
@@ -38927,6 +38997,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1983, cited=1,005) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2067326868",
+      "title": "7 × 7 Reconstruction on Si(111) Resolved in Real Space",
+      "year": 1983,
+      "domain": "Physics",
+      "authors": "Gerd K. Binnig; Heinrich Rohrer; Ch. Gerber; E. Weibel",
+      "doi": "10.1103/physrevlett.50.120",
+      "cited_by_count": 2643,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1983, cited=2,643) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2067656744",
@@ -41932,6 +42016,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=1,121) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1989336153",
+      "title": "Atomic-Resolution Microscopy in Water",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Richard G. Sonnenfeld; Paul K. Hansma",
+      "doi": "10.1126/science.232.4747.211",
+      "cited_by_count": 567,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=567) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1989665315",
       "title": "The Family History Approach to Diagnosis: How Useful Is It?",
       "year": 1986,
@@ -42177,6 +42275,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=4,490) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2015966645",
+      "title": "Tunneling microscopy of graphite in air",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Sang-Il Park; C. F. Quate",
+      "doi": "10.1063/1.96968",
+      "cited_by_count": 323,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=323) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2016088184",
       "title": "Two-layer organic photovoltaic cell",
       "year": 1986,
@@ -42251,6 +42363,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1986, cited=173) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2026001058",
+      "title": "Scanning tunneling microscope combined with a scanning electron microscope",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Ch. Gerber; Gerd K. Binnig; Harald Fuchs; Othmar Marti; Heinrich Rohrer",
+      "doi": "10.1063/1.1138973",
+      "cited_by_count": 279,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=279) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2029793661",
@@ -42653,6 +42779,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1986, cited=194) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3150248096",
+      "title": "Atomic Force Microscope",
+      "year": 1986,
+      "domain": "Physics",
+      "authors": "Gerd K. Binnig; C. F. Quate; Ch. Gerber",
+      "doi": "10.1103/physrevlett.56.930",
+      "cited_by_count": 20124,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1986, cited=20,124) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W36187607",
@@ -141735,6 +141875,90 @@
     {
       "source": "OA_W1913505164",
       "target": "OA_W2036534296",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3150248096",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067326868",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005798029",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989336153",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015966645",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026001058",
+      "target": "OA_W2019905013",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014437371",
+      "target": "OA_W2021912944",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074670256",
+      "target": "OA_W2021912944",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1663839511",
+      "target": "OA_W2021912944",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2015686922",
+      "target": "OA_W2021912944",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982358147",
+      "target": "OA_W2021912944",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982250981",
+      "target": "OA_W2021912944",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

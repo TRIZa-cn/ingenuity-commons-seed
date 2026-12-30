@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T22:21:04Z",
+  "generatedAt": "2026-12-30T22:30:40Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6463,
-    "totalEdges": 8349,
+    "totalNodes": 6472,
+    "totalEdges": 8361,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4721,
-    "completedRounds": 521,
-    "lastUpdatedAt": "2026-12-30T22:21:04Z"
+    "swarmNodes": 4730,
+    "completedRounds": 522,
+    "lastUpdatedAt": "2026-12-30T22:30:40Z"
   },
   "nodes": [
     {
@@ -8066,6 +8066,20 @@
       "summary": "Swarm-ingested landmark (1949, cited=1,331) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2062624166",
+      "title": "The Theory ofp-nJunctions in Semiconductors andp-nJunction Transistors",
+      "year": 1949,
+      "domain": "Physics",
+      "authors": "W. Shockley",
+      "doi": "10.1002/j.1538-7305.1949.tb03645.x",
+      "cited_by_count": 2955,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1949, cited=2,955) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2066406674",
       "title": "A Phenomenological Theory of Sintering",
       "year": 1949,
@@ -10305,6 +10319,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=2,171) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2146890124",
+      "title": "Electron-Hole Recombination in Germanium",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "R. N. Hall",
+      "doi": "10.1103/physrev.87.387",
+      "cited_by_count": 3620,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1952, cited=3,620) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2152164341",
       "title": "THE PERIPHERAL ORIGIN OF NERVOUS ACTIVITY IN THE VISUAL SYSTEM",
       "year": 1952,
@@ -11376,6 +11404,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1954, cited=194) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1996214499",
+      "title": "Avalanche Breakdown in Silicon",
+      "year": 1954,
+      "domain": "Physics",
+      "authors": "Kenneth G. Mckay",
+      "doi": "10.1103/physrev.94.877",
+      "cited_by_count": 585,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1954, cited=585) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1996622306",
@@ -13013,6 +13055,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=1,516) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2055851003",
+      "title": "Diffused Emitter and Base Silicon Transistors",
+      "year": 1956,
+      "domain": "Physics",
+      "authors": "M. Tanenbaum; D. E. Thomas",
+      "doi": "10.1002/j.1538-7305.1956.tb02371.x",
+      "cited_by_count": 536,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1956, cited=536) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2056871913",
       "title": "A CENTRAL LIMIT THEOREM AND A STRONG MIXING CONDITION",
       "year": 1956,
@@ -14094,6 +14150,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1957, cited=4,436) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W577286",
+      "title": "Percolation processes: II. The connective constant",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "J. M. Hammersley",
+      "doi": "10.1017/s0305004100032692",
+      "cited_by_count": 506,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1957, cited=506) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1497174676",
@@ -16375,6 +16445,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=3,392) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W43495766",
+      "title": "Double-time Green functions in statistical physics",
+      "year": 1960,
+      "domain": "Physics",
+      "authors": "D. N. Zubarev",
+      "doi": "10.3367/ufnr.0071.196005c.0071",
+      "cited_by_count": 1512,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1960, cited=1,512) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W655029522",
       "title": "Isotope effects on reaction rates",
       "year": 1960,
@@ -16457,6 +16541,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1961, cited=247) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1593893238",
+      "title": "Theory of Impurity Band Conduction in Semiconductors: An Approach to Random Lattice Problem",
+      "year": 1961,
+      "domain": "Physics",
+      "authors": "武生 松原; Yutaka Toyozawa",
+      "doi": "10.1143/ptp.26.739",
+      "cited_by_count": 318,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1961, cited=318) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1642453095",
@@ -22535,6 +22633,20 @@
       "submitted_by": "v-3984f114",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1967, cited=362) via v-3984f114."
+    },
+    {
+      "id": "OA_W1561854641",
+      "title": "An Introduction to the Liquid State",
+      "year": 1967,
+      "domain": "Physics",
+      "authors": "Peter A. Egelstaff",
+      "doi": "10.1016/b978-0-12-395515-9.x5001-2",
+      "cited_by_count": 697,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1967, cited=697) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1572545061",
@@ -30223,6 +30335,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1973, cited=860) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1605912633",
+      "title": "A selfconsistent theory of localization",
+      "year": 1973,
+      "domain": "Physics",
+      "authors": "R. Abou-Chacra; D. J. Thouless; Philip Warren Anderson",
+      "doi": "10.1088/0022-3719/6/10/009",
+      "cited_by_count": 762,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1973, cited=762) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1855301476",
@@ -153068,6 +153194,90 @@
     {
       "source": "OA_W1979443037",
       "target": "OA_W2047209444",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1610677200",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W43495766",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1605912633",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1561854641",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W577286",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1593893238",
+      "target": "OA_W2031839553",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055309078",
+      "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2146890124",
+      "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062624166",
+      "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062254317",
+      "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1996214499",
+      "target": "OA_W2084465580",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055851003",
+      "target": "OA_W2084465580",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T17:00:23Z",
+  "generatedAt": "2026-12-30T17:10:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6334,
-    "totalEdges": 8163,
+    "totalNodes": 6340,
+    "totalEdges": 8175,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4592,
-    "completedRounds": 505,
-    "lastUpdatedAt": "2026-12-30T17:00:23Z"
+    "swarmNodes": 4598,
+    "completedRounds": 506,
+    "lastUpdatedAt": "2026-12-30T17:10:38Z"
   },
   "nodes": [
     {
@@ -1500,6 +1500,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1927, cited=2,415) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1991595787",
+      "title": "Beitrag zur Theorie des Durchganges langsamer Elektronen durch Gase",
+      "year": 1927,
+      "domain": "Physics",
+      "authors": "H. Fax�n; J. Holtsmark",
+      "doi": "10.1007/bf01343053",
+      "cited_by_count": 179,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1927, cited=179) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2000381358",
@@ -3287,6 +3301,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1935, cited=250) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2163594798",
+      "title": "A quantum mechanical investigation of the cohesive forces of metallic copper",
+      "year": 1935,
+      "domain": "Physics",
+      "authors": "Klaus Fuchs",
+      "doi": "10.1098/rspa.1935.0167",
+      "cited_by_count": 435,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1935, cited=435) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2328807407",
@@ -12214,6 +12242,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=1,894) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1991855909",
+      "title": "Diamagnetism of Graphite",
+      "year": 1956,
+      "domain": "Physics",
+      "authors": "J. W. McClure",
+      "doi": "10.1103/physrev.104.666",
+      "cited_by_count": 1161,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1956, cited=1,161) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1993757135",
       "title": "The possible role of cardiac atrial stretch receptors in the induction of changes in urine flow",
       "year": 1956,
@@ -13180,6 +13222,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1957, cited=335) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2071161876",
+      "title": "Band Structure of Graphite and de Haas-van Alphen Effect",
+      "year": 1957,
+      "domain": "Physics",
+      "authors": "J. W. McClure",
+      "doi": "10.1103/physrev.108.612",
+      "cited_by_count": 887,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1957, cited=887) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2096105657",
@@ -19579,6 +19635,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=423) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1998368443",
+      "title": "Optical Properties of Graphite",
+      "year": 1965,
+      "domain": "Physics",
+      "authors": "E. A. Taft; H. R. Philipp",
+      "doi": "10.1103/physrev.138.a197",
+      "cited_by_count": 909,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1965, cited=909) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2000528338",
       "title": "Stoichiometry of Proton Translocation through the Respiratory Chain and Adenosine Triphosphatase Systems of Rat Liver Mitochondria",
       "year": 1965,
@@ -24790,6 +24860,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1969, cited=159) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2050105699",
+      "title": "Anisotropy of the Optical Constants and the Band Structure of Graphite",
+      "year": 1969,
+      "domain": "Physics",
+      "authors": "David L. Greenaway; Günther Harbeke; F. Bassani; Erio Tosatti",
+      "doi": "10.1103/physrev.178.1340",
+      "cited_by_count": 339,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1969, cited=339) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2052679757",
@@ -149960,6 +150044,90 @@
     {
       "source": "OA_W2110185620",
       "target": "OA_W2069182600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026237155",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1977838850",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991855909",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998368443",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2071161876",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2050105699",
+      "target": "OA_W1980017334",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2146747898",
+      "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079843014",
+      "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2098765871",
+      "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2163594798",
+      "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029572169",
+      "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991595787",
+      "target": "OA_W2084103782",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T10:50:05Z",
+  "generatedAt": "2026-12-30T11:00:21Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6049,
-    "totalEdges": 7784,
+    "totalNodes": 6055,
+    "totalEdges": 7793,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4307,
-    "completedRounds": 468,
-    "lastUpdatedAt": "2026-12-30T10:50:05Z"
+    "swarmNodes": 4313,
+    "completedRounds": 469,
+    "lastUpdatedAt": "2026-12-30T11:00:21Z"
   },
   "nodes": [
     {
@@ -5956,6 +5956,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=7,949) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2006901874",
+      "title": "THE DESIGN OF OPTIMUM MULTIFACTORIAL EXPERIMENTS",
+      "year": 1946,
+      "domain": "Systems & Standards",
+      "authors": "Robin L. Plackett; J. P. Burman",
+      "doi": "10.1093/biomet/33.4.305",
+      "cited_by_count": 4841,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1946, cited=4,841) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2050275369",
       "title": "A contribution to the theory of statistical estimation",
       "year": 1946,
@@ -7879,6 +7893,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1950, cited=1,185) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2157134953",
+      "title": "THE COMPARISON OF PERCENTAGES IN MATCHED SAMPLES",
+      "year": 1950,
+      "domain": "Systems & Standards",
+      "authors": "William Gemmell Cochran",
+      "doi": "10.1093/biomet/37.3-4.256",
+      "cited_by_count": 1732,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1950, cited=1,732) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2401749687",
@@ -12986,6 +13014,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1959, cited=3,831) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1984597404",
+      "title": "Use of Half-Normal Plots in Interpreting Factorial Two-Level Experiments",
+      "year": 1959,
+      "domain": "Systems & Standards",
+      "authors": "Cuthbert Daniel",
+      "doi": "10.1080/00401706.1959.10489866",
+      "cited_by_count": 936,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1959, cited=936) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1986982278",
@@ -18291,6 +18333,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1965, cited=521) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2049336278",
+      "title": "Segmentation and the Design of Multiprogrammed Computer Systems",
+      "year": 1965,
+      "domain": "Systems & Standards",
+      "authors": "Jack B. Dennis",
+      "doi": "10.1145/321296.321310",
+      "cited_by_count": 200,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1965, cited=200) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050729144",
@@ -42230,6 +42286,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=981) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1964105999",
+      "title": "An Analysis for Unreplicated Fractional Factorials",
+      "year": 1986,
+      "domain": "Systems & Standards",
+      "authors": "George E. P. Box; R. Daniel Meyer",
+      "doi": "10.1080/00401706.1986.10488093",
+      "cited_by_count": 680,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1986, cited=680) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965258786",
       "title": "Tissue-specific in vitro transcription from the mouse albumin promoter",
       "year": 1986,
@@ -46228,6 +46298,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1988, cited=7,800) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2169064458",
+      "title": "Signal-to-Noise Ratios, Performance Criteria, and Transformations",
+      "year": 1988,
+      "domain": "Systems & Standards",
+      "authors": "George E. P. Box",
+      "doi": "10.1080/00401706.1988.10488313",
+      "cited_by_count": 714,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1988, cited=714) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4231918747",
@@ -143317,6 +143401,69 @@
     {
       "source": "OA_W4237834121",
       "target": "OA_W2007424826",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4249212548",
+      "target": "OA_W2165986112",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049336278",
+      "target": "OA_W2165986112",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2179246790",
+      "target": "OA_W2165986112",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4242186041",
+      "target": "OA_W2007081974",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006901874",
+      "target": "OA_W2007081974",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2157134953",
+      "target": "OA_W2007081974",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984597404",
+      "target": "OA_W2007081974",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2169064458",
+      "target": "OA_W2007081974",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1964105999",
+      "target": "OA_W2007081974",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

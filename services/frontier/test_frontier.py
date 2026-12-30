@@ -23,6 +23,9 @@ class LeaseTest(unittest.TestCase):
             self.assertEqual(len(set(granted)),60)
             self.assertEqual(request(0,2),leases[0])
             self.assertEqual(request(99,1800)['works'],[])
+            with sqlite3.connect(path) as db:
+                stats = db.execute("SELECT rounds,planned,collided,reassigned,granted,retries,empty FROM seed_daily").fetchone()
+                self.assertEqual(stats,(41,82,80,58,60,1,11))
             self.assertEqual(request(99,1801)['works'],keys[:2])
 
     def test_filter(self):

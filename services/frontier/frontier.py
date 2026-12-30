@@ -17,6 +17,9 @@ def load(snapshot):
 
 def initialize(db):
     db.execute('CREATE TABLE IF NOT EXISTS seed_lease(work TEXT PRIMARY KEY, owner TEXT, expires INTEGER)')
+    db.execute('''CREATE TABLE IF NOT EXISTS seed_daily(
+        day TEXT PRIMARY KEY, rounds INTEGER, planned INTEGER, collided INTEGER,
+        reassigned INTEGER, granted INTEGER, retries INTEGER, empty INTEGER)''')
     db.execute('CREATE INDEX IF NOT EXISTS seed_owner ON seed_lease(owner, expires)')
 
 
@@ -31,14 +34,26 @@ def reserve(db, owner, body, now, eligible):
         raise ValueError()
     db.execute('DELETE FROM seed_lease WHERE expires<=?', (now,))
     active = db.execute('SELECT work,expires FROM seed_lease WHERE owner=? ORDER BY rowid', (owner,)).fetchall()
+    # Count only fresh allocations. Keep no list of seats or candidates in metrics.
+    day = (now + 8*3600)//86400
+    db.execute('INSERT OR IGNORE INTO seed_daily VALUES(?,0,0,0,0,0,0,0)', (day,))
     if active:
+        db.execute('UPDATE seed_daily SET retries=retries+1 WHERE day=?', (day,))
         return dict(works=[w for w,_ in active if w in keys and w in eligible], expires=active[0][1])
+    ordered = [work for work in dict.fromkeys(keys) if work in eligible]
+    planned = ordered[:LIMIT]
     selected = []
-    for work in dict.fromkeys(keys):
-        if work not in eligible:
-            continue
+    for work in ordered:
         if db.execute('INSERT OR IGNORE INTO seed_lease VALUES(?,?,?)', (work,owner,now+TTL)).rowcount:
             selected.append(work)
         if len(selected) == LIMIT:
             break
+    # Compare the eligible prefix with the actual allocation. A full pool
+    # can suppress a collision without providing a replacement.
+    collisions = len(set(planned).difference(selected))
+    replacements = len(set(selected).difference(planned))
+    db.execute("""UPDATE seed_daily SET rounds=rounds+1, planned=planned+?,
+        collided=collided+?, reassigned=reassigned+?, granted=granted+?,
+        empty=empty+? WHERE day=?""",
+        (len(planned),collisions,replacements,len(selected),int(not selected),day))
     return dict(works=selected, expires=now+TTL)

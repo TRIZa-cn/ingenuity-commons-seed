@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T04:10:33Z",
+  "generatedAt": "2026-12-30T04:20:01Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5879,
-    "totalEdges": 7550,
+    "totalNodes": 5883,
+    "totalEdges": 7557,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4137,
-    "completedRounds": 445,
-    "lastUpdatedAt": "2026-12-30T04:10:33Z"
+    "swarmNodes": 4141,
+    "completedRounds": 446,
+    "lastUpdatedAt": "2026-12-30T04:20:01Z"
   },
   "nodes": [
     {
@@ -8695,6 +8695,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=1,219) via antig-thinkpad."
     },
     {
+      "id": "OA_W2073415392",
+      "title": "On the limits of stereoscopic vision.",
+      "year": 1952,
+      "domain": "Math & GameTheory",
+      "authors": "Kenneth N. Ogle",
+      "doi": "10.1037/h0057643",
+      "cited_by_count": 162,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1952, cited=162) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2089681216",
       "title": "Specific Volumes of Proteins and the Relationship to their Amino Acid Contents",
       "year": 1952,
@@ -13603,6 +13617,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=420) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2111717646",
+      "title": "Binocular Depth Perception of Computer-Generated Patterns",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "Béla Julesz",
+      "doi": "10.1002/j.1538-7305.1960.tb03954.x",
+      "cited_by_count": 828,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1960, cited=828) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2114613490",
       "title": "A RATING SCALE FOR DEPRESSION",
       "year": 1960,
@@ -14128,6 +14156,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1961, cited=2,374) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2060282804",
+      "title": "An investigation of the mechanisms of eye movement control",
+      "year": 1961,
+      "domain": "Math & GameTheory",
+      "authors": "Derek H. Fender; Patrick W. Nye",
+      "doi": "10.1007/bf00288819",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1961, cited=157) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2062127035",
@@ -21036,6 +21078,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1968, cited=258) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2046312503",
+      "title": "125I-labelled fibrinogen in the diagnosis of deep-vein thrombosis and its correlation with phlebography",
+      "year": 1968,
+      "domain": "Math & GameTheory",
+      "authors": "David Negus; D J Pinto; L P Le Quesne; Nicholas J. Brown; Malcolm Chapman",
+      "doi": "10.1002/bjs.1800551108",
+      "cited_by_count": 341,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1968, cited=341) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2050907815",
@@ -139299,6 +139355,55 @@
     {
       "source": "OA_W2018198233",
       "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2097387859",
+      "target": "OA_W1964211461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2000446942",
+      "target": "OA_W1964211461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2046312503",
+      "target": "OA_W1964211461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2025178523",
+      "target": "OA_W1964211461",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111717646",
+      "target": "OA_W2049089672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2073415392",
+      "target": "OA_W2049089672",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2060282804",
+      "target": "OA_W2049089672",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

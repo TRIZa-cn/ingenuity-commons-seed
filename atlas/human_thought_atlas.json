@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T15:10:44Z",
+  "generatedAt": "2026-12-30T15:20:14Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6260,
-    "totalEdges": 8053,
+    "totalNodes": 6264,
+    "totalEdges": 8059,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4518,
-    "completedRounds": 494,
-    "lastUpdatedAt": "2026-12-30T15:10:44Z"
+    "swarmNodes": 4522,
+    "completedRounds": 495,
+    "lastUpdatedAt": "2026-12-30T15:20:14Z"
   },
   "nodes": [
     {
@@ -6724,6 +6724,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1947, cited=593) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2288628880",
+      "title": "Precursors of Corpus Carcinoma Estrogens and Adenomatous Hyperplasia",
+      "year": 1947,
+      "domain": "Math & GameTheory",
+      "authors": "Saul B. Gusberg",
+      "doi": "10.1016/s0002-9378(16)39706-x",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1947, cited=232) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2318057694",
@@ -25806,6 +25820,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=647) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W3134771994",
+      "title": "Nonlinear programming, computational methods",
+      "year": 1970,
+      "domain": "Math & GameTheory",
+      "authors": "G. Zoutendijk",
+      "doi": null,
+      "cited_by_count": 750,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1970, cited=750) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4243797702",
       "title": "Statistical predictor identification",
       "year": 1970,
@@ -27085,6 +27113,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 64,
       "summary": "Round-64 TopAncestor (Computing & AI; OpenAlex cited_by=6,033); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2502614660",
+      "title": "Computational Methods in Optimization: A Unified Approach",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "",
+      "doi": "10.1016/s0076-5392(08)x6174-0",
+      "cited_by_count": 336,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1971, cited=336) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2547940578",
@@ -29476,6 +29518,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1973, cited=4,738) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W3142300713",
+      "title": "Introduction to linear and nonlinear programming",
+      "year": 1973,
+      "domain": "Math & GameTheory",
+      "authors": "David G. Luenberger",
+      "doi": null,
+      "cited_by_count": 2490,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1973, cited=2,490) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W52169070",
@@ -148154,6 +148210,48 @@
     {
       "source": "OA_W110761489",
       "target": "OA_W1985640101",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012231377",
+      "target": "OA_W2043382734",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022772618",
+      "target": "OA_W2043382734",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3142300713",
+      "target": "OA_W2043382734",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3134771994",
+      "target": "OA_W2043382734",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2502614660",
+      "target": "OA_W2043382734",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2288628880",
+      "target": "OA_W2013962820",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T04:40:35Z",
+  "generatedAt": "2026-12-30T04:44:49Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5900,
-    "totalEdges": 7576,
+    "totalNodes": 5910,
+    "totalEdges": 7587,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4158,
+    "swarmNodes": 4168,
     "completedRounds": 448,
-    "lastUpdatedAt": "2026-12-30T04:40:35Z"
+    "lastUpdatedAt": "2026-12-30T04:44:49Z"
   },
   "nodes": [
     {
@@ -5441,6 +5441,20 @@
       "summary": "Swarm-ingested landmark (1944, cited=1,424) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2089695705",
+      "title": "FATAL CORONARY ARTERIOSCLEROSIS IN YOUNG SOLDIERS",
+      "year": 1944,
+      "domain": "Biology & Med",
+      "authors": "A. J. FRENCH",
+      "doi": "10.1001/jama.1944.02850180001001",
+      "cited_by_count": 157,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1944, cited=157) via v-8e2a9ca9."
+    },
+    {
       "id": "OA_W2114509411",
       "title": "Mathematical Analysis of Random Noise",
       "year": 1944,
@@ -6692,6 +6706,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1948, cited=2,328) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2620607858",
+      "title": "Coronary artery disease in men eighteen to thirty-nine years of age",
+      "year": 1948,
+      "domain": "Biology & Med",
+      "authors": "Wallace Mason Yater; Aaron H. Traum; Wilson G. Brown; Richard P. Fitzgerald; Murray A. Geisler",
+      "doi": "10.1016/0002-8703(48)90334-2",
+      "cited_by_count": 298,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1948, cited=298) via v-8e2a9ca9."
     },
     {
       "id": "OA_W4242605405",
@@ -8592,6 +8620,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=731) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2050507755",
+      "title": "A class of nonharmonic Fourier series",
+      "year": 1952,
+      "domain": "Math & GameTheory",
+      "authors": "Richard James Duffin; A. C. Schaeffer",
+      "doi": "10.1090/s0002-9947-1952-0047179-6",
+      "cited_by_count": 2687,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1952, cited=2,687) via v-8e2a9ca9."
+    },
+    {
       "id": "OA_W2052864234",
       "title": "Note on the Free Volume Equation of State for Hard Spheres",
       "authors": "William W. Wood",
@@ -9306,6 +9348,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1953, cited=168) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2157064067",
+      "title": "CORONARY HEART-DISEASE AND PHYSICAL ACTIVITY OF WORK",
+      "year": 1953,
+      "domain": "Biology & Med",
+      "authors": "J.N. Morris; J. A. Heady; P. A. B. Raffle; Cindi Roberts; J.W. Parks",
+      "doi": "10.1016/s0140-6736(53)90665-5",
+      "cited_by_count": 1567,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1953, cited=1,567) via v-8e2a9ca9."
     },
     {
       "id": "OA_W2212384750",
@@ -11698,6 +11754,20 @@
       "summary": "Swarm-ingested landmark (1957, cited=12,045) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2163853417",
+      "title": "II. Coronary Heart Disease in the Framingham Study",
+      "year": 1957,
+      "domain": "Biology & Med",
+      "authors": "Thomas Royle Dawber; Felix E. Moore; George V. Mann",
+      "doi": "10.2105/ajph.47.4_pt_2.4",
+      "cited_by_count": 864,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1957, cited=864) via v-8e2a9ca9."
+    },
+    {
       "id": "OA_W2226728039",
       "title": "Discussion of Experimental Proof for the Paradox of Einstein, Rosen, and Podolsky",
       "authors": "David Böhm; Yakir Aharonov",
@@ -12054,6 +12124,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1958, cited=2,447) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2037614417",
+      "title": "RELATIVE SIGNIFICANCE OF HEREDITY, DIET AND OCCUPATIONAL STRESS IN CORONARY HEART DISEASE OF YOUNG ADULTS BASED ON AN ANALYSIS OF 100 PATIENTS BETWEEN THE ACES OF 25 AND 40 YEARS AND A SIMILAR GROUP OF 100 NORMAL CONTROL SUBJECTS",
+      "year": 1958,
+      "domain": "Biology & Med",
+      "authors": "Henry I. Russek; Burton L. Zohman",
+      "doi": "10.1097/00000441-195803000-00003",
+      "cited_by_count": 215,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1958, cited=215) via v-8e2a9ca9."
     },
     {
       "id": "OA_W2040870580",
@@ -41753,6 +41837,20 @@
       "summary": "Swarm-ingested landmark (1986, cited=355) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2087377426",
+      "title": "Painless nonorthogonal expansions",
+      "year": 1986,
+      "domain": "Math & GameTheory",
+      "authors": "Ingrid C. Daubechies; Alex Grossmann; Yves F. Meyer",
+      "doi": "10.1063/1.527388",
+      "cited_by_count": 1666,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1986, cited=1,666) via v-8e2a9ca9."
+    },
+    {
       "id": "OA_W2088492763",
       "title": "How to generate and exchange secrets",
       "year": 1986,
@@ -48585,6 +48683,20 @@
       "summary": "Swarm-ingested landmark (1991, cited=996) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W654435104",
+      "title": "Littlewood-Paley Theory and the Study of Function Spaces",
+      "year": 1991,
+      "domain": "Math & GameTheory",
+      "authors": "Michael W. Frazier; Bjorn D. Jawerth; Guido L. Weiss",
+      "doi": "10.1090/cbms/079",
+      "cited_by_count": 808,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1991, cited=808) via v-8e2a9ca9."
+    },
+    {
       "id": "OA_W73534250",
       "title": "The Diagnostic Accuracy of Rapid Dipstick Tests to Predict Urinary Tract Infection",
       "year": 1991,
@@ -49450,6 +49562,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1992, cited=383) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2044828368",
+      "title": "A Simple Lemma on Greedy Approximation in Hilbert Space and Convergence Rates for Projection Pursuit Regression and Neural Network Training",
+      "year": 1992,
+      "domain": "Math & GameTheory",
+      "authors": "Lee Kenneth Jones",
+      "doi": "10.1214/aos/1176348546",
+      "cited_by_count": 530,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1992, cited=530) via v-8e2a9ca9."
     },
     {
       "id": "OA_W2045079681",
@@ -50951,6 +51077,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1993, cited=4,051) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2043005456",
+      "title": "Multilayer feedforward networks with a nonpolynomial activation function can approximate any function",
+      "year": 1993,
+      "domain": "Math & GameTheory",
+      "authors": "Moshe Leshno; Vladimir Ya. Lin; Allan M. Pinkus; Shimon Schocken",
+      "doi": "10.1016/s0893-6080(05)80131-5",
+      "cited_by_count": 3035,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1993, cited=3,035) via v-8e2a9ca9."
     },
     {
       "id": "OA_W2050778300",
@@ -139778,6 +139918,83 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103496339",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2043005456",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2050507755",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2087377426",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W654435104",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2044828368",
+      "target": "OA_W2031299600",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2157064067",
+      "target": "OA_W1986665958",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2163853417",
+      "target": "OA_W1986665958",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2620607858",
+      "target": "OA_W1986665958",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2037614417",
+      "target": "OA_W1986665958",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
+    },
+    {
+      "source": "OA_W2089695705",
+      "target": "OA_W1986665958",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-8e2a9ca9"
     }
   ]
 }

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T10:48:27Z",
+  "generatedAt": "2026-12-30T10:50:05Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6042,
-    "totalEdges": 7776,
+    "totalNodes": 6049,
+    "totalEdges": 7784,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4300,
-    "completedRounds": 467,
-    "lastUpdatedAt": "2026-12-30T10:48:27Z"
+    "swarmNodes": 4307,
+    "completedRounds": 468,
+    "lastUpdatedAt": "2026-12-30T10:50:05Z"
   },
   "nodes": [
     {
@@ -2878,6 +2878,20 @@
       "summary": "Swarm-ingested landmark (1934, cited=562) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2125391037",
+      "title": "The distribution of quadratic forms in a normal system, with applications to the analysis of covariance",
+      "year": 1934,
+      "domain": "Math & GameTheory",
+      "authors": "William Gemmell Cochran",
+      "doi": "10.1017/s0305004100016595",
+      "cited_by_count": 381,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1934, cited=381) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2137591261",
       "title": "THE USE OF CONFIDENCE OR FIDUCIAL LIMITS ILLUSTRATED IN THE CASE OF THE BINOMIAL",
       "year": 1934,
@@ -3147,6 +3161,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1935, cited=77) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W4237834121",
+      "title": "Some Aspects of the Time-Correlation Problem in Regard to Tests of Significance",
+      "year": 1935,
+      "domain": "Math & GameTheory",
+      "authors": "M. S. Bartlett",
+      "doi": "10.2307/2342284",
+      "cited_by_count": 277,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1935, cited=277) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4239857525",
@@ -9416,6 +9444,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=129) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2045322184",
+      "title": "Cell counts in the primate cerebral cortex",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "Ghouse Ahmed Shariff",
+      "doi": "10.1002/cne.900980302",
+      "cited_by_count": 172,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Agricultural and Biological Sciences",
+      "summary": "Swarm-ingested landmark (1953, cited=172) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2053475172",
       "title": "Ein Beitrag zur Frage der Zwangskrankheit, insbesondere ihrer hereditären Beziehungen",
       "year": 1953,
@@ -9976,6 +10018,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1954, cited=253) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2005177462",
+      "title": "THE REPRESENTATION OF THE RETINA ON THE OPTIC TECTUM OF THE PIGEON",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "F. A. Hamdi; David Whitteridge",
+      "doi": "10.1113/expphysiol.1954.sp001053",
+      "cited_by_count": 166,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1954, cited=166) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2013183591",
@@ -12292,6 +12348,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=682) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1990529769",
+      "title": "Visual Sensory Units and the Minimal Angle of Resolution",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "Frank Walter Weymouth",
+      "doi": "10.1016/0002-9394(58)90042-4",
+      "cited_by_count": 307,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1958, cited=307) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1999538654",
       "title": "Asymptotic Normality and Efficiency of Certain Nonparametric Test Statistics",
       "year": 1958,
@@ -12647,6 +12717,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1958, cited=298) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2417951626",
+      "title": "POTENTIALS EVOKED IN CAT CEREBRAL CORTEX BY DIFFUSE AND BY PUNCTIFORM PHOTIC STIMULI",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "Robert W. Doty",
+      "doi": "10.1152/jn.1958.21.5.437",
+      "cited_by_count": 150,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1958, cited=150) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2501609791",
@@ -14119,6 +14203,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1960, cited=326) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2166025442",
+      "title": "Anatomy and Physiology of Vision in the Frog (Rana pipiens)",
+      "year": 1960,
+      "domain": "Math & GameTheory",
+      "authors": "Humberto R. Maturana; Jerome Y. Lettvin; Warren S. McCulloch; Walter H. Pitts",
+      "doi": "10.1085/jgp.43.6.129",
+      "cited_by_count": 904,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1960, cited=904) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2190628742",
@@ -143163,6 +143261,62 @@
     {
       "source": "OA_W2051912867",
       "target": "OA_W1982358147",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2103212315",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2166025442",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1990529769",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045322184",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005177462",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2417951626",
+      "target": "OA_W2081360048",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2125391037",
+      "target": "OA_W2007424826",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4237834121",
+      "target": "OA_W2007424826",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

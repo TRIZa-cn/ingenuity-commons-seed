@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-29T23:59:38Z",
+  "generatedAt": "2026-12-30T00:19:50Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5708,
-    "totalEdges": 7304,
+    "totalNodes": 5716,
+    "totalEdges": 7316,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 3966,
-    "completedRounds": 421,
-    "lastUpdatedAt": "2026-12-29T23:59:38Z"
+    "swarmNodes": 3974,
+    "completedRounds": 422,
+    "lastUpdatedAt": "2026-12-30T00:19:50Z"
   },
   "nodes": [
     {
@@ -35442,6 +35442,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=318) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1864248001",
+      "title": "A Randomized Protocol for Signing Contracts",
+      "year": 1983,
+      "domain": "Cybersecurity",
+      "authors": "Shimon Even; Oded Goldreich; Abraham Lempel",
+      "doi": "10.1007/978-1-4757-0602-4_19",
+      "cited_by_count": 1320,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1983, cited=1,320) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1890043375",
       "title": "Fast Release of Calcium from Sarcoplasmic Reticulum Vesicles Monitored by Chlortetracycline Fluorescence1",
       "year": 1983,
@@ -37415,6 +37429,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=926) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2164284862",
+      "title": "How to Generate Cryptographically Strong Sequences of Pseudorandom Bits",
+      "year": 1984,
+      "domain": "Cybersecurity",
+      "authors": "Manuel Blum; Silvio Micali",
+      "doi": "10.1137/0213053",
+      "cited_by_count": 1394,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1984, cited=1,394) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2177745862",
       "title": "Compositing digital images",
       "year": 1984,
@@ -37846,6 +37874,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1985, cited=26,258) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1997820219",
+      "title": "Verifiable secret sharing and achieving simultaneity in the presence of faults",
+      "year": 1985,
+      "domain": "Cybersecurity",
+      "authors": "Benny Chor; Shafi Goldwasser; Silvio Micali; Baruch Awerbuch",
+      "doi": "10.1109/sfcs.1985.64",
+      "cited_by_count": 968,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1985, cited=968) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1998727969",
@@ -39763,6 +39805,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1986, cited=776) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2148373594",
+      "title": "Proofs that yield nothing but their validity and a methodology of cryptographic protocol design",
+      "year": 1986,
+      "domain": "Cybersecurity",
+      "authors": "Oded Goldreich; Silvio Micali; Avi Wigderson",
+      "doi": "10.1109/sfcs.1986.47",
+      "cited_by_count": 594,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=594) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2149706766",
@@ -56060,6 +56116,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=551) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1529311848",
+      "title": "Detours: binary interception of Win32 functions",
+      "year": 1999,
+      "domain": "Cybersecurity",
+      "authors": "Galen C. Hunt; Doug Brubacher",
+      "doi": null,
+      "cited_by_count": 525,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1999, cited=525) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1551745221",
       "title": "Formation of the radio jet in M87 at 100 Schwarzschild radii from the central black hole",
       "authors": "William Junor; J. A. Biretta; Mario Livio",
@@ -64096,6 +64166,20 @@
       "summary": "Swarm-ingested landmark (2006, cited=1,012) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1552906779",
+      "title": "Behavior-based spyware detection",
+      "year": 2006,
+      "domain": "Cybersecurity",
+      "authors": "Engin Kirda; Christopher Kruegel; Greg Banks; Giovanni Vigna; Richard A. Kemmerer",
+      "doi": null,
+      "cited_by_count": 255,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=255) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1593972904",
       "title": "Charting a path toward integrated solutions",
       "year": 2006,
@@ -64903,6 +64987,20 @@
       "summary": "TRIZ lineage (design-root-ancestor, 2007, cited=289) via v-triz-lineage."
     },
     {
+      "id": "OA_W1222699389",
+      "title": "Cross Site Scripting Prevention with Dynamic Data Tainting and Static Analysis.",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Philipp-Sebastian Vogt; Florian Nentwich; Nenad M. Jovanovic; Engin Kirda; Christopher Krügel",
+      "doi": null,
+      "cited_by_count": 479,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=479) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W143174683",
       "title": "Graph clustering",
       "year": 2007,
@@ -64930,6 +65028,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (2007, cited=1,865) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1515180657",
+      "title": "Automatically Identifying Trigger-based Behavior in Malware",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "David Brumley; Cody Hartwig; Zhenkai Liang; James Newsome; Dawn Xiaodong Song",
+      "doi": "10.1007/978-0-387-68768-1_4",
+      "cited_by_count": 240,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=240) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1523532434",
@@ -135183,6 +135295,90 @@
     {
       "source": "OA_W2612749903",
       "target": "OA_W1993352479",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088492763",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2144752539",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2164284862",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1864248001",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997820219",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2148373594",
+      "target": "OA_W2027471022",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1522250664",
+      "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1581009051",
+      "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1529311848",
+      "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1222699389",
+      "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1552906779",
+      "target": "OA_W2066220442",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1515180657",
+      "target": "OA_W2066220442",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

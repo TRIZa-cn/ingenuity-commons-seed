@@ -1100,7 +1100,7 @@ function row(n,extra='',action='paper'){
  const a=frac(domain[0]),b=frac(domain[1]);
  return y=&gt;a===b?.5:(frac(y)-a)/(b-a);
 }
-function brush(){
+function brush(){if(lower.clientWidth&lt;48)return;
  const W=lower.clientWidth,g=gap(),side=W&lt;560?0:66, railW=W-2*(g+side),[lo,hi]=limits,fx=scale(limits,scope===2);
  const records=base.filter(n=&gt;(cat&lt;0||cat===n.cat)&amp;&amp;(!rated||n.cites&gt;=1000));
  let items=Array.from({length:hi-lo+1},(_,i)=&gt;({year:lo+i,x:fx(lo+i)*railW,v:0}));records.forEach(n=&gt;items[n.year-lo].v++);

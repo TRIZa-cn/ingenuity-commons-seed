@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T21:50:26Z",
+  "generatedAt": "2026-12-30T22:00:58Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6438,
-    "totalEdges": 8314,
+    "totalNodes": 6446,
+    "totalEdges": 8325,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4696,
-    "completedRounds": 518,
-    "lastUpdatedAt": "2026-12-30T21:50:26Z"
+    "swarmNodes": 4704,
+    "completedRounds": 519,
+    "lastUpdatedAt": "2026-12-30T22:00:58Z"
   },
   "nodes": [
     {
@@ -21452,6 +21452,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=347) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1969678783",
+      "title": "On the Length of Programs for Computing Finite Binary Sequences",
+      "year": 1966,
+      "domain": "Cybersecurity",
+      "authors": "Gregory J. Chaitin",
+      "doi": "10.1145/321356.321363",
+      "cited_by_count": 1414,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=1,414) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1969703606",
       "title": "Interpolation Scheme for Band Structure of Noble and Transition Metals: Ferromagnetism and Neutron Diffraction in Ni",
       "year": 1966,
@@ -21970,6 +21984,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1966, cited=704) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2067580807",
+      "title": "The definition of random sequences",
+      "year": 1966,
+      "domain": "Cybersecurity",
+      "authors": "Per Martin-Löf",
+      "doi": "10.1016/s0019-9958(66)80018-9",
+      "cited_by_count": 1465,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1966, cited=1,465) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2071249181",
@@ -26692,6 +26720,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1970, cited=443) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2029308360",
+      "title": "THE COMPLEXITY OF FINITE OBJECTS AND THE DEVELOPMENT OF THE CONCEPTS OF INFORMATION AND RANDOMNESS BY MEANS OF THE THEORY OF ALGORITHMS",
+      "year": 1970,
+      "domain": "Cybersecurity",
+      "authors": "Alexander K. Zvonkin; Leonid A. Levin",
+      "doi": "10.1070/rm1970v025n06abeh001269",
+      "cited_by_count": 779,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1970, cited=779) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2031498913",
@@ -35816,6 +35858,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=3,508); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1555931521",
+      "title": "Development of hormone receptors and hormonal responsiveness in vitro. Insulin receptors and insulin sensitivity in the preadipocyte and adipocyte forms of 3T3-L1 cells.",
+      "year": 1978,
+      "domain": "Cybersecurity",
+      "authors": "C S Rubin; Allen H. Hirsch; Cheuk Ki Fung; O M Rosen",
+      "doi": "10.1016/s0021-9258(17)34541-6",
+      "cited_by_count": 690,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1978, cited=690) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1562658656",
       "title": "Teaching Students Through Their Individual Learning Styles: A Practical Approach",
       "year": 1978,
@@ -39300,6 +39356,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=2,681) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1495653195",
+      "title": "Early changes in phosphatidylinositol and arachidonic acid metabolism in quiescent swiss 3T3 cells stimulated to divide by platelet-derived growth factor.",
+      "year": 1981,
+      "domain": "Cybersecurity",
+      "authors": "Andreas J. R. Habenicht; John A. Glomset; W C King; Cynthia Nist; Carolyn D. Mitchell",
+      "doi": "10.1016/s0021-9258(18)43275-9",
+      "cited_by_count": 463,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=463) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1542370521",
       "title": "Finite size scaling analysis of ising model block distribution functions",
       "year": 1981,
@@ -40497,6 +40567,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=343) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1569108584",
+      "title": "Calcium-activated, phospholipid-dependent protein kinase from rat brain. Subcellular distribution, purification, and properties.",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "authors": "Ushio Kikkawa; Yoshimi Takai; Ryoji Minakuchi; Shinichi Inohara; Yasutomi Nishizuka",
+      "doi": "10.1016/s0021-9258(18)33453-7",
+      "cited_by_count": 1023,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1982, cited=1,023) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1569590355",
       "title": "The Specification and Verification of a Connection Establishment Protocol Using Temporal Logic",
       "authors": "James F. Kurose",
@@ -40539,6 +40623,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1982, cited=1,677) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1594758412",
+      "title": "Direct activation of calcium-activated, phospholipid-dependent protein kinase by tumor-promoting phorbol esters.",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "authors": "Monique Castagna; Yoshimi Takai; Kozo Kaibuchi; Ken‐Ichi Sano; Ushio Kikkawa",
+      "doi": "10.1016/s0021-9258(18)34459-4",
+      "cited_by_count": 4933,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1982, cited=4,933) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1597739853",
@@ -46777,6 +46875,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1986, cited=552) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2085759780",
+      "title": "A Simple Unpredictable Pseudo-Random Number Generator",
+      "year": 1986,
+      "domain": "Cybersecurity",
+      "authors": "Lenore Blum; Manuel Blum; Mike Shub",
+      "doi": "10.1137/0215025",
+      "cited_by_count": 1189,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1986, cited=1,189) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2086422007",
@@ -152473,6 +152585,83 @@
     {
       "source": "OA_W2086329002",
       "target": "OA_W1966300463",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2067580807",
+      "target": "OA_W2117362057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1969678783",
+      "target": "OA_W2117362057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2164284862",
+      "target": "OA_W2117362057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2085759780",
+      "target": "OA_W2117362057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029308360",
+      "target": "OA_W2117362057",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1594758412",
+      "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1569108584",
+      "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1553799143",
+      "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1555931521",
+      "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1495653195",
+      "target": "OA_W1481677786",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1563405664",
+      "target": "OA_W1481677786",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

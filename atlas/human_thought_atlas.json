@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T15:30:07Z",
+  "generatedAt": "2026-12-30T15:40:23Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6268,
-    "totalEdges": 8064,
+    "totalNodes": 6276,
+    "totalEdges": 8076,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4526,
-    "completedRounds": 496,
-    "lastUpdatedAt": "2026-12-30T15:30:07Z"
+    "swarmNodes": 4534,
+    "completedRounds": 497,
+    "lastUpdatedAt": "2026-12-30T15:40:23Z"
   },
   "nodes": [
     {
@@ -570,6 +570,20 @@
       "summary": "Round-50 TopAncestor (Biology & Med; OpenAlex cited_by=2,844); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2034786923",
+      "title": "On dynamic equilibrium in the heart",
+      "year": 1913,
+      "domain": "Math & GameTheory",
+      "authors": "George Ralph Mines",
+      "doi": "10.1113/jphysiol.1913.sp001596",
+      "cited_by_count": 879,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1913, cited=879) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2314483652",
       "title": "The Reducibility of Maps",
       "year": 1913,
@@ -596,6 +610,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1914, cited=1,096) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2413541045",
+      "title": "THE NATURE OF FIBRILLARY CONTRACTION OF THE HEART.—ITS RELATION TO TISSUE MASS AND FORM",
+      "year": 1914,
+      "domain": "Math & GameTheory",
+      "authors": "Walter E. Garrey",
+      "doi": "10.1152/ajplegacy.1914.33.3.397",
+      "cited_by_count": 652,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1914, cited=652) via antig-thinkpad-v2."
     },
     {
       "id": "H_DEWEY_1916",
@@ -6754,6 +6782,20 @@
       "summary": "Swarm-ingested landmark (1947, cited=273) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2321376199",
+      "title": "Studies on Auricular Tachycardia Caused by Aconitine Administration",
+      "year": 1947,
+      "domain": "Math & GameTheory",
+      "authors": "David Scherf",
+      "doi": "10.3181/00379727-64-15754",
+      "cited_by_count": 327,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1947, cited=327) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2329714257",
       "title": "Fundamental Properties of a Synthetic Cation Exchange Resin",
       "year": 1947,
@@ -10032,6 +10074,20 @@
       "summary": "Swarm-ingested landmark (1953, cited=709) via antig-thinkpad."
     },
     {
+      "id": "OA_W2027446612",
+      "title": "Summation and inhibition in the frog's retina",
+      "year": 1953,
+      "domain": "Math & GameTheory",
+      "authors": "Horace Basil Barlow",
+      "doi": "10.1113/jphysiol.1953.sp004829",
+      "cited_by_count": 1051,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1953, cited=1,051) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2034992032",
       "title": "A GENETIC AND NEUROPSYCHIATRIC INVESTIGATION OF A NORTH-SWEDISH POPULATION",
       "year": 1953,
@@ -11705,6 +11761,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1955, cited=275) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W7037989770",
+      "title": "EXCITABILITY of the heart",
+      "year": 1955,
+      "domain": "Math & GameTheory",
+      "authors": "Chandler McC BROOKS; Carl J WIGGERS",
+      "doi": null,
+      "cited_by_count": 239,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1955, cited=239) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1485716885",
@@ -13475,6 +13545,20 @@
       "summary": "Swarm-ingested landmark (1958, cited=293) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2087677877",
+      "title": "Temporal and spatial summation in human vision at different background intensities",
+      "year": 1958,
+      "domain": "Math & GameTheory",
+      "authors": "Horace Basil Barlow",
+      "doi": "10.1113/jphysiol.1958.sp005978",
+      "cited_by_count": 736,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1958, cited=736) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2087962626",
       "title": "An Inter-Battery Method of Factor Analysis",
       "year": 1958,
@@ -14106,6 +14190,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1959, cited=6,052) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2110121211",
+      "title": "Single unit activity in striate cortex of unrestrained cats",
+      "year": 1959,
+      "domain": "Math & GameTheory",
+      "authors": "David Hunter Hubel",
+      "doi": "10.1113/jphysiol.1959.sp006238",
+      "cited_by_count": 632,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1959, cited=632) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2133087726",
@@ -18456,6 +18554,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Decision Sciences",
       "summary": "Swarm-ingested landmark (1964, cited=311) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2069182600",
+      "title": "Retinal ganglion cells responding selectively to direction and speed of image motion in the rabbit",
+      "year": 1964,
+      "domain": "Math & GameTheory",
+      "authors": "Horace Basil Barlow; Richard M. Hill; William R. Levick",
+      "doi": "10.1113/jphysiol.1964.sp007463",
+      "cited_by_count": 960,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1964, cited=960) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2072378281",
@@ -148343,6 +148455,90 @@
     {
       "source": "OA_W2085818659",
       "target": "OA_W1993095706",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034786923",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2413541045",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069427018",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2321376199",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2399565558",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W7037989770",
+      "target": "OA_W2055366521",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2027446612",
+      "target": "OA_W1988849438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2069182600",
+      "target": "OA_W1988849438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2037316494",
+      "target": "OA_W1988849438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965673217",
+      "target": "OA_W1988849438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2087677877",
+      "target": "OA_W1988849438",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2110121211",
+      "target": "OA_W1988849438",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

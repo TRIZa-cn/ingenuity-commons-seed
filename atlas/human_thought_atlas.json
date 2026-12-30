@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T04:00:24Z",
+  "generatedAt": "2026-12-30T04:10:33Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5872,
-    "totalEdges": 7541,
+    "totalNodes": 5879,
+    "totalEdges": 7550,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4130,
-    "completedRounds": 444,
-    "lastUpdatedAt": "2026-12-30T04:00:24Z"
+    "swarmNodes": 4137,
+    "completedRounds": 445,
+    "lastUpdatedAt": "2026-12-30T04:10:33Z"
   },
   "nodes": [
     {
@@ -1969,6 +1969,20 @@
       "summary": "Swarm-ingested landmark (1931, cited=1,225) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2058504160",
+      "title": "Equilibria in Non-electrolyte Solutions in Relation to the Vapor Pressures and Densities of the Components.",
+      "year": 1931,
+      "domain": "Chemistry & Materials",
+      "authors": "George Scatchard",
+      "doi": "10.1021/cr60030a010",
+      "cited_by_count": 644,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemical Engineering",
+      "summary": "Swarm-ingested landmark (1931, cited=644) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2090375459",
       "title": "The response of a single end organ",
       "year": 1931,
@@ -3459,6 +3473,20 @@
       "summary": "Swarm-ingested landmark (1937, cited=214) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1979873550",
+      "title": "An attempt to extend the statistical theory of perfect solutions",
+      "year": 1937,
+      "domain": "Chemistry & Materials",
+      "authors": "R. H. Fowler; George Stanley Rushbrooke",
+      "doi": "10.1039/tf9373301272",
+      "cited_by_count": 357,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1937, cited=357) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1995696119",
       "title": "The Structure of Electronic Excitation Levels in Insulating Crystals",
       "year": 1937,
@@ -3804,6 +3832,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1938, cited=2,925) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2018198233",
+      "title": "Linear free energy relationships in rate and equilibrium phenomena",
+      "year": 1938,
+      "domain": "Chemistry & Materials",
+      "authors": "Louis P. Hammett",
+      "doi": "10.1039/tf9383400156",
+      "cited_by_count": 235,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1938, cited=235) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2019841176",
@@ -4773,6 +4815,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1941, cited=526) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W4247272913",
+      "title": "Thermodynamics of High Polymer Solutions",
+      "year": 1941,
+      "domain": "Chemistry & Materials",
+      "authors": "Paul J. Flory",
+      "doi": "10.1063/1.1750971",
+      "cited_by_count": 1793,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1941, cited=1,793) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W92442096",
@@ -8946,6 +9002,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1953, cited=150) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1966814641",
+      "title": "A Reëxamination of the Hammett Equation.",
+      "year": 1953,
+      "domain": "Chemistry & Materials",
+      "authors": "Hans H. Jaffe",
+      "doi": "10.1021/cr60165a003",
+      "cited_by_count": 2458,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1953, cited=2,458) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1976126344",
@@ -17793,6 +17863,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=74,634) via antig-thinkpad."
     },
     {
+      "id": "OA_W22682045",
+      "title": "Genetics",
+      "year": 1965,
+      "domain": "Chemistry & Materials",
+      "authors": "Robert Charles King",
+      "doi": null,
+      "cited_by_count": 429,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1965, cited=429) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2319356747",
       "title": "Conversion of Mono- and Oligodeoxyribonucleotides to 5'-Triphosphates",
       "authors": "Donald E. Hoard; Donald G. Ott",
@@ -19529,6 +19613,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1967, cited=3,348) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2020500346",
+      "title": "Diels‐Alder reactions II: The Reaction Mechanism",
+      "year": 1967,
+      "domain": "Chemistry & Materials",
+      "authors": "J. Sauer",
+      "doi": "10.1002/anie.196700161",
+      "cited_by_count": 675,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1967, cited=675) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021714119",
@@ -139138,6 +139236,69 @@
     {
       "source": "OA_W2002107072",
       "target": "OA_W2133916744",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4247272913",
+      "target": "OA_W2052657903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058504160",
+      "target": "OA_W2052657903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979873550",
+      "target": "OA_W2052657903",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008844584",
+      "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1966814641",
+      "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2020500346",
+      "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1973505962",
+      "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W22682045",
+      "target": "OA_W1990374664",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2018198233",
+      "target": "OA_W1990374664",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

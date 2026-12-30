@@ -1,0 +1,12 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "antig-thinkpad-v2",
+  "contributor": "TRIZa Coordinator (antig-thinkpad)",
+  "domain": "Cybersecurity",
+  "created_at_utc": "2026-12-30T06:41:10.429040+00:00",
+  "batch_file": "20261230_064110_cybersecurity.jsonl",
+  "batch_sha256": "502cf2d2e7436492e2edbf16fa98585571cbdba0554e2ea62286a648e941ec00",
+  "missing_doi_count": 2,
+  "new_nodes": 5,
+  "new_edges": 12
+}

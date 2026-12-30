@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T06:30:22Z",
+  "generatedAt": "2026-12-30T06:41:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5970,
-    "totalEdges": 7682,
+    "totalNodes": 5975,
+    "totalEdges": 7694,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4228,
-    "completedRounds": 458,
-    "lastUpdatedAt": "2026-12-30T06:30:22Z"
+    "swarmNodes": 4233,
+    "completedRounds": 459,
+    "lastUpdatedAt": "2026-12-30T06:41:11Z"
   },
   "nodes": [
     {
@@ -43044,6 +43044,20 @@
       "summary": "Swarm-ingested landmark (1987, cited=424) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1971605365",
+      "title": "Speeding the Pollard and elliptic curve methods of factorization",
+      "year": 1987,
+      "domain": "Cybersecurity",
+      "authors": "Peter L. Montgomery",
+      "doi": "10.1090/s0025-5718-1987-0866113-7",
+      "cited_by_count": 1488,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1987, cited=1,488) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1975538460",
       "title": "Homeo Boxes in the Study of Development",
       "year": 1987,
@@ -46265,6 +46279,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Neuroscience",
       "summary": "Swarm-ingested landmark (1989, cited=2,784) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2058972589",
+      "title": "Efficient dispersal of information for security, load balancing, and fault tolerance",
+      "year": 1989,
+      "domain": "Cybersecurity",
+      "authors": "Michael O. Rabin",
+      "doi": "10.1145/62044.62050",
+      "cited_by_count": 1543,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1989, cited=1,543) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2061352573",
@@ -59212,6 +59240,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=329) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1558077212",
+      "title": "TWENTY YEARS OF ATTACKS ON THE RSA CRYPTOSYSTEM",
+      "year": 1999,
+      "domain": "Cybersecurity",
+      "authors": "Dan Boneh",
+      "doi": null,
+      "cited_by_count": 814,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1999, cited=814) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1558206554",
       "title": "Eukaryotic type II chaperonin CCT interacts with actin through specific subunits",
       "year": 1999,
@@ -61895,6 +61937,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (2001, cited=1,925) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1511843316",
+      "title": "Electromagnetic Analysis: Concrete Results",
+      "year": 2001,
+      "domain": "Cybersecurity",
+      "authors": "Karine Gandolfi; Christophe Mourtel; Francis Olivier",
+      "doi": "10.1007/3-540-44709-1_21",
+      "cited_by_count": 1621,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2001, cited=1,621) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1512956924",
@@ -68514,6 +68570,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (2007, cited=2,541) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1491541693",
+      "title": "Pattern Recognition and Machine Learning, 2006",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Chris Bishop; W Park",
+      "doi": null,
+      "cited_by_count": 2626,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=2,626) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1499959019",
@@ -141497,6 +141567,90 @@
     {
       "source": "OA_W1546518322",
       "target": "OA_W1514707913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1600255172",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054739713",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1660562555",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005373714",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2058972589",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1558077212",
+      "target": "OA_W1572593068",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1991133427",
+      "target": "OA_W1992291252",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1613874182",
+      "target": "OA_W1992291252",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1491541693",
+      "target": "OA_W1992291252",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1488058190",
+      "target": "OA_W1992291252",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1511843316",
+      "target": "OA_W1992291252",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971605365",
+      "target": "OA_W1992291252",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

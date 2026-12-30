@@ -534,7 +534,7 @@ def main() -> None:
     for r in range(1, args.rounds + 1):
         print(f"=== Worker {args.worker_id} | Round {r}/{args.rounds} ===")
         _budget.begin(json.dumps([args.worker_id,args.domain,args.seeds_per_round,args.top_k,
-                                  args.min_citations,sorted(expanded)]))
+                                  args.min_citations,sorted(expanded),os.environ.get("TIC_LEASE_SEEDS","0")]))
         try:
             bp, nn, ne = run_one_batch(
                 args.worker_id, args.contributor, args.domain, args.mailto,

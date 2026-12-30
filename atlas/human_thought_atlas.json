@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T07:31:04Z",
+  "generatedAt": "2026-12-30T07:40:56Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6015,
-    "totalEdges": 7743,
+    "totalNodes": 6027,
+    "totalEdges": 7755,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4273,
-    "completedRounds": 464,
-    "lastUpdatedAt": "2026-12-30T07:31:04Z"
+    "swarmNodes": 4285,
+    "completedRounds": 465,
+    "lastUpdatedAt": "2026-12-30T07:40:56Z"
   },
   "nodes": [
     {
@@ -38326,6 +38326,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=123) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1928220195",
+      "title": "EVOLUTIONARY RELATIONSHIP OF DNA SEQUENCES IN FINITE POPULATIONS",
+      "year": 1983,
+      "domain": "Biology & Med",
+      "authors": "Fumio Tajima",
+      "doi": "10.1093/genetics/105.2.437",
+      "cited_by_count": 3589,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=3,589) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1948927501",
       "title": "EGG-LAYING DEFECTIVE MUTANTS OF THE NEMATODE CAENORHABDITIS ELEGANS",
       "year": 1983,
@@ -47372,6 +47386,20 @@
       "summary": "Swarm-ingested landmark (1990, cited=1,124) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1873199501",
+      "title": "[6] Use of T7 RNA polymerase to direct expression of cloned genes",
+      "year": 1990,
+      "domain": "Biology & Med",
+      "authors": "F. William Studier; Alan H. Rosenberg; John J. Dunn; John W. Dubendorff",
+      "doi": "10.1016/0076-6879(90)85008-c",
+      "cited_by_count": 7283,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1990, cited=7,283) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1960623258",
       "title": "A META-ANALYSIS OF PHYSICAL ACTIVITY IN THE PREVENTION OF CORONARY HEART DISEASE",
       "year": 1990,
@@ -52018,6 +52046,20 @@
       "summary": "Swarm-ingested landmark (1993, cited=739) via antig-thinkpad."
     },
     {
+      "id": "OA_W2005144583",
+      "title": "Co-crystal structure of the HNF-3/fork head DNA-recognition motif resembles histone H5",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Kirk Clark; E.D. Halay; Eseng Lai; Stephen Kevin Burley",
+      "doi": "10.1038/364412a0",
+      "cited_by_count": 1471,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=1,471) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2006674865",
       "title": "Social loafing: A meta-analytic review and theoretical integration.",
       "authors": "Steven J. Karau; Kipling D. Williams",
@@ -56120,6 +56162,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=1,131) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2023790301",
+      "title": "Mapping the Protein Universe",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Liisa Holm; Chris Sander",
+      "doi": "10.1126/science.273.5275.595",
+      "cited_by_count": 1650,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=1,650) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2024730326",
       "title": "Wettability and Contaminability of Insect Wings as a Function of Their Surface Sculptures",
       "year": 1996,
@@ -58479,6 +58535,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=2,557) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1711580613",
+      "title": "DNA sequence diversity in a 9.7-kb region of the human lipoprotein lipase gene",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Deborah A. Nickerson; Scott L. Taylor; Kenneth M. Weiss; Andrew G. Clark; Richard G. Hutchinson",
+      "doi": "10.1038/907",
+      "cited_by_count": 521,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1998, cited=521) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1758624913",
       "title": "The Triple Helix as a model for innovation studies",
       "year": 1998,
@@ -58626,6 +58696,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "v-triz-lineage",
       "summary": "TRIZ lineage (core:core_altshuller_title_abs, 1998, cited=252) via v-triz-lineage."
+    },
+    {
+      "id": "OA_W1972436355",
+      "title": "Large-scale protein structure modeling of the Saccharomyces cerevisiae genome",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Roberto Sánchez; Andrej Šali",
+      "doi": "10.1073/pnas.95.23.13597",
+      "cited_by_count": 401,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=401) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1973090022",
@@ -59640,6 +59724,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=534) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1508065865",
+      "title": "Reliable identification of large numbers of candidate SNPs from public EST data",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Kenneth H. Buetow; Michael N. Edmonson; Anna B. Cassidy",
+      "doi": "10.1038/6851",
+      "cited_by_count": 279,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=279) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1508335918",
       "title": "An Interior-Point Algorithm for Nonconvex Nonlinear Programming",
       "year": 1999,
@@ -59698,6 +59796,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (1999, cited=551) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1528782506",
+      "title": "A general approach to single-nucleotide polymorphism discovery",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Gábor Marth; Ian F. Korf; Mark D. Yandell; Raymond T. Yeh; Zhijie Gu",
+      "doi": "10.1038/70570",
+      "cited_by_count": 588,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=588) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1529311848",
@@ -60505,6 +60617,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=702) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2111403104",
+      "title": "Recognition of Polyadenylate RNA by the Poly(A)-Binding Protein",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Rahul C. Deo; J.B. Bonanno; Nahum Sonenberg; Stephen Kevin Burley",
+      "doi": "10.1016/s0092-8674(00)81517-2",
+      "cited_by_count": 614,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=614) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2112053513",
       "title": "Web caching and Zipf-like distributions: evidence and implications",
       "year": 1999,
@@ -60563,6 +60689,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1999, cited=2,007) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2121067875",
+      "title": "The structure and properties of methylenetetrahydrofolate reductase from Escherichia coli suggest how folate ameliorates human hyperhomocysteinemia.",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Rowena Green Matthews; Martha L Ludwig; Brian D. Guenther; Christal A. Sheppard; Pamela Vivian Tran",
+      "doi": "10.1038/7594",
+      "cited_by_count": 472,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Nursing",
+      "summary": "Swarm-ingested landmark (1999, cited=472) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2121821841",
@@ -61117,6 +61257,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=805) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1595443856",
+      "title": "Juxtaposed regions of extensive and minimal linkage disequilibrium in human Xq25 and Xq28",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Patricia Taillon‐Miller; Irma Bauer-Sardiña; Nancy L. Saccone; Jenna Putzel; Tarja Laitinen",
+      "doi": "10.1038/77100",
+      "cited_by_count": 280,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=280) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1599433024",
       "title": "Structural transformations of Ge2Sb2Te5 films studied by electrical resistance measurements",
       "year": 2000,
@@ -61337,6 +61491,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 51,
       "summary": "Round-51 TopDescendant (Biology & Med; OpenAlex cited_by=8,160); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1847545842",
+      "title": "Large-scale discovery and genotyping of single-nucleotide polymorphisms in the mouse",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Kerstin Lindblad‐Toh; Ellen Winchester; Mark J. Daly; David G. Wang; Joel N. Hirschhorn",
+      "doi": "10.1038/74215",
+      "cited_by_count": 473,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=473) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1920303762",
@@ -142554,6 +142722,90 @@
     {
       "source": "OA_W2022881716",
       "target": "OA_W1994956962",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1873199501",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2023790301",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005144583",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111403104",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2121067875",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972436355",
+      "target": "OA_W1593454066",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1928220195",
+      "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1528782506",
+      "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1711580613",
+      "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1847545842",
+      "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1595443856",
+      "target": "OA_W2061008984",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508065865",
+      "target": "OA_W2061008984",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

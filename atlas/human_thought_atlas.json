@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T17:10:38Z",
+  "generatedAt": "2026-12-30T17:20:30Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6340,
-    "totalEdges": 8175,
+    "totalNodes": 6346,
+    "totalEdges": 8186,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4598,
-    "completedRounds": 506,
-    "lastUpdatedAt": "2026-12-30T17:10:38Z"
+    "swarmNodes": 4604,
+    "completedRounds": 507,
+    "lastUpdatedAt": "2026-12-30T17:20:30Z"
   },
   "nodes": [
     {
@@ -12567,6 +12567,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=224) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2131977260",
+      "title": "The flattering of the absorption spectrum of suspensions, as compared to that of solutions",
+      "year": 1956,
+      "domain": "Biology & Med",
+      "authors": "L.N.M. Duyens",
+      "doi": "10.1016/0006-3002(56)90380-8",
+      "cited_by_count": 792,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1956, cited=792) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2136885855",
       "title": "An algorithm for quadratic programming",
       "year": 1956,
@@ -21386,6 +21400,20 @@
       "summary": "Swarm-ingested landmark (1966, cited=265) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2130225212",
+      "title": "Calculation of the electrophoretic mobility of a spherical colloid particle",
+      "year": 1966,
+      "domain": "Biology & Med",
+      "authors": "P.H Wiersema; Arthur L. Loeb; J. Th. G. Overbeek",
+      "doi": "10.1016/0021-9797(66)90069-5",
+      "cited_by_count": 955,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1966, cited=955) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2158240273",
       "title": "Sequential Operations in Digital Picture Processing",
       "year": 1966,
@@ -27123,6 +27151,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1971, cited=621) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2006903713",
+      "title": "Lateral Diffusion of Phospholipids in a Vesicle Membrane",
+      "year": 1971,
+      "domain": "Biology & Med",
+      "authors": "Roger D. Kornberg; Harden M. McConnell",
+      "doi": "10.1073/pnas.68.10.2564",
+      "cited_by_count": 318,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1971, cited=318) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2008758010",
@@ -49606,6 +49648,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=350) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1997331575",
+      "title": "Re-evaluation of the linkage relationship between chromosome 11p loci and the gene for bipolar affective disorder in the Old Order Amish",
+      "year": 1989,
+      "domain": "Biology & Med",
+      "authors": "John R. Kelsoe; Edward I. Ginns; Janice A. Egeland; Daniela Se Gerhard; Alisa M. Goldstein",
+      "doi": "10.1038/342238a0",
+      "cited_by_count": 451,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1989, cited=451) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2007018190",
       "title": "Catalytic growth of carbon filaments",
       "year": 1989,
@@ -57777,6 +57833,20 @@
       "summary": "Round-49 TopDescendant (World Models; OpenAlex cited_by=8,528); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1965871695",
+      "title": "A potential vulnerability locus for schizophrenia on chromosome 6p24–22: evidence for genetic heterogeneity",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Richard E. Straub; C J MacLean; Francis Anthony O'Neill; J.G. Burke; Bernadette M Murphy",
+      "doi": "10.1038/ng1195-287",
+      "cited_by_count": 493,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1995, cited=493) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1965995299",
       "title": "Gravitational waves from inspiralling compact binaries: Energy loss and waveform to second-post-Newtonian order",
       "year": 1995,
@@ -58506,6 +58576,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1995, cited=1,305) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2034957838",
+      "title": "Susceptibility to human type 1 diabetes at IDDM2 is determined by tandem repeat variation at the insulin gene minisatellite locus",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Simon T. Bennett; Anneke Lucassen; Stephen C. L. Gough; Elizabeth Ellen Powell; Dag Erik Undlien",
+      "doi": "10.1038/ng0395-284",
+      "cited_by_count": 875,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=875) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2035687084",
@@ -150128,6 +150212,83 @@
     {
       "source": "OA_W1991595787",
       "target": "OA_W2084103782",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1775749144",
+      "target": "OA_W2089717693",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2130225212",
+      "target": "OA_W2089717693",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054693124",
+      "target": "OA_W2089717693",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131977260",
+      "target": "OA_W2089717693",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006903713",
+      "target": "OA_W2089717693",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1803375514",
+      "target": "OA_W1976741643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1543868019",
+      "target": "OA_W1976741643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W120968873",
+      "target": "OA_W1976741643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2034957838",
+      "target": "OA_W1976741643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965871695",
+      "target": "OA_W1976741643",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1997331575",
+      "target": "OA_W1976741643",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T17:30:19Z",
+  "generatedAt": "2026-12-30T17:40:11Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6356,
-    "totalEdges": 8198,
+    "totalNodes": 6363,
+    "totalEdges": 8210,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4614,
-    "completedRounds": 508,
-    "lastUpdatedAt": "2026-12-30T17:30:19Z"
+    "swarmNodes": 4621,
+    "completedRounds": 509,
+    "lastUpdatedAt": "2026-12-30T17:40:11Z"
   },
   "nodes": [
     {
@@ -6460,6 +6460,20 @@
       "summary": "Swarm-ingested landmark (1946, cited=1,190) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2093299029",
+      "title": "Terminal Degeneration within the Central Nervous System as Studied by a New Silver Method",
+      "year": 1946,
+      "domain": "Math & GameTheory",
+      "authors": "Paul Glees",
+      "doi": "10.1097/00005072-194601000-00005",
+      "cited_by_count": 317,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1946, cited=317) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2093666824",
       "title": "The Elastic Constants of Anisotropic Materials",
       "year": 1946,
@@ -9076,6 +9090,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=276) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2114552277",
+      "title": "Silver Impregnation of Degenerating Axon Terminals in the Central Nervous System: (1) Technic. (2) Chemical Notes",
+      "year": 1951,
+      "domain": "Math & GameTheory",
+      "authors": "Walle J. H. Nauta; P. A. Gygax",
+      "doi": "10.3109/10520295109113170",
+      "cited_by_count": 256,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1951, cited=256) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2119748171",
       "title": "Some Social and Psychological Consequences of the Longwall Method of Coal-Getting: An Examination of the Psychological Situation and Defences of a Work Group in Relation to the Social Structure and Technological Content of the Work System",
       "year": 1951,
@@ -11268,6 +11296,20 @@
       "summary": "Swarm-ingested landmark (1954, cited=172) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2114867724",
+      "title": "Silver Impregnation of Degenerating Axons in the Central Nervous System: A Modified Technic",
+      "year": 1954,
+      "domain": "Math & GameTheory",
+      "authors": "Walle J. H. Nauta; P. A. Gygax",
+      "doi": "10.3109/10520295409115448",
+      "cited_by_count": 895,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1954, cited=895) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2119359259",
       "title": "Minimizing the number of tankers to meet a fixed schedule",
       "year": 1954,
@@ -12369,6 +12411,20 @@
       "summary": "Swarm-ingested landmark (1956, cited=303) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2028761948",
+      "title": "Afferent connections to the sensory trigeminal nuclei, the nucleus of the solitary tract and adjacent structures. An experimental study in the rat",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Ansgar Torvik",
+      "doi": "10.1002/cne.901060104",
+      "cited_by_count": 827,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=827) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2035989480",
       "title": "Optical and Photoelectric Analog of the Eye",
       "year": 1956,
@@ -12623,6 +12679,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 48,
       "summary": "Round-48 TopAncestor (Biology & Med; OpenAlex cited_by=290); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2167181852",
+      "title": "Commissural connections of the hippocampal region in the rat, with special reference to their mode of termination",
+      "year": 1956,
+      "domain": "Math & GameTheory",
+      "authors": "Theodor W. Blackstad",
+      "doi": "10.1002/cne.901050305",
+      "cited_by_count": 1097,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1956, cited=1,097) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2171369888",
@@ -20155,6 +20225,20 @@
       "summary": "Swarm-ingested landmark (1965, cited=2,548) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2100246914",
+      "title": "Olfactory bulb projections of the rat",
+      "year": 1965,
+      "domain": "Math & GameTheory",
+      "authors": "Lowell E. White",
+      "doi": "10.1002/ar.1091520406",
+      "cited_by_count": 223,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1965, cited=223) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2100738443",
       "title": "A Machine-Oriented Logic Based on the Resolution Principle",
       "year": 1965,
@@ -26983,6 +27067,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Earth and Planetary Sciences",
       "summary": "Swarm-ingested landmark (1971, cited=224) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1981331604",
+      "title": "Eight-Vertex Model in Lattice Statistics",
+      "year": 1971,
+      "domain": "Math & GameTheory",
+      "authors": "Rodney James Baxter",
+      "doi": "10.1103/physrevlett.26.832",
+      "cited_by_count": 708,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1971, cited=708) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982387893",
@@ -150513,6 +150611,90 @@
     {
       "source": "OA_W1583664424",
       "target": "OA_W1489663455",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2246296081",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2319680621",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2030046989",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2061925772",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2088593317",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1981331604",
+      "target": "OA_W2006881137",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2167181852",
+      "target": "OA_W1990840741",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114867724",
+      "target": "OA_W1990840741",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2028761948",
+      "target": "OA_W1990840741",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2093299029",
+      "target": "OA_W1990840741",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2114552277",
+      "target": "OA_W1990840741",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2100246914",
+      "target": "OA_W1990840741",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

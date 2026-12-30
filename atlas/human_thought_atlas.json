@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T13:12:17Z",
+  "generatedAt": "2026-12-30T13:20:45Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6154,
-    "totalEdges": 7928,
+    "totalNodes": 6165,
+    "totalEdges": 7939,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4412,
-    "completedRounds": 482,
-    "lastUpdatedAt": "2026-12-30T13:12:17Z"
+    "swarmNodes": 4423,
+    "completedRounds": 483,
+    "lastUpdatedAt": "2026-12-30T13:20:45Z"
   },
   "nodes": [
     {
@@ -40788,6 +40788,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=185) via antig-thinkpad."
     },
     {
+      "id": "OA_W1596798861",
+      "title": "Nonuniform recombination within the human beta-globin gene cluster.",
+      "year": 1984,
+      "domain": "Biology & Med",
+      "authors": "Aravinda Chakravarti; Kenneth H. Buetow; Stylianos E. Antonarakis; Pamela G. Waber; C D Boehm",
+      "doi": null,
+      "cited_by_count": 463,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=463) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1608870584",
       "title": "Soziale Systeme: Grundriß einer allgemeinen Theorie",
       "year": 1984,
@@ -47514,6 +47528,20 @@
       "summary": "Round-63 TopAncestor (World Models; OpenAlex cited_by=3,704); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1932538605",
+      "title": "The \"hitchhiking effect\" revisited.",
+      "year": 1989,
+      "domain": "Biology & Med",
+      "authors": "Norman L. Kaplan; Richard R. Hudson; Charles H. Langley",
+      "doi": "10.1093/genetics/123.4.887",
+      "cited_by_count": 1182,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1989, cited=1,182) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1963709456",
       "title": "Detergent structure in crystals of a bacterial photosynthetic reaction centre",
       "year": 1989,
@@ -53711,6 +53739,20 @@
       "summary": "Round-128 TopAncestor (Physics; cited_by=554); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2022058405",
+      "title": "Protein Structure Comparison by Alignment of Distance Matrices",
+      "year": 1993,
+      "domain": "Biology & Med",
+      "authors": "Liisa Holm; Chris Sander",
+      "doi": "10.1006/jmbi.1993.1489",
+      "cited_by_count": 4275,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1993, cited=4,275) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2035534527",
       "title": "Mobilization, participation, and democracy in America",
       "year": 1993,
@@ -57333,6 +57375,20 @@
       "summary": "Swarm-ingested landmark (1996, cited=750) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1965910641",
+      "title": "Surprising similarities in structure comparison",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Jean-François Gibrat; Thomas Madej; Stephen H. Bryant",
+      "doi": "10.1016/s0959-440x(96)80058-3",
+      "cited_by_count": 1144,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=1,144) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1967037487",
       "title": "Semiclassical Fourier Transform for Quantum Computation",
       "authors": "Robert B. Griffiths; Chi-Sheng Niu",
@@ -57361,6 +57417,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1996, cited=273) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1971604012",
+      "title": "Global Patterns of Linkage Disequilibrium at the CD4 Locus and Modern Human Origins",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Sarah A. Tishkoff; E. Dietzsch; William C. Speed; Andrew J. Pakstis; Judith R. Kidd",
+      "doi": "10.1126/science.271.5254.1380",
+      "cited_by_count": 626,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=626) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1975978582",
@@ -57425,6 +57495,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 135,
       "summary": "Round-135 TopAncestor (Hardware; cited_by=1,687); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1979900996",
+      "title": "Ancestral Inference from Samples of DNA Sequences with Recombination",
+      "year": 1996,
+      "domain": "Biology & Med",
+      "authors": "Robert C. Griffiths; Paul Marjoram",
+      "doi": "10.1089/cmb.1996.3.479",
+      "cited_by_count": 470,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1996, cited=470) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1980491540",
@@ -58480,6 +58564,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1997, cited=591) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1561726411",
+      "title": "Archaic African and Asian lineages in the genetic ancestry of modern humans.",
+      "year": 1997,
+      "domain": "Biology & Med",
+      "authors": "Rosalind M. Harding; Stephanie Malia Fullerton; Robert C. Griffiths; J Bond; Mark J. Cox",
+      "doi": null,
+      "cited_by_count": 426,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1997, cited=426) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1566114229",
@@ -60999,6 +61097,20 @@
       "summary": "Swarm-ingested landmark (1998, cited=1,456) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2152326664",
+      "title": "Protein structure alignment by incremental combinatorial extension (CE) of the optimal path",
+      "year": 1998,
+      "domain": "Biology & Med",
+      "authors": "Ilya N. Shindyalov; Philip E. Bourne",
+      "doi": "10.1093/protein/11.9.739",
+      "cited_by_count": 2246,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1998, cited=2,246) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2155595876",
       "title": "Semiconductor thickness effects in the double-gate SOI MOSFET",
       "authors": "Bogdan Majkusiak; Tomasz Janik; Jakub Walczak",
@@ -61602,6 +61714,20 @@
       "summary": "Swarm-ingested landmark (1999, cited=9,611) via antig-thinkpad."
     },
     {
+      "id": "OA_W1816932740",
+      "title": "The Power of Association Studies to Detect the Contribution of Candidate Genetic Loci to Variation in Complex Traits",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Anthony D. Long; Charles H. Langley",
+      "doi": "10.1101/gr.9.8.720",
+      "cited_by_count": 457,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=457) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1854214752",
       "title": "The PageRank Citation Ranking : Bringing Order to the Web",
       "year": 1999,
@@ -61801,6 +61927,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1999, cited=1,949) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1989777815",
+      "title": "Processing and analysis of CASP3 protein structure predictions",
+      "year": 1999,
+      "domain": "Biology & Med",
+      "authors": "Adam T Zemla; Česlovas Venclovas; John Moult; Krzysztof A. Fidelis",
+      "doi": "10.1002/(sici)1097-0134(1999)37:3+<22::aid-prot5>3.0.co;2-w",
+      "cited_by_count": 307,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1999, cited=307) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1990079924",
@@ -65118,6 +65258,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Computer Science",
       "summary": "Swarm-ingested landmark (2001, cited=382) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2120796076",
+      "title": "Processing and evaluation of predictions in CASP4",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Adam T Zemla; Česlovas Venclovas; John Moult; Krzysztof A. Fidelis",
+      "doi": "10.1002/prot.10052",
+      "cited_by_count": 170,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=170) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2123820820",
@@ -145795,6 +145949,83 @@
     {
       "source": "OA_W1529001666",
       "target": "OA_W2026237155",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2022058405",
+      "target": "OA_W2110483430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2152326664",
+      "target": "OA_W2110483430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1965910641",
+      "target": "OA_W2110483430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1989777815",
+      "target": "OA_W2110483430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2120796076",
+      "target": "OA_W2110483430",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1932538605",
+      "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1971604012",
+      "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979900996",
+      "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1596798861",
+      "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1816932740",
+      "target": "OA_W2005935256",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1561726411",
+      "target": "OA_W2005935256",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

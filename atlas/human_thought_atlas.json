@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T03:20:16Z",
+  "generatedAt": "2026-12-30T03:21:47Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5828,
-    "totalEdges": 7481,
+    "totalNodes": 5846,
+    "totalEdges": 7503,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4086,
+    "swarmNodes": 4104,
     "completedRounds": 439,
-    "lastUpdatedAt": "2026-12-30T03:20:16Z"
+    "lastUpdatedAt": "2026-12-30T03:21:47Z"
   },
   "nodes": [
     {
@@ -14147,6 +14147,20 @@
       "summary": "Swarm-ingested landmark (1961, cited=1,001) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4233045210",
+      "title": "PRINCIPLES OF NEURODYNAMICS. PERCEPTRONS AND THE THEORY OF BRAIN MECHANISMS",
+      "year": 1961,
+      "domain": "Biology & Med",
+      "authors": "Frank F. Rosenblatt",
+      "doi": "10.21236/ad0256582",
+      "cited_by_count": 2103,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1961, cited=2,103) via v-3984f114."
+    },
+    {
       "id": "OA_W4239022279",
       "title": "𝜀-entropy and 𝜀-capacity of sets in functional spaces",
       "authors": "A. N. Kolmogorov",
@@ -18813,6 +18827,20 @@
       "summary": "Swarm-ingested landmark (1967, cited=352) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1550368598",
+      "title": "A Multicomponent Theory of The Memory Trace",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "Gordon H. Bower",
+      "doi": "10.1016/s0079-7421(08)60515-0",
+      "cited_by_count": 362,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1967, cited=362) via v-3984f114."
+    },
+    {
       "id": "OA_W1572545061",
       "title": "2800 PERSONALITY TRAIT DESCRIPTORS--NORMATIVE OPERATING CHARACTERISTICS FOR A UNIVERSITY POPULATION.",
       "year": 1967,
@@ -18867,6 +18895,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Social Sciences",
       "summary": "Swarm-ingested landmark (1967, cited=4,954) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W17905924",
+      "title": "Postexercise Electrocardiogram in Arteriosclerotic Heart Disease: Its Value in Diagnosis and Prognosis",
+      "year": 1967,
+      "domain": "Biology & Med",
+      "authors": "George P. Robb",
+      "doi": "10.1001/jama.1967.03120240046007",
+      "cited_by_count": 145,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1967, cited=145) via v-50c56c8d."
     },
     {
       "id": "OA_W1858234177",
@@ -22352,6 +22394,20 @@
       "summary": "Swarm-ingested landmark (1970, cited=626) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1966793600",
+      "title": "The fate of primary memory items in free recall",
+      "year": 1970,
+      "domain": "Biology & Med",
+      "authors": "Fergus I. M. Craik",
+      "doi": "10.1016/s0022-5371(70)80042-1",
+      "cited_by_count": 353,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1970, cited=353) via v-3984f114."
+    },
+    {
       "id": "OA_W1966932096",
       "title": "Estimation of Heteroscedastic Variances in Linear Models",
       "year": 1970,
@@ -24385,6 +24441,20 @@
       "summary": "Swarm-ingested landmark (1971, cited=663) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W631551527",
+      "title": "Decision and stress",
+      "year": 1971,
+      "domain": "Biology & Med",
+      "authors": "Donald Eric Broadbent",
+      "doi": null,
+      "cited_by_count": 1761,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Decision Sciences",
+      "summary": "Swarm-ingested landmark (1971, cited=1,761) via v-3984f114."
+    },
+    {
       "id": "OA_W128740895",
       "title": "Bayes Estimates for the Linear Model",
       "year": 1972,
@@ -24439,6 +24509,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1972, cited=459) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1536607159",
+      "title": "Storage Mechanisms in Recall",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "authors": "Murray Glanzer",
+      "doi": "10.1016/s0079-7421(08)60441-7",
+      "cited_by_count": 334,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1972, cited=334) via v-3984f114."
     },
     {
       "id": "OA_W1536990986",
@@ -24750,6 +24834,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1972, cited=1,869) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976161246",
+      "title": "Correlation of computer-quantitated treadmill exercise electrocardiogram with arteriographic location of coronary artery disease",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "authors": "Paul L. McHenry; John F. Phillips; Suzanne B. Knoebel",
+      "doi": "10.1016/0002-9149(72)90149-x",
+      "cited_by_count": 175,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1972, cited=175) via v-50c56c8d."
     },
     {
       "id": "OA_W1982511301",
@@ -25589,6 +25687,20 @@
       "summary": "Swarm-ingested landmark (1973, cited=204) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1481614402",
+      "title": "Exercise-induced ventricular arrhythmias in patients with coronary artery disease. Their relation to angiographic findings",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "Nora Goldschlager; Deborah Cake; Keith E. Cohn",
+      "doi": "10.1016/0002-9149(73)90291-9",
+      "cited_by_count": 142,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1973, cited=142) via v-50c56c8d."
+    },
+    {
       "id": "OA_W1487184349",
       "title": "Operating systems theory",
       "year": 1973,
@@ -25873,6 +25985,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 8,
       "summary": "Auto-crawled Round-8 foundational ancestor (Math & GameTheory; cited_by=7,432); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W1992476998",
+      "title": "A mathematical theory of the functional dynamics of cortical and thalamic nervous tissue",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "H. R. Wilson; Jack D. Cowan",
+      "doi": "10.1007/bf00288786",
+      "cited_by_count": 2140,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1973, cited=2,140) via v-3984f114."
     },
     {
       "id": "OA_W1995189093",
@@ -26496,6 +26622,20 @@
       "summary": "Round-93 TopAncestor (Math & GameTheory; OpenAlex cited_by=9,825); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2887242076",
+      "title": "Self-organization of orientation sensitive cells in the striate cortex",
+      "year": 1973,
+      "domain": "Biology & Med",
+      "authors": "C. Van Der Malsburg",
+      "doi": "10.1007/bf00288907",
+      "cited_by_count": 1674,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1973, cited=1,674) via v-3984f114."
+    },
+    {
       "id": "OA_W3016248507",
       "title": "Hypertension in the Inner City: II. Detection and Follow-up",
       "year": 1973,
@@ -27071,6 +27211,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1974, cited=224) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2026543690",
+      "title": "Natural history of angina pectoris",
+      "year": 1974,
+      "domain": "Biology & Med",
+      "authors": "T.Joseph Reeves; Albert Oberman; William B. Jones; L. Thomas Sheffield",
+      "doi": "10.1016/0002-9149(74)90327-0",
+      "cited_by_count": 199,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1974, cited=199) via v-50c56c8d."
     },
     {
       "id": "OA_W2027080835",
@@ -28854,6 +29008,20 @@
       "summary": "Swarm-ingested landmark (1975, cited=1,280) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1496952211",
+      "title": "Upsloping S-T segments in exercise stress testing. Six year follow-up study of 438 patients and correlation with 248 angiograms",
+      "year": 1976,
+      "domain": "Biology & Med",
+      "authors": "Robert J. Stuart; Myrvin H. Ellestad",
+      "doi": "10.1016/0002-9149(76)90493-8",
+      "cited_by_count": 133,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1976, cited=133) via v-50c56c8d."
+    },
+    {
       "id": "OA_W1507524061",
       "title": "ENCRYPTION-BASED PROTECTION PROTOCOLS FOR INTERACTIVE USER-COMPUTER COMMUNICATION",
       "authors": "S. Kent",
@@ -29082,6 +29250,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1976, cited=176) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1972536405",
+      "title": "How patterned neural connections can be set up by self-organization",
+      "year": 1976,
+      "domain": "Biology & Med",
+      "authors": "David J Willshaw; Christoph von der Malsburg",
+      "doi": "10.1098/rspb.1976.0087",
+      "cited_by_count": 958,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Neuroscience",
+      "summary": "Swarm-ingested landmark (1976, cited=958) via v-3984f114."
     },
     {
       "id": "OA_W1973981407",
@@ -30896,6 +31078,20 @@
       "summary": "Swarm-ingested landmark (1977, cited=2,723) via antig-thinkpad."
     },
     {
+      "id": "OA_W4237454176",
+      "title": "Associative Memory: A System-Theoretical Approach",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "authors": "Teuvo Kohonen",
+      "doi": "10.1007/978-3-642-96384-1",
+      "cited_by_count": 593,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114",
+      "field_hint": "Arts and Humanities",
+      "summary": "Swarm-ingested landmark (1977, cited=593) via v-3984f114."
+    },
+    {
       "id": "OA_W4293088719",
       "title": "Nucleotide sequence of bacteriophage φX174 DNA",
       "authors": "Frederick Sanger; Gillian M. Air; Barclay G. Barrell et al.",
@@ -31775,6 +31971,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1978, cited=4,342) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2089669290",
+      "title": "Evaluation of Mouse, Rate-Controlled Isometric Joystick, Step Keys, and Text Keys for Text Selection on a CRT",
+      "year": 1978,
+      "domain": "Computing & AI",
+      "authors": "Stuart K. Card; W. K. English; BETTY J. BURR",
+      "doi": "10.1080/00140137808931762",
+      "cited_by_count": 1042,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1978, cited=1,042) via v-50c56c8d."
     },
     {
       "id": "OA_W2094144709",
@@ -33936,6 +34146,20 @@
       "summary": "Round-151 TopAncestor (Physics; cited_by=170); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2081428746",
+      "title": "The keystroke-level model for user performance time with interactive systems",
+      "year": 1980,
+      "domain": "Computing & AI",
+      "authors": "Stuart K. Card; Thomas P. Moran; Allen Newell",
+      "doi": "10.1145/358886.358895",
+      "cited_by_count": 1485,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1980, cited=1,485) via v-50c56c8d."
+    },
+    {
       "id": "OA_W2081992810",
       "title": "Two-Band Superconductivity in Nb-Doped SrTi O3",
       "authors": "Gerd K. Binnig; Alexis Baratoff; Hans E. Hoenig et al.",
@@ -35109,6 +35333,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=135) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2104791794",
+      "title": "Behavioral Aspects of Text Editors",
+      "year": 1981,
+      "domain": "Computing & AI",
+      "authors": "David W. Embley; George Nagy",
+      "doi": "10.1145/356835.356838",
+      "cited_by_count": 90,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1981, cited=90) via v-50c56c8d."
+    },
+    {
       "id": "OA_W2105935112",
       "title": "Optimum Path Planning for Mechanical Manipulators",
       "year": 1981,
@@ -36059,6 +36297,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1982, cited=8,708) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2042584488",
+      "title": "Interactive Editing Systems: Part I",
+      "year": 1982,
+      "domain": "Computing & AI",
+      "authors": "Norman K. Meyrowitz; Andries van Dam",
+      "doi": "10.1145/356887.356889",
+      "cited_by_count": 131,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (1982, cited=131) via v-50c56c8d."
     },
     {
       "id": "OA_W2043671329",
@@ -138105,6 +138357,160 @@
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2253776861",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1992476998",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W4233045210",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W2887242076",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1972536405",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W4237454176",
+      "target": "OA_W65738273",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1878893887",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W631551527",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W8813361",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1550368598",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1966793600",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W1536607159",
+      "target": "OA_W1990451873",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-3984f114"
+    },
+    {
+      "source": "OA_W2081428746",
+      "target": "OA_W50190571",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W2089669290",
+      "target": "OA_W50190571",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W2042584488",
+      "target": "OA_W50190571",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W2104791794",
+      "target": "OA_W50190571",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W2026543690",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W1976161246",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W1572453332",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W17905924",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W1481614402",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
+    },
+    {
+      "source": "OA_W1496952211",
+      "target": "OA_W2027173184",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "v-50c56c8d"
     }
   ]
 }

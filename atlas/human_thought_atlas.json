@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T14:40:30Z",
+  "generatedAt": "2026-12-30T14:50:55Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6237,
-    "totalEdges": 8025,
+    "totalNodes": 6244,
+    "totalEdges": 8034,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4495,
-    "completedRounds": 491,
-    "lastUpdatedAt": "2026-12-30T14:40:30Z"
+    "swarmNodes": 4502,
+    "completedRounds": 492,
+    "lastUpdatedAt": "2026-12-30T14:50:55Z"
   },
   "nodes": [
     {
@@ -3017,6 +3017,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1934, cited=1,206) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2334164760",
+      "title": "Zufallige Bewegungen (Zur Theorie der Brownschen Bewegung)",
+      "year": 1934,
+      "domain": "Systems & Standards",
+      "authors": "A. Kolmogoroff",
+      "doi": "10.2307/1968123",
+      "cited_by_count": 495,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Mathematics",
+      "summary": "Swarm-ingested landmark (1934, cited=495) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2461765758",
@@ -53103,6 +53117,20 @@
       "summary": "Swarm-ingested landmark (1992, cited=3,789) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2063761685",
+      "title": "INOSITOL PHOSPHATE BIOCHEMISTRY",
+      "year": 1992,
+      "domain": "Systems & Standards",
+      "authors": "Philip W. Majerus",
+      "doi": "10.1146/annurev.bi.61.070192.001301",
+      "cited_by_count": 443,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1992, cited=443) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2065247513",
       "title": "Chemical tuning of electroluminescent copolymers to improve emission efficiencies and allow patterning",
       "year": 1992,
@@ -55341,6 +55369,20 @@
       "summary": "Round-91 TopDescendant (Cybersecurity; OpenAlex cited_by=2,958); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1573258040",
+      "title": "Diversity of group types, regulation, and function of phospholipase A2.",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Edward A. Dennis",
+      "doi": "10.1016/s0021-9258(17)36794-7",
+      "cited_by_count": 1657,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=1,657) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1575476631",
       "title": "Efficient and Effective Clustering Methods for Spatial Data Mining",
       "year": 1994,
@@ -55469,6 +55511,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=2,656) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1967385667",
+      "title": "Phosphatidylcholine breakdown and signal transduction",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "John H. Exton",
+      "doi": "10.1016/0005-2760(94)90186-4",
+      "cited_by_count": 1047,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=1,047) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1970131865",
       "title": "TCP and explicit congestion notification",
       "year": 1994,
@@ -55511,6 +55567,20 @@
       "summary": "Swarm-ingested landmark (1994, cited=2,127) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1976695667",
+      "title": "Activation of rat brain phospholipase D by ADP-ribosylation factors 1,5, and 6: separation of ADP-ribosylation factor-dependent and oleate-dependent enzymes.",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Donald Massenburg; Joong‐Soo Han; Marek Liyanage; Walter A. Patton; Sangkee Rhee",
+      "doi": "10.1073/pnas.91.24.11718",
+      "cited_by_count": 270,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=270) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1977244553",
       "title": "Impaired (S)-warfarin metabolism catalysed by the R144C allelic variant of CYP2C9",
       "year": 1994,
@@ -55537,6 +55607,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1994, cited=338) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1979945257",
+      "title": "Phospholipase D: a Downstream Effector of ARF in Granulocytes",
+      "year": 1994,
+      "domain": "Systems & Standards",
+      "authors": "Shamshad Cockcroft; Geraint M. H. Thomas; Amanda C. Fensome; Blandine Geny; Emer Cunningham",
+      "doi": "10.1126/science.8290961",
+      "cited_by_count": 686,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1994, cited=686) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1981349122",
@@ -56703,6 +56787,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (1995, cited=840) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1982304503",
+      "title": "Signal transduction and membrane traffic: The PITP/phosphoinositide connection",
+      "year": 1995,
+      "domain": "Systems & Standards",
+      "authors": "Mordechai Liscovitch; Lewis C. Cantley",
+      "doi": "10.1016/0092-8674(95)90525-1",
+      "cited_by_count": 284,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=284) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1984627351",
@@ -147636,6 +147734,69 @@
     {
       "source": "OA_W2032783816",
       "target": "OA_W1490324405",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005308357",
+      "target": "OA_W1998102429",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2334164760",
+      "target": "OA_W1998102429",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2062747548",
+      "target": "OA_W1998102429",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1573258040",
+      "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1967385667",
+      "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1979945257",
+      "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2063761685",
+      "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1982304503",
+      "target": "OA_W2085391208",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976695667",
+      "target": "OA_W2085391208",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

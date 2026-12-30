@@ -1,0 +1,590 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-01",
+  "title": "全文原段落盲审微批次 #01（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 5,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "OA_W1590419653>OA_W2982169647",
+      "order": 1,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1590419653",
+        "title": "Average-Case Complexity Versus Approximate Simulation of Commuting Quantum Computations",
+        "year": 2016,
+        "authors": "Michael J. Bremner; Ashley Montanaro; Dan J. Shepherd",
+        "doi_url": "https://doi.org/10.1103/physrevlett.117.080501"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "XI. Complexity-theoretic foundation of the experiment",
+          "text": "Comment: Many physics experiments estimate the values of observables to a precision which can not be obtained numerically. But those do not involve a freely programmable computational device and the computational task is often not well defined as required above. Ideally, we would even restrict ourselves to devices that are computationally universal. However, this would exclude proposals to demonstrate quantum supremacy with BosonSampling [ 90 ] or IQP circuits [ 91 ] ."
+        },
+        {
+          "section": "XI. Complexity-theoretic foundation of the experiment",
+          "text": "The requirements above are satisfied by proposals of quantum supremacy emerging from computer science, such as BosonSampling [ 90 ] , IQP circuits [ 91 ] , and random circuit sampling [ 6 , 27 , 30 , 92 , 93 ] . They are also implicit in the “Extended Church-Turing Thesis”: any “reasonable” model of computation can be efficiently simulated, as a function of problem size, by a Turing machine."
+        },
+        {
+          "section": "XI. Complexity-theoretic foundation of the experiment",
+          "text": "There are also results arguing for the hardness of approximate sampling (see e.g. [ 27 , 90 , 91 , 95 ] ), where the task is only to sample from a distribution which is close to the ideal one. As the quantum experiment will never be perfect, this is an important consideration. However those results are weaker than the ones for exact sampling, as the hardness assumptions required have been much less studied (and in fact were introduced with the exact purpose of arguing for quantum supremacy). Another drawback is that the results only apply to the situation where the samples come from a…"
+        }
+      ],
+      "sections_cited": [
+        "XI. Complexity-theoretic foundation of the experiment",
+        "B. Definition of computational problem",
+        "D. Proof of Theorem 1"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "3288fabb1bd1eaf3c47665c04d606bffcc6a9d3aac35289d601bd01c380ecf46",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2188233853>OA_W2795843265",
+      "order": 2,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2188233853",
+        "title": "On Learning to Think: Algorithmic Information Theory for Novel Combinations of Reinforcement Learning Controllers and Recurrent Neural World",
+        "year": 2015,
+        "authors": "Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.48550/arxiv.1511.09249"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Although there is a large body of research relating to model-based reinforcement learning, this article is not meant to be a review (Arulkumaran et al., 2017 ; Schmidhuber, 2015b ) of the current state of the field. Instead, the goal of this article is to distill several key concepts from a series of papers 1990–2015 on combinations of RNN-based world models and controllers (Schmidhuber, 1990a ; b ; 1991a ; c ; 2015a ) . We will also discuss other related works in the literature that share similar ideas of learning a world model and training an agent using this model."
+        },
+        {
+          "section": "1 Introduction",
+          "text": "In this article, we present a simplified framework that we can use to experimentally demonstrate some of the key concepts from these papers, and also suggest further insights to effectively apply these ideas to various RL environments. We use similar terminology and notation as On Learning to Think: Algorithmic Information Theory for Novel Combinations of RL Controllers and RNN World Models (Schmidhuber, 2015a ) when describing our methodology and experiments."
+        },
+        {
+          "section": "4.5 Cheating the World Model",
+          "text": "In Learning to Think (Schmidhuber, 2015a ) , it is acceptable that the RNN M is not always a reliable predictor. A (potentially evolution-based) RNN C can in principle learn to ignore a flawed M, or exploit certain useful parts of M for arbitrary computational purposes including hierarchical planning etc. This is not what we do here though – our present approach is still closer to some of the older systems (Schmidhuber, 1990a ; b ; 1991a ) , where a RNN M is used to predict and plan ahead step by step. Unlike this early work, however, we use evolution for C (like in Learning to Think )…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "4.5 Cheating the World Model",
+        "5 Iterative Training Procedure",
+        "6 Related Work",
+        "7 Discussion"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "70ad4f1893b9c40448339b30e352f3936005def8d4af426b08a3c8b2063e34a0",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1686810756>OA_W1514535095",
+      "order": 3,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1686810756",
+        "title": "Very Deep Convolutional Networks for Large-Scale Image Recognition",
+        "year": 2014,
+        "authors": "Karen Simonyan; Andrew Zisserman",
+        "doi_url": "https://doi.org/10.48550/arxiv.1409.1556"
+      },
+      "citing_work": {
+        "id": "OA_W1514535095",
+        "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+        "year": 2015,
+        "authors": "Kelvin Xu; Jimmy Lei Ba; Ryan Kiros; Kyunghyun Cho; Aaron C. Courville",
+        "doi_url": "https://doi.org/10.48550/arxiv.1502.03044",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1502.03044"
+      },
+      "citing_contexts": [
+        {
+          "section": "4.3 Training Procedure",
+          "text": "To create the annotations used by our decoder, we used the Oxford VGGnet (Simonyan & Zisserman, 2014 ) pre-trained on ImageNet without finetuning. In principle however, any encoding function could be used. In addition, with enough data, we could also train the encoder from scratch (or fine-tune) with the rest of the model. In our experiments we use the 14 14 512 feature map of the fourth convolutional layer before max pooling. This means our decoder operates on the flattened 196 512 (i.e ) encoding."
+        },
+        {
+          "section": "5.2 Evaluation Procedures",
+          "text": "A few challenges exist for comparison, which we explain here. The first is a difference in choice of convolutional feature extractor. For identical decoder architectures, using more recent architectures such as GoogLeNet or Oxford VGG Szegedy et al. ( 2014 ) , Simonyan & Zisserman ( 2014 ) can give a boost in performance over using the AlexNet (Krizhevsky et al., 2012 ) . In our evaluation, we compare directly only with results which use the comparable GoogLeNet/Oxford VGG features, but for METEOR comparison we note some results that use AlexNet."
+        }
+      ],
+      "sections_cited": [
+        "4.3 Training Procedure",
+        "5.2 Evaluation Procedures"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "95c247ed4c0f3429634848291396baf89cbabf9df78bd58898b5dcc762f82450",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1967606422>OA_W1134494461",
+      "order": 4,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1967606422",
+        "title": "A phenomenological template family for black-hole coalescence waveforms",
+        "year": 2007,
+        "authors": "Parameswaran Ajith; Stanislav Babak; Y Chen; M. Hewitson; Badri Krishnan",
+        "doi_url": "https://doi.org/10.1088/0264-9381/24/19/s31"
+      },
+      "citing_work": {
+        "id": "OA_W1134494461",
+        "title": "Frequency-domain gravitational waves from nonprecessing black-hole binaries. II. A phenomenological model for the advanced detector era",
+        "year": 2016,
+        "authors": "Sebastian Khan; Sascha Husa; Mark D. Hannam; Frank Ohme; Michael Pürrer",
+        "doi_url": "https://doi.org/10.1103/physrevd.93.044007",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1508.07253"
+      },
+      "citing_contexts": [
+        {
+          "section": "I. Introduction",
+          "text": "Aligned-spin models that include the two BHs ’ inspiral, their merger and the ringdown of the final BH , are based on a combination of analytic post-Newtonian ( PN ) and effective-one-body ( EOB ) methods to describe the inspiral, and the calibration of phenomenological merger-ringdown models to numerical relativity ( NR ) simulations. The two classes of models are the phenomenological (“Phenom”) models [ 8 , 12 – 14 ] , which began as phenomenological treatments of both the inspiral and merger-ringdown, and EOB models [ 15 – 28 ] , which have used successively more sophisticated versions of…"
+        },
+        {
+          "section": "1. Region IIb - merger-ringdown",
+          "text": "In all previous phenomenological models [ 8 , 12 , 14 ] , the ringdown amplitude has been modelled with a Lorentzian function, which is the Fourier transform of the (two-sided) exponential decay function. The Fourier transform of the full IMR data instead exhibit an exponential decay, as discussed in Paper 1. The amplitude in Region IIb is fit over the frequency range using the following ansatz,"
+        },
+        {
+          "section": "VI. Inspiral model (Region I)",
+          "text": "The non-spinning [ 12 ] and the first aligned-spin [ 8 ] phenomenological models used a PN-like ansatz for the inspiral phase, calibrated against PN+NR hybrids. In the PhenomC model [ 14 ] , the TaylorF2 phase was used for the equivalent of Region I; in that model the inspiral region ended at . For the parameter space covered by our new model, this would corresponds to frequencies between and ."
+        }
+      ],
+      "sections_cited": [
+        "I. Introduction",
+        "1. Region IIb - merger-ringdown",
+        "VI. Inspiral model (Region I)",
+        "VII. Mapping the phenomenological coefficients to physical parameters",
+        "C. Calibration Set of waveforms"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "03b6704e47196f265df5f973454c1e7f02daec30ed93b777c214cb48debcef7a",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2965373594>OA_W3168867926",
+      "order": 5,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2965373594",
+        "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+        "year": 2019,
+        "authors": "Yinhan Liu; Myle Ott; Naman Goyal et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1907.11692"
+      },
+      "citing_work": {
+        "id": "OA_W3168867926",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2022,
+        "authors": "J. Edward Hu; Yelong Shen; Phillip Wallis et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2106.09685",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2106.09685"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Many applications in natural language processing rely on adapting one large-scale, pre-trained language model to multiple downstream applications. Such adaptation is usually done via fine-tuning , which updates all the parameters of the pre-trained model. The major downside of fine-tuning is that the new model contains as many parameters as in the original model. As larger models are trained every few months, this changes from a mere “inconvenience” for GPT-2 (Radford et al., b ) or RoBERTa large (Liu et al., 2019 ) to a critical deployment challenge for GPT-3 (Brown et al., 2020 ) with 175…"
+        },
+        {
+          "section": "5 Empirical Experiments",
+          "text": "We evaluate the downstream task performance of LoRA on RoBERTa (Liu et al., 2019 ) , DeBERTa (He et al., 2021 ) , and GPT-2 (Radford et al., b ) , before scaling up to GPT-3 175B (Brown et al., 2020 ) . Our experiments cover a wide range of tasks, from natural language understanding (NLU) to generation (NLG). Specifically, we evaluate on the GLUE (Wang et al., 2019 ) benchmark for RoBERTa and DeBERTa. We follow the setup of Li & Liang ( 2021 ) on GPT-2 for a direct comparison and add WikiSQL (Zhong et al., 2017 ) (NL to SQL queries) and SAMSum (Gliwa et al., 2019 ) (conversation…"
+        },
+        {
+          "section": "5.2 RoBERTa base/large",
+          "text": "RoBERTa (Liu et al., 2019 ) optimized the pre-training recipe originally proposed in BERT (Devlin et al., 2019a ) and boosted the latter’s task performance without introducing many more trainable parameters. While RoBERTa has been overtaken by much larger models on NLP leaderboards such as the GLUE benchmark (Wang et al., 2019 ) in recent years, it remains a competitive and popular pre-trained model for its size among practitioners. We take the pre-trained RoBERTa base (125M) and RoBERTa large (355M) from the HuggingFace Transformers library (Wolf et al., 2020 ) and evaluate the performance…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "5 Empirical Experiments",
+        "5.2 RoBERTa base/large"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "31f89f6726c6a0030696b12111c8f1850408a328020114ece0e05e29999eef6c",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2516574342>OA_W2640329709",
+      "order": 6,
+      "domain": "Cybersecurity",
+      "cited_work": {
+        "id": "OA_W2516574342",
+        "title": "Towards Evaluating the Robustness of Neural Networks",
+        "year": 2017,
+        "authors": "Nicholas Carlini; David Wagner",
+        "doi_url": "https://doi.org/10.1109/sp.2017.49"
+      },
+      "citing_work": {
+        "id": "OA_W2640329709",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "year": 2017,
+        "authors": "Aleksander Mądry; Aleksandar Makelov; Ludwig Schmidt et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1706.06083",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1706.06083"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "There is now a sizable body of work proposing various attack and defense mechanisms for the adversarial setting. Examples include defensive distillation [ 24 , 6 ] , feature squeezing [ 31 , 14 ] , and several other adversarial example detection approaches [ 5 ] . These works constitute important first steps in exploring the realm of possibilities here. They, however, do not offer a good understanding of the guarantees they provide. We can never be certain that a given attack finds the “most adversarial” example in the context, or that a particular defense mechanism prevents the existence of…"
+        },
+        {
+          "section": "5 Experiments: Adversarially Robust Deep Learning Models",
+          "text": "White-box attacks with PGD using the Carlini-Wagner (CW) loss function [ 6 ] (directly optimizing the difference between correct and incorrect logits). This is denoted as CW, where the corresponding attack with a high confidence parameter ( ) is denoted as CW+."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "5 Experiments: Adversarially Robust Deep Learning Models"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ca47a21f310323a3b592ddbf7ffce00d5790c827c31e1f602548d026e1f1ca75",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1959608418>OA_W2795843265",
+      "order": 7,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W1959608418",
+        "title": "Auto-Encoding Variational Bayes",
+        "year": 2013,
+        "authors": "Diederik P. Kingma; Max Welling",
+        "doi_url": "https://doi.org/10.48550/arxiv.1312.6114"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "2.1 VAE (V) Model",
+          "text": "Here, we use a simple Variational Autoencoder (Kingma & Welling, 2013 ; Rezende et al., 2014 ) as our V model to compress each image frame into a small latent vector ."
+        }
+      ],
+      "sections_cited": [
+        "2.1 VAE (V) Model"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "4a329fbd1482ea0e256f84914b3a4ad29f41322e5ad913c8985c8ba5414dda87",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1959608418>OA_W4409147637",
+      "order": 8,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W1959608418",
+        "title": "Auto-Encoding Variational Bayes",
+        "year": 2013,
+        "authors": "Diederik P. Kingma; Max Welling",
+        "doi_url": "https://doi.org/10.48550/arxiv.1312.6114"
+      },
+      "citing_work": {
+        "id": "OA_W4409147637",
+        "title": "Mastering diverse control tasks through world models",
+        "year": 2025,
+        "authors": "Danijar Hafner; Jurgis Pašukonis; Jimmy Lei Ba et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2301.04104"
+      },
+      "citing_contexts": [
+        {
+          "section": "World model learning",
+          "text": "The world model learns compact representations of sensory inputs through autoencoding 23 and enables planning by predicting future representations and rewards for potential actions. We implement the world model as a Recurrent State-Space Model (RSSM) 24 , shown in Figure 3 . First, an encoder maps sensory inputs to stochastic representations . Then, a sequence model with recurrent state predicts the sequence of these representations given past actions . The concatenation of and forms the model state from which we predict rewards and episode continuation flags and reconstruct the inputs to…"
+        }
+      ],
+      "sections_cited": [
+        "World model learning"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "f771e88043a4e780f3c6473508143b587fd841964acd64d187fba4d41fd8b1ff",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2736601468>OA_W4409147637",
+      "order": 9,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2736601468",
+        "title": "Proximal Policy Optimization Algorithms",
+        "year": 2017,
+        "authors": "John Schulman; Filip Wolski; Prafulla Dhariwal et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1707.06347"
+      },
+      "citing_work": {
+        "id": "OA_W4409147637",
+        "title": "Mastering diverse control tasks through world models",
+        "year": 2025,
+        "authors": "Danijar Hafner; Jurgis Pašukonis; Jimmy Lei Ba et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2301.04104"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "Reinforcement learning has enabled computers to solve tasks through interaction, such as surpassing humans in the games of Go and Dota 1 , 2 . It is also a key component for improving large language models beyond what is demonstrated in their pretraining data 3 , 4 . While PPO 5 has become a standard algorithm in the field of reinforcement learning, more specialized algorithms are often employed to achieve higher performance. These specialized algorithms target the unique challenges posed by different application domains, such as continuous control 6 , discrete actions 7 , 8 , sparse rewards…"
+        },
+        {
+          "section": "Actor learning",
+          "text": "Previous work typically normalizes advantages 5 rather than returns, which puts a fixed amount of emphasis on maximizing returns over entropy regardless of whether rewards are within reach. Scaling up advantages when rewards are sparse can amplify noise that outweighs the entropy regularizer and stagnates exploration. Normalizing rewards or returns by standard deviation can fail under sparse rewards where their standard deviation is near zero, drastically amplifying rewards regardless of their size. Constrained optimization targets a fixed entropy on average across states 32 , 33 regardless…"
+        },
+        {
+          "section": "Robust predictions",
+          "text": "Reconstructing inputs and predicting rewards and returns can be challenging because the scale of these quantities can vary across domains. Predicting large targets using a squared loss can lead to divergence whereas absolute and Huber losses 7 stagnate learning. On the other hand, normalizing targets based on running statistics 5 introduces non-stationarity into the optimization. We suggest the symlog squared error as a simple solution to this dilemma. For this, a neural network with inputs and parameters learns to predict a transformed version of its targets . To read out predictions of the…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction",
+        "Actor learning",
+        "Robust predictions",
+        "Results",
+        "Previous work"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "558c1a511317138068cd2ad0d7766d5490de3f7ed15afa7deaf299a541b9b414",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W565401094>OA_W4409156407",
+      "order": 10,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W565401094",
+        "title": "The innovation algorithm : TRIZ, systematic innovation and technical creativity",
+        "year": 2000,
+        "authors": "G. S. Alʹtshuller; Lev A. Shulyak; Steven Rodman",
+        "doi_url": null
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Intuitive or structured ideation methods such as brainstorming, morphological analysis, and mind-mapping [ 1 , 2 , 3 ] have been used to aid creative ideation of human designers for concept generation. Among these, the Theory of Inventive Problem Solving (TRIZ) [ 4 ] stands out as one of the most well-known approaches, widely applied for systematic innovation. TRIZ is a knowledge-based ideation methodology, which systematically structures engineering parameters, contradictions and derived from analyzing a large number of patents. This structured knowledge forms a basis by categorizing…"
+        },
+        {
+          "section": "2.1 TRIZ",
+          "text": "TRIZ is a knowledge-based systematic approach of inventive problem solving, developed in the 1960s by Genrich S. Altshuller and his colleagues [ 4 ] . Through a thorough analysis of over 40,000 patents, Altshuller and his collaborators identified repeated patterns of innovation and underlying innovative principles within these documents. By inductively analyzing these patterns, they proposed a comprehensive problem-solving framework, applying selected inventive principles for ideation. Since then, the TRIZ has been developed continually and some modern TRIZ databases rely on analysis of over…"
+        },
+        {
+          "section": "2.1 TRIZ",
+          "text": "The TRIZ toolkit contains a series of theories and tools that cover all aspects of problem understanding and solving, including trimming method, evolution trends, and 76 standard solutions [ 4 ] . In this paper, we focus on the inventive principles, which represent the basic reasoning logic behind TRIZ. Figure 1 shows the overview of its framework, which contains four steps:"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2.1 TRIZ",
+        "3.2 Learning from the Fixed Knowledge Base",
+        "4.1 Constructing the TRIZ Case Base"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "a68e2829fec6632bd79928beaf19882db72d19575492faebd66d43210187fffc",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

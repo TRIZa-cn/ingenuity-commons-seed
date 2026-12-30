@@ -1,0 +1,463 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-07",
+  "title": "全文原段落盲审微批次 #07（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 4,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 9,
+  "items": [
+    {
+      "item_id": "OA_W4404315525>OA_W4409156407",
+      "order": 1,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4404315525",
+        "title": "TRIZ-GPT: An LLM-Augmented Method For Problem-Solving",
+        "year": 2024,
+        "authors": "Liuqing Chen; Yaxuan Song; Shixian Ding; Lingyun Sun; Peter R. N. Childs",
+        "doi_url": "https://doi.org/10.1115/detc2024-143163"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "2.2 Large Language Models for Engineering Design and Innovation",
+          "text": "Recent studies have developed tools and methodologies utilizing LLMs to aid the design process, enhance human-computer collaborative innovation, or directly produce innovative concepts for users [ 27 , 28 , 29 ] . Siddharth and Luo [ 43 ] proposed a method to extract explicit engineering design facts from patent artifact descriptions to support retrieval-augmented generation of LLMs in the design process. Ding et al. [ 44 ] systematically explored LLMs’ potential to boost cross-domain analogical creativity. Chen et al. [ 29 ] proposed AskNatureNet, a divergent design ideation tool based on…"
+        }
+      ],
+      "sections_cited": [
+        "2.2 Large Language Models for Engineering Design and Innovation"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ed3045952e5498ff98a765024bba2c2952a64e092cf4ce548a7251aa49d59358",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1861492603>OA_W1514535095",
+      "order": 2,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1861492603",
+        "title": "Microsoft COCO: Common Objects in Context",
+        "year": 2014,
+        "authors": "Tsung-Yi Lin; Michael Maire; Serge J. Belongie et al.",
+        "doi_url": "https://doi.org/10.1007/978-3-319-10602-1_48"
+      },
+      "citing_work": {
+        "id": "OA_W1514535095",
+        "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+        "year": 2015,
+        "authors": "Kelvin Xu; Jimmy Lei Ba; Ryan Kiros; Kyunghyun Cho; Aaron C. Courville",
+        "doi_url": "https://doi.org/10.48550/arxiv.1502.03044",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1502.03044"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Finally, we quantitatively validate the usefulness of attention in caption generation with state of the art performance (Sec. 5.3 ) on three benchmark datasets: Flickr8k (Hodosh et al., 2013 ) , Flickr30k (Young et al., 2014 ) and the MS COCO dataset (Lin et al., 2014 ) ."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "8ac9bcb517345b8d8f44e34745c35ff57eeb05104d704e077a2d26a605c4624e",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W68733909>OA_W1514535095",
+      "order": 3,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W68733909",
+        "title": "Framing Image Description as a Ranking Task: Data, Models and Evaluation Metrics",
+        "year": 2013,
+        "authors": "Micah Hodosh; P. Young; Julia Hockenmaier",
+        "doi_url": "https://doi.org/10.1613/jair.3994"
+      },
+      "citing_work": {
+        "id": "OA_W1514535095",
+        "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+        "year": 2015,
+        "authors": "Kelvin Xu; Jimmy Lei Ba; Ryan Kiros; Kyunghyun Cho; Aaron C. Courville",
+        "doi_url": "https://doi.org/10.48550/arxiv.1502.03044",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1502.03044"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Finally, we quantitatively validate the usefulness of attention in caption generation with state of the art performance (Sec. 5.3 ) on three benchmark datasets: Flickr8k (Hodosh et al., 2013 ) , Flickr30k (Young et al., 2014 ) and the MS COCO dataset (Lin et al., 2014 ) ."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "8ac9bcb517345b8d8f44e34745c35ff57eeb05104d704e077a2d26a605c4624e",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1996413343>OA_W1858542512",
+      "order": 4,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1996413343",
+        "title": "Broken Symmetries and the Masses of Gauge Bosons",
+        "year": 1964,
+        "authors": "Peter W. Higgs",
+        "doi_url": "https://doi.org/10.1103/physrevlett.13.508"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "The Standard Model (SM) of particle physics [ 1 , 2 , 3 , 4 ] has been tested by many experiments over the last four decades and has been shown to successfully describe high energy particle interactions. However, the mechanism that breaks electroweak symmetry in the SM has not been verified experimentally. This mechanism [ 5 , 6 , 7 , 8 , 9 , 10 ] , which gives mass to massive elementary particles, implies the existence of a scalar particle, the SM Higgs boson. The search for the Higgs boson, the only elementary particle in the SM that has not yet been observed, is one of the highlights of…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fc54c98430ac62e8de877f0c0552661c6b03174e8f6faded3f66fc87fb86996b",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1998768335>OA_W1858542512",
+      "order": 5,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1998768335",
+        "title": "Global Conservation Laws and Massless Particles",
+        "year": 1964,
+        "authors": "Gerald S. Guralnik; Carl R. Hagen; T. W. B. Kibble",
+        "doi_url": "https://doi.org/10.1103/physrevlett.13.585"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "The Standard Model (SM) of particle physics [ 1 , 2 , 3 , 4 ] has been tested by many experiments over the last four decades and has been shown to successfully describe high energy particle interactions. However, the mechanism that breaks electroweak symmetry in the SM has not been verified experimentally. This mechanism [ 5 , 6 , 7 , 8 , 9 , 10 ] , which gives mass to massive elementary particles, implies the existence of a scalar particle, the SM Higgs boson. The search for the Higgs boson, the only elementary particle in the SM that has not yet been observed, is one of the highlights of…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fc54c98430ac62e8de877f0c0552661c6b03174e8f6faded3f66fc87fb86996b",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W193276431>OA_W2127048411",
+      "order": 6,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W193276431",
+        "title": "The Development of Social Network Analysis: A Study in the Sociology of Science",
+        "year": 2004,
+        "authors": "Linton C. Freeman",
+        "doi_url": null
+      },
+      "citing_work": {
+        "id": "OA_W2127048411",
+        "title": "Community detection in graphs",
+        "year": 2009,
+        "authors": "Santo Fortunato",
+        "doi_url": "https://doi.org/10.1016/j.physrep.2009.11.002",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/0906.0612"
+      },
+      "citing_contexts": [
+        {
+          "section": "I. Introduction",
+          "text": "Society offers a wide variety of possible group organizations: families, working and friendship circles, villages, towns, nations. The diffusion of Internet has also led to the creation of virtual groups, that live on the Web, like online communities. Indeed, social communities have been studied for a long time [ 87 , 150 , 219 , 286 ] . Communities also occur in many networked systems from biology, computer science, engineering, economics, politics, etc. In protein-protein interaction networks, communities are likely to group proteins having the same specific function within the cell [ 78 ,…"
+        }
+      ],
+      "sections_cited": [
+        "I. Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ddf3601fe9a82c2c64bdf7f7b805344eb0015a2468da8922abd766503d242ec3",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2174868984>OA_W2640329709",
+      "order": 7,
+      "domain": "Cybersecurity",
+      "cited_work": {
+        "id": "OA_W2174868984",
+        "title": "Distillation as a Defense to Adversarial Perturbations Against Deep Neural Networks",
+        "year": 2016,
+        "authors": "Nicolas Papernot; Patrick Drew McDaniel; Xi Wu et al.",
+        "doi_url": "https://doi.org/10.1109/sp.2016.41"
+      },
+      "citing_work": {
+        "id": "OA_W2640329709",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "year": 2017,
+        "authors": "Aleksander Mądry; Aleksandar Makelov; Ludwig Schmidt et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1706.06083",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1706.06083"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "There is now a sizable body of work proposing various attack and defense mechanisms for the adversarial setting. Examples include defensive distillation [ 24 , 6 ] , feature squeezing [ 31 , 14 ] , and several other adversarial example detection approaches [ 5 ] . These works constitute important first steps in exploring the realm of possibilities here. They, however, do not offer a good understanding of the guarantees they provide. We can never be certain that a given attack finds the “most adversarial” example in the context, or that a particular defense mechanism prevents the existence of…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "94c0f6ef772f76d0e12d2df37eb4654ba9961f06d2e7c9cbe61d6fb04b7c4283",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1757796397>OA_W2795843265",
+      "order": 8,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W1757796397",
+        "title": "Playing Atari with Deep Reinforcement Learning",
+        "year": 2013,
+        "authors": "Volodymyr Mnih; Koray Kavukcuoglu; David Silver et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1312.5602"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "6 Related Work",
+          "text": "Before the popularity of Deep RL methods (Mnih et al., 2013 ) , evolution-based algorithms have been shown to be effective at solving RL tasks (Stanley & Miikkulainen, 2002 ; Gomez et al., 2008 ; Gomez & Schmidhuber, 2005 ; Gauci & Stanley, 2010 ; Sehnke et al., 2010 ; Miikkulainen, 2013 ) . Evolution-based algorithms have even been able to solve difficult RL tasks from high dimensional pixel inputs (Koutnik et al., 2013 ; Hausknecht et al., 2013 ; Parker & Bryant, 2012 ) . More recent works (Alvernaz & Togelius, 2017 ) combine VAE and ES, which is similar to our approach."
+        }
+      ],
+      "sections_cited": [
+        "6 Related Work"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fdda77ae7064222c79d0427c3f86851be4ff9b2b27220b5fdfa9cbad7ba88e36",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1895592099>OA_W2982169647",
+      "order": 9,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1895592099",
+        "title": "Estimating the coherence of noise",
+        "year": 2015,
+        "authors": "Joel J. Wallman; Christopher E. Granade; Robin Harper et al.",
+        "doi_url": "https://doi.org/10.1088/1367-2630/17/11/113020"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "4. Speckle purity benchmarking (SPB)",
+          "text": "which is consistent with what is defined in Ref. [ 51 ] . This can be understood as the squared length of the generalized Bloch vector in dimensions (for a qubit, , this definition gives )."
+        }
+      ],
+      "sections_cited": [
+        "4. Speckle purity benchmarking (SPB)"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "7f9e64701e4aef58d6f9b80e29a34ab3a09a9fd6a38825f39ad02372e6f30166",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

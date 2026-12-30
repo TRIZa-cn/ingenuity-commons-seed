@@ -1,0 +1,513 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-05",
+  "title": "全文原段落盲审微批次 #05（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 5,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "OA_W7237396817>OA_W2640329709",
+      "order": 1,
+      "domain": "Cybersecurity",
+      "cited_work": {
+        "id": "OA_W7237396817",
+        "title": "ImageNet Classification with Deep Convolutional Neural Networks",
+        "year": 2012,
+        "authors": "Alex Krizhevsky; Ilya Sutskever; Geoffrey E. Hinton",
+        "doi_url": null
+      },
+      "citing_work": {
+        "id": "OA_W2640329709",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "year": 2017,
+        "authors": "Aleksander Mądry; Aleksandar Makelov; Ludwig Schmidt et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1706.06083",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1706.06083"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Recent breakthroughs in computer vision [ 17 , 12 ] and natural language processing [ 7 ] are bringing trained classifiers into the center of security-critical systems. Important examples include vision for autonomous cars, face recognition, and malware detection. These developments make security aspects of machine learning increasingly important. In particular, resistance to adversarially chosen inputs is becoming a crucial design goal. While trained models tend to be very effective in classifying benign inputs, recent work [ 2 , 28 , 22 ] shows that an adversary is often able to manipulate…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ec00e02fbee3f44cac8694a4af1c378d7b9d9d792266fe5674578345a34d3d01",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2076063813>OA_W2795843265",
+      "order": 2,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2076063813",
+        "title": "Deep learning in neural networks: An overview",
+        "year": 2014,
+        "authors": "Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.1016/j.neunet.2014.09.003"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Although there is a large body of research relating to model-based reinforcement learning, this article is not meant to be a review (Arulkumaran et al., 2017 ; Schmidhuber, 2015b ) of the current state of the field. Instead, the goal of this article is to distill several key concepts from a series of papers 1990–2015 on combinations of RNN-based world models and controllers (Schmidhuber, 1990a ; b ; 1991a ; c ; 2015a ) . We will also discuss other related works in the literature that share similar ideas of learning a world model and training an agent using this model."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "166cac3aec4dcf06f93dfbe10ddcd52e48a584e609482a88477b52fba46fe285",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1515851193>OA_W2795843265",
+      "order": 3,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W1515851193",
+        "title": "Introduction to Reinforcement Learning",
+        "year": 1998,
+        "authors": "Richard S. Sutton; Andrew G. Barto",
+        "doi_url": null
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "In many reinforcement learning (RL) problems (Kaelbling et al., 1996 ; Sutton & Barto, 1998 ; Wiering & van Otterlo, 2012 ) , an artificial agent also benefits from having a good representation of past and present states, and a good predictive model of the future (Werbos, 1987 ; Silver, 2017 ) , preferably a powerful predictive model implemented on a general purpose computer such as a recurrent neural network (RNN) (Schmidhuber, 1990a ; b ; 1991a ) ."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "4fda9934c066b3c5679350589adb7de210d213eae6fee687f7ef0bdf6d845b2f",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2107726111>OA_W2795843265",
+      "order": 4,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2107726111",
+        "title": "Reinforcement Learning: A Survey",
+        "year": 1996,
+        "authors": "Leslie Pack Kaelbling; Michael L. Littman; Andrew Moore",
+        "doi_url": "https://doi.org/10.1613/jair.301"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "In many reinforcement learning (RL) problems (Kaelbling et al., 1996 ; Sutton & Barto, 1998 ; Wiering & van Otterlo, 2012 ) , an artificial agent also benefits from having a good representation of past and present states, and a good predictive model of the future (Werbos, 1987 ; Silver, 2017 ) , preferably a powerful predictive model implemented on a general purpose computer such as a recurrent neural network (RNN) (Schmidhuber, 1990a ; b ; 1991a ) ."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "4fda9934c066b3c5679350589adb7de210d213eae6fee687f7ef0bdf6d845b2f",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2112036188>OA_W2795843265",
+      "order": 5,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2112036188",
+        "title": "Completely Derandomized Self-Adaptation in Evolution Strategies",
+        "year": 2001,
+        "authors": "Nikolaus Hansen; Andreas Ostermeier",
+        "doi_url": "https://doi.org/10.1162/106365601750190398"
+      },
+      "citing_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1803.10122"
+      },
+      "citing_contexts": [
+        {
+          "section": "2.4 Putting V, M, and C Together",
+          "text": "To optimize the parameters of C, we chose the Covariance-Matrix Adaptation Evolution Strategy (CMA-ES) (Hansen, 2016 ; Hansen & Ostermeier, 2001 ) as our optimization algorithm since it is known to work well for solution spaces of up to a few thousand parameters. We evolve parameters of C on a single machine with multiple CPU cores running multiple rollouts of the environment in parallel."
+        }
+      ],
+      "sections_cited": [
+        "2.4 Putting V, M, and C Together"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "788c6d978462f0200bd8ce7371de02064439b2f243580eb17d26d95415b28a86",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1532834996>OA_W2982169647",
+      "order": 6,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1532834996",
+        "title": "Scalable and Robust Randomized Benchmarking of Quantum Processes",
+        "year": 2011,
+        "authors": "Easwar Magesan; Jay M. Gambetta; Joseph V. Emerson",
+        "doi_url": "https://doi.org/10.1103/physrevlett.106.180504"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "A. XEB of a small number of qubits",
+          "text": "Both Eq. ( 17 ) and Eq. ( 23 ) give a linear equation, from which we can obtain an estimate of the total polarization for an experimental implementation of one quantum circuit with cycles. We normally use mutiple circuits with the same number of cycles to estimate , which we can do using the least squares method. Finally, we obtain an estimate of from a fit of the estimates as an exponential decay in . This is standard in randomized benchmarking [ 31 , 32 ] . One advantage of this method is that it allows us to estimate the cycle polarization independently of the state preparation and…"
+        }
+      ],
+      "sections_cited": [
+        "A. XEB of a small number of qubits"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "8ae6261bcac4127d1d6a742735f6c45f8b49354fa01b156ccbe312da151c23d2",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1573820523>OA_W2982169647",
+      "order": 7,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1573820523",
+        "title": "The Concentration of Measure Phenomenon",
+        "year": 2005,
+        "authors": "Michel Ledoux",
+        "doi_url": "https://doi.org/10.1090/surv/089"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "B. XEB of a large number of qubits",
+          "text": "This equation is trivial if we assume a depolarizing model, . More generally, it can be understood in the geometric context of concentration of measure [ 33 – 36 ] for high dimensional spaces, and from Levy’s lemma [ 37 ] we expect a typical statistical fluctuation with . We will only require . We check Eq. ( 25 ) numerically for the output where is the wave function obtained after a single phase-flip or bit-flip error is added somewhere in the circuit, see Fig. S7 and Ref. [ 27 ] . We have also tested this assumption numerically comparing the fidelity with the XEB estimate for a pure state…"
+        }
+      ],
+      "sections_cited": [
+        "B. XEB of a large number of qubits"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "f20cec6d1efceecff75ce673075cf0a43f75ce223e21c614a599fc4850027a79",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2011301426>OA_W3003257820",
+      "order": 8,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2011301426",
+        "title": "Matplotlib: A 2D Graphics Environment",
+        "year": 2007,
+        "authors": "John D. Hunter",
+        "doi_url": "https://doi.org/10.1109/mcse.2007.55"
+      },
+      "citing_work": {
+        "id": "OA_W3003257820",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "year": 2020,
+        "authors": "Pauli Virtanen; Ralf Gommers; Travis E. Oliphant et al.",
+        "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1907.10121"
+      },
+      "citing_contexts": [
+        {
+          "section": "SciPy Begins",
+          "text": "While it is now more commonly accepted, Dubois took the time to explain to the 2007 reader that “interpreted doesn’t mean slow or only interactive.” He also shared his own interest in Python for “computational steering” where “Python serves as the input language to a scientific application, and the actual computations are performed both in Python itself and in compiled extensions.” Using Python for computational steering was one of the earliest uses of Python in large scientific processing pipelines. In addition to Dubois’ overview there were also articles introducing Python and SciPy [ 43 ]…"
+        }
+      ],
+      "sections_cited": [
+        "SciPy Begins"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "6261af81a1fc517724bbb5c276dc03ac5d6cabd63473ccbddcfec4e51296f58c",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1595159159>OA_W3003257820",
+      "order": 9,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W1595159159",
+        "title": "Differential Evolution – A Simple and Efficient Heuristic for global Optimization over Continuous Spaces",
+        "year": 1997,
+        "authors": "Rainer Storn; Kenneth V. Price",
+        "doi_url": "https://doi.org/10.1023/a:1008202821328"
+      },
+      "citing_work": {
+        "id": "OA_W3003257820",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "year": 2020,
+        "authors": "Pauli Virtanen; Ralf Gommers; Travis E. Oliphant et al.",
+        "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1907.10121"
+      },
+      "citing_contexts": [
+        {
+          "section": "Nonlinear Optimization",
+          "text": "As minimize may return any local minimum, some problems require the use of a global optimization routine. The new scipy.optimize.differential_evolution function [ 111 , 112 ] is a stochastic global optimizer that works by evolving a population of candidate solutions. In each iteration, trial candidates are generated by combination of candidates from the existing population. If the trial candidates represent an improvement, then the population is updated. Most recently, the SciPy benchmark suite gained a comprehensive set of 196 global optimization problems for tracking the performance of…"
+        }
+      ],
+      "sections_cited": [
+        "Nonlinear Optimization"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "b122c8ae5dd8dedf846f746a7a3a11abc4a8932e22a14cef24469cef6d79cdb7",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2001082470>OA_W3003257820",
+      "order": 10,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2001082470",
+        "title": "Finding scientific topics",
+        "year": 2004,
+        "authors": "Thomas L. Griffiths; Mark Steyvers",
+        "doi_url": "https://doi.org/10.1073/pnas.0307752101"
+      },
+      "citing_work": {
+        "id": "OA_W3003257820",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "year": 2020,
+        "authors": "Pauli Virtanen; Ralf Gommers; Travis E. Oliphant et al.",
+        "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1907.10121"
+      },
+      "citing_contexts": [
+        {
+          "section": "Statistical distributions",
+          "text": "The scipy.stats subpackage contains more than 100 probability distributions: 96 continuous and 13 discrete univariate distributions and 10 multivariate distributions. The implementation relies on a consistent framework that provides methods to sample random variates, to evaluate the cumulative distribution function (CDF) and the probability density function (PDF) and to fit parameters for every distribution. Generally, the methods rely on specific implementations for each distribution such as a closed form expression of the CDF or a sampling algorithm, if available. Otherwise, default…"
+        }
+      ],
+      "sections_cited": [
+        "Statistical distributions"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "8a0f30a4b9596506952e2e3224d76b37d6b7d3a1eee50090c78add873f0026b5",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

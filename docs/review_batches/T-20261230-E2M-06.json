@@ -1,0 +1,513 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-06",
+  "title": "全文原段落盲审微批次 #06（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 5,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "OA_W2117130368>OA_W3168867926",
+      "order": 1,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2117130368",
+        "title": "A unified architecture for natural language processing: deep neural networks with multitask learning",
+        "year": 2008,
+        "authors": "Ronan Collobert; Jason E Weston",
+        "doi_url": "https://doi.org/10.1145/1390156.1390177"
+      },
+      "citing_work": {
+        "id": "OA_W3168867926",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2022,
+        "authors": "J. Edward Hu; Yelong Shen; Phillip Wallis et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2106.09685",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2106.09685"
+      },
+      "citing_contexts": [
+        {
+          "section": "6 Related Works",
+          "text": "Prompt Engineering and Fine-Tuning. While GPT-3 175B can adapt its behavior with just a few additional training examples, the result depends heavily on the input prompt (Brown et al., 2020 ) . This necessitates an empirical art of composing and formatting the prompt to maximize a model’s performance on a desired task, which is known as prompt engineering or prompt hacking. Fine-tuning retrains a model pre-trained on general domains to a specific task Devlin et al. ( 2019b ); Radford et al. ( a ) . Variants of it include learning just a subset of the parameters Devlin et al. ( 2019b );…"
+        }
+      ],
+      "sections_cited": [
+        "6 Related Works"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "686d701816d513b7d366af59427d775a23363b6ac88710e5c0de1fe1249ea2d8",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2103972604>OA_W3168867926",
+      "order": 2,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2103972604",
+        "title": "A Singular Value Thresholding Algorithm for Matrix Completion",
+        "year": 2010,
+        "authors": "Jian‐Feng Cai; Emmanuel J. Candès; Zuowei Shen",
+        "doi_url": "https://doi.org/10.1137/080738970"
+      },
+      "citing_work": {
+        "id": "OA_W3168867926",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2022,
+        "authors": "J. Edward Hu; Yelong Shen; Phillip Wallis et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2106.09685",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2106.09685"
+      },
+      "citing_contexts": [
+        {
+          "section": "6 Related Works",
+          "text": "Low-Rank Structures in Deep Learning. Low-rank structure is very common in machine learning. A lot of machine learning problems have certain intrinsic low-rank structure (Li et al., 2016 ; Cai et al., 2010 ; Li et al., 2018b ; Grasedyck et al., 2013 ) . Moreover, it is known that for many deep learning tasks, especially those with a heavily over-parametrized neural network, the learned neural network will enjoy low-rank properties after training (Oymak et al., 2019 ) . Some prior works even explicitly impose the low-rank constraint when training the original neural network (Sainath et al.,…"
+        }
+      ],
+      "sections_cited": [
+        "6 Related Works"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "7ac9ce358161a570e32d04ba63409abac2c75899e4a2b454529a05b4adc9f9c6",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2257979135>OA_W4409147637",
+      "order": 3,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2257979135",
+        "title": "Mastering the game of Go with deep neural networks and tree search",
+        "year": 2016,
+        "authors": "David Silver; Aja Huang; Chris J. Maddison et al.",
+        "doi_url": "https://doi.org/10.1038/nature16961"
+      },
+      "citing_work": {
+        "id": "OA_W4409147637",
+        "title": "Mastering diverse control tasks through world models",
+        "year": 2025,
+        "authors": "Danijar Hafner; Jurgis Pašukonis; Jimmy Lei Ba et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2301.04104"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "Reinforcement learning has enabled computers to solve tasks through interaction, such as surpassing humans in the games of Go and Dota 1 , 2 . It is also a key component for improving large language models beyond what is demonstrated in their pretraining data 3 , 4 . While PPO 5 has become a standard algorithm in the field of reinforcement learning, more specialized algorithms are often employed to achieve higher performance. These specialized algorithms target the unique challenges posed by different application domains, such as continuous control 6 , discrete actions 7 , 8 , sparse rewards…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "558c1a511317138068cd2ad0d7766d5490de3f7ed15afa7deaf299a541b9b414",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2795843265>OA_W4409147637",
+      "order": 4,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2795843265",
+        "title": "World Models",
+        "year": 2018,
+        "authors": "David Ha; Jürgen Schmidhuber",
+        "doi_url": "https://doi.org/10.5281/zenodo.1207631"
+      },
+      "citing_work": {
+        "id": "OA_W4409147637",
+        "title": "Mastering diverse control tasks through world models",
+        "year": 2025,
+        "authors": "Danijar Hafner; Jurgis Pašukonis; Jimmy Lei Ba et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2301.04104"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "We present Dreamer, a general algorithm that outperforms specialized expert algorithms across a wide range of domains while using fixed hyperparameters, making reinforcement learning readily applicable to new problems. The algorithm is based on the idea of learning a world model that equips the agent with rich perception and the ability to imagine the future 14 , 15 , 16 . The world model predicts the outcomes of potential actions, a critic neural network judges the value of each outcome, and an actor neural network chooses actions to reach the best outcomes. Although intuitively appealing,…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "668e99504ec3686c94f07cfd513d67d4bbf5c2c34937c70dd63f1358f4691d51",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W653244462>OA_W4409156407",
+      "order": 5,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W653244462",
+        "title": "Innovation on Demand: New Product Development Using TRIZ",
+        "year": 2005,
+        "authors": "Victor Fey; Eugene I. Rivin",
+        "doi_url": "https://doi.org/10.1017/cbo9780511584237"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "4.1 Constructing the TRIZ Case Base",
+          "text": "To evaluate the performance of AutoTRIZ, we first constructed a case base containing TRIZ problem-solving cases developed by human experts. Initially, we gathered several TRIZ-related textbooks, some of which are focused on general design innovation, while others are specifically about TRIZ. From 7 of these textbooks [ 4 , 52 , 53 , 54 , 55 , 56 , 57 ] , we collected 10 initial cases. The selection criteria include: (1) the content of the case contains all elements of the TRIZ reasoning process, including problem description, contradiction identification, inventive principle positioning, and…"
+        }
+      ],
+      "sections_cited": [
+        "4.1 Constructing the TRIZ Case Base"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ee8352bbe1da68193ebada624028839d516175e58a7965e03606406f17af9192",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1989056512>OA_W4409156407",
+      "order": 6,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W1989056512",
+        "title": "A review of TRIZ, and its benefits and challenges in practice",
+        "year": 2013,
+        "authors": "Imoh M. Ilevbare; David R. Probert; Robert Phaal",
+        "doi_url": "https://doi.org/10.1016/j.technovation.2012.11.003"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "6 Discussion",
+          "text": "Overall, this work has made at least three contributions to the field of data-driven engineering innovation [ 31 , 35 , 73 ] . First, the proposed AutoTRIZ significantly reduces the entry barrier to TRIZ. It can generate a multitude of solutions in a short period because it leverages the computational power and vast knowledge base of LLMs. Its user-friendly interface further enhances this efficiency, allowing for easy configuration and use, significantly reducing the time needed to generate ideas and refine problem-solving strategies. In contrast, mastering the traditional TRIZ method for…"
+        }
+      ],
+      "sections_cited": [
+        "6 Discussion"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "047facaaaab4f150b18617692ebbb468490c2277664ee5b9299a2571557bbfbc",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4221161695>OA_W4409156407",
+      "order": 7,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4221161695",
+        "title": "Self-Consistency Improves Chain of Thought Reasoning in Language Models",
+        "year": 2023,
+        "authors": "Xuezhi Wang; Wei, Jason; Dale Schuurmans et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2203.11171"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "4.2 Assessing the Contradiction Identification",
+          "text": "Detecting contradictions is an essential step in the entire TRIZ problem-solving process. Accurate identification of the contradictions within a problem can effectively assist AutoTRIZ in recommending the appropriate inventive principles for the following steps. Within LLMs, randomness is naturally incorporated into the text generation process. These models often use sampling methods or temperature adjustments to control the generation process, leading to various possible outputs rather than repeating the same response every time. Because of this inherent variability, LLMs may suffer from…"
+        }
+      ],
+      "sections_cited": [
+        "4.2 Assessing the Contradiction Identification"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "5f1aeb4f93dc1cf313e2d7d4c943f3cffb08c68afd38aa4d64a3d7e3402c3c3b",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4327810158>OA_W4409156407",
+      "order": 8,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4327810158",
+        "title": "GPT-4 Technical Report",
+        "year": 2023,
+        "authors": "OpenAI; Joshua Achiam; Steven Adler et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2303.08774"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Large Language Models (LLMs) such as GPT [ 14 ] and DeepSeek [ 15 ] have not only acquired broad knowledge but also developed emergent abilities such as in-context learning [ 16 ] , instruction following [ 16 ] and step-by-step reasoning [ 16 ] . These capabilities have been applied across various domains, including medicine [ 17 ] , chemistry [ 18 ] , mathematics [ 19 ] , manufacturing [ 20 ] , robotics [ 21 ] , and engineering management [ 22 ] . Recently, researchers have evaluated the capabilities of LLMs in engineering-related tasks [ 23 , 24 ] . These evaluations report the extensive…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fe855a393bc9102a04ac367ac0d9bcd9d215ba5e435cadd06db3d3ba97eff35d",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4403327684>OA_W4409156407",
+      "order": 9,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4403327684",
+        "title": "Generating TRIZ-inspired guidelines for eco-design using Generative Artificial Intelligence",
+        "year": 2024,
+        "authors": "C.K.M. Lee; Jingying Liang; Kai Leung Yung; K. L. Keung",
+        "doi_url": "https://doi.org/10.1016/j.aei.2024.102846"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "2.2 Large Language Models for Engineering Design and Innovation",
+          "text": "Recent studies have developed tools and methodologies utilizing LLMs to aid the design process, enhance human-computer collaborative innovation, or directly produce innovative concepts for users [ 27 , 28 , 29 ] . Siddharth and Luo [ 43 ] proposed a method to extract explicit engineering design facts from patent artifact descriptions to support retrieval-augmented generation of LLMs in the design process. Ding et al. [ 44 ] systematically explored LLMs’ potential to boost cross-domain analogical creativity. Chen et al. [ 29 ] proposed AskNatureNet, a divergent design ideation tool based on…"
+        }
+      ],
+      "sections_cited": [
+        "2.2 Large Language Models for Engineering Design and Innovation"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ed3045952e5498ff98a765024bba2c2952a64e092cf4ce548a7251aa49d59358",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4414281281>OA_W4409156407",
+      "order": 10,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4414281281",
+        "title": "DeepSeek-R1 incentivizes reasoning in LLMs through reinforcement learning",
+        "year": 2025,
+        "authors": "Daya Guo; Dejian Yang; Haowei Zhang et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-09422-z"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Large Language Models (LLMs) such as GPT [ 14 ] and DeepSeek [ 15 ] have not only acquired broad knowledge but also developed emergent abilities such as in-context learning [ 16 ] , instruction following [ 16 ] and step-by-step reasoning [ 16 ] . These capabilities have been applied across various domains, including medicine [ 17 ] , chemistry [ 18 ] , mathematics [ 19 ] , manufacturing [ 20 ] , robotics [ 21 ] , and engineering management [ 22 ] . Recently, researchers have evaluated the capabilities of LLMs in engineering-related tasks [ 23 , 24 ] . These evaluations report the extensive…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fe855a393bc9102a04ac367ac0d9bcd9d215ba5e435cadd06db3d3ba97eff35d",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

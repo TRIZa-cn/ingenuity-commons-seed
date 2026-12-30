@@ -1,0 +1,559 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-03",
+  "title": "全文原段落盲审微批次 #03（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 5,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "OA_W1505073703>OA_W1858542512",
+      "order": 1,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1505073703",
+        "title": "Combined results of searches for the standard model Higgs boson in pp collisions at s=7 TeV",
+        "year": 2012,
+        "authors": "S. Chatrchyan; V. Khachatryan; A. M. Sirunyan; A. Tumasyan; Wolfgang Adam",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.02.064"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Indirect limits on the SM Higgs boson mass of at confidence level (CL) have been set using global fits to precision electroweak results [ 12 ] . Direct searches at LEP [ 13 ] , the Tevatron [ 14 , 15 , 16 ] and the LHC [ 17 , 18 ] have previously excluded, at 95% CL, a SM Higgs boson with mass below 600 GeV, apart from some mass regions between 116 GeV and 127 GeV."
+        },
+        {
+          "section": "1 Introduction",
+          "text": "Both the ATLAS and CMS Collaborations reported excesses of events in their 2011 datasets of proton-proton ( ) collisions at centre-of-mass energy TeV at the LHC, which were compatible with SM Higgs boson production and decay in the mass region 124–126 GeV, with significances of 2.9 and 3.1 standard deviations ( ), respectively [ 17 , 18 ] . The CDF and DØ experiments at the Tevatron have also recently reported a broad excess in the mass region 120–135 GeV; using the existing LHC constraints, the observed local significances for GeV are 2.7 for CDF [ 14 ] , 1.1 for DØ [ 15 ] and 2.8 for their…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "1f99472cc7f04c3144c33e6ad8f7fcfbc067d9e89227b97b0d45a9e1c81b91f7",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W143174683>OA_W2127048411",
+      "order": 2,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W143174683",
+        "title": "Graph clustering",
+        "year": 2007,
+        "authors": "Satu Elisa Schaeffer",
+        "doi_url": "https://doi.org/10.1016/j.cosrev.2007.05.001"
+      },
+      "citing_work": {
+        "id": "OA_W2127048411",
+        "title": "Community detection in graphs",
+        "year": 2009,
+        "authors": "Santo Fortunato",
+        "doi_url": "https://doi.org/10.1016/j.physrep.2009.11.002",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/0906.0612"
+      },
+      "citing_contexts": [
+        {
+          "section": "B. Random walk",
+          "text": "We conclude this section by describing the Markov Cluster Algorithm (MCL) , which was invented by Van Dongen [ 107 ] . This method simulates a peculiar process of flow diffusion in a graph. One starts from the transfer matrix of the graph (Section A.2 ). The element of the transfer matrix gives the probability that a random walker, sitting at vertex , moves to . The sum of the elements of each column of is one. Each iteration of the algorithm consists of two steps. In the first step, called expansion , the transfer matrix of the graph is raised to an integer power (usually ). The entry of…"
+        },
+        {
+          "section": "XIII. Detection of dynamic communities",
+          "text": "Asur et al. [ 23 ] explored the dynamic relationship between vertices and communities. Communities were found with the MCL method by Van Dongen [ 107 ] (Section VIII.B ), by analyzing the graph at different timestamps. Asur et al. distinguished events involving communities and events involving the vertices. Events involving communities are Continue (the community keeps most of its vertices in consecutive time steps), -Merge (two clusters merge into another), -Split (two clusters split in two parts), Form (no pair of vertices of the cluster at time were in the same cluster at time ) and…"
+        }
+      ],
+      "sections_cited": [
+        "B. Random walk",
+        "XIII. Detection of dynamic communities"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "0af1933f623a38c20e0719fdc375e53734db3ba8ea34b821220d75ecd79c7a04",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2997591727>OA_W3003257820",
+      "order": 3,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2997591727",
+        "title": "Scikit-learn: Machine Learning in Python",
+        "year": 2011,
+        "authors": "PedregosaFabian; VaroquauxGaël; GramfortAlexandre et al.",
+        "doi_url": null
+      },
+      "citing_work": {
+        "id": "OA_W3003257820",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "year": 2020,
+        "authors": "Pauli Virtanen; Ralf Gommers; Travis E. Oliphant et al.",
+        "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1907.10121"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "SciPy is a library of numerical routines for the Python programming language that provides fundamental building blocks for modeling and solving scientific problems. SciPy includes algorithms for optimization, integration, interpolation, eigenvalue problems, algebraic equations, differential equations, and many other classes of problems; it also provides specialized data structures, such as sparse matrices and -dimensional trees. SciPy is built on top of NumPy [ 1 , 2 ] , which provides array data structures and related fast numerical routines, and SciPy is itself the foundation upon which…"
+        },
+        {
+          "section": "Project scope",
+          "text": "SciPy provides fundamental algorithms for scientific computing. The breadth of its scope was derived from the Guide to Available Mathematical Software classification system (GAMS [ 70 ] ). In areas that move relatively slowly, e.g. linear algebra, SciPy aims to provide complete coverage. In other areas it aims to provide fundamental building blocks while interacting well with other packages specialized in that area. For example, SciPy provides what one expects to find in a statistics textbook (probability distributions, hypothesis tests, frequency statistics, correlation functions, and…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction",
+        "Project scope"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "5d5b7f87abb0c75f9ab5c599b9737ab8a9bce7b85cb0c0bc54dd61a436663dbd",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2015159529>OA_W3003257820",
+      "order": 4,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2015159529",
+        "title": "scikit-image: image processing in Python",
+        "year": 2014,
+        "authors": "Stéfan J. van der Walt; Johannes L. Schönberger; Juan Nunez-Iglesias et al.",
+        "doi_url": "https://doi.org/10.7717/peerj.453"
+      },
+      "citing_work": {
+        "id": "OA_W3003257820",
+        "title": "SciPy 1.0: fundamental algorithms for scientific computing in Python",
+        "year": 2020,
+        "authors": "Pauli Virtanen; Ralf Gommers; Travis E. Oliphant et al.",
+        "doi_url": "https://doi.org/10.1038/s41592-019-0686-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1907.10121"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "SciPy is a library of numerical routines for the Python programming language that provides fundamental building blocks for modeling and solving scientific problems. SciPy includes algorithms for optimization, integration, interpolation, eigenvalue problems, algebraic equations, differential equations, and many other classes of problems; it also provides specialized data structures, such as sparse matrices and -dimensional trees. SciPy is built on top of NumPy [ 1 , 2 ] , which provides array data structures and related fast numerical routines, and SciPy is itself the foundation upon which…"
+        },
+        {
+          "section": "Project scope",
+          "text": "SciPy provides fundamental algorithms for scientific computing. The breadth of its scope was derived from the Guide to Available Mathematical Software classification system (GAMS [ 70 ] ). In areas that move relatively slowly, e.g. linear algebra, SciPy aims to provide complete coverage. In other areas it aims to provide fundamental building blocks while interacting well with other packages specialized in that area. For example, SciPy provides what one expects to find in a statistics textbook (probability distributions, hypothesis tests, frequency statistics, correlation functions, and…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction",
+        "Project scope"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "5d5b7f87abb0c75f9ab5c599b9737ab8a9bce7b85cb0c0bc54dd61a436663dbd",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W3098425262>OA_W4409156407",
+      "order": 5,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W3098425262",
+        "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+        "year": 2020,
+        "authors": "Patrick Lewis; Ethan Perez; Aleksandra Piktus et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2005.11401"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "3.2 Learning from the Fixed Knowledge Base",
+          "text": "The 39 engineering parameters are configured into Module 2 as assistant information. The backend LLMs learn instructions and the output parameter space through in-context learning, enabling zero-shot reasoning. Regarding inventive principles, only selected items are exposed to the system based on their position in the contradiction matrix. This process resembles LLMs’ Retrieval Augmented Generation (RAG) technology [ 43 , 51 ] . By retrieving additional information related to the query from external databases, RAG incorporates these external texts into LLM prompts to address the…"
+        }
+      ],
+      "sections_cited": [
+        "3.2 Learning from the Fixed Knowledge Base"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "b2d201ecc1972581dc25d683daf33462c357d5dc4e6b6c5dbe62ad38f8220416",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1673923490>OA_W2640329709",
+      "order": 6,
+      "domain": "Cybersecurity",
+      "cited_work": {
+        "id": "OA_W1673923490",
+        "title": "Intriguing properties of neural networks",
+        "year": 2013,
+        "authors": "Christian Szegedy; Wojciech Zaremba; Ilya Sutskever et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1312.6199"
+      },
+      "citing_work": {
+        "id": "OA_W2640329709",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "year": 2017,
+        "authors": "Aleksander Mądry; Aleksandar Makelov; Ludwig Schmidt et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1706.06083",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1706.06083"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Recent breakthroughs in computer vision [ 17 , 12 ] and natural language processing [ 7 ] are bringing trained classifiers into the center of security-critical systems. Important examples include vision for autonomous cars, face recognition, and malware detection. These developments make security aspects of machine learning increasingly important. In particular, resistance to adversarially chosen inputs is becoming a crucial design goal. While trained models tend to be very effective in classifying benign inputs, recent work [ 2 , 28 , 22 ] shows that an adversary is often able to manipulate…"
+        },
+        {
+          "section": "1 Introduction",
+          "text": "This phenomenon has received particular attention in the context of deep neural networks, and there is now a quickly growing body of work on this topic [ 11 , 9 , 27 , 18 , 23 , 29 ] . Computer vision presents a particularly striking challenge: very small changes to the input image can fool state-of-the-art neural networks with high confidence [ 28 , 21 ] . This holds even when the benign example was classified correctly, and the change is imperceptible to a human. Apart from the security implications, this phenomenon also demonstrates that our current models are not learning the underlying…"
+        },
+        {
+          "section": "2 An Optimization View on Adversarial Robustness",
+          "text": "Empirical risk minimization (ERM) has been tremendously successful as a recipe for finding classifiers with small population risk. Unfortunately, ERM often does not yield models that are robust to adversarially crafted examples [ 2 , 28 ] . Formally, there are efficient algorithms (“adversaries”) that take an example belonging to class as input and find examples such that is very close to but the model incorrectly classifies as belonging to class ."
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2 An Optimization View on Adversarial Robustness"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ec00e02fbee3f44cac8694a4af1c378d7b9d9d792266fe5674578345a34d3d01",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2019149276>OA_W1858542512",
+      "order": 7,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W2019149276",
+        "title": "Asymptotic formulae for likelihood-based tests of new physics",
+        "year": 2011,
+        "authors": "Glen Cowan; Kyle Stuart Cranmer; Eilam Gross et al.",
+        "doi_url": "https://doi.org/10.1140/epjc/s10052-011-1554-0"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "7 Statistical procedure",
+          "text": "The statistical procedure used to interpret the data is described in Refs. [ 17 , 118 , 119 , 120 , 121 ] . The parameter of interest is the global signal strength factor , which acts as a scale factor on the total number of events predicted by the Standard Model for the Higgs boson signal. This factor is defined such that corresponds to the background-only hypothesis and corresponds to the SM Higgs boson signal in addition to the background. Hypothesised values of are tested with a statistic based on the profile likelihood ratio [ 122 ] . This test statistic extracts the information on the…"
+        },
+        {
+          "section": "7 Statistical procedure",
+          "text": "The statistical tests are performed in steps of values of the hypothesised Higgs boson mass . The asymptotic approximation [ 122 ] upon which the results are based has been validated with the method described in Ref. [ 17 ] ."
+        }
+      ],
+      "sections_cited": [
+        "7 Statistical procedure"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "b67eef6e1f0767f5ad31c7363c8c0f607a62a66932410c934c76009c4cba6feb",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4256540590>OA_W4409156407",
+      "order": 8,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4256540590",
+        "title": "Engineering of Creativity: Introduction to TRIZ Methodology of Inventive Problem Solving",
+        "year": 2000,
+        "authors": "Semyon D. Savransky",
+        "doi_url": "https://doi.org/10.1201/9781420038958"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "4.1 Constructing the TRIZ Case Base",
+          "text": "To evaluate the performance of AutoTRIZ, we first constructed a case base containing TRIZ problem-solving cases developed by human experts. Initially, we gathered several TRIZ-related textbooks, some of which are focused on general design innovation, while others are specifically about TRIZ. From 7 of these textbooks [ 4 , 52 , 53 , 54 , 55 , 56 , 57 ] , we collected 10 initial cases. The selection criteria include: (1) the content of the case contains all elements of the TRIZ reasoning process, including problem description, contradiction identification, inventive principle positioning, and…"
+        },
+        {
+          "section": "4.3 Comparing AutoTRIZ and Human Expertise",
+          "text": "Here is the original problem statement [ 55 ] :"
+        }
+      ],
+      "sections_cited": [
+        "4.1 Constructing the TRIZ Case Base",
+        "4.3 Comparing AutoTRIZ and Human Expertise"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ee8352bbe1da68193ebada624028839d516175e58a7965e03606406f17af9192",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1965628368>OA_W2982169647",
+      "order": 9,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1965628368",
+        "title": "Approaching Unit Visibility for Control of a Superconducting Qubit with Dispersive Readout",
+        "year": 2005,
+        "authors": "Andreas J. Wallraff; David Schuster; Alexandre Blais; Luigi Frunzio; Johannes Majer",
+        "doi_url": "https://doi.org/10.1103/physrevlett.95.060501"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "B. Readout",
+          "text": "Qubit state measurement and readout (hereafter “readout”) are done via the dispersive interaction between the qubit and a far-detuned harmonic resonator [ 14 – 16 ] . A change in the qubit state from to causes a frequency shift of the resonator from to . A readout probe signal applied to the resonator at a frequency in between and reflects with a phase shift or that depends on the resonator frequency and therefore on the qubit state. By detecting the phase of the reflected probe signal we infer the qubit state. The readout probe signal is generated with the same microwave AWG as the XY…"
+        },
+        {
+          "section": "2. Single qubit calibration",
+          "text": "Choose the resonator drive frequency to maximize the separation between measurements performed with the qubit in either and [ 16 ] ."
+        },
+        {
+          "section": "2. Single qubit calibration",
+          "text": "Find the optimal demodulation weight function by measuring the average detector voltage as a function of time during the course of the readout pulse [ 16 , 21 ] ."
+        }
+      ],
+      "sections_cited": [
+        "B. Readout",
+        "2. Single qubit calibration"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "a5b72e7beeff9fe2eff9b738da7c327d98e1c755c7f104f695da91cfd403e3ba",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2016260496>OA_W1134494461",
+      "order": 10,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W2016260496",
+        "title": "Calibration of moving puncture simulations",
+        "year": 2008,
+        "authors": "Bernd Brügmann; José A. González; Mark D. Hannam; Sascha Husa; Ulrich Sperhake",
+        "doi_url": "https://doi.org/10.1103/physrevd.77.024027"
+      },
+      "citing_work": {
+        "id": "OA_W1134494461",
+        "title": "Frequency-domain gravitational waves from nonprecessing black-hole binaries. II. A phenomenological model for the advanced detector era",
+        "year": 2016,
+        "authors": "Sebastian Khan; Sascha Husa; Mark D. Hannam; Frank Ohme; Michael Pürrer",
+        "doi_url": "https://doi.org/10.1103/physrevd.93.044007",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1508.07253"
+      },
+      "citing_contexts": [
+        {
+          "section": "III. Numerical-Relativity Waveforms",
+          "text": "We calibrated the PhenomD model with publicly available NR waveforms from the Simulating Extreme Spacetimes (SXS) collaboration [ 43 ] , and a set of new simulations produced with the BAM code [ 44 , 45 ] . Details of the new BAM simulations and their numerical accuracy are presented in Paper 1. Here we summarize the 19 NR waveforms that we used to calibrate the model, and the additional waveforms that were used to further test its accuracy."
+        }
+      ],
+      "sections_cited": [
+        "III. Numerical-Relativity Waveforms"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "41d285cb4a29aff2452da80aff521d920fd59b98f4eff5cd56d0b544b69408bf",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

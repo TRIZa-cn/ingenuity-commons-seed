@@ -1,0 +1,598 @@
+{
+  "schema": "tic.micro_review_batch.v1",
+  "batch_id": "T-20261230-E2M-02",
+  "title": "全文原段落盲审微批次 #02（自动定位 E1-auto → 人工双盲升 E2）",
+  "estimated_minutes": 5,
+  "blind_mode": true,
+  "machine_labels_hidden": true,
+  "promotion_target": "E2_community_verified (>=2 independent human consensus)",
+  "generated_at_utc": "2026-12-30T15:14:36Z",
+  "item_count": 10,
+  "items": [
+    {
+      "item_id": "OA_W2145339207>OA_W4409147637",
+      "order": 1,
+      "domain": "World Models",
+      "cited_work": {
+        "id": "OA_W2145339207",
+        "title": "Human-level control through deep reinforcement learning",
+        "year": 2015,
+        "authors": "Volodymyr Mnih; Koray Kavukcuoglu; David Silver et al.",
+        "doi_url": "https://doi.org/10.1038/nature14236"
+      },
+      "citing_work": {
+        "id": "OA_W4409147637",
+        "title": "Mastering diverse control tasks through world models",
+        "year": 2025,
+        "authors": "Danijar Hafner; Jurgis Pašukonis; Jimmy Lei Ba et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-025-08744-2",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2301.04104"
+      },
+      "citing_contexts": [
+        {
+          "section": "Introduction",
+          "text": "Reinforcement learning has enabled computers to solve tasks through interaction, such as surpassing humans in the games of Go and Dota 1 , 2 . It is also a key component for improving large language models beyond what is demonstrated in their pretraining data 3 , 4 . While PPO 5 has become a standard algorithm in the field of reinforcement learning, more specialized algorithms are often employed to achieve higher performance. These specialized algorithms target the unique challenges posed by different application domains, such as continuous control 6 , discrete actions 7 , 8 , sparse rewards…"
+        },
+        {
+          "section": "Critic learning",
+          "text": "Because the critic regresses targets that depend on its own predictions, we stabilize learning by regularizing the critic towards predicting the outputs of an exponentially moving average of its own parameters. This is similar to target networks used previously in reinforcement learning 7 but allows us to compute returns using the current critic network. We further noticed that the randomly initialized reward predictor and critic networks at the start of training can result in large predicted rewards that can delay the onset of learning. We thus initialize the output weight matrix of the…"
+        },
+        {
+          "section": "Robust predictions",
+          "text": "Reconstructing inputs and predicting rewards and returns can be challenging because the scale of these quantities can vary across domains. Predicting large targets using a squared loss can lead to divergence whereas absolute and Huber losses 7 stagnate learning. On the other hand, normalizing targets based on running statistics 5 introduces non-stationarity into the optimization. We suggest the symlog squared error as a simple solution to this dilemma. For this, a neural network with inputs and parameters learns to predict a transformed version of its targets . To read out predictions of the…"
+        }
+      ],
+      "sections_cited": [
+        "Introduction",
+        "Critic learning",
+        "Robust predictions",
+        "Ablations"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "558c1a511317138068cd2ad0d7766d5490de3f7ed15afa7deaf299a541b9b414",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4283026156>OA_W4409156407",
+      "order": 2,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4283026156",
+        "title": "Emergent Abilities of Large Language Models",
+        "year": 2022,
+        "authors": "Wei, Jason; Yi Tay; Rishi Bommasani et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2206.07682"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Large Language Models (LLMs) such as GPT [ 14 ] and DeepSeek [ 15 ] have not only acquired broad knowledge but also developed emergent abilities such as in-context learning [ 16 ] , instruction following [ 16 ] and step-by-step reasoning [ 16 ] . These capabilities have been applied across various domains, including medicine [ 17 ] , chemistry [ 18 ] , mathematics [ 19 ] , manufacturing [ 20 ] , robotics [ 21 ] , and engineering management [ 22 ] . Recently, researchers have evaluated the capabilities of LLMs in engineering-related tasks [ 23 , 24 ] . These evaluations report the extensive…"
+        },
+        {
+          "section": "2.2 Large Language Models for Engineering Design and Innovation",
+          "text": "Over the past years, many data-driven approaches have utilized machine learning and deep learning techniques to augment design and innovation [ 35 , 36 ] . Evolved from deep learning and pre-trained language models, LLMs typically refer to Transformer-based models that contain hundreds of billions of parameters for processing and generating natural language texts [ 37 ] . They are trained on extremely large-scale corpora, enabling them to acquire a wide range of knowledge and capabilities, including understanding context, generating coherent text, and step-by-step reasoning [ 16 ] . Some…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2.2 Large Language Models for Engineering Design and Innovation"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fe855a393bc9102a04ac367ac0d9bcd9d215ba5e435cadd06db3d3ba97eff35d",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W4361026637>OA_W4409156407",
+      "order": 3,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W4361026637",
+        "title": "A TRIZ-inspired knowledge-driven approach for user-centric smart product-service system: A case study on intelligent test tube rack design",
+        "year": 2023,
+        "authors": "Danni Chang; Fan Li; Jiao Xue; Liqun Zhang",
+        "doi_url": "https://doi.org/10.1016/j.aei.2023.101901"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Intuitive or structured ideation methods such as brainstorming, morphological analysis, and mind-mapping [ 1 , 2 , 3 ] have been used to aid creative ideation of human designers for concept generation. Among these, the Theory of Inventive Problem Solving (TRIZ) [ 4 ] stands out as one of the most well-known approaches, widely applied for systematic innovation. TRIZ is a knowledge-based ideation methodology, which systematically structures engineering parameters, contradictions and derived from analyzing a large number of patents. This structured knowledge forms a basis by categorizing…"
+        },
+        {
+          "section": "2.1 TRIZ",
+          "text": "Recent advancements in machine learning, natural language processing and computational intelligence have been applied in conjunction with TRIZ [ 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 ] . These efforts aim to automate the TRIZ reasoning process, reducing its difficulty. For instance, Cascini and Russo [ 5 ] developed the PAT-ANALYZER system that can analyze patent texts and automatically extract the contradictory information underlying the innovation for TRIZ. Similarly, Guarino et al. [ 6 ] proposed the PaTRIZ, combining the Bidirectional Encoder Representations from Transformers (BERT) and…"
+        },
+        {
+          "section": "6 Discussion",
+          "text": "The second contribution is using generative AI to generate innovative solutions in a controllable and interpretable way. Recent studies [ 27 , 28 ] have demonstrated that LLMs can be used effectively for concept generation and diverse ideation. LLM-based tools possess extensive cross-domain knowledge, allowing them to break beyond pre-defined boundaries and explore a broader solution space [ 9 ] . Similarly, TRIZ is inherently cross-disciplinary. By integrating TRIZ with the reasoning capabilities of LLMs, AutoTRIZ provides a structured approach to ideation, ensuring that the reasoning…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2.1 TRIZ",
+        "6 Discussion"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "a68e2829fec6632bd79928beaf19882db72d19575492faebd66d43210187fffc",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1931066666>OA_W1858542512",
+      "order": 4,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1931066666",
+        "title": "Electron performance measurements with the ATLAS detector using the 2010 LHC proton-proton collision data",
+        "year": 2012,
+        "authors": "Georges Aad; Braden Keim Abbott; J. Abdallah; Ahmed Ali Abdelalim; A. Abdesselam",
+        "doi_url": "https://doi.org/10.1140/epjc/s10052-012-1909-1"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "4.1 Event selection",
+          "text": "Muon candidates are formed by matching reconstructed ID tracks with either a complete track or a track-segment reconstructed in the MS [ 84 ] . The muon acceptance is extended with respect to Ref. [ 83 ] using tracks reconstructed in the forward region of the MS ( ), which is outside the ID coverage. If both an ID and a complete MS track are present, the two independent momentum measurements are combined; otherwise the information of the ID or the MS is used alone. Electron candidates must have a well-reconstructed ID track pointing to an electromagnetic calorimeter cluster and the cluster…"
+        },
+        {
+          "section": "4.3 Systematic uncertainties",
+          "text": "The uncertainties on the lepton reconstruction and identification efficiencies and on the momentum scale and resolution are determined using samples of , and decays [ 85 , 84 ] . The relative uncertainty on the signal acceptance due to the uncertainty on the muon reconstruction and identification efficiency is ( / ) for the ( / ) channel for and increases to ( / ) for . Similarly, the relative uncertainty on the signal acceptance due to the uncertainty on the electron reconstruction and identification efficiency is ( / ) for the ( / ) channel for and reaches ( / ) for . The uncertainty on…"
+        },
+        {
+          "section": "6.1 Event selection",
+          "text": "The lepton selection and isolation have more stringent requirements than those used for the analysis (see Section 4 ), to reduce the larger background from non-prompt leptons in the final state. Electron candidates are selected using a combination of tracking and calorimetric information [ 85 ] ; the criteria are optimised for background rejection, at the expense of some reduced efficiency. Muon candidates are restricted to those with matching MS and ID tracks [ 84 ] , and therefore are reconstructed over . The isolation criteria require the scalar sums of the of charged particles and of…"
+        }
+      ],
+      "sections_cited": [
+        "4.1 Event selection",
+        "4.3 Systematic uncertainties",
+        "6.1 Event selection"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "11553f5fd3de6322387e84313ccd33a472da9fffb2aec4f723529d4414b69e3f",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W2616957565>OA_W3168867926",
+      "order": 5,
+      "domain": "Computing & AI",
+      "cited_work": {
+        "id": "OA_W2616957565",
+        "title": "Learning multiple visual domains with residual adapters",
+        "year": 2017,
+        "authors": "Sylvestre-Alvise Rebuffi; Hakan Bilen; Andrea Vedaldi",
+        "doi_url": "https://doi.org/10.48550/arxiv.1705.08045"
+      },
+      "citing_work": {
+        "id": "OA_W3168867926",
+        "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+        "year": 2022,
+        "authors": "J. Edward Hu; Yelong Shen; Phillip Wallis et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.2106.09685",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2106.09685"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Many sought to mitigate this by adapting only some parameters or learning external modules for new tasks. This way, we only need to store and load a small number of task-specific parameters in addition to the pre-trained model for each task, greatly boosting the operational efficiency when deployed. However, existing techniques often introduce inference latency (Houlsby et al., 2019 ; Rebuffi et al., 2017 ) by extending model depth or reduce the model’s usable sequence length (Li & Liang, 2021 ; Lester et al., 2021 ; Hambardzumyan et al., 2020 ; Liu et al., 2021 ) ( Section 3 ). More…"
+        },
+        {
+          "section": "3 Aren’t Existing Solutions Good Enough?",
+          "text": "The problem we set out to tackle is by no means new. Since the inception of transfer learning, dozens of works have sought to make model adaptation more parameter- and compute-efficient. See Section 6 for a survey of some of the well-known works. Using language modeling as an example, there are two prominent strategies when it comes to efficient adaptations: adding adapter layers (Houlsby et al., 2019 ; Rebuffi et al., 2017 ; Pfeiffer et al., 2021 ; Rücklé et al., 2020 ) or optimizing some forms of the input layer activations (Li & Liang, 2021 ; Lester et al., 2021 ; Hambardzumyan et al.,…"
+        },
+        {
+          "section": "6 Related Works",
+          "text": "Parameter-Efficient Adaptation. Many have proposed inserting adapter layers between existing layers in a neural network (Houlsby et al., 2019 ; Rebuffi et al., 2017 ; Lin et al., 2020 ) . Our method uses a similar bottleneck structure to impose a low-rank constraint on the weight updates. The key functional difference is that our learned weights can be merged with the main weights during inference, thus not introducing any latency, which is not the case for the adapter layers ( Section 3 ). A comtenporary extension of adapter is compacter (Mahabadi et al., 2021 ) , which essentially…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "3 Aren’t Existing Solutions Good Enough?",
+        "6 Related Works"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "e89fca404cc61e9189c4406ecdda7fb72f09597222f481d04db9145ab6622b32",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1998838261>OA_W4409156407",
+      "order": 6,
+      "domain": "Systems & Standards",
+      "cited_work": {
+        "id": "OA_W1998838261",
+        "title": "Computer-aided analysis of patents and search for TRIZ contradictions",
+        "year": 2006,
+        "authors": "Gaetano Cascini; Davide Russo",
+        "doi_url": "https://doi.org/10.1504/ijpd.2007.011533"
+      },
+      "citing_work": {
+        "id": "OA_W4409156407",
+        "title": "AutoTRIZ: Automating engineering innovation with TRIZ and large language models",
+        "year": 2025,
+        "authors": "Shuo Jiang; Weifeng Li; Yuping Qian; Yangjun Zhang; Jianxi Luo",
+        "doi_url": "https://doi.org/10.1016/j.aei.2025.103312",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/2403.13002"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "Intuitive or structured ideation methods such as brainstorming, morphological analysis, and mind-mapping [ 1 , 2 , 3 ] have been used to aid creative ideation of human designers for concept generation. Among these, the Theory of Inventive Problem Solving (TRIZ) [ 4 ] stands out as one of the most well-known approaches, widely applied for systematic innovation. TRIZ is a knowledge-based ideation methodology, which systematically structures engineering parameters, contradictions and derived from analyzing a large number of patents. This structured knowledge forms a basis by categorizing…"
+        },
+        {
+          "section": "2.1 TRIZ",
+          "text": "Recent advancements in machine learning, natural language processing and computational intelligence have been applied in conjunction with TRIZ [ 5 , 6 , 7 , 8 , 9 , 10 , 11 , 12 , 13 ] . These efforts aim to automate the TRIZ reasoning process, reducing its difficulty. For instance, Cascini and Russo [ 5 ] developed the PAT-ANALYZER system that can analyze patent texts and automatically extract the contradictory information underlying the innovation for TRIZ. Similarly, Guarino et al. [ 6 ] proposed the PaTRIZ, combining the Bidirectional Encoder Representations from Transformers (BERT) and…"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2.1 TRIZ"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "a68e2829fec6632bd79928beaf19882db72d19575492faebd66d43210187fffc",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1918990234>OA_W1858542512",
+      "order": 7,
+      "domain": "Physics",
+      "cited_work": {
+        "id": "OA_W1918990234",
+        "title": "Handbook of LHC Higgs Cross Sections: 1. Inclusive Observables",
+        "year": 2011,
+        "authors": "LHC Higgs Cross Section Working Group; S. Dittmaier; Chiara Mariotti; Giampiero Passarino; Reisaburo Tanaka",
+        "doi_url": "https://doi.org/10.5170/cern-2011-002"
+      },
+      "citing_work": {
+        "id": "OA_W1858542512",
+        "title": "Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC",
+        "year": 2012,
+        "authors": "Georges Aad; T. Abajyan; Braden Keim Abbott et al.",
+        "doi_url": "https://doi.org/10.1016/j.physletb.2012.08.020",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1207.7214"
+      },
+      "citing_contexts": [
+        {
+          "section": "3 Signal and background simulation samples",
+          "text": "The total cross sections for SM Higgs boson production at the LHC with GeV are predicted to be 17.5 pb for TeV and 22.3 pb for TeV [ 52 , 53 ] ."
+        },
+        {
+          "section": "3 Signal and background simulation samples",
+          "text": "The branching ratios of the SM Higgs boson as a function of , as well as their uncertainties, are calculated using the HDECAY [ 54 ] and PROPHECY4F [ 55 , 56 ] programs and are taken from Refs. [ 52 , 53 ] . The interference in the final states with identical leptons is taken into account [ 55 , 56 , 53 ] ."
+        },
+        {
+          "section": "8 Correlated systematic uncertainties",
+          "text": "6. Theory uncertainties: Correlated theoretical uncertainties affect mostly the signal predictions. The QCD scale uncertainties for =125 GeV amount to for the ggF process, % for the VBF and processes, and for the process [ 52 , 53 ] ; the small dependence of these uncertainties on is taken into account. The uncertainties on the predicted branching ratios amount to . The uncertainties related to the parton distribution functions amount to % for the predominantly gluon-initiated ggF and processes, and % for the predominantly quark-initiated VBF and processes [ 134 , 78 , 135 , 136 ] . The…"
+        }
+      ],
+      "sections_cited": [
+        "3 Signal and background simulation samples",
+        "8 Correlated systematic uncertainties"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "ae0c0a9aaf19c92445c4a7433f1a90a6978895a663a6a886329d35b687bdb0af",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1945616565>OA_W2640329709",
+      "order": 8,
+      "domain": "Cybersecurity",
+      "cited_work": {
+        "id": "OA_W1945616565",
+        "title": "Explaining and Harnessing Adversarial Examples",
+        "year": 2014,
+        "authors": "Ian J. Goodfellow; Jonathon Shlens; Christian Szegedy",
+        "doi_url": "https://doi.org/10.48550/arxiv.1412.6572"
+      },
+      "citing_work": {
+        "id": "OA_W2640329709",
+        "title": "Towards Deep Learning Models Resistant to Adversarial Attacks",
+        "year": 2017,
+        "authors": "Aleksander Mądry; Aleksandar Makelov; Ludwig Schmidt et al.",
+        "doi_url": "https://doi.org/10.48550/arxiv.1706.06083",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1706.06083"
+      },
+      "citing_contexts": [
+        {
+          "section": "1 Introduction",
+          "text": "This phenomenon has received particular attention in the context of deep neural networks, and there is now a quickly growing body of work on this topic [ 11 , 9 , 27 , 18 , 23 , 29 ] . Computer vision presents a particularly striking challenge: very small changes to the input image can fool state-of-the-art neural networks with high confidence [ 28 , 21 ] . This holds even when the benign example was classified correctly, and the change is imperceptible to a human. Apart from the security implications, this phenomenon also demonstrates that our current models are not learning the underlying…"
+        },
+        {
+          "section": "2 An Optimization View on Adversarial Robustness",
+          "text": "The first step towards such a guarantee is to specify an attack model , i.e., a precise definition of the attacks our models should be resistant to. For each data point , we introduce a set of allowed perturbations that formalizes the manipulative power of the adversary. In image classification, we choose so that it captures perceptual similarity between images. For instance, the -ball around has recently been studied as a natural notion for adversarial perturbations [ 11 ] . While we focus on robustness against -bounded attacks in this paper, we remark that more comprehensive notions of…"
+        },
+        {
+          "section": "2.1 A Unified View on Attacks and Defenses",
+          "text": "Our perspective on the saddle point problem ( 2.1 ) gives answers to both these questions. On the attack side, prior work has proposed methods such as the Fast Gradient Sign Method (FGSM) [ 11 ] and multiple variations of it [ 18 ] . FGSM is an attack for an -bounded adversary and computes an adversarial example as"
+        }
+      ],
+      "sections_cited": [
+        "1 Introduction",
+        "2 An Optimization View on Adversarial Robustness",
+        "2.1 A Unified View on Attacks and Defenses",
+        "6 Related Work"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "69c6bdf9eeb620be92cb245a2d9df407b5dfbeafc754e46deedb78ef17056317",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1530691225>OA_W2982169647",
+      "order": 9,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1530691225",
+        "title": "Fast Accurate State Measurement with Superconducting Qubits",
+        "year": 2014,
+        "authors": "Evan R. Jeffrey; D. Sank; J. Mutus et al.",
+        "doi_url": "https://doi.org/10.1103/physrevlett.112.190504"
+      },
+      "citing_work": {
+        "id": "OA_W2982169647",
+        "title": "Quantum supremacy using a programmable superconducting processor",
+        "year": 2019,
+        "authors": "Frank Arute; Kunal Arya; Ryan Babbush et al.",
+        "doi_url": "https://doi.org/10.1038/s41586-019-1666-5",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1910.11333"
+      },
+      "citing_contexts": [
+        {
+          "section": "B. Readout",
+          "text": "where is the sample spacing, is the IF frequency, is the phase that depends on the qubit state, and is the envelope of the reflected readout signal. The envelope is measured experimentally once and then used by the FPGA in subsequent experiments as the optimal demodulation window to extract the phase of the reflected readout signal [ 21 , 22 ] . The FPGA multiplies by , and then sums over time to produce a final complex value"
+        },
+        {
+          "section": "B. Readout",
+          "text": "In the absence of noise, the final complex value would always be one of two possible values corresponding to the qubit states and . However, the noise leads to Gaussian distributions centered at those two points. The size of the clouds is determined mostly by the noise of the IMPA and cryogenic HEMT amplifier, while the separation between the clouds’ centers is determined by the resonator probe power and duration. The signal to noise ratio of the measurement is determined by the clouds’ separation and width [ 22 , 23 ] ."
+        },
+        {
+          "section": "B. Readout",
+          "text": "The 54 qubits are divided into nine frequency multiplexed readout groups of six qubits each. Within a group, each qubit is coupled to its own readout resonator, but all six resonators are coupled to a shared bandpass Purcell filter [ 22 , 24 , 25 ] . All qubits in a group can be read-out simultaneously by frequency-domain multiplexing [ 2 , 26 ] in which the total probe signal is a superposition of probe signals at each of the readout resonators’ frequencies. The phase shifts of these superposed signals are independently recovered in the FPGA by demodulating the complex IQ phasor with each…"
+        }
+      ],
+      "sections_cited": [
+        "B. Readout",
+        "2. Single qubit calibration"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "c85dc6230fb017b60cb45624c7e5076b7f91db97ecdd8bbf6e7638fc40f84b1a",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    },
+    {
+      "item_id": "OA_W1527575280>OA_W1514535095",
+      "order": 10,
+      "domain": "Hardware",
+      "cited_work": {
+        "id": "OA_W1527575280",
+        "title": "Unifying Visual-Semantic Embeddings with Multimodal Neural Language Models",
+        "year": 2014,
+        "authors": "Ryan Kiros; Ruslan R. Salakhutdinov; Richard S. Zemel",
+        "doi_url": "https://doi.org/10.48550/arxiv.1411.2539"
+      },
+      "citing_work": {
+        "id": "OA_W1514535095",
+        "title": "Show, Attend and Tell: Neural Image Caption Generation with Visual Attention",
+        "year": 2015,
+        "authors": "Kelvin Xu; Jimmy Lei Ba; Ryan Kiros; Kyunghyun Cho; Aaron C. Courville",
+        "doi_url": "https://doi.org/10.48550/arxiv.1502.03044",
+        "fulltext_url": "https://ar5iv.labs.arxiv.org/html/1502.03044"
+      },
+      "citing_contexts": [
+        {
+          "section": "2 Related Work",
+          "text": "The first approach to use neural networks for caption generation was Kiros et al. ( 2014a ) , who proposed a multimodal log-bilinear model that was biased by features from the image. This work was later followed by Kiros et al. ( 2014b ) whose method was designed to explicitly allow a natural way of doing both ranking and generation. Mao et al. ( 2014 ) took a similar approach to generation but replaced a feed-forward neural language model with a recurrent one. Both Vinyals et al. ( 2014 ) and Donahue et al. ( 2014 ) use LSTM RNNs for their models. Unlike Kiros et al. ( 2014a ) and Mao et…"
+        },
+        {
+          "section": "5.1 Data",
+          "text": "Results for our attention-based architecture are reported in Table 1 . We report results with the frequently used BLEU metric 2 2 2 We verified that our BLEU evaluation code matches the authors of Vinyals et al. ( 2014 ) , Karpathy & Li ( 2014 ) and Kiros et al. ( 2014b ) . For fairness, we only compare against results for which we have verified that our BLEU evaluation code is the same. With the upcoming release of the COCO evaluation server, we will include comparison results with all other recent image captioning models. which is the standard in the caption generation literature. We…"
+        }
+      ],
+      "sections_cited": [
+        "2 Related Work",
+        "5.1 Data"
+      ],
+      "fulltext_available": true,
+      "evidence_digest_sha256": "fd623b4ce3af226fc039cbe741f8476b14f598e5b6330158b317c5a59bbf3639",
+      "blind_review_prompt": "仅依据上方被引作品与施引论文原段落，判断施引论文是否实质沿用了被引作品的方法/模型/机制，或仅作背景提及。",
+      "choices": [
+        {
+          "code": "E2_CORE_METHOD",
+          "label": "实质方法继承（沿用/改进了核心方法、模型或关键结论）"
+        },
+        {
+          "code": "E2_BACKGROUND_ONLY",
+          "label": "仅背景提及（引言/相关工作礼节性或综述性提及）"
+        },
+        {
+          "code": "ABSTAIN_NEED_FULLTEXT",
+          "label": "段落证据不足 / 无法判定（留白转复核）"
+        },
+        {
+          "code": "FLAG_ERROR",
+          "label": "方向错误 / 撤稿或元数据异常（需写明理由）"
+        }
+      ]
+    }
+  ]
+}

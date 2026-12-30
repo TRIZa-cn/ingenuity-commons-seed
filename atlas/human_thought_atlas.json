@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T01:09:38Z",
+  "generatedAt": "2026-12-30T01:19:31Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5752,
-    "totalEdges": 7374,
+    "totalNodes": 5757,
+    "totalEdges": 7386,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4010,
-    "completedRounds": 427,
-    "lastUpdatedAt": "2026-12-30T01:09:38Z"
+    "swarmNodes": 4015,
+    "completedRounds": 428,
+    "lastUpdatedAt": "2026-12-30T01:19:31Z"
   },
   "nodes": [
     {
@@ -33707,6 +33707,20 @@
       "summary": "Swarm-ingested landmark (1981, cited=457) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2011389479",
+      "title": "Mutations that lead to reiterations in the cell lineages of C. elegans",
+      "year": 1981,
+      "domain": "Biology & Med",
+      "authors": "Martin Chalfie; Howard Robert Horvitz; John Sulston",
+      "doi": "10.1016/0092-8674(81)90501-8",
+      "cited_by_count": 672,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1981, cited=672) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2011757658",
       "title": "Universal upper bound on the entropy-to-energy ratio for bounded systems",
       "year": 1981,
@@ -57539,6 +57553,20 @@
       "summary": "Swarm-ingested landmark (2000, cited=290) via v-1c26c444."
     },
     {
+      "id": "OA_W1485161311",
+      "title": "The common PPARγ Pro12Ala polymorphism is associated with decreased risk of type 2 diabetes",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "David M. Altshuler; Joel N. Hirschhorn; Mia Klannemark; Cecilia M. Lindgren; Marie‐Claude Vohl",
+      "doi": "10.1038/79216",
+      "cited_by_count": 1838,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=1,838) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1485280399",
       "title": "Curvelets: A Surprisingly Effective Nonadaptive Representation for Objects with Edges",
       "authors": "Emmanuel J. Candès; David L. Donoho",
@@ -57735,6 +57763,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Business, Management and Accounting",
       "summary": "Swarm-ingested landmark (2000, cited=4,622) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1551600243",
+      "title": "Searching for genetic determinants in the new millennium",
+      "year": 2000,
+      "domain": "Biology & Med",
+      "authors": "Neil J. Risch",
+      "doi": "10.1038/35015718",
+      "cited_by_count": 2126,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2000, cited=2,126) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1563088657",
@@ -59083,6 +59125,20 @@
       "summary": "Swarm-ingested landmark (2001, cited=389) via antig-thinkpad."
     },
     {
+      "id": "OA_W1508985588",
+      "title": "High-resolution haplotype structure in the human genome",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Mark J. Daly; John David Rioux; Stephen F. Schaffner; Thomas J. Hudson; Eric S. Lander",
+      "doi": "10.1038/ng1001-229",
+      "cited_by_count": 1925,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (2001, cited=1,925) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1512956924",
       "title": "The Freedom Economy: Gaining the mCommerce Edge in the Era of the Wireless Internet",
       "year": 2001,
@@ -59274,6 +59330,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (2001, cited=6,466) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1670573097",
+      "title": "A frameshift mutation in NOD2 associated with susceptibility to Crohn's disease",
+      "year": 2001,
+      "domain": "Biology & Med",
+      "authors": "Yasunori Ogura; Denise K. Bonen; Naohiro Inohara; Dan L. Nicolae; Felicia F. Chen",
+      "doi": "10.1038/35079114",
+      "cited_by_count": 5818,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (2001, cited=5,818) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1678356000",
@@ -136289,6 +136359,90 @@
     {
       "source": "OA_W2131523719",
       "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1642457845",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1670573097",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1551600243",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1508985588",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1485161311",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1527649416",
+      "target": "OA_W2058401000",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1944127002",
+      "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1986006829",
+      "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1984944970",
+      "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1948560580",
+      "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006130293",
+      "target": "OA_W2008290466",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011389479",
+      "target": "OA_W2008290466",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

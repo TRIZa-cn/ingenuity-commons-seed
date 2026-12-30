@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T16:20:59Z",
+  "generatedAt": "2026-12-30T16:30:25Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6307,
-    "totalEdges": 8117,
+    "totalNodes": 6315,
+    "totalEdges": 8129,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4565,
-    "completedRounds": 501,
-    "lastUpdatedAt": "2026-12-30T16:20:59Z"
+    "swarmNodes": 4573,
+    "completedRounds": 502,
+    "lastUpdatedAt": "2026-12-30T16:30:25Z"
   },
   "nodes": [
     {
@@ -11903,6 +11903,20 @@
       "summary": "Swarm-ingested landmark (1955, cited=239) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W96717503",
+      "title": "Sequential tests for the detection of linkage.",
+      "year": 1955,
+      "domain": "Biology & Med",
+      "authors": "Newton E. Morton",
+      "doi": null,
+      "cited_by_count": 1933,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1955, cited=1,933) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1485716885",
       "title": "The active centre of chymotrypsin. I. Labelling with a fluorescent dye",
       "year": 1956,
@@ -16733,6 +16747,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1962, cited=628) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2054693124",
+      "title": "A THEORY OF THE LOW-FREQUENCY DIELECTRIC DISPERSION OF COLLOIDAL PARTICLES IN ELECTROLYTE SOLUTION",
+      "year": 1962,
+      "domain": "Biology & Med",
+      "authors": "Gerhard Schwarz",
+      "doi": "10.1021/j100818a067",
+      "cited_by_count": 946,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1962, cited=946) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2056492865",
@@ -23842,6 +23870,20 @@
       "summary": "Swarm-ingested landmark (1968, cited=129) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W3131961924",
+      "title": "Membranes, Ions, and Impulses",
+      "year": 1968,
+      "domain": "Biology & Med",
+      "authors": "Kenneth S. Cole",
+      "doi": "10.1525/9780520326514",
+      "cited_by_count": 913,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1968, cited=913) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W32026160",
       "title": "Industrial research and technological innovation",
       "year": 1968,
@@ -28491,6 +28533,20 @@
       "summary": "Swarm-ingested landmark (1972, cited=751) via antig-thinkpad."
     },
     {
+      "id": "OA_W2089717693",
+      "title": "Permeability changes induced by electric impulses in vesicular membranes",
+      "year": 1972,
+      "domain": "Biology & Med",
+      "authors": "Eberhard Neumann; Kurt Rosenheck",
+      "doi": "10.1007/bf01867861",
+      "cited_by_count": 862,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1972, cited=862) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2091254705",
       "title": "Nucleation and growth of carbon deposits from the nickel catalyzed decomposition of acetylene",
       "year": 1972,
@@ -30571,6 +30627,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1974, cited=236) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2047209444",
+      "title": "Dielectric Breakdown of Cell Membranes",
+      "year": 1974,
+      "domain": "Biology & Med",
+      "authors": "U. Zimmermann; Günter Pilwat; Friedrich Riemann",
+      "doi": "10.1016/s0006-3495(74)85956-4",
+      "cited_by_count": 918,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1974, cited=918) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2047496335",
@@ -33776,6 +33846,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1977, cited=7,023) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1998958973",
+      "title": "Formation and resealing of pores of controlled sizes in human erythrocyte membrane",
+      "year": 1977,
+      "domain": "Biology & Med",
+      "authors": "Kazuhiko Kinosita; Tian Yow Tsong",
+      "doi": "10.1038/268438a0",
+      "cited_by_count": 583,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1977, cited=583) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2002443021",
@@ -49632,6 +49716,20 @@
       "summary": "Swarm-ingested landmark (1989, cited=260) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2081632",
+      "title": "A hypervariable microsatellite revealed by in vitro amplification of a dinucleotide repeat within the cardiac muscle actin gene.",
+      "year": 1989,
+      "domain": "Biology & Med",
+      "authors": "Mike Litt; J.A. Luty",
+      "doi": null,
+      "cited_by_count": 2804,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1989, cited=2,804) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2090270852",
       "title": "Universal approximation using feedforward networks with non-sigmoid hidden layer activation functions",
       "authors": "Stinchcombe; White",
@@ -57515,6 +57613,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1995, cited=2,314) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976741643",
+      "title": "Genetic dissection of complex traits: guidelines for interpreting and reporting linkage results",
+      "year": 1995,
+      "domain": "Biology & Med",
+      "authors": "Eric S. Lander; Leonid Kruglyak",
+      "doi": "10.1038/ng1195-241",
+      "cited_by_count": 5540,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1995, cited=5,540) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1982013581",
@@ -149260,6 +149372,90 @@
     {
       "source": "OA_W1495429371",
       "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2054693124",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2047209444",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W3131961924",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089717693",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1998958973",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1556018645",
+      "target": "OA_W1972647868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1803375514",
+      "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976741643",
+      "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1542836032",
+      "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1543868019",
+      "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081632",
+      "target": "OA_W1551600243",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W96717503",
+      "target": "OA_W1551600243",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

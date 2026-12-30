@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T16:10:47Z",
+  "generatedAt": "2026-12-30T16:20:59Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6298,
-    "totalEdges": 8106,
+    "totalNodes": 6307,
+    "totalEdges": 8117,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4556,
-    "completedRounds": 500,
-    "lastUpdatedAt": "2026-12-30T16:10:47Z"
+    "swarmNodes": 4565,
+    "completedRounds": 501,
+    "lastUpdatedAt": "2026-12-30T16:20:59Z"
   },
   "nodes": [
     {
@@ -39195,6 +39195,20 @@
       "summary": "Swarm-ingested landmark (1982, cited=1,022) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W1563405664",
+      "title": "Platelet-derived growth factor. II. Specific binding to cultured cells.",
+      "year": 1982,
+      "domain": "Cybersecurity",
+      "authors": "Daniel F. Bowen‐Pope; Russell Ross",
+      "doi": "10.1016/s0021-9258(18)34650-7",
+      "cited_by_count": 343,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Medicine",
+      "summary": "Swarm-ingested landmark (1982, cited=343) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1569590355",
       "title": "The Specification and Verification of a Connection Establishment Protocol Using Temporal Logic",
       "authors": "James F. Kurose",
@@ -41833,6 +41847,20 @@
       "summary": "Swarm-ingested landmark (1984, cited=3,052) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1489663455",
+      "title": "Growth factors immediately raise cytoplasmic free Ca2+ in human fibroblasts.",
+      "year": 1984,
+      "domain": "Cybersecurity",
+      "authors": "Wouter H. Moolenaar; Leon G.J. Tertoolen; Siegfried W. de Laat",
+      "doi": "10.1016/s0021-9258(17)39690-4",
+      "cited_by_count": 396,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=396) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1491650242",
       "title": "Flow by mean curvature of convex surfaces into spheres",
       "year": 1984,
@@ -41846,6 +41874,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1984, cited=1,396) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1495429371",
+      "title": "Growth factor action and intracellular pH regulation in fibroblasts. Evidence for a major role of the Na+/H+ antiport.",
+      "year": 1984,
+      "domain": "Cybersecurity",
+      "authors": "Gilles L’Allemain; Sonia Paris; Jacques Pouysségur",
+      "doi": "10.1016/s0021-9258(18)91086-0",
+      "cited_by_count": 340,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=340) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1499739398",
@@ -41960,6 +42002,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1984, cited=648) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1553799143",
+      "title": "C-kinase phosphorylates the epidermal growth factor receptor and reduces its epidermal growth factor-stimulated tyrosine protein kinase activity.",
+      "year": 1984,
+      "domain": "Cybersecurity",
+      "authors": "Claude Cochet; Gordon N. Gill; Jill Meisenhelder; Jonathan A. Cooper; Tony R. Hunter",
+      "doi": "10.1016/s0021-9258(17)43389-8",
+      "cited_by_count": 701,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=701) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1563253655",
@@ -42954,6 +43010,34 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1985, cited=19,849) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W1480686961",
+      "title": "Fate of immunoprecipitable protein kinase C in GH3 cells treated with phorbol 12-myristate 13-acetate.",
+      "year": 1985,
+      "domain": "Cybersecurity",
+      "authors": "Roymarie Ballester; O M Rosen",
+      "doi": "10.1016/s0021-9258(18)95721-2",
+      "cited_by_count": 377,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1985, cited=377) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1481677786",
+      "title": "Growth factor-stimulated protein phosphorylation in 3T3-L1 cells. Evidence for protein kinase C-dependent and -independent pathways.",
+      "year": 1985,
+      "domain": "Cybersecurity",
+      "authors": "Perry J. Blackshear; Lee A. Witters; P R Girard; J.F. Kuo; S N Quamo",
+      "doi": "10.1016/s0021-9258(17)38870-1",
+      "cited_by_count": 346,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1985, cited=346) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1505037116",
@@ -69545,6 +69629,20 @@
       "summary": "Round-96 TopAncestor (Math & GameTheory; OpenAlex cited_by=23,988); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2154454189",
+      "title": "Friends and neighbors on the Web",
+      "year": 2003,
+      "domain": "Cybersecurity",
+      "authors": "Lada A. Adamic; Eytan Adar",
+      "doi": "10.1016/s0378-8733(03)00009-1",
+      "cited_by_count": 3568,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (2003, cited=3,568) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2156985047",
       "title": "A Systematic Comparison of Various Statistical Alignment Models",
       "year": 2003,
@@ -71782,6 +71880,20 @@
       "summary": "Round-154 HighImpactSeed (Biology & Med; cited_by=5,760); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2167976277",
+      "title": "Johnny 2: a user test of key continuity management with S/MIME and Outlook Express",
+      "year": 2005,
+      "domain": "Cybersecurity",
+      "authors": "Simson L. Garfinkel; Robert C. Miller",
+      "doi": "10.1145/1073001.1073003",
+      "cited_by_count": 232,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=232) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2170518204",
       "title": "Consumer Culture Theory (CCT): Twenty Years of Research",
       "authors": "Eric J. Arnould; Craig J. Thompson",
@@ -72778,6 +72890,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 98,
       "summary": "Round-98 TopDescendant (Computing & AI; OpenAlex cited_by=8,753); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2498543205",
+      "title": "Phishing and Countermeasures: Understanding the Increasing Problem of Electronic Identity Theft",
+      "year": 2006,
+      "domain": "Cybersecurity",
+      "authors": "Markus Jakobsson; Steven C. Myers",
+      "doi": "10.1002/0470086106",
+      "cited_by_count": 216,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=216) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2911978475",
@@ -149057,6 +149183,83 @@
     {
       "source": "OA_W2036293827",
       "target": "OA_W2065073135",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2154454189",
+      "target": "OA_W2335888457",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010608681",
+      "target": "OA_W2335888457",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W192036632",
+      "target": "OA_W2335888457",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2167976277",
+      "target": "OA_W2335888457",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2498543205",
+      "target": "OA_W2335888457",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1553799143",
+      "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1489663455",
+      "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1480686961",
+      "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1481677786",
+      "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1563405664",
+      "target": "OA_W1992472345",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1495429371",
+      "target": "OA_W1992472345",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

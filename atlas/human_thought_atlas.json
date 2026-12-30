@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T13:30:48Z",
+  "generatedAt": "2026-12-30T13:40:58Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6174,
-    "totalEdges": 7951,
+    "totalNodes": 6182,
+    "totalEdges": 7963,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4432,
-    "completedRounds": 484,
-    "lastUpdatedAt": "2026-12-30T13:30:48Z"
+    "swarmNodes": 4440,
+    "completedRounds": 485,
+    "lastUpdatedAt": "2026-12-30T13:40:58Z"
   },
   "nodes": [
     {
@@ -4869,6 +4869,20 @@
       "summary": "Swarm-ingested landmark (1941, cited=3,507) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2006975634",
+      "title": "Internal Diamagnetic Fields",
+      "year": 1941,
+      "domain": "Cybersecurity",
+      "authors": "Willis E. Lamb",
+      "doi": "10.1103/physrev.60.817",
+      "cited_by_count": 383,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1941, cited=383) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2018729763",
       "title": "Anomalous Dispersion and Dielectric Loss in Polar Polymers",
       "year": 1941,
@@ -7267,6 +7281,20 @@
       "summary": "Swarm-ingested landmark (1949, cited=368) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2009766298",
+      "title": "Nuclear Magnetic Resonance Shift in Metals",
+      "year": 1949,
+      "domain": "Cybersecurity",
+      "authors": "Walter D. Knight",
+      "doi": "10.1103/physrev.76.1259.2",
+      "cited_by_count": 528,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1949, cited=528) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2015278484",
       "title": "Pressure Broadening in the Microwave and Infra-Red Regions",
       "year": 1949,
@@ -7820,6 +7848,20 @@
       "summary": "Round-99 TopAncestor (Biology & Med; OpenAlex cited_by=20,358); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2012130053",
+      "title": "Magnetic Shielding of Nuclei in Molecules",
+      "year": 1950,
+      "domain": "Cybersecurity",
+      "authors": "Norman F. Ramsey",
+      "doi": "10.1103/physrev.78.699",
+      "cited_by_count": 1696,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1950, cited=1,696) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2014696951",
       "title": "On a property of order statistics from a rectangular distribution",
       "year": 1950,
@@ -7861,6 +7903,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1950, cited=974) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2024641620",
+      "title": "The Dependence of a Nuclear Magnetic Resonance Frequency upon Chemical Compound",
+      "year": 1950,
+      "domain": "Cybersecurity",
+      "authors": "W. G. Proctor; F. C. Yu",
+      "doi": "10.1103/physrev.77.717",
+      "cited_by_count": 501,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1950, cited=501) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2025844353",
@@ -7947,6 +8003,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1950, cited=465) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2057251918",
+      "title": "Nuclear Electric Quadrupole Interactions in Crystals",
+      "year": 1950,
+      "domain": "Cybersecurity",
+      "authors": "Robert V. Pound",
+      "doi": "10.1103/physrev.79.685",
+      "cited_by_count": 653,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1950, cited=653) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2058262009",
@@ -9080,6 +9150,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Chemistry",
       "summary": "Swarm-ingested landmark (1952, cited=516) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2014368716",
+      "title": "Interactions between Nuclear Spins in Molecules",
+      "year": 1952,
+      "domain": "Cybersecurity",
+      "authors": "Norman F. Ramsey; Edward M. Purcell",
+      "doi": "10.1103/physrev.85.143",
+      "cited_by_count": 354,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1952, cited=354) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2021847442",
@@ -76922,6 +77006,20 @@
       "summary": "Swarm-ingested landmark (2012, cited=152) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W2042033151",
+      "title": "SAGE: whitebox fuzzing for security testing",
+      "year": 2012,
+      "domain": "Cybersecurity",
+      "authors": "Patrice Godefroid; Michael Y. Levin; Dávid Molnár",
+      "doi": "10.1145/2093548.2093564",
+      "cited_by_count": 482,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2012, cited=482) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2046074714",
       "title": "The Digital Twin Paradigm for Future NASA and U.S. Air Force Vehicles",
       "authors": "Edward H. Glaessgen; David S. Stargel",
@@ -80113,6 +80211,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 73,
       "summary": "Round-73 HighImpactSeed (Cybersecurity; OpenAlex cited_by=345); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2091939272",
+      "title": "Firmalice - Automatic Detection of Authentication Bypass Vulnerabilities in Binary Firmware",
+      "year": 2015,
+      "domain": "Cybersecurity",
+      "authors": "Yan Shoshitaishvili; Ruoyu Wang; Christophe Hauser; Christopher Kruegel; Giovanni Vigna",
+      "doi": "10.14722/ndss.2015.23294",
+      "cited_by_count": 484,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2015, cited=484) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2094756095",
@@ -146236,6 +146348,90 @@
     {
       "source": "OA_W2034612530",
       "target": "OA_W4236672535",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1710734607",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1522250664",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2002934700",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2091939272",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2042033151",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976878954",
+      "target": "OA_W2574017551",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2012130053",
+      "target": "OA_W2011838718",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057251918",
+      "target": "OA_W2011838718",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2009766298",
+      "target": "OA_W2011838718",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024641620",
+      "target": "OA_W2011838718",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2006975634",
+      "target": "OA_W2011838718",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2014368716",
+      "target": "OA_W2011838718",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

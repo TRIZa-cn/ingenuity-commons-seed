@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T05:56:15Z",
+  "generatedAt": "2026-12-30T06:00:08Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5939,
-    "totalEdges": 7634,
+    "totalNodes": 5945,
+    "totalEdges": 7644,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4197,
-    "completedRounds": 454,
-    "lastUpdatedAt": "2026-12-30T05:56:15Z"
+    "swarmNodes": 4203,
+    "completedRounds": 455,
+    "lastUpdatedAt": "2026-12-30T06:00:08Z"
   },
   "nodes": [
     {
@@ -1501,6 +1501,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1928, cited=75) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2016280381",
+      "title": "The Wave Mechanics of an Atom with a Non-Coulomb Central Field. Part II. Some Results and Discussion",
+      "year": 1928,
+      "domain": "Physics",
+      "authors": "Douglas Rayner Hartree",
+      "doi": "10.1017/s0305004100011920",
+      "cited_by_count": 1223,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1928, cited=1,223) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2042169876",
@@ -5511,6 +5525,20 @@
       "summary": "Swarm-ingested landmark (1944, cited=514) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2074670256",
+      "title": "Crystal Statistics. I. A Two-Dimensional Model with an Order-Disorder Transition",
+      "year": 1944,
+      "domain": "Physics",
+      "authors": "Lars Onsager",
+      "doi": "10.1103/physrev.65.117",
+      "cited_by_count": 8414,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1944, cited=8,414) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2083211221",
       "title": "The Probability Approach in Econometrics",
       "year": 1944,
@@ -8849,6 +8877,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=297) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2091476331",
+      "title": "The Spontaneous Magnetization of a Two-Dimensional Ising Model",
+      "year": 1952,
+      "domain": "Physics",
+      "authors": "Chen Ning Yang",
+      "doi": "10.1103/physrev.85.808",
+      "cited_by_count": 1475,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1952, cited=1,475) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2092660489",
       "title": "Survival Curve for Cancer Patients Following Treatment",
       "year": 1952,
@@ -9376,6 +9418,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1953, cited=293) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2077725911",
+      "title": "On the Theory of the Ising Model of Ferromagnetism",
+      "year": 1953,
+      "domain": "Physics",
+      "authors": "Gordon Frank Newell; Elliott W. Montroll",
+      "doi": "10.1103/revmodphys.25.353",
+      "cited_by_count": 546,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1953, cited=546) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2086645077",
@@ -14037,6 +14093,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=179) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W4236672535",
+      "title": "On the theory of cooperative phenomena in crystals",
+      "year": 1960,
+      "domain": "Physics",
+      "authors": "Cyril Domb",
+      "doi": "10.1080/00018736000101189",
+      "cited_by_count": 1101,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1960, cited=1,101) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W4240374930",
       "title": "An Automatic Method of Solving Discrete Programming Problems",
       "year": 1960,
@@ -16729,6 +16799,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1964, cited=301) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2021912944",
+      "title": "Two-Dimensional Ising Model as a Soluble Problem of Many Fermions",
+      "year": 1964,
+      "domain": "Physics",
+      "authors": "T. D. Schultz; Daniel Charles Mattis; Élliott H. Lieb",
+      "doi": "10.1103/revmodphys.36.856",
+      "cited_by_count": 1147,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1964, cited=1,147) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2026715452",
@@ -140727,6 +140811,76 @@
     {
       "source": "OA_W2031864849",
       "target": "OA_W1999908130",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2146747898",
+      "target": "OA_W2134344701",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2883197357",
+      "target": "OA_W2134344701",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2079843014",
+      "target": "OA_W2134344701",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2016280381",
+      "target": "OA_W2134344701",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2074670256",
+      "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2091476331",
+      "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2113487168",
+      "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2021912944",
+      "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4236672535",
+      "target": "OA_W1993255105",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2077725911",
+      "target": "OA_W1993255105",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

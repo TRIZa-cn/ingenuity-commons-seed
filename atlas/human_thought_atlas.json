@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T00:59:52Z",
+  "generatedAt": "2026-12-30T01:09:38Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5744,
-    "totalEdges": 7362,
+    "totalNodes": 5752,
+    "totalEdges": 7374,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4002,
-    "completedRounds": 426,
-    "lastUpdatedAt": "2026-12-30T00:59:52Z"
+    "swarmNodes": 4010,
+    "completedRounds": 427,
+    "lastUpdatedAt": "2026-12-30T01:09:38Z"
   },
   "nodes": [
     {
@@ -60235,6 +60235,20 @@
       "summary": "Round-22 TopAncestor (Cybersecurity; OpenAlex cited_by=1,098); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W1540550673",
+      "title": "Learning to Classify Text Using Support Vector Machines",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "authors": "Thorsten Joachims",
+      "doi": "10.1007/978-1-4615-0907-3",
+      "cited_by_count": 1390,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=1,390) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1575592356",
       "title": "Approximately Optimal Approximate Reinforcement Learning",
       "authors": "Sham M. Kakade; John C. Langford",
@@ -61051,6 +61065,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 7,
       "summary": "Auto-crawled Round-7 foundational ancestor (Systems & Standards; cited_by=1,407); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2135143063",
+      "title": "Mimicry attacks on host-based intrusion detection systems",
+      "year": 2002,
+      "domain": "Cybersecurity",
+      "authors": "David Wagner; Paolo Soto",
+      "doi": "10.1145/586110.586145",
+      "cited_by_count": 855,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2002, cited=855) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2137364005",
@@ -64230,6 +64258,20 @@
       "summary": "Round-124 TopAncestor (Biology & Med; cited_by=1,290); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2131523719",
+      "title": "Semantics-aware malware detection",
+      "year": 2005,
+      "domain": "Cybersecurity",
+      "authors": "Mihai Christodorescu; Somesh Jha; Sanjit Arunkumar Seshia; Dawn Xiaodong Song; Randal E. Bryant",
+      "doi": "10.1109/sp.2005.20",
+      "cited_by_count": 842,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2005, cited=842) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2132083787",
       "title": "A Tutorial on the Cross-Entropy Method",
       "authors": "Pieter-Tjerk de Boer; Dirk P. Kroese; Shie Mannor et al.",
@@ -64936,6 +64978,20 @@
       "summary": "Round-38 TopAncestor (Cybersecurity; OpenAlex cited_by=691); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2029827226",
+      "title": "Decision strategies and susceptibility to phishing",
+      "year": 2006,
+      "domain": "Cybersecurity",
+      "authors": "Julie Suzanne Downs; Mandy B. Holbrook; Lorrie Faith Cranor",
+      "doi": "10.1145/1143120.1143131",
+      "cited_by_count": 481,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2006, cited=481) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2030628997",
       "title": "Half-metallic graphene nanoribbons",
       "year": 2006,
@@ -65601,6 +65657,20 @@
       "summary": "Swarm-ingested landmark (2007, cited=162) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1983581110",
+      "title": "Protecting people from phishing: the design and evaluation of an embedded training email system",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Ponnurangam Kumaraguru; Yong Woo Rhee; Alessandro Acquisti; Lorrie Faith Cranor; Jason Hong",
+      "doi": "10.1145/1240624.1240760",
+      "cited_by_count": 391,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=391) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1983969968",
       "title": "A defence of informational structural realism",
       "year": 2007,
@@ -66132,6 +66202,20 @@
       "summary": "Round-95 TopDescendant (Biology & Med; OpenAlex cited_by=14,183); awaiting volunteer Byline E1-t audit."
     },
     {
+      "id": "OA_W2111038628",
+      "title": "Toward Automated Dynamic Malware Analysis Using CWSandbox",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Carsten Willems; Thorsten Holz; Felix C. Freiling",
+      "doi": "10.1109/msp.2007.45",
+      "cited_by_count": 891,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=891) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2112731379",
       "title": "Stealthy malware detection through vmm-based \"out-of-the-box\" semantic view reconstruction",
       "authors": "Xuxian Jiang; Xinyuan Wang; Dongyan Xu",
@@ -66192,6 +66276,20 @@
       "evidence_tier": "E0_auto_citation_crawl",
       "crawler_round": 36,
       "summary": "Round-36 TopAncestor (Systems & Standards; OpenAlex cited_by=695); awaiting volunteer Byline E1-t audit."
+    },
+    {
+      "id": "OA_W2132874238",
+      "title": "Limits of Static Analysis for Malware Detection",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Andreas Moser; Christopher Kruegel; Engin Kirda",
+      "doi": "10.1109/acsac.2007.21",
+      "cited_by_count": 1158,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=1,158) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2134750673",
@@ -66406,6 +66504,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (2007, cited=1,207) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2335888457",
+      "title": "Social phishing",
+      "year": 2007,
+      "domain": "Cybersecurity",
+      "authors": "Tom N. Jagatic; Nathaniel A. Johnson; Markus Jakobsson; Filippo Menczer",
+      "doi": "10.1145/1290958.1290968",
+      "cited_by_count": 1538,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Computer Science",
+      "summary": "Swarm-ingested landmark (2007, cited=1,538) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W4239429564",
@@ -136093,6 +136205,90 @@
     {
       "source": "OA_W1945529346",
       "target": "OA_W2144814097",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131906261",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2335888457",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2026843999",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2010608681",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2029827226",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1983581110",
+      "target": "OA_W2139565456",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1510073064",
+      "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1540550673",
+      "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2132874238",
+      "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2111038628",
+      "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2135143063",
+      "target": "OA_W1581009051",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131523719",
+      "target": "OA_W1581009051",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

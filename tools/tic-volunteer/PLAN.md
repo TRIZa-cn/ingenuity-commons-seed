@@ -19,3 +19,12 @@
 生成器只提出引文候选，不能凭引文推断思想继承。请另附有疑问的题名、公开 DOI、引用方向与学科。异常、跨学科边和同源多版本单列。协调者按批次来源、摘要、去重后净增节点与边、独立核验和纠错分别记账。最终入主图遵循项目独立评审制度。
 
 可在 https://triza.cn/tic/#upload 手动提交结果 ZIP 并保存待审核回执，也可按原联系渠道交付结果 ZIP 与 TIC-SUBMIT 一行。群成员可发群文件，外部志愿者可直接交给邀请人代转，代转要保留外部代号。不要把私有数据或任何登录信息放入文件。无须 GitHub 账户。已有仓库权限者也可仅在 worker/<规范化代号> 分支中提交 atlas/inbox/<规范化代号>/ 下同名的 .jsonl 和 .manifest.json。规范化会将连字符改为下划线。任选一种，不重复提交。
+
+
+### RC2.7 实战核对
+
+沿用原代号，先运行 python -B run.py --check。RC2.7 内置 R434 固定快照，旧版目录请保留。自动选题按代号分散，仍可能与同时采集的其他人重复。
+Biology & Medicine 归 Biology & Med，Engineering & Hardware 归 Hardware。仅启动包快照统一学科，历史原件保留。
+cites_landmark 的 source 是被引作品，target 是施引作品。请在 target 的参考文献中查找 source。年份仅辅助核对。
+doi=null 表示缺 DOI。保留 OpenAlex ID，用题名、作者、年份和原文确认版本，无法确认则暂缓，切勿编造 DOI。
+在 https://triza.cn/tic/#upload 交结果包。回执 pending 表示待核，recorded 表示已记账。每个浏览器席位滚动 24 小时最多交 24 份，请按小时或更慢安排。遇 429 停下，保留包和缓存。

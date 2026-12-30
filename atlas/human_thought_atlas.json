@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T12:10:35Z",
+  "generatedAt": "2026-12-30T12:20:22Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 6115,
-    "totalEdges": 7873,
+    "totalNodes": 6124,
+    "totalEdges": 7884,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4373,
-    "completedRounds": 476,
-    "lastUpdatedAt": "2026-12-30T12:10:35Z"
+    "swarmNodes": 4382,
+    "completedRounds": 477,
+    "lastUpdatedAt": "2026-12-30T12:20:22Z"
   },
   "nodes": [
     {
@@ -8063,6 +8063,20 @@
       "summary": "Swarm-ingested landmark (1950, cited=245) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W4254297188",
+      "title": "Spin Echoes",
+      "year": 1950,
+      "domain": "Cybersecurity",
+      "authors": "Erwin Louis Hahn",
+      "doi": "10.1103/physrev.80.580",
+      "cited_by_count": 7662,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1950, cited=7,662) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W61410340",
       "title": "REVERSIBLE ENZYMATIC SYNTHESIS OF DIPHOSPHOPYRIDINE NUCLEOTIDE AND INORGANIC PYROPHOSPHATE",
       "year": 1950,
@@ -8914,6 +8928,20 @@
       "summary": "Swarm-ingested landmark (1952, cited=2,242) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2011838718",
+      "title": "Spin Echo Measurements of Nuclear Spin Coupling in Molecules",
+      "year": 1952,
+      "domain": "Cybersecurity",
+      "authors": "Erwin Louis Hahn; D. E. Maxwell",
+      "doi": "10.1103/physrev.88.1070",
+      "cited_by_count": 516,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1952, cited=516) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2021847442",
       "title": "681. Studies in co-ordination chemistry. Part XIII. Magnetic moments and bond types of transition-metal complexes",
       "year": 1952,
@@ -9568,6 +9596,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1953, cited=108) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W2036330621",
+      "title": "Influence of Electric and Magnetic Fields on Angular Correlations",
+      "year": 1953,
+      "domain": "Cybersecurity",
+      "authors": "Anatole Abragam; Robert V. Pound",
+      "doi": "10.1103/physrev.92.943",
+      "cited_by_count": 772,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1953, cited=772) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2044654888",
@@ -35378,6 +35420,20 @@
       "summary": "Swarm-ingested landmark (1980, cited=283) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1558516755",
+      "title": "[57] Sequencing end-labeled DNA with base-specific chemical cleavages",
+      "year": 1980,
+      "domain": "Cybersecurity",
+      "authors": "Allan M. Maxam; Walter Gilbert",
+      "doi": "10.1016/s0076-6879(80)65059-9",
+      "cited_by_count": 14753,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1980, cited=14,753) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1567885833",
       "title": "Markov Random Fields and Their Applications",
       "year": 1980,
@@ -38984,6 +39040,20 @@
       "summary": "Swarm-ingested landmark (1983, cited=779) via antig-thinkpad."
     },
     {
+      "id": "OA_W1601687245",
+      "title": "[2] New M13 vectors for cloning",
+      "year": 1983,
+      "domain": "Cybersecurity",
+      "authors": "Joachim W. Messing",
+      "doi": "10.1016/0076-6879(83)01005-8",
+      "cited_by_count": 5742,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1983, cited=5,742) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1682302400",
       "title": "Coupling between neurons of the developing rat neocortex",
       "year": 1983,
@@ -40593,6 +40663,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1984, cited=1,393) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W1976245365",
+      "title": "Platelet-derived growth factor induces rapid but transient expression of the c-fos gene and protein",
+      "year": 1984,
+      "domain": "Cybersecurity",
+      "authors": "Wiebe Kruijer; Jonathan A. Cooper; Tony R. Hunter; Inder M. Verma",
+      "doi": "10.1038/312711a0",
+      "cited_by_count": 934,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1984, cited=934) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1983421851",
@@ -43106,6 +43190,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Biochemistry, Genetics and Molecular Biology",
       "summary": "Swarm-ingested landmark (1986, cited=548) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1992472345",
+      "title": "Early Signals in the Mitogenic Response",
+      "year": 1986,
+      "domain": "Cybersecurity",
+      "authors": "Enrique Rozengurt",
+      "doi": "10.1126/science.3018928",
+      "cited_by_count": 1511,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1986, cited=1,511) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1993438123",
@@ -45712,6 +45810,20 @@
       "summary": "Swarm-ingested landmark (1988, cited=828) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1760280961",
+      "title": "Complexity of the Early Genetic Response to Growth Factors in Mouse Fibroblasts",
+      "year": 1988,
+      "domain": "Cybersecurity",
+      "authors": "José María Almendral; Dan D. Sommer; Heather Macdonald-Bravo; Johann J. Burckhardt; J Perera",
+      "doi": "10.1128/mcb.8.5.2140-2148.1988",
+      "cited_by_count": 636,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=636) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1935421882",
       "title": "The Psychology of Self-Affirmation: Sustaining the Integrity of the Self",
       "authors": "Claude M. Steele",
@@ -46149,6 +46261,20 @@
       "submitted_by": "v-8e2a9ca9",
       "field_hint": "Economics, Econometrics and Finance",
       "summary": "Swarm-ingested landmark (1988, cited=584) via v-8e2a9ca9."
+    },
+    {
+      "id": "OA_W1995136152",
+      "title": "Induction of proto-oncogene JUN/AP-1 by serum and TPA",
+      "year": 1988,
+      "domain": "Cybersecurity",
+      "authors": "William W. Lamph; P Wamsley; Paolo Sassone‐Corsi; Inder M. Verma",
+      "doi": "10.1038/334629a0",
+      "cited_by_count": 693,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Biochemistry, Genetics and Molecular Biology",
+      "summary": "Swarm-ingested landmark (1988, cited=693) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W1997317042",
@@ -144864,6 +144990,83 @@
     {
       "source": "OA_W2010767099",
       "target": "OA_W2067326868",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2131904845",
+      "target": "OA_W1981596913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W4254297188",
+      "target": "OA_W1981596913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976126344",
+      "target": "OA_W1981596913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2036330621",
+      "target": "OA_W1981596913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2011838718",
+      "target": "OA_W1981596913",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1558516755",
+      "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1601687245",
+      "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1992472345",
+      "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1976245365",
+      "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1995136152",
+      "target": "OA_W161204493",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1760280961",
+      "target": "OA_W161204493",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

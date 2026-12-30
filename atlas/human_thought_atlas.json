@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T02:00:51Z",
+  "generatedAt": "2026-12-30T02:10:14Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5791,
-    "totalEdges": 7424,
+    "totalNodes": 5795,
+    "totalEdges": 7432,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4049,
-    "completedRounds": 432,
-    "lastUpdatedAt": "2026-12-30T02:00:51Z"
+    "swarmNodes": 4053,
+    "completedRounds": 433,
+    "lastUpdatedAt": "2026-12-30T02:10:14Z"
   },
   "nodes": [
     {
@@ -1629,6 +1629,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Materials Science",
       "summary": "Swarm-ingested landmark (1929, cited=4,825) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2089614002",
+      "title": "The Interaction of Electron and Positive Ion Space Charges in Cathode Sheaths",
+      "year": 1929,
+      "domain": "Chemistry & Materials",
+      "authors": "Irving Langmuir",
+      "doi": "10.1103/physrev.33.954",
+      "cited_by_count": 1106,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Engineering",
+      "summary": "Swarm-ingested landmark (1929, cited=1,106) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2331322161",
@@ -4716,6 +4730,20 @@
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad",
       "summary": "Swarm-ingested landmark (1942, cited=1,099) via antig-thinkpad."
+    },
+    {
+      "id": "OA_W2064106126",
+      "title": "Imperfections in the structure of cobalt II. Mathematical treatment of proposed structure",
+      "year": 1942,
+      "domain": "Chemistry & Materials",
+      "authors": "A. J. C. Wilson",
+      "doi": "10.1098/rspa.1942.0040",
+      "cited_by_count": 259,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1942, cited=259) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2070926811",
@@ -12928,6 +12956,20 @@
       "summary": "Swarm-ingested landmark (1960, cited=1,259) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2081336465",
+      "title": "Molybdenum and Niobium Sulphides",
+      "year": 1960,
+      "domain": "Chemistry & Materials",
+      "authors": "Franz Jellinek; Georg Brauer; Hans Müller",
+      "doi": "10.1038/185376a0",
+      "cited_by_count": 301,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1960, cited=301) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2089419485",
       "title": "Fermi Surface and Some Simple Equilibrium Properties of a System of Interacting Fermions",
       "year": 1960,
@@ -14171,6 +14213,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Engineering",
       "summary": "Swarm-ingested landmark (1962, cited=1,169) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2043289962",
+      "title": "The system tantalum-sulfur",
+      "year": 1962,
+      "domain": "Chemistry & Materials",
+      "authors": "Franz Jellinek",
+      "doi": "10.1016/0022-5088(62)90053-x",
+      "cited_by_count": 214,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1962, cited=214) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2044121814",
@@ -137185,6 +137241,62 @@
     {
       "source": "OA_W2054186940",
       "target": "OA_W2042629363",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005420533",
+      "target": "OA_W1973797811",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2081336465",
+      "target": "OA_W1973797811",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2064106126",
+      "target": "OA_W1973797811",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2043289962",
+      "target": "OA_W1973797811",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2057870893",
+      "target": "OA_W2054186940",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2049804458",
+      "target": "OA_W2054186940",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2089614002",
+      "target": "OA_W2054186940",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2005816545",
+      "target": "OA_W2054186940",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

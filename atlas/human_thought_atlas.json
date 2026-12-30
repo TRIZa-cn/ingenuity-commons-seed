@@ -2,16 +2,16 @@
   "schema": "triza.ingenuity.atlas.v0.3",
   "dataLicense": "CC BY-SA 4.0",
   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-  "generatedAt": "2026-12-30T02:20:32Z",
+  "generatedAt": "2026-12-30T02:45:13Z",
   "appendOnlyPolicy": "Immutable history: amendments and E0->E1-t upgrades append new records without deleting prior commits.",
   "stats": {
-    "totalNodes": 5800,
-    "totalEdges": 7441,
+    "totalNodes": 5805,
+    "totalEdges": 7450,
     "curatedPillars": 24,
     "autoCrawledNodes": 1666,
-    "swarmNodes": 4058,
-    "completedRounds": 434,
-    "lastUpdatedAt": "2026-12-30T02:20:32Z"
+    "swarmNodes": 4063,
+    "completedRounds": 435,
+    "lastUpdatedAt": "2026-12-30T02:45:13Z"
   },
   "nodes": [
     {
@@ -1587,6 +1587,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Physics and Astronomy",
       "summary": "Swarm-ingested landmark (1929, cited=788) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2024011040",
+      "title": "Termaufspaltung in Kristallen",
+      "year": 1929,
+      "domain": "Chemistry & Materials",
+      "authors": "Hans Albrecht Bethe",
+      "doi": "10.1002/andp.19293950202",
+      "cited_by_count": 1215,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Materials Science",
+      "summary": "Swarm-ingested landmark (1929, cited=1,215) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2031451638",
@@ -6372,6 +6386,20 @@
       "summary": "Swarm-ingested landmark (1948, cited=7,669) via v-8e2a9ca9."
     },
     {
+      "id": "OA_W2321467441",
+      "title": "The Determination of Pore Size Distribution from Gas Adsorption Data",
+      "year": 1948,
+      "domain": "Chemistry & Materials",
+      "authors": "C. G. Shull",
+      "doi": "10.1021/ja01184a034",
+      "cited_by_count": 223,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1948, cited=223) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W2395079662",
       "title": "Filter-paper partition chromatography of sugars: 1. General description and application to the qualitative analysis of sugars in apple juice, egg white and foetal blood of sheep. with a note by R. G. Westall",
       "year": 1948,
@@ -7518,6 +7546,20 @@
       "summary": "Swarm-ingested landmark (1951, cited=6,450) via antig-thinkpad-v2."
     },
     {
+      "id": "OA_W1972540241",
+      "title": "Magnetic Effects and the Hartree-Fock Equation",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "J. C. Slater",
+      "doi": "10.1103/physrev.82.538",
+      "cited_by_count": 910,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1951, cited=910) via antig-thinkpad-v2."
+    },
+    {
       "id": "OA_W1977402675",
       "title": "Some effects of certain communication patterns on group performance.",
       "year": 1951,
@@ -7730,6 +7772,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Medicine",
       "summary": "Swarm-ingested landmark (1951, cited=247) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2312199777",
+      "title": "The Determination of Pore Volume and Area Distributions in Porous Substances. I. Computations from Nitrogen Isotherms",
+      "year": 1951,
+      "domain": "Chemistry & Materials",
+      "authors": "Elliott Pierce Barrett; Leslie G. Joyner; Paul P. Halenda",
+      "doi": "10.1021/ja01145a126",
+      "cited_by_count": 15590,
+      "lod": 2,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Chemistry",
+      "summary": "Swarm-ingested landmark (1951, cited=15,590) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2329976837",
@@ -8642,6 +8698,20 @@
       "submitted_by": "antig-thinkpad-v2",
       "field_hint": "Mathematics",
       "summary": "Swarm-ingested landmark (1953, cited=2,263) via antig-thinkpad-v2."
+    },
+    {
+      "id": "OA_W2013812098",
+      "title": "Neutron Diffraction Studies of Various Transition Elements",
+      "year": 1953,
+      "domain": "Chemistry & Materials",
+      "authors": "C. G. Shull; M. K. Wilkinson",
+      "doi": "10.1103/revmodphys.25.100",
+      "cited_by_count": 317,
+      "lod": 3,
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2",
+      "field_hint": "Physics and Astronomy",
+      "summary": "Swarm-ingested landmark (1953, cited=317) via antig-thinkpad-v2."
     },
     {
       "id": "OA_W2014014657",
@@ -137430,6 +137500,69 @@
     {
       "source": "OA_W2019036027",
       "target": "OA_W1983159276",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2045462689",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2024011040",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2008867996",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1972540241",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W1978992106",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2013812098",
+      "target": "OA_W2075966481",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2312199777",
+      "target": "OA_W2082419639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2055989793",
+      "target": "OA_W2082419639",
+      "relation": "cites_landmark",
+      "evidence_tier": "E0_swarm_worker",
+      "submitted_by": "antig-thinkpad-v2"
+    },
+    {
+      "source": "OA_W2321467441",
+      "target": "OA_W2082419639",
       "relation": "cites_landmark",
       "evidence_tier": "E0_swarm_worker",
       "submitted_by": "antig-thinkpad-v2"

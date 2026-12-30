@@ -16,6 +16,11 @@ def build(target):
         files[name]=(root/name).read_bytes()
     snapshot="atlas/human_thought_atlas.json"
     graph=json.loads(files[snapshot])
+    from tic_worker import canonical_domain, DOMAIN_QUOTAS
+    for node in graph["nodes"]:
+        node["domain"] = canonical_domain(node["domain"])
+        if node["domain"] not in DOMAIN_QUOTAS:
+            raise ValueError("Unrecognized snapshot domain")
     from collections import Counter
     import re
     degree=Counter(e["target"] for e in graph["edges"])

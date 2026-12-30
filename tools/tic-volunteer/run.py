@@ -17,6 +17,9 @@ def output_name(worker, meta):
 
 
 def main():
+    for stream in (sys.stdout, sys.stderr):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8", errors="replace")
     for line in (ROOT/"SHA256SUMS.txt").read_text("ascii").splitlines():
         digest,name=line.split("  ",1)
         if hashlib.sha256((ROOT/name).read_bytes()).hexdigest()!=digest:
@@ -83,6 +86,7 @@ def main():
         digest=pack(m,out)
         out.with_suffix(".zip.sha256").write_text(digest+"  "+out.name+"\n","ascii")
         print("Keep ~/.tic-volunteer/claims private. Do not share or commit receipts.")
+        print("Upload ONLY", out.name, "to https://triza.cn/tic/#upload and save the receipt. Submit once.")
         print("仅提交结果包",out.name,"到 https://triza.cn/tic/#upload 或将本包和下行交给邀请人。请勿重复交件。")
         print("TIC-SUBMIT",worker,digest)
 

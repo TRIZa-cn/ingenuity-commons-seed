@@ -1,0 +1,5848 @@
+[
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "work",
+  "item": "OA_W2412433649",
+  "canonical": "OA_W2412433649",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "work",
+  "item": "OA_W2179340587",
+  "canonical": "OA_W2179340587",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "work",
+  "item": "OA_W2140329165",
+  "canonical": "OA_W2140329165",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "reference",
+  "item": "OA_W2412433649>OA_W1970080918",
+  "canonical": "OA_W2412433649>OA_W1970080918",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "reference",
+  "item": "OA_W2179340587>OA_W1970080918",
+  "canonical": "OA_W2179340587>OA_W1970080918",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c678ebf3b3066e1936b3d5b0a64979fd67329b50ec5cfa16b32146b098480232",
+  "kind": "reference",
+  "item": "OA_W2140329165>OA_W1970080918",
+  "canonical": "OA_W2140329165>OA_W1970080918",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W2004814164",
+  "canonical": "OA_W2004814164",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1829732909",
+  "canonical": "OA_W1829732909",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W2101040389",
+  "canonical": "OA_W2101040389",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1811355673",
+  "canonical": "OA_W1811355673",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1222699389",
+  "canonical": "OA_W1222699389",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W2016017569",
+  "canonical": "OA_W2016017569",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1582331515",
+  "canonical": "OA_W1582331515",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1499965119",
+  "canonical": "OA_W1499965119",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "work",
+  "item": "OA_W1499241274",
+  "canonical": "OA_W1499241274",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W2154909745>OA_W1560720671",
+  "canonical": "OA_W2154909745>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1613874182>OA_W1560720671",
+  "canonical": "OA_W1613874182>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W2004814164>OA_W1560720671",
+  "canonical": "OA_W2004814164>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1829732909>OA_W1560720671",
+  "canonical": "OA_W1829732909>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W2101040389>OA_W1560720671",
+  "canonical": "OA_W2101040389>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1811355673>OA_W1560720671",
+  "canonical": "OA_W1811355673>OA_W1560720671",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W2003276999>OA_W1963971515",
+  "canonical": "OA_W2003276999>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1222699389>OA_W1963971515",
+  "canonical": "OA_W1222699389>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W2016017569>OA_W1963971515",
+  "canonical": "OA_W2016017569>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1582331515>OA_W1963971515",
+  "canonical": "OA_W1582331515>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1499965119>OA_W1963971515",
+  "canonical": "OA_W1499965119>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "73098bd4b25436cdcfa3a4e620edc46c823b1be5e57867b83fddc2e4fa4ca58d",
+  "kind": "reference",
+  "item": "OA_W1499241274>OA_W1963971515",
+  "canonical": "OA_W1499241274>OA_W1963971515",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W1955645522",
+  "canonical": "OA_W1955645522",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2162283517",
+  "canonical": "OA_W2162283517",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2131019288",
+  "canonical": "OA_W2131019288",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W1504046403",
+  "canonical": "OA_W1504046403",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2083122891",
+  "canonical": "OA_W2083122891",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2144596760",
+  "canonical": "OA_W2144596760",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W203500824",
+  "canonical": "OA_W203500824",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2023955403",
+  "canonical": "OA_W2023955403",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W2129719496",
+  "canonical": "OA_W2129719496",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "work",
+  "item": "OA_W1595564425",
+  "canonical": "OA_W1595564425",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W4243947286>OA_W2119028650",
+  "canonical": "OA_W4243947286>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W1488058190>OA_W2119028650",
+  "canonical": "OA_W1488058190>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W1955645522>OA_W2119028650",
+  "canonical": "OA_W1955645522>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2162283517>OA_W2119028650",
+  "canonical": "OA_W2162283517>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2131019288>OA_W2119028650",
+  "canonical": "OA_W2131019288>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W1504046403>OA_W2119028650",
+  "canonical": "OA_W1504046403>OA_W2119028650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2083122891>OA_W2402809583",
+  "canonical": "OA_W2083122891>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2144596760>OA_W2402809583",
+  "canonical": "OA_W2144596760>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W203500824>OA_W2402809583",
+  "canonical": "OA_W203500824>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2023955403>OA_W2402809583",
+  "canonical": "OA_W2023955403>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W2129719496>OA_W2402809583",
+  "canonical": "OA_W2129719496>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ef56a81f40ecc66b2c3a908c906fb933d9b0f31f38f3058ee236c4310a18139b",
+  "kind": "reference",
+  "item": "OA_W1595564425>OA_W2402809583",
+  "canonical": "OA_W1595564425>OA_W2402809583",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W1656678770",
+  "canonical": "OA_W1656678770",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W2052207834",
+  "canonical": "OA_W2052207834",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W2131300413",
+  "canonical": "OA_W2131300413",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W1985623009",
+  "canonical": "OA_W1985623009",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W1535554763",
+  "canonical": "OA_W1535554763",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W2148555789",
+  "canonical": "OA_W2148555789",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W157156687",
+  "canonical": "OA_W157156687",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W2135023759",
+  "canonical": "OA_W2135023759",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "work",
+  "item": "OA_W2146280225",
+  "canonical": "OA_W2146280225",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W1656678770>OA_W1578627459",
+  "canonical": "OA_W1656678770>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W2052207834>OA_W1578627459",
+  "canonical": "OA_W2052207834>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W2131300413>OA_W1578627459",
+  "canonical": "OA_W2131300413>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W1985623009>OA_W1578627459",
+  "canonical": "OA_W1985623009>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W1535554763>OA_W1578627459",
+  "canonical": "OA_W1535554763>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W2148555789>OA_W1578627459",
+  "canonical": "OA_W2148555789>OA_W1578627459",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W4237492309>OA_W3160978791",
+  "canonical": "OA_W4237492309>OA_W3160978791",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W157156687>OA_W3160978791",
+  "canonical": "OA_W157156687>OA_W3160978791",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W2135023759>OA_W3160978791",
+  "canonical": "OA_W2135023759>OA_W3160978791",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c7ea25a879f5960eae86414ff120435a038fbd59616f88c0da5a83050463e9b3",
+  "kind": "reference",
+  "item": "OA_W2146280225>OA_W3160978791",
+  "canonical": "OA_W2146280225>OA_W3160978791",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W2087966340",
+  "canonical": "OA_W2087966340",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W1867219652",
+  "canonical": "OA_W1867219652",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W1994212840",
+  "canonical": "OA_W1994212840",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W1498585374",
+  "canonical": "OA_W1498585374",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W118842186",
+  "canonical": "OA_W118842186",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W2117636524",
+  "canonical": "OA_W2117636524",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "work",
+  "item": "OA_W1649901946",
+  "canonical": "OA_W1649901946",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1655990431>OA_W2052207834",
+  "canonical": "OA_W1655990431>OA_W2052207834",
+  "action": "REUSE"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W2087966340>OA_W2052207834",
+  "canonical": "OA_W2087966340>OA_W2052207834",
+  "action": "REUSE"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1964053266>OA_W2052207834",
+  "canonical": "OA_W1964053266>OA_W2052207834",
+  "action": "REUSE"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1867219652>OA_W2104692292",
+  "canonical": "OA_W1867219652>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1994212840>OA_W2104692292",
+  "canonical": "OA_W1994212840>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1498585374>OA_W2104692292",
+  "canonical": "OA_W1498585374>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W118842186>OA_W2104692292",
+  "canonical": "OA_W118842186>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W2117636524>OA_W2104692292",
+  "canonical": "OA_W2117636524>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "762d291ca4c5c0a4d4a9e8e5cb703e507a6596addd908958ae4c2286d0490680",
+  "kind": "reference",
+  "item": "OA_W1649901946>OA_W2104692292",
+  "canonical": "OA_W1649901946>OA_W2104692292",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W2148275477",
+  "canonical": "OA_W2148275477",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W1674877186",
+  "canonical": "OA_W1674877186",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W2122410182",
+  "canonical": "OA_W2122410182",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W2752885492",
+  "canonical": "OA_W2752885492",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W2117002131",
+  "canonical": "OA_W2117002131",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W2156186849",
+  "canonical": "S_DIFFIE_1976",
+  "action": "ALIAS_DOI",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "work",
+  "item": "OA_W1970462492",
+  "canonical": "OA_W1970462492",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2148275477>OA_W1649901946",
+  "canonical": "OA_W2148275477>OA_W1649901946",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W1674877186>OA_W1649901946",
+  "canonical": "OA_W1674877186>OA_W1649901946",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2122410182>OA_W1649901946",
+  "canonical": "OA_W2122410182>OA_W1649901946",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2752885492>OA_W1649901946",
+  "canonical": "OA_W2752885492>OA_W1649901946",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2117002131>OA_W1649901946",
+  "canonical": "OA_W2117002131>OA_W1649901946",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2156186849>OA_W1991374982",
+  "canonical": "S_DIFFIE_1976>OA_W1991374982",
+  "action": "HOLD_ALIAS"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W2109394932>OA_W1991374982",
+  "canonical": "OA_W2109394932>OA_W1991374982",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3fe85e2f49b502b28ba221ec3262609b553a1f1eb47c7178f71b761bcc7e2d41",
+  "kind": "reference",
+  "item": "OA_W1970462492>OA_W1991374982",
+  "canonical": "OA_W1970462492>OA_W1991374982",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W2138381338",
+  "canonical": "OA_W2138381338",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W1490025813",
+  "canonical": "OA_W1490025813",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W179699880",
+  "canonical": "OA_W179699880",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W2083774980",
+  "canonical": "OA_W2083774980",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W3119473442",
+  "canonical": "OA_W3119473442",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W7028394351",
+  "canonical": "OA_W7028394351",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "work",
+  "item": "OA_W1982892983",
+  "canonical": "OA_W1982892983",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W2138381338>OA_W1674877186",
+  "canonical": "OA_W2138381338>OA_W1674877186",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W1490025813>OA_W1674877186",
+  "canonical": "OA_W1490025813>OA_W1674877186",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W179699880>OA_W1674877186",
+  "canonical": "OA_W179699880>OA_W1674877186",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W2083774980>OA_W2068933160",
+  "canonical": "OA_W2083774980>OA_W2068933160",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W3119473442>OA_W2068933160",
+  "canonical": "OA_W3119473442>OA_W2068933160",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W7028394351>OA_W2068933160",
+  "canonical": "OA_W7028394351>OA_W2068933160",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cc0c465f039049c167d93fffa3e7356a97fcf823bb0e54e3d7f2b67dcfc797d5",
+  "kind": "reference",
+  "item": "OA_W1982892983>OA_W2068933160",
+  "canonical": "OA_W1982892983>OA_W2068933160",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "work",
+  "item": "OA_W2157064067",
+  "canonical": "OA_W2157064067",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "work",
+  "item": "OA_W2163853417",
+  "canonical": "OA_W2163853417",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "work",
+  "item": "OA_W2620607858",
+  "canonical": "OA_W2620607858",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "work",
+  "item": "OA_W2037614417",
+  "canonical": "OA_W2037614417",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "work",
+  "item": "OA_W2089695705",
+  "canonical": "OA_W2089695705",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W1987889845>OA_W2093805650",
+  "canonical": "OA_W1987889845>OA_W2093805650",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W2157064067>OA_W1986665958",
+  "canonical": "OA_W2157064067>OA_W1986665958",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W2163853417>OA_W1986665958",
+  "canonical": "OA_W2163853417>OA_W1986665958",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W2620607858>OA_W1986665958",
+  "canonical": "OA_W2620607858>OA_W1986665958",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W2037614417>OA_W1986665958",
+  "canonical": "OA_W2037614417>OA_W1986665958",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1cec2ca1b40a4179d7d25ae869c727c913757a126653585dffcba1de4486b46d",
+  "kind": "reference",
+  "item": "OA_W2089695705>OA_W1986665958",
+  "canonical": "OA_W2089695705>OA_W1986665958",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2072522903",
+  "canonical": "OA_W2072522903",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2071814198",
+  "canonical": "OA_W2071814198",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W4211087872",
+  "canonical": "OA_W4211087872",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2043659556",
+  "canonical": "OA_W2043659556",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Materials Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2011459836",
+  "canonical": "OA_W2011459836",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2094873755",
+  "canonical": "OA_W2094873755",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2129278597",
+  "canonical": "OA_W2129278597",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2150174204",
+  "canonical": "OA_W2150174204",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W326743114",
+  "canonical": "OA_W326743114",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W1994676271",
+  "canonical": "OA_W1994676271",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "work",
+  "item": "OA_W2136296832",
+  "canonical": "OA_W2136296832",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2072522903>OA_W2021447864",
+  "canonical": "OA_W2072522903>OA_W2021447864",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2071814198>OA_W2021447864",
+  "canonical": "OA_W2071814198>OA_W2021447864",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W4211087872>OA_W2021447864",
+  "canonical": "OA_W4211087872>OA_W2021447864",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2043659556>OA_W2021447864",
+  "canonical": "OA_W2043659556>OA_W2021447864",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2011459836>OA_W2021447864",
+  "canonical": "OA_W2011459836>OA_W2021447864",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2094873755>OA_W2016017569",
+  "canonical": "OA_W2094873755>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2129278597>OA_W2016017569",
+  "canonical": "OA_W2129278597>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2150174204>OA_W2016017569",
+  "canonical": "OA_W2150174204>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W326743114>OA_W2016017569",
+  "canonical": "OA_W326743114>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W1994676271>OA_W2016017569",
+  "canonical": "OA_W1994676271>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b74de04990dca993b930b17517b64444b9ca2be9ec7f3d5a9f507f0cb1bddb68",
+  "kind": "reference",
+  "item": "OA_W2136296832>OA_W2016017569",
+  "canonical": "OA_W2136296832>OA_W2016017569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W2128932399",
+  "canonical": "OA_W2128932399",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W2157144873",
+  "canonical": "OA_W2157144873",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W2067580212",
+  "canonical": "OA_W2067580212",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W2047241038",
+  "canonical": "OA_W2047241038",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W1977764760",
+  "canonical": "OA_W1977764760",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W1882297107",
+  "canonical": "OA_W1882297107",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W1973641744",
+  "canonical": "OA_W1973641744",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "work",
+  "item": "OA_W2100019646",
+  "canonical": "OA_W2100019646",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2156186849>OA_W1994676271",
+  "canonical": "S_DIFFIE_1976>OA_W1994676271",
+  "action": "HOLD_ALIAS"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2128932399>OA_W1994676271",
+  "canonical": "OA_W2128932399>OA_W1994676271",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2146973388>OA_W1994676271",
+  "canonical": "OA_W2146973388>OA_W1994676271",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2157144873>OA_W1994676271",
+  "canonical": "OA_W2157144873>OA_W1994676271",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2067580212>OA_W1994676271",
+  "canonical": "OA_W2067580212>OA_W1994676271",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2047241038>OA_W1994676271",
+  "canonical": "OA_W2047241038>OA_W1994676271",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W1977764760>OA_W2150174204",
+  "canonical": "OA_W1977764760>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2094873755>OA_W2150174204",
+  "canonical": "OA_W2094873755>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W1882297107>OA_W2150174204",
+  "canonical": "OA_W1882297107>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2129278597>OA_W2150174204",
+  "canonical": "OA_W2129278597>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W1973641744>OA_W2150174204",
+  "canonical": "OA_W1973641744>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "439439f6ef50e6db9ba831625241925865a714a30a79c80a2915e018d0191570",
+  "kind": "reference",
+  "item": "OA_W2100019646>OA_W2150174204",
+  "canonical": "OA_W2100019646>OA_W2150174204",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2916086000",
+  "canonical": "OA_W2916086000",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2117362057",
+  "canonical": "OA_W2117362057",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W1600432225",
+  "canonical": "OA_W1600432225",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2140471436",
+  "canonical": "OA_W2140471436",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2167569963",
+  "canonical": "OA_W2167569963",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2011095011",
+  "canonical": "OA_W2011095011",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2148575324",
+  "canonical": "OA_W2148575324",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2144253890",
+  "canonical": "OA_W2144253890",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2332103204",
+  "canonical": "OA_W2332103204",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "work",
+  "item": "OA_W2117476053",
+  "canonical": "OA_W2117476053",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2916086000>OA_W2131300413",
+  "canonical": "OA_W2916086000>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2117362057>OA_W2131300413",
+  "canonical": "OA_W2117362057>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W1600432225>OA_W2131300413",
+  "canonical": "OA_W1600432225>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2140471436>OA_W2131300413",
+  "canonical": "OA_W2140471436>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2167569963>OA_W2131300413",
+  "canonical": "OA_W2167569963>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2011095011>OA_W2131300413",
+  "canonical": "OA_W2011095011>OA_W2131300413",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2148575324>OA_W1982892983",
+  "canonical": "OA_W2148575324>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2083774980>OA_W1982892983",
+  "canonical": "OA_W2083774980>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2133087726>OA_W1982892983",
+  "canonical": "OA_W2133087726>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2144253890>OA_W1982892983",
+  "canonical": "OA_W2144253890>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2332103204>OA_W1982892983",
+  "canonical": "OA_W2332103204>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7362306280ea8109f9dfbfbaf8ae4411bd5eb8eefad58465e622683c8b20141f",
+  "kind": "reference",
+  "item": "OA_W2117476053>OA_W1982892983",
+  "canonical": "OA_W2117476053>OA_W1982892983",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W1996360405",
+  "canonical": "OA_W1996360405",
+  "action": "HOLD_EDITION",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W1565369953",
+  "canonical": "OA_W1565369953",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W1964281299",
+  "canonical": "OA_W1964281299",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2006816934",
+  "canonical": "OA_W2006816934",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2031766550",
+  "canonical": "OA_W2031766550",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Materials Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2010385644",
+  "canonical": "OA_W2010385644",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Materials Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W1561371047",
+  "canonical": "OA_W1561371047",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2033064728",
+  "canonical": "OA_W2033064728",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Materials Science"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2054307419",
+  "canonical": "OA_W2054307419",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "work",
+  "item": "OA_W2168341557",
+  "canonical": "OA_W2168341557",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1996360405>OA_W1427174644",
+  "canonical": "OA_W1996360405>OA_W1427174644",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1488058190>OA_W1427174644",
+  "canonical": "OA_W1488058190>OA_W1427174644",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1565369953>OA_W1427174644",
+  "canonical": "OA_W1565369953>OA_W1427174644",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1992291252>OA_W1427174644",
+  "canonical": "OA_W1992291252>OA_W1427174644",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1964281299>OA_W1427174644",
+  "canonical": "OA_W1964281299>OA_W1427174644",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2006816934>OA_W1427174644",
+  "canonical": "OA_W2006816934>OA_W1427174644",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2031766550>OA_W2159028069",
+  "canonical": "OA_W2031766550>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2010385644>OA_W2159028069",
+  "canonical": "OA_W2010385644>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W1561371047>OA_W2159028069",
+  "canonical": "OA_W1561371047>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2033064728>OA_W2159028069",
+  "canonical": "OA_W2033064728>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2054307419>OA_W2159028069",
+  "canonical": "OA_W2054307419>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ce655bd96e9257c5398961b559b67571b3c931f0fca0238f1c3898a9e8c6dadd",
+  "kind": "reference",
+  "item": "OA_W2168341557>OA_W2159028069",
+  "canonical": "OA_W2168341557>OA_W2159028069",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1491541693",
+  "canonical": "OA_W1491541693",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1511843316",
+  "canonical": "OA_W1511843316",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1971605365",
+  "canonical": "OA_W1971605365",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1976193075",
+  "canonical": "OA_W1976193075",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W40890042",
+  "canonical": "OA_W40890042",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W2018992824",
+  "canonical": "OA_W2018992824",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1524600321",
+  "canonical": "OA_W1524600321",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "work",
+  "item": "OA_W1526572178",
+  "canonical": "OA_W1526572178",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1991133427>OA_W1992291252",
+  "canonical": "OA_W1991133427>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1613874182>OA_W1992291252",
+  "canonical": "OA_W1613874182>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1491541693>OA_W1992291252",
+  "canonical": "OA_W1491541693>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1488058190>OA_W1992291252",
+  "canonical": "OA_W1488058190>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1511843316>OA_W1992291252",
+  "canonical": "OA_W1511843316>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1971605365>OA_W1992291252",
+  "canonical": "OA_W1971605365>OA_W1992291252",
+  "action": "REUSE"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1976193075>OA_W2162969618",
+  "canonical": "OA_W1976193075>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1867219652>OA_W2162969618",
+  "canonical": "OA_W1867219652>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W40890042>OA_W2162969618",
+  "canonical": "OA_W40890042>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W2018992824>OA_W2162969618",
+  "canonical": "OA_W2018992824>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1524600321>OA_W2162969618",
+  "canonical": "OA_W1524600321>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "8af2a39b776c091cc183b908e2582fd5140f12b143b999b485e14578889e6297",
+  "kind": "reference",
+  "item": "OA_W1526572178>OA_W2162969618",
+  "canonical": "OA_W1526572178>OA_W2162969618",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W1633306738",
+  "canonical": "OA_W1633306738",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W1576185228",
+  "canonical": "OA_W1576185228",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W2111734949",
+  "canonical": "OA_W2111734949",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W2130867912",
+  "canonical": "OA_W2130867912",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W2067117154",
+  "canonical": "OA_W2067117154",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W2091939272",
+  "canonical": "OA_W2091939272",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "work",
+  "item": "OA_W2042033151",
+  "canonical": "OA_W2042033151",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1633306738>OA_W2114398364",
+  "canonical": "OA_W1633306738>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1576185228>OA_W2114398364",
+  "canonical": "OA_W1576185228>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2111734949>OA_W2114398364",
+  "canonical": "OA_W2111734949>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1578627459>OA_W2114398364",
+  "canonical": "OA_W1578627459>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2130867912>OA_W2114398364",
+  "canonical": "OA_W2130867912>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2067117154>OA_W2114398364",
+  "canonical": "OA_W2067117154>OA_W2114398364",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1710734607>OA_W2574017551",
+  "canonical": "OA_W1710734607>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1522250664>OA_W2574017551",
+  "canonical": "OA_W1522250664>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2002934700>OA_W2574017551",
+  "canonical": "OA_W2002934700>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2091939272>OA_W2574017551",
+  "canonical": "OA_W2091939272>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W2042033151>OA_W2574017551",
+  "canonical": "OA_W2042033151>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f43947a9db908d932b3eb726b3757c69165f745e7b00e947ace262e3e4e71099",
+  "kind": "reference",
+  "item": "OA_W1976878954>OA_W2574017551",
+  "canonical": "OA_W1976878954>OA_W2574017551",
+  "action": "REUSE"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W4210531213",
+  "canonical": "OA_W4210531213",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W4298051233",
+  "canonical": "OA_W4298051233",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2045591401",
+  "canonical": "OA_W2045591401",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W4213190682",
+  "canonical": "OA_W4213190682",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2166957790",
+  "canonical": "OA_W2166957790",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2147118406",
+  "canonical": "OA_W2147118406",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2010365467",
+  "canonical": "OA_W2010365467",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2151062909",
+  "canonical": "OA_W2151062909",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W1482102510",
+  "canonical": "OA_W1482102510",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W2112891124",
+  "canonical": "OA_W2112891124",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "work",
+  "item": "OA_W4254354095",
+  "canonical": "OA_W4254354095",
+  "action": "HOLD_EDITION",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W1516506771>OA_W2130867912",
+  "canonical": "OA_W1516506771>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W4210531213>OA_W2130867912",
+  "canonical": "OA_W4210531213>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W4298051233>OA_W2130867912",
+  "canonical": "OA_W4298051233>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2045591401>OA_W2130867912",
+  "canonical": "OA_W2045591401>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W4213190682>OA_W2130867912",
+  "canonical": "OA_W4213190682>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2166957790>OA_W2130867912",
+  "canonical": "OA_W2166957790>OA_W2130867912",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2147118406>OA_W1633306738",
+  "canonical": "OA_W2147118406>OA_W1633306738",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2010365467>OA_W1633306738",
+  "canonical": "OA_W2010365467>OA_W1633306738",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2151062909>OA_W1633306738",
+  "canonical": "OA_W2151062909>OA_W1633306738",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W1482102510>OA_W1633306738",
+  "canonical": "OA_W1482102510>OA_W1633306738",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W2112891124>OA_W1633306738",
+  "canonical": "OA_W2112891124>OA_W1633306738",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "923d994fb3e3466619500d0a9033345176a5d8741389bf908b0c64ec352c7e15",
+  "kind": "reference",
+  "item": "OA_W4254354095>OA_W1633306738",
+  "canonical": "OA_W4254354095>OA_W1633306738",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W2162442687",
+  "canonical": "OA_W2162442687",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W2179025976",
+  "canonical": "OA_W2179025976",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1993840452",
+  "canonical": "OA_W1993840452",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1988524997",
+  "canonical": "OA_W1988524997",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1512680026",
+  "canonical": "OA_W1512680026",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1483162601",
+  "canonical": "OA_W1483162601",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1978926805",
+  "canonical": "OA_W1978926805",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1968134126",
+  "canonical": "OA_W1968134126",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1996120614",
+  "canonical": "OA_W1996120614",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W1612465238",
+  "canonical": "OA_W1612465238",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "work",
+  "item": "OA_W2004726009",
+  "canonical": "OA_W2004726009",
+  "action": "CORRECT_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Biology & Med",
+  "reason": "Immunology and Microbiology"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W4232836212>OA_W2166957790",
+  "canonical": "OA_W4232836212>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W2162442687>OA_W2166957790",
+  "canonical": "OA_W2162442687>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W2179025976>OA_W2166957790",
+  "canonical": "OA_W2179025976>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1993840452>OA_W2166957790",
+  "canonical": "OA_W1993840452>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1988524997>OA_W2166957790",
+  "canonical": "OA_W1988524997>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1512680026>OA_W2166957790",
+  "canonical": "OA_W1512680026>OA_W2166957790",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1483162601>OA_W1514540900",
+  "canonical": "OA_W1483162601>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1978926805>OA_W1514540900",
+  "canonical": "OA_W1978926805>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1968134126>OA_W1514540900",
+  "canonical": "OA_W1968134126>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1996120614>OA_W1514540900",
+  "canonical": "OA_W1996120614>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W1612465238>OA_W1514540900",
+  "canonical": "OA_W1612465238>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "7d801b0af832082d02be686046faaf47685c66c0d7a03cf88ab75bfe6e12e633",
+  "kind": "reference",
+  "item": "OA_W2004726009>OA_W1514540900",
+  "canonical": "OA_W2004726009>OA_W1514540900",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "work",
+  "item": "OA_W2011034758",
+  "canonical": "OA_W2011034758",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "work",
+  "item": "OA_W2040573238",
+  "canonical": "OA_W2040573238",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "reference",
+  "item": "OA_W2011034758>OA_W1980494867",
+  "canonical": "OA_W2011034758>OA_W1980494867",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "reference",
+  "item": "OA_W3017143921>OA_W2014197416",
+  "canonical": "OA_W3017143921>OA_W2014197416",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "reference",
+  "item": "OA_W2019831869>OA_W2014197416",
+  "canonical": "OA_W2019831869>OA_W2014197416",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "cadea3633b649b2fee8505c118eee9c2d2d1b1db3f31b53e20eaa47320d7b06e",
+  "kind": "reference",
+  "item": "OA_W2040573238>OA_W2014197416",
+  "canonical": "OA_W2040573238>OA_W2014197416",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4da20cdb1370320f0c91721bc346b465e36bd26532f63e2c95f7fff153fc25db",
+  "kind": "work",
+  "item": "OA_W2023290000",
+  "canonical": "OA_W2023290000",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "4da20cdb1370320f0c91721bc346b465e36bd26532f63e2c95f7fff153fc25db",
+  "kind": "work",
+  "item": "OA_W2042826512",
+  "canonical": "OA_W2042826512",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "4da20cdb1370320f0c91721bc346b465e36bd26532f63e2c95f7fff153fc25db",
+  "kind": "reference",
+  "item": "OA_W2023290000>OA_W2154878346",
+  "canonical": "OA_W2023290000>OA_W2154878346",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4da20cdb1370320f0c91721bc346b465e36bd26532f63e2c95f7fff153fc25db",
+  "kind": "reference",
+  "item": "OA_W2042826512>OA_W2154878346",
+  "canonical": "OA_W2042826512>OA_W2154878346",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "work",
+  "item": "OA_W2071483197",
+  "canonical": "OA_W2071483197",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "work",
+  "item": "OA_W1502124338",
+  "canonical": "OA_W1502124338",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "work",
+  "item": "OA_W4235381699",
+  "canonical": "OA_W4235381699",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "work",
+  "item": "OA_W2121824862",
+  "canonical": "OA_W2121824862",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W2071483197>OA_W1993840452",
+  "canonical": "OA_W2071483197>OA_W1993840452",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W1502124338>OA_W1993840452",
+  "canonical": "OA_W1502124338>OA_W1993840452",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W4232836212>OA_W2011095011",
+  "canonical": "OA_W4232836212>OA_W2011095011",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W2146973388>OA_W2011095011",
+  "canonical": "OA_W2146973388>OA_W2011095011",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W4235381699>OA_W2011095011",
+  "canonical": "OA_W4235381699>OA_W2011095011",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "ee02915506d4ea425c364e34fbdf65939c31f68c87e2c111a473173e552f733e",
+  "kind": "reference",
+  "item": "OA_W2121824862>OA_W2011095011",
+  "canonical": "OA_W2121824862>OA_W2011095011",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2080132708",
+  "canonical": "OA_W2080132708",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2001224529",
+  "canonical": "OA_W2001224529",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2091260227",
+  "canonical": "OA_W2091260227",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2114870379",
+  "canonical": "OA_W2114870379",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W1907666253",
+  "canonical": "OA_W1907666253",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2144211451",
+  "canonical": "OA_W2144211451",
+  "action": "REUSE",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "work",
+  "item": "OA_W2075006521",
+  "canonical": "OA_W2075006521",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2162442687>OA_W2071483197",
+  "canonical": "OA_W2162442687>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2080132708>OA_W2071483197",
+  "canonical": "OA_W2080132708>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2001224529>OA_W2071483197",
+  "canonical": "OA_W2001224529>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2091260227>OA_W2071483197",
+  "canonical": "OA_W2091260227>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2114870379>OA_W2071483197",
+  "canonical": "OA_W2114870379>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W1907666253>OA_W2071483197",
+  "canonical": "OA_W1907666253>OA_W2071483197",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2144211451>OA_W2165612380",
+  "canonical": "OA_W2144211451>OA_W2165612380",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "fc3d0cc5337414ec992878e099f030346a37464cbead4560c24896c357394604",
+  "kind": "reference",
+  "item": "OA_W2075006521>OA_W2165612380",
+  "canonical": "OA_W2075006521>OA_W2165612380",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2017899631",
+  "canonical": "OA_W2017899631",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2276336683",
+  "canonical": "OA_W2276336683",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2318268489",
+  "canonical": "OA_W2318268489",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W27930116",
+  "canonical": "OA_W27930116",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2040904008",
+  "canonical": "OA_W2040904008",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W406738437",
+  "canonical": "OA_W406738437",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2074264239",
+  "canonical": "OA_W2074264239",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2067120069",
+  "canonical": "OA_W2067120069",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "work",
+  "item": "OA_W2022673472",
+  "canonical": "OA_W2022673472",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2017899631>OA_W2080132708",
+  "canonical": "OA_W2017899631>OA_W2080132708",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2276336683>OA_W2080132708",
+  "canonical": "OA_W2276336683>OA_W2080132708",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2318268489>OA_W2080132708",
+  "canonical": "OA_W2318268489>OA_W2080132708",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W27930116>OA_W2080132708",
+  "canonical": "OA_W27930116>OA_W2080132708",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2040904008>OA_W2080132708",
+  "canonical": "OA_W2040904008>OA_W2080132708",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2041280856>OA_W2012257195",
+  "canonical": "OA_W2041280856>OA_W2012257195",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W406738437>OA_W2012257195",
+  "canonical": "OA_W406738437>OA_W2012257195",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2074264239>OA_W2012257195",
+  "canonical": "OA_W2074264239>OA_W2012257195",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2067120069>OA_W2012257195",
+  "canonical": "OA_W2067120069>OA_W2012257195",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "c9e5d199c54af1da972151c52d0df4a74b5cc5ed453d92200b9754908fa873c1",
+  "kind": "reference",
+  "item": "OA_W2022673472>OA_W2012257195",
+  "canonical": "OA_W2022673472>OA_W2012257195",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W1956767865",
+  "canonical": "OA_W1956767865",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W1580559113",
+  "canonical": "OA_W1580559113",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W2093397575",
+  "canonical": "OA_W2093397575",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W2083183119",
+  "canonical": "OA_W2083183119",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W1573286687",
+  "canonical": "OA_W1573286687",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W2109540106",
+  "canonical": "OA_W2109540106",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W1964549039",
+  "canonical": "OA_W1964549039",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "work",
+  "item": "OA_W2131970275",
+  "canonical": "OA_W2131970275",
+  "action": "VERIFY_FIELD",
+  "submitted": "Cybersecurity",
+  "suggested": "Cybersecurity",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2119359024>OA_W2461373307",
+  "canonical": "OA_W2119359024>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W1956767865>OA_W2461373307",
+  "canonical": "OA_W1956767865>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W1580559113>OA_W2461373307",
+  "canonical": "OA_W1580559113>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2093397575>OA_W2461373307",
+  "canonical": "OA_W2093397575>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2083183119>OA_W2461373307",
+  "canonical": "OA_W2083183119>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W1573286687>OA_W2461373307",
+  "canonical": "OA_W1573286687>OA_W2461373307",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2150847526>OA_W1994212840",
+  "canonical": "OA_W2150847526>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W1490025813>OA_W1994212840",
+  "canonical": "OA_W1490025813>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2109540106>OA_W1994212840",
+  "canonical": "OA_W2109540106>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W1964549039>OA_W1994212840",
+  "canonical": "OA_W1964549039>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2117002131>OA_W1994212840",
+  "canonical": "OA_W2117002131>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "844b8d104b42207e276d262b1f0df8909ad27fb2f1cfb927ffc36e70c3c290ce",
+  "kind": "reference",
+  "item": "OA_W2131970275>OA_W1994212840",
+  "canonical": "OA_W2131970275>OA_W1994212840",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W2403104384",
+  "canonical": "OA_W2403104384",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W4298532384",
+  "canonical": "OA_W4298532384",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W2086269739",
+  "canonical": "OA_W2086269739",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W7067281783",
+  "canonical": "OA_W7067281783",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W7020566230",
+  "canonical": "OA_W7020566230",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W7024314072",
+  "canonical": "OA_W7024314072",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W1510448193",
+  "canonical": "OA_W1510448193",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W2079455354",
+  "canonical": "OA_W2079455354",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Arts and Humanities"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W1496257659",
+  "canonical": "OA_W1496257659",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W2017868812",
+  "canonical": "OA_W2017868812",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "work",
+  "item": "OA_W2063021231",
+  "canonical": "OA_W2063021231",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W2403104384>OA_W1642453095",
+  "canonical": "OA_W2403104384>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W4298532384>OA_W1642453095",
+  "canonical": "OA_W4298532384>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W2086269739>OA_W1642453095",
+  "canonical": "OA_W2086269739>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W7067281783>OA_W1642453095",
+  "canonical": "OA_W7067281783>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W7020566230>OA_W1642453095",
+  "canonical": "OA_W7020566230>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W7024314072>OA_W1642453095",
+  "canonical": "OA_W7024314072>OA_W1642453095",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W1531627077>OA_W2766424535",
+  "canonical": "OA_W1531627077>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W1510448193>OA_W2766424535",
+  "canonical": "OA_W1510448193>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W2079455354>OA_W2766424535",
+  "canonical": "OA_W2079455354>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W1496257659>OA_W2766424535",
+  "canonical": "OA_W1496257659>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W2017868812>OA_W2766424535",
+  "canonical": "OA_W2017868812>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "4d5c85ac791505e9446eaa028dfa12b0e19e5d115139c1dcd09bf89561e986e6",
+  "kind": "reference",
+  "item": "OA_W2063021231>OA_W2766424535",
+  "canonical": "OA_W2063021231>OA_W2766424535",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1519372146",
+  "canonical": "OA_W1519372146",
+  "action": "VERIFY_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Psychology"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1899215478",
+  "canonical": "OA_W1899215478",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W280048533",
+  "canonical": "OA_W280048533",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1505932329",
+  "canonical": "OA_W1505932329",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1964028885",
+  "canonical": "OA_W1964028885",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1556999855",
+  "canonical": "OA_W1556999855",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W2031489346",
+  "canonical": "OA_W2031489346",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W1566135517",
+  "canonical": "OA_W1566135517",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "work",
+  "item": "OA_W2017814585",
+  "canonical": "OA_W2017814585",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1519372146>OA_W2000612596",
+  "canonical": "OA_W1519372146>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1899215478>OA_W2000612596",
+  "canonical": "OA_W1899215478>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W280048533>OA_W2000612596",
+  "canonical": "OA_W280048533>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1505932329>OA_W2000612596",
+  "canonical": "OA_W1505932329>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1964028885>OA_W2000612596",
+  "canonical": "OA_W1964028885>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1556999855>OA_W2000612596",
+  "canonical": "OA_W1556999855>OA_W2000612596",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W2108598243>OA_W2031342017",
+  "canonical": "OA_W2108598243>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W2031489346>OA_W2031342017",
+  "canonical": "OA_W2031489346>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W1566135517>OA_W2031342017",
+  "canonical": "OA_W1566135517>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W2017814585>OA_W2031342017",
+  "canonical": "OA_W2017814585>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W2110764733>OA_W2031342017",
+  "canonical": "OA_W2110764733>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "60c38dcc9eefcd62ad1e6efaef42893a513173ebc58a1d4c41a3acfc73d35956",
+  "kind": "reference",
+  "item": "OA_W2120419212>OA_W2031342017",
+  "canonical": "OA_W2120419212>OA_W2031342017",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1709764231",
+  "canonical": "OA_W1709764231",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Health Professions"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1961006350",
+  "canonical": "OA_W1961006350",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1533411675",
+  "canonical": "OA_W1533411675",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1512245923",
+  "canonical": "OA_W1512245923",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1964594786",
+  "canonical": "OA_W1964594786",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1697881862",
+  "canonical": "OA_W1697881862",
+  "action": "CORRECT_FIELD",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Biology & Med",
+  "reason": "Medicine"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1968059489",
+  "canonical": "OA_W1968059489",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1991316220",
+  "canonical": "OA_W1991316220",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W2010251789",
+  "canonical": "OA_W2010251789",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W636086422",
+  "canonical": "OA_W636086422",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W1994349251",
+  "canonical": "OA_W1994349251",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "work",
+  "item": "OA_W611511347",
+  "canonical": "OA_W611511347",
+  "action": "REUSE",
+  "submitted": "Humanities, Education & Policy",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1709764231>OA_W2006612639",
+  "canonical": "OA_W1709764231>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1961006350>OA_W2006612639",
+  "canonical": "OA_W1961006350>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1533411675>OA_W2006612639",
+  "canonical": "OA_W1533411675>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1512245923>OA_W2006612639",
+  "canonical": "OA_W1512245923>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1964594786>OA_W2006612639",
+  "canonical": "OA_W1964594786>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1697881862>OA_W2006612639",
+  "canonical": "OA_W1697881862>OA_W2006612639",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1968059489>OA_W2048569019",
+  "canonical": "OA_W1968059489>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1991316220>OA_W2048569019",
+  "canonical": "OA_W1991316220>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W2010251789>OA_W2048569019",
+  "canonical": "OA_W2010251789>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W636086422>OA_W2048569019",
+  "canonical": "OA_W636086422>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W1994349251>OA_W2048569019",
+  "canonical": "OA_W1994349251>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "9a83a67b9a81aca9879fc269d06645e0c3b3fd89831b62182bfcda3858be7125",
+  "kind": "reference",
+  "item": "OA_W611511347>OA_W2048569019",
+  "canonical": "OA_W611511347>OA_W2048569019",
+  "action": "REUSE"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W2029056003",
+  "canonical": "OA_W2029056003",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W1971432209",
+  "canonical": "OA_W1971432209",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W1009509945",
+  "canonical": "OA_W1009509945",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W1525642163",
+  "canonical": "OA_W1525642163",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W2082503759",
+  "canonical": "OA_W2082503759",
+  "action": "HOLD_EDITION",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W2002689588",
+  "canonical": "OA_W2002689588",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W2265720734",
+  "canonical": "OA_W2265720734",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "work",
+  "item": "OA_W2085805262",
+  "canonical": "OA_W2085805262",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2029056003>OA_W1990333450",
+  "canonical": "OA_W2029056003>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W1586724634>OA_W1990333450",
+  "canonical": "OA_W1586724634>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2028436159>OA_W1990333450",
+  "canonical": "OA_W2028436159>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W1971432209>OA_W1990333450",
+  "canonical": "OA_W1971432209>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W1009509945>OA_W1990333450",
+  "canonical": "OA_W1009509945>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W1525642163>OA_W1990333450",
+  "canonical": "OA_W1525642163>OA_W1990333450",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2082503759>OA_W2060055073",
+  "canonical": "OA_W2082503759>OA_W2060055073",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2002689588>OA_W2060055073",
+  "canonical": "OA_W2002689588>OA_W2060055073",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2052750388>OA_W2060055073",
+  "canonical": "OA_W2052750388>OA_W2060055073",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2265720734>OA_W2060055073",
+  "canonical": "OA_W2265720734>OA_W2060055073",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f1fa8551e759dcab6563f65cc21064c793a122c81bbb2658bf6089e94611ba92",
+  "kind": "reference",
+  "item": "OA_W2085805262>OA_W2060055073",
+  "canonical": "OA_W2085805262>OA_W2060055073",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W1991570511",
+  "canonical": "OA_W1991570511",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W2103444363",
+  "canonical": "OA_W2103444363",
+  "action": "REUSE",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W4294549613",
+  "canonical": "OA_W4294549613",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W2040637509",
+  "canonical": "OA_W2040637509",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W2060375170",
+  "canonical": "OA_W2060375170",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "work",
+  "item": "OA_W2145662215",
+  "canonical": "OA_W2145662215",
+  "action": "HOLD_EDITION",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W1991570511>OA_W1985787017",
+  "canonical": "OA_W1991570511>OA_W1985787017",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W2103444363>OA_W2070908350",
+  "canonical": "OA_W2103444363>OA_W2070908350",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W4294549613>OA_W2070908350",
+  "canonical": "OA_W4294549613>OA_W2070908350",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W2040637509>OA_W2070908350",
+  "canonical": "OA_W2040637509>OA_W2070908350",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W2060375170>OA_W2070908350",
+  "canonical": "OA_W2060375170>OA_W2070908350",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "3972b7f7ec212f16383c4aaaa2efdfe4fd6bc5f4119a24c83a17c0682d9835cf",
+  "kind": "reference",
+  "item": "OA_W2145662215>OA_W2070908350",
+  "canonical": "OA_W2145662215>OA_W2070908350",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W2320923046",
+  "canonical": "OA_W2320923046",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W1989864366",
+  "canonical": "OA_W1989864366",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W2152717893",
+  "canonical": "OA_W2152717893",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W1576373160",
+  "canonical": "OA_W1576373160",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W2072312726",
+  "canonical": "OA_W2072312726",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W144108420",
+  "canonical": "OA_W144108420",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "work",
+  "item": "OA_W2321957944",
+  "canonical": "OA_W2321957944",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2029056003>OA_W1971432209",
+  "canonical": "OA_W2029056003>OA_W1971432209",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2062229217>OA_W1971432209",
+  "canonical": "OA_W2062229217>OA_W1971432209",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2320923046>OA_W1971432209",
+  "canonical": "OA_W2320923046>OA_W1971432209",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W1989864366>OA_W2082503759",
+  "canonical": "OA_W1989864366>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2152717893>OA_W2082503759",
+  "canonical": "OA_W2152717893>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W1576373160>OA_W2082503759",
+  "canonical": "OA_W1576373160>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2072312726>OA_W2082503759",
+  "canonical": "OA_W2072312726>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W144108420>OA_W2082503759",
+  "canonical": "OA_W144108420>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "62725bbbd02cbd2eaae0855f231b640b6c7fd8e9908e2292b000a6ab07ee538c",
+  "kind": "reference",
+  "item": "OA_W2321957944>OA_W2082503759",
+  "canonical": "OA_W2321957944>OA_W2082503759",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2169706611",
+  "canonical": "OA_W2169706611",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2021600841",
+  "canonical": "OA_W2021600841",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W1996790570",
+  "canonical": "OA_W1996790570",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2166314747",
+  "canonical": "OA_W2166314747",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2033330070",
+  "canonical": "OA_W2033330070",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Chemistry"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2053110201",
+  "canonical": "OA_W2053110201",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Materials Science"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2022846310",
+  "canonical": "OA_W2022846310",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Chemistry"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W2100227747",
+  "canonical": "OA_W2100227747",
+  "action": "REUSE",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "work",
+  "item": "OA_W1965311221",
+  "canonical": "OA_W1965311221",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Chemistry"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2061171222>OA_W2016677154",
+  "canonical": "OA_W2061171222>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2034147186>OA_W2016677154",
+  "canonical": "OA_W2034147186>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2169706611>OA_W2016677154",
+  "canonical": "OA_W2169706611>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2021600841>OA_W2016677154",
+  "canonical": "OA_W2021600841>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W1996790570>OA_W2016677154",
+  "canonical": "OA_W1996790570>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2166314747>OA_W2016677154",
+  "canonical": "OA_W2166314747>OA_W2016677154",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2033330070>OA_W2016877494",
+  "canonical": "OA_W2033330070>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2053110201>OA_W2016877494",
+  "canonical": "OA_W2053110201>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2022846310>OA_W2016877494",
+  "canonical": "OA_W2022846310>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2100227747>OA_W2016877494",
+  "canonical": "OA_W2100227747>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W2059437767>OA_W2016877494",
+  "canonical": "OA_W2059437767>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5e1beb174db9ec0a6ed3f1b3f5e1a6869761f3ecdbf89bbdb303cfba48bc4469",
+  "kind": "reference",
+  "item": "OA_W1965311221>OA_W2016877494",
+  "canonical": "OA_W1965311221>OA_W2016877494",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W2325627778",
+  "canonical": "OA_W2325627778",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W1986903447",
+  "canonical": "OA_W1986903447",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W2157154075",
+  "canonical": "OA_W2157154075",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W2106868979",
+  "canonical": "OA_W2106868979",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W1977948180",
+  "canonical": "OA_W1977948180",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W1965278510",
+  "canonical": "OA_W1965278510",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W1973948212",
+  "canonical": "OA_W1973948212",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "work",
+  "item": "OA_W1975680854",
+  "canonical": "OA_W1975680854",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W2325627778>OA_W2085805262",
+  "canonical": "OA_W2325627778>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1986903447>OA_W2085805262",
+  "canonical": "OA_W1986903447>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W2157154075>OA_W2085805262",
+  "canonical": "OA_W2157154075>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W2265720734>OA_W2085805262",
+  "canonical": "OA_W2265720734>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W2106868979>OA_W2085805262",
+  "canonical": "OA_W2106868979>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1977948180>OA_W2085805262",
+  "canonical": "OA_W1977948180>OA_W2085805262",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1965278510>OA_W1253826529",
+  "canonical": "OA_W1965278510>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1973948212>OA_W1253826529",
+  "canonical": "OA_W1973948212>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1966144537>OA_W1253826529",
+  "canonical": "OA_W1966144537>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1550621568>OA_W1253826529",
+  "canonical": "OA_W1550621568>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1968059489>OA_W1253826529",
+  "canonical": "OA_W1968059489>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "74e1cf55c896e1a0c2be68e6f12d8c0a009b7fa0558405344f70c73f0b0a15ec",
+  "kind": "reference",
+  "item": "OA_W1975680854>OA_W1253826529",
+  "canonical": "OA_W1975680854>OA_W1253826529",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W2119231080",
+  "canonical": "OA_W2119231080",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W1982661771",
+  "canonical": "OA_W1982661771",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W2295355433",
+  "canonical": "OA_W2295355433",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W2999068457",
+  "canonical": "OA_W2999068457",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W1999468279",
+  "canonical": "OA_W1999468279",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W2098252363",
+  "canonical": "OA_W2098252363",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W1970342738",
+  "canonical": "OA_W1970342738",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W2333598019",
+  "canonical": "OA_W2333598019",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Chemistry"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "work",
+  "item": "OA_W1481608734",
+  "canonical": "OA_W1481608734",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W2119231080>OA_W1996790570",
+  "canonical": "OA_W2119231080>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W1982661771>OA_W1996790570",
+  "canonical": "OA_W1982661771>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W2295355433>OA_W1996790570",
+  "canonical": "OA_W2295355433>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W2999068457>OA_W1996790570",
+  "canonical": "OA_W2999068457>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W1999468279>OA_W1996790570",
+  "canonical": "OA_W1999468279>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W2098252363>OA_W1996790570",
+  "canonical": "OA_W2098252363>OA_W1996790570",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W1970342738>OA_W2033330070",
+  "canonical": "OA_W1970342738>OA_W2033330070",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W2333598019>OA_W2033330070",
+  "canonical": "OA_W2333598019>OA_W2033330070",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "5f723e41940d9802585b39f0be38e23b50e1e68c0530150a2844926cfbf19221",
+  "kind": "reference",
+  "item": "OA_W1481608734>OA_W2033330070",
+  "canonical": "OA_W1481608734>OA_W2033330070",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2075670547",
+  "canonical": "OA_W2075670547",
+  "action": "HOLD_EDITION",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Psychology"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2017680376",
+  "canonical": "OA_W2017680376",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Psychology"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2050506113",
+  "canonical": "OA_W2050506113",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2045105799",
+  "canonical": "OA_W2045105799",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2069671092",
+  "canonical": "OA_W2069671092",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2071307076",
+  "canonical": "OA_W2071307076",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2003701638",
+  "canonical": "OA_W2003701638",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "work",
+  "item": "OA_W2029294123",
+  "canonical": "OA_W2029294123",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2075670547>OA_W2130173750",
+  "canonical": "OA_W2075670547>OA_W2130173750",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2071464654>OA_W2130173750",
+  "canonical": "OA_W2071464654>OA_W2130173750",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W1719717336>OA_W2130173750",
+  "canonical": "OA_W1719717336>OA_W2130173750",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2017680376>OA_W2130173750",
+  "canonical": "OA_W2017680376>OA_W2130173750",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2050506113>OA_W2130173750",
+  "canonical": "OA_W2050506113>OA_W2130173750",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2045105799>OA_W2130173750",
+  "canonical": "OA_W2045105799>OA_W2130173750",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2069671092>OA_W2102883217",
+  "canonical": "OA_W2069671092>OA_W2102883217",
+  "action": "REUSE"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2085897137>OA_W2102883217",
+  "canonical": "OA_W2085897137>OA_W2102883217",
+  "action": "REUSE"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2071307076>OA_W2102883217",
+  "canonical": "OA_W2071307076>OA_W2102883217",
+  "action": "REUSE"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2003701638>OA_W2102883217",
+  "canonical": "OA_W2003701638>OA_W2102883217",
+  "action": "REUSE"
+ },
+ {
+  "batch": "79a00688a10eaa58badc546ee448a1a0ca599744a9f9f8e802137dce2f863b1f",
+  "kind": "reference",
+  "item": "OA_W2029294123>OA_W2102883217",
+  "canonical": "OA_W2029294123>OA_W2102883217",
+  "action": "REUSE"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W4233857083",
+  "canonical": "OA_W4233857083",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2122585444",
+  "canonical": "OA_W2122585444",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2026786095",
+  "canonical": "OA_W2026786095",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2126580042",
+  "canonical": "OA_W2126580042",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2542718019",
+  "canonical": "OA_W2542718019",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2229412420",
+  "canonical": "OA_W2229412420",
+  "action": "HOLD_EDITION",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W1997057955",
+  "canonical": "OA_W1997057955",
+  "action": "HOLD_EDITION",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W2026058811",
+  "canonical": "OA_W2026058811",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W4239698279",
+  "canonical": "OA_W4239698279",
+  "action": "HOLD_EDITION",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "work",
+  "item": "OA_W1974880270",
+  "canonical": "OA_W1974880270",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W4233857083>OA_W2119231080",
+  "canonical": "OA_W4233857083>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2122585444>OA_W2119231080",
+  "canonical": "OA_W2122585444>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2177745862>OA_W2119231080",
+  "canonical": "OA_W2177745862>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2026786095>OA_W2119231080",
+  "canonical": "OA_W2026786095>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2126580042>OA_W2119231080",
+  "canonical": "OA_W2126580042>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2542718019>OA_W2119231080",
+  "canonical": "OA_W2542718019>OA_W2119231080",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2229412420>OA_W2999068457",
+  "canonical": "OA_W2229412420>OA_W2999068457",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2119231080>OA_W2999068457",
+  "canonical": "OA_W2119231080>OA_W2999068457",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W1997057955>OA_W2999068457",
+  "canonical": "OA_W1997057955>OA_W2999068457",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W2026058811>OA_W2999068457",
+  "canonical": "OA_W2026058811>OA_W2999068457",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W4239698279>OA_W2999068457",
+  "canonical": "OA_W4239698279>OA_W2999068457",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "26f516e4b96c3c111287a341d5d246698c7055986309df219223fbe61b08dfe1",
+  "kind": "reference",
+  "item": "OA_W1974880270>OA_W2999068457",
+  "canonical": "OA_W1974880270>OA_W2999068457",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W7048070902",
+  "canonical": "OA_W7048070902",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W4206928837",
+  "canonical": "OA_W4206928837",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W1972318568",
+  "canonical": "OA_W1972318568",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W2134610525",
+  "canonical": "OA_W2134610525",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W2070631858",
+  "canonical": "OA_W2070631858",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W2329505243",
+  "canonical": "OA_W2329505243",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Economics, Econometrics and Finance"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W2048034272",
+  "canonical": "OA_W2048034272",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "work",
+  "item": "OA_W2320133880",
+  "canonical": "OA_W2320133880",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2158208985>OA_W2154831602",
+  "canonical": "OA_W2158208985>OA_W2154831602",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W7048070902>OA_W2154831602",
+  "canonical": "OA_W7048070902>OA_W2154831602",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W4206928837>OA_W2154831602",
+  "canonical": "OA_W4206928837>OA_W2154831602",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W1972318568>OA_W2154831602",
+  "canonical": "OA_W1972318568>OA_W2154831602",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2134610525>OA_W2154831602",
+  "canonical": "OA_W2134610525>OA_W2154831602",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2070631858>OA_W2321957944",
+  "canonical": "OA_W2070631858>OA_W2321957944",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2329505243>OA_W2321957944",
+  "canonical": "OA_W2329505243>OA_W2321957944",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2048034272>OA_W2321957944",
+  "canonical": "OA_W2048034272>OA_W2321957944",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "34479f05af1180c2b2419ca992e22ed0a87aa3b562cc4979b53f21863fab62ba",
+  "kind": "reference",
+  "item": "OA_W2320133880>OA_W2321957944",
+  "canonical": "OA_W2320133880>OA_W2321957944",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2799137445",
+  "canonical": "OA_W2799137445",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W1994368767",
+  "canonical": "OA_W1994368767",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2038107162",
+  "canonical": "OA_W2038107162",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2397440404",
+  "canonical": "OA_W2397440404",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2725603461",
+  "canonical": "OA_W2725603461",
+  "action": "REUSE",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Engineering"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2139981886",
+  "canonical": "OA_W2139981886",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2001507103",
+  "canonical": "OA_W2001507103",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "work",
+  "item": "OA_W2607029083",
+  "canonical": "OA_W2607029083",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2799137445>OA_W1972318568",
+  "canonical": "OA_W2799137445>OA_W1972318568",
+  "action": "REUSE"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W1994368767>OA_W1972318568",
+  "canonical": "OA_W1994368767>OA_W1972318568",
+  "action": "REUSE"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2038107162>OA_W1972318568",
+  "canonical": "OA_W2038107162>OA_W1972318568",
+  "action": "REUSE"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2397440404>OA_W1972318568",
+  "canonical": "OA_W2397440404>OA_W1972318568",
+  "action": "REUSE"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2725603461>OA_W1972318568",
+  "canonical": "OA_W2725603461>OA_W1972318568",
+  "action": "REUSE"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2028436159>OA_W2037894668",
+  "canonical": "OA_W2028436159>OA_W2037894668",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2139981886>OA_W2037894668",
+  "canonical": "OA_W2139981886>OA_W2037894668",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2001507103>OA_W2037894668",
+  "canonical": "OA_W2001507103>OA_W2037894668",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "1c33e3c99ad72ddd7bf8a56828d74fee890d9caeb0f151e2ba41ce684047a06c",
+  "kind": "reference",
+  "item": "OA_W2607029083>OA_W2037894668",
+  "canonical": "OA_W2607029083>OA_W2037894668",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W2004471745",
+  "canonical": "OA_W2004471745",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W2152130403",
+  "canonical": "OA_W2152130403",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W4240590497",
+  "canonical": "OA_W4240590497",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W4239841370",
+  "canonical": "OA_W4239841370",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W2120062331",
+  "canonical": "OA_W2120062331",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W1996160600",
+  "canonical": "OA_W1996160600",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W1501400124",
+  "canonical": "OA_W1501400124",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Mathematics"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "work",
+  "item": "OA_W2061271742",
+  "canonical": "OA_W2061271742",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W2004471745>OA_W2244686166",
+  "canonical": "OA_W2004471745>OA_W2244686166",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W2152130403>OA_W2244686166",
+  "canonical": "OA_W2152130403>OA_W2244686166",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W4240590497>OA_W2244686166",
+  "canonical": "OA_W4240590497>OA_W2244686166",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W4239841370>OA_W2244686166",
+  "canonical": "OA_W4239841370>OA_W2244686166",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W1973948212>OA_W1489181569",
+  "canonical": "OA_W1973948212>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W2120062331>OA_W1489181569",
+  "canonical": "OA_W2120062331>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W2097333193>OA_W1489181569",
+  "canonical": "OA_W2097333193>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W1996160600>OA_W1489181569",
+  "canonical": "OA_W1996160600>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W1501400124>OA_W1489181569",
+  "canonical": "OA_W1501400124>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "2575213e665c9634076566f9ab74dd70ca2673d50348ecbe4e1a55d41491767d",
+  "kind": "reference",
+  "item": "OA_W2061271742>OA_W1489181569",
+  "canonical": "OA_W2061271742>OA_W1489181569",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2136525652",
+  "canonical": "OA_W2136525652",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W1498488428",
+  "canonical": "OA_W1498488428",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2326508695",
+  "canonical": "OA_W2326508695",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2319708529",
+  "canonical": "OA_W2319708529",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2021099416",
+  "canonical": "OA_W2021099416",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W1970261679",
+  "canonical": "OA_W1970261679",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2047147601",
+  "canonical": "OA_W2047147601",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "work",
+  "item": "OA_W2048473448",
+  "canonical": "OA_W2048473448",
+  "action": "VERIFY_FIELD",
+  "submitted": "World Models",
+  "suggested": "World Models",
+  "reason": "Business, Management and Accounting"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W52169070>OA_W2001507103",
+  "canonical": "OA_W52169070>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2139981886>OA_W2001507103",
+  "canonical": "OA_W2139981886>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2136525652>OA_W2001507103",
+  "canonical": "OA_W2136525652>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W1498488428>OA_W2001507103",
+  "canonical": "OA_W1498488428>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2326508695>OA_W2001507103",
+  "canonical": "OA_W2326508695>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2319708529>OA_W2001507103",
+  "canonical": "OA_W2319708529>OA_W2001507103",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W85844224>OA_W2139981886",
+  "canonical": "OA_W85844224>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2016202056>OA_W2139981886",
+  "canonical": "OA_W2016202056>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2021099416>OA_W2139981886",
+  "canonical": "OA_W2021099416>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W1970261679>OA_W2139981886",
+  "canonical": "OA_W1970261679>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2047147601>OA_W2139981886",
+  "canonical": "OA_W2047147601>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "f552906a3f1e96d12a2522482f05391acee36f3ad5840765230a93eee4a7f78d",
+  "kind": "reference",
+  "item": "OA_W2048473448>OA_W2139981886",
+  "canonical": "OA_W2048473448>OA_W2139981886",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "work",
+  "item": "OA_W2060887031",
+  "canonical": "OA_W2060887031",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "work",
+  "item": "OA_W1969246646",
+  "canonical": "OA_W1969246646",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "work",
+  "item": "OA_W2092938635",
+  "canonical": "OA_W2092938635",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Physics and Astronomy"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "work",
+  "item": "OA_W2330913512",
+  "canonical": "OA_W2330913512",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W1978553093>OA_W1923824182",
+  "canonical": "OA_W1978553093>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W3023478445>OA_W1923824182",
+  "canonical": "OA_W3023478445>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W2060887031>OA_W1923824182",
+  "canonical": "OA_W2060887031>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W2069711632>OA_W1923824182",
+  "canonical": "OA_W2069711632>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W1969246646>OA_W1923824182",
+  "canonical": "OA_W1969246646>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W2092938635>OA_W1923824182",
+  "canonical": "OA_W2092938635>OA_W1923824182",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+  "kind": "reference",
+  "item": "OA_W2330913512>OA_W2113097540",
+  "canonical": "OA_W2330913512>OA_W2113097540",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "work",
+  "item": "OA_W2138553032",
+  "canonical": "OA_W2138553032",
+  "action": "HOLD_EDITION",
+  "submitted": "Hardware",
+  "suggested": "Computing & AI",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "work",
+  "item": "OA_W2114930830",
+  "canonical": "OA_W2114930830",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "work",
+  "item": "OA_W2154384676",
+  "canonical": "OA_W2154384676",
+  "action": "CORRECT_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Computing & AI",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "work",
+  "item": "OA_W1969178697",
+  "canonical": "OA_W1969178697",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "work",
+  "item": "OA_W2040183410",
+  "canonical": "OA_W2040183410",
+  "action": "VERIFY_FIELD",
+  "submitted": "Hardware",
+  "suggested": "Hardware",
+  "reason": "Computer Science"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2097333193>OA_W1636405317",
+  "canonical": "OA_W2097333193>OA_W1636405317",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2138553032>OA_W1636405317",
+  "canonical": "OA_W2138553032>OA_W1636405317",
+  "action": "HOLD_EDITION"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2114930830>OA_W1636405317",
+  "canonical": "OA_W2114930830>OA_W1636405317",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2154384676>OA_W1636405317",
+  "canonical": "OA_W2154384676>OA_W1636405317",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W1608419360>OA_W1636405317",
+  "canonical": "OA_W1608419360>OA_W1636405317",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W1969178697>OA_W1636405317",
+  "canonical": "OA_W1969178697>OA_W1636405317",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2062897452>OA_W2100738443",
+  "canonical": "OA_W2062897452>OA_W2100738443",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+  "kind": "reference",
+  "item": "OA_W2040183410>OA_W2100738443",
+  "canonical": "OA_W2040183410>OA_W2100738443",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W2117405808",
+  "canonical": "OA_W2117405808",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W1560647893",
+  "canonical": "OA_W1560647893",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Decision Sciences"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W2159633919",
+  "canonical": "OA_W2159633919",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Social Sciences"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W2136682814",
+  "canonical": "OA_W2136682814",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Humanities, Education & Policy",
+  "reason": "Psychology"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W2131045694",
+  "canonical": "OA_W2131045694",
+  "action": "VERIFY_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Math & GameTheory",
+  "reason": "Psychology"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W1984578972",
+  "canonical": "OA_W1984578972",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W2040713547",
+  "canonical": "OA_W2040713547",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W244399876",
+  "canonical": "OA_W244399876",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W1991232523",
+  "canonical": "OA_W1991232523",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "work",
+  "item": "OA_W1969424942",
+  "canonical": "OA_W1969424942",
+  "action": "CORRECT_FIELD",
+  "submitted": "Math & GameTheory",
+  "suggested": "Biology & Med",
+  "reason": "Neuroscience"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W2117405808>OA_W1982070737",
+  "canonical": "OA_W2117405808>OA_W1982070737",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W1560647893>OA_W1982070737",
+  "canonical": "OA_W1560647893>OA_W1982070737",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W2159633919>OA_W1982070737",
+  "canonical": "OA_W2159633919>OA_W1982070737",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W2136682814>OA_W1982070737",
+  "canonical": "OA_W2136682814>OA_W1982070737",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W2131045694>OA_W1982070737",
+  "canonical": "OA_W2131045694>OA_W1982070737",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W1594551768>OA_W1561541164",
+  "canonical": "OA_W1594551768>OA_W1561541164",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W1984578972>OA_W1561541164",
+  "canonical": "OA_W1984578972>OA_W1561541164",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W2040713547>OA_W1561541164",
+  "canonical": "OA_W2040713547>OA_W1561541164",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W244399876>OA_W1561541164",
+  "canonical": "OA_W244399876>OA_W1561541164",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W1991232523>OA_W1561541164",
+  "canonical": "OA_W1991232523>OA_W1561541164",
+  "action": "VERIFY_E0"
+ },
+ {
+  "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+  "kind": "reference",
+  "item": "OA_W1969424942>OA_W1561541164",
+  "canonical": "OA_W1969424942>OA_W1561541164",
+  "action": "VERIFY_E0"
+ }
+]

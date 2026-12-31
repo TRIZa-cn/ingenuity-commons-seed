@@ -46,3 +46,26 @@
 |0474ec7c|v-8e2a9ca9|4/7|4/7|待独立复核|
 |275cff5b|v-8e2a9ca9|5/8|5/8|待核分域 ；同题异版|
 |24b09d04|v-8e2a9ca9|10/11|10/11|待核分域 |
+
+
+## 逐项处理建议（非入账）
+依据 R523 重新核定，剔除 #10 对临时快照的影响。只收录在本目录的 40 批。见 [逐项清单](curation.proposed.json)，以 batch_sha256 对应原包，各条原件仍可验证。
+* REUSE：沿用先到记录，只计非重复边。全覆盖不再申请新贡献。
+* ALIAS_DOI：同 DOI 统一至既有 ID，不增加节点。涉及重定向的边须先核验，不能假设引用经过了语义审查。
+* HOLD_EDITION：同题不同 DOI、年份或版本，有一项相同不代表同一本。暂不合并节点，挂接边同时等待。
+* CORRECT_FIELD：提出更正，仅适用于新节点。肺功能、临床观察等转生物医学；既有节点更正走单独 amendment。
+* VERIFY_FIELD / VERIFY_E0：仍需独立检查学科与原始引用，不能自动升级为方法沿用。
+
+- ALIAS_DOI 1
+
+- CORRECT_FIELD 34
+
+- HOLD_ALIAS 2
+
+- HOLD_EDITION 24
+
+- REUSE 91
+
+- VERIFY_E0 328
+
+- VERIFY_FIELD 221

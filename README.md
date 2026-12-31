@@ -76,7 +76,7 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
 # 校验 PASS 后提交 GitHub Pull Request；经自动 CI 与 ≥2 名独立人类审核员复核后永久署名并入全图！
 ```
 
-> **未公开成果零顾虑（Commit-Now, Reveal-Later）**：尚未发表的科研工作可按 `triza.ingenuity.placeholder_commitment.v1`（字段 `placeholderId` / `commitmentDigest`，详见 [VOLUNTEER-CONTRIBUTION-GUIDE.md](VOLUNTEER-CONTRIBUTION-GUIDE.md)）先仅提交含 `SHA-256` 摘要的承诺占位（不暴露正文），待正式公开后再以追加方式补全节点与边。
+> [团队贡献存证](https://triza.cn/tic/#ideas)　先在本地保存脱敏证据，仅交 SHA-256。发表并获授权后提交原件，经摘要与人工核验再公开。[操作说明](VOLUNTEER-CONTRIBUTION-GUIDE.md)
 
 ---
 

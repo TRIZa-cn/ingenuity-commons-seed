@@ -334,6 +334,9 @@ def render(split=False):
 
   .mobile-tools {{ display:none }}
   @media (max-width: 760px) {{
+    .controls .cta-pill:last-child {{ order:-2 }}
+    .tool-grid {{ grid-template-columns:minmax(0,1fr) }}
+    #worker-public {{ overflow-wrap:anywhere }}
     *, *::before, *::after {{ box-sizing:border-box }}
     html, body {{ width:100%; max-width:100vw; height:100dvh; overflow-x:hidden; overflow-y:auto }}
     header {{ padding:10px 12px 6px; gap:6px; flex:none; max-width:100% }}
@@ -572,7 +575,7 @@ python -B run.py --auto
 cd ingenuity-commons-seed
 python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir .
 # 校验 PASS 后提交 Pull Request；经自动 CI 与独立人类复核后永久署名并入全图！</pre>
-    <p style="font-size:12px;color:#94a3b8"><b>提示（未公开成果保护）：</b>尚未发表的科研工作可按 <code>triza.ingenuity.placeholder_commitment.v1</code> 仅提交含 SHA-256 <code>commitmentDigest</code> 的承诺占位（不暴露正文，详见 <code>VOLUNTEER-CONTRIBUTION-GUIDE.md</code>），待正式公开后再追加补全节点与边。</p>
+    <p><a href="https://triza.cn/tic/#ideas">团队贡献存证</a> · 发表前只交 SHA-256，留存原件，公开后再核验署名。<a href="https://triza.cn/tic/#paper-audit">论文审计与公开引用预览</a> · 未发表稿件仅在本地离线自查。</p>
   </div>
 </div>
 {backup}

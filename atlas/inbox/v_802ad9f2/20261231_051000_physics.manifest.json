@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Physics",
+  "created_at_utc": "2026-12-31T05:10:00.099520+00:00",
+  "batch_file": "20261231_051000_physics.jsonl",
+  "batch_sha256": "2a1e03b4560b46263879c224a236880d2196a7ed18c477d1acda19dd30918b88",
+  "missing_doi_count": 2,
+  "new_nodes": 2,
+  "new_edges": 2,
+  "claim_commitment": "2b2bc96cc2210195348ba96f194ce39f42d5114d4cacf2e74ff1ac09e762a498",
+  "claim_scheme": "tic-claim-v1"
+}

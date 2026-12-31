@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Math & GameTheory",
+  "created_at_utc": "2026-12-31T15:00:29.711272+00:00",
+  "batch_file": "20261231_150029_math_gametheory.jsonl",
+  "batch_sha256": "4bf42b85db5d3295d194ae57b23d1f65a5c82e5b3733891ddd0e3b708047894b",
+  "missing_doi_count": 0,
+  "new_nodes": 10,
+  "new_edges": 12,
+  "claim_commitment": "4fd21ace85bebb3fab211da29387cfb8e738d1f276bae043d772c91d0d55fb28",
+  "claim_scheme": "tic-claim-v1"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Cybersecurity",
+  "created_at_utc": "2026-12-31T23:00:16.251272+00:00",
+  "batch_file": "20261231_230016_cybersecurity.jsonl",
+  "batch_sha256": "5f835261fc60a15f5b833b72a9fa8ac155c212bd377c75f886433d79a7bdce9a",
+  "missing_doi_count": 0,
+  "new_nodes": 7,
+  "new_edges": 12,
+  "claim_commitment": "d09be4c8d13bc93cbc581241688f88cc76654a352d20340c528ed3a4062f1aa4",
+  "claim_scheme": "tic-claim-v1"
+}

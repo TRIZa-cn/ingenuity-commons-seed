@@ -556,7 +556,7 @@ def render(split=False):
     </div>
     <h3>路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）</h3>
     <pre># 1. 下载 TIC-Worker-RC2.8.zip 并核对官方 SHA-256：
-#    ae0206cfdf0f25e080e3349cda9c590288f7af3545e46a3b0041453f11110dd4
+#    ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b
 # 2. 解压到独立目录，Windows 双击 run.bat 按两次回车（macOS/Linux: sh run.sh），
 #    或直接让本机 AI Agent 运行（免申请代号和学科，按代号在缺口最大的三个学科中选一门）：
 python -B run.py --check

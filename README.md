@@ -36,7 +36,7 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 
 | 工具 / 仓库 | 定位与核心功能 | 下载 / 获取地址 | 许可 |
 | :--- | :--- | :--- | :---: |
-| **`TIC-Worker-RC2.6.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.6.zip](https://triza.cn/tic/TIC-Worker-RC2.6.zip) · [官方 SHA-256](https://triza.cn/tic/TIC-Worker-RC2.6.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
+| **`TIC-Worker-RC2.8.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.8.zip](https://triza.cn/tic/TIC-Worker-RC2.8.zip) · [官方 SHA-256](https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
 | **倕思桌面端 & 插件中心** | TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（问题分析、构思、决策、谱系） | https://triza.cn/app/#downloads | 免费/开源生态 |
 | **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | https://github.com/TRIZa-cn/triza-byline | Apache-2.0 |
 | **`triza-paper-audit` (`v1.0.1`)** | 100% 本地离线科研诚信审计器（内置 `statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、`MT19937 RNG`、`FDRS`、`pHash/Copy-Move` 图像取证与硬件 Roofline） | https://github.com/TRIZa-cn/triza-paper-audit | Apache-2.0 |
@@ -45,8 +45,8 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 ### 路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）
 
 ```bash
-# 第 1 步：下载 TIC-Worker-RC2.6.zip 并核对官方整包 SHA-256：
-#   de0d29217e6a1d41e118a76d18d47c67f02a5d3bb9365a804a167188a061bff1
+# 第 1 步：下载 TIC-Worker-RC2.8.zip 并核对官方整包 SHA-256：
+#   ae0206cfdf0f25e080e3349cda9c590288f7af3545e46a3b0041453f11110dd4
 # 解压到独立目录（需 Python 3.11+），可先离线自检：
 python -B run.py --check
 

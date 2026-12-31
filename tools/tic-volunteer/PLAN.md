@@ -21,10 +21,26 @@
 可在 https://triza.cn/tic/#upload 手动提交结果 ZIP 并保存待审核回执，也可按原联系渠道交付结果 ZIP 与 TIC-SUBMIT 一行。群成员可发群文件，外部志愿者可直接交给邀请人代转，代转要保留外部代号。不要把私有数据或任何登录信息放入文件。无须 GitHub 账户。已有仓库权限者也可仅在 worker/<规范化代号> 分支中提交 atlas/inbox/<规范化代号>/ 下同名的 .jsonl 和 .manifest.json。规范化会将连字符改为下划线。任选一种，不重复提交。
 
 
-### RC2.7 实战核对
+### RC2.8 实战核对
 
-沿用原代号，先运行 python -B run.py --check。RC2.7 内置 R434 固定快照，旧版目录请保留。自动选题按代号分散，仍可能与同时采集的其他人重复。
+沿用原代号，先运行 python -B run.py --check。RC2.8 内置 R523 固定快照，旧版目录请保留。自动选题按代号分散，仍可能与同时采集的其他人重复。
 Biology & Medicine 归 Biology & Med，Engineering & Hardware 归 Hardware。仅启动包快照统一学科，历史原件保留。
 cites_landmark 的 source 是被引作品，target 是施引作品。请在 target 的参考文献中查找 source。年份仅辅助核对。
 doi=null 表示缺 DOI。保留 OpenAlex ID，用题名、作者、年份和原文确认版本，无法确认则暂缓，切勿编造 DOI。
 在 https://triza.cn/tic/#upload 交结果包。回执 pending 表示待核，recorded 表示已记账。每个浏览器席位滚动 24 小时最多交 24 份，请按小时或更慢安排。遇 429 停下，保留包和缓存。
+
+### RC2.8 多人协作试用
+自愿参加时运行 python -B run.py --auto --lease（Windows 可用 run.bat --auto --lease）。只向 triza.cn 发送最多 96 个公开候选论文编号和本机随机席位标识。官网为本席保留至多两个起点 30 分钟。同机并行会话共享席位，请串行运行。未领到时等下一轮。断网或超额请停下，遵守原 OpenAlex 限流。采集结果仍由你手动提交。
+同一论文的不同参考文献可能交叉。收件后以回执为准，审核按净新增记录。默认运行保持本地选题。
+
+
+## RC2.8 自愿自动交件
+默认关闭。--auto 仅自动选题，不代表上传授权。先正常运行一次，记住公开代号，检查 ZIP。
+仅在本人同意分享新生成的公开文献、引用、代号和认领承诺后，在同机同用户下双击 enable-upload.bat
+或执行 python -B run.py --upload on（Mac 用 python3），阅读后输入 YES。只对此代号此后新产生的包有效。
+保持原代号并运行 python -B run.py --auto --lease 采一轮；另行指定 --worker 时须另行同意。
+每个用户/代号复用一个固定匿名上传席位，每24小时最多24包，不托管定时，不自动交历史包。
+--upload status 查状态，--upload off 关闭，不再发新请求；已发出的请求无法撤回。
+断网/限流时保留完整小包，下次运行先续交，或 --resume 只续交不采集；按包恢复，已签收包跳过。
+本机 ~/.tic-volunteer/outbox-v1/ 下有私密席位与回执，勿分享。认领秘密留在 claims。无须提交账号或个人 API Key。
+仅可交件于 https://triza.cn/tic/ ，拒绝跳转。待审不等于已入图。不要把审稿包、缓存或私有数据放进队列。

@@ -35,7 +35,7 @@ def check(read):
         if not graph[field] or project(graph)!=project(atlas):
             raise ValueError('Stale atlas ' + field)
     for filename in PAGES[2:-1]:
-        data = json.loads(read(filename).decode().split('const atlas=',1)[1].split(';\n',1)[0])
+        data = json.loads(re.split(r';\r?\n', read(filename).decode().split('const atlas=',1)[1], maxsplit=1)[0])
         if ([x[0] for x in data['rows']] != [x['id'] for x in graph['nodes']] or
                 [x[:2] for x in data['links']] != [[e['source'],e['target']] for e in graph['edges']]):
             raise ValueError('Stale snapshot in ' + filename)

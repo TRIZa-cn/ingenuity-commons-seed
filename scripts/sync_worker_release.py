@@ -43,7 +43,7 @@ def run():
             if 'Byline' in line and 'TIC-Worker-' not in line:return line
             if 'RC' in line and ('TIC-Worker-' in line or 'data-worker-version' in line or '启动包' in line or '话术' in line or '补图' in line or '招募' in line or '自动扩图' in line or '最新' in line):
                 line=re.sub(r'RC[0-9]+(?:[.][0-9]+){1,2}',v,line)
-            if ('data-worker-hash' in line or '整包 SHA-256' in line or 'TIC-Worker-' in line
+            if ('data-worker-hash' in line or 'id="worker-public" data-digest=' in line or '整包 SHA-256' in line or 'TIC-Worker-' in line
                 or re.fullmatch(r'\s*[#`]?\s*[a-f0-9]{64}`?\s*',line)):
                 line=re.sub('[a-f0-9]{64}',h,line)
             return line

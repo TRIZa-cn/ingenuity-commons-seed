@@ -79,5 +79,11 @@ Generative AI has rendered traditional literature-summary term papers trivial to
 
 - **志愿者**可直接打开[论文核查台](https://triza.cn/tic/#review)，选择「复核分歧」。游客可以补证，独立盲核请先登录。没有足够依据可选「证据不足」，说明查过的位置。参与过该条原始判断，请释放任务。
 - **教师**可安排不同同学独立查阅原文，先各自提交，再讨论分歧。不要共享账号或在提交前公布参考答案。
-- **学生**请写明页码、章节或参考文献序号，保留提交回执。至少两位独立核查人提交后，dev71 核对原文，逐份确认贡献。复现、纠错和新增分别记录，同一人重复提交不重复计功。
+- **学生**请写明页码、章节或参考文献序号，保留提交回执。至少两位独立核查人提交后，管理员 核对原文，逐份确认贡献。复现、纠错和新增分别记录，同一人重复提交不重复计功。
 - **Byline 1.0.2 选装**，网页核查与补图无需安装。已有仓库权限请用 [GitHub 下载 ZIP](https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip)；普通参与者请在[官网下载中心](https://triza.cn/app/#downloads)登录后选择 TRIZa Byline，无需 GitHub 账号。校验值为 `af4bb0ffe1c83d606f548e3099fa7de7c3517bd95956982dedf7bd724b701a3c`。
+
+### 审论文，记下谁贡献了什么
+
+- **论文自查**　用 [TRIZa Paper Audit](https://triza.cn/app/#downloads) 辅助审计已发表论文或自查未发表稿件。离线模式下输入和报告只存本机。未发表稿件请关闭联网追溯，勿交原稿。在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 可逐条查看公开论文的施引、被引关系和随包材料，知情同意后才上传至 TIC 主干网待审。
+- **团队贡献**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)整理证据，管理员逐条核查、评价并注明理由。辅助构思的 triza-ideation 和分析问题与矛盾的 triza-problem-analysis 计划后续开源。
+- **先存证，后公开**　发表前只提交 SHA-256，保留本地证据原件和回执。成果公开并获授权后，再交同一份脱敏证据。摘要一致并经人工核实后公开。管理员结合平台占位时间和每条证据的发生时间核实先后，标注 TIC 内首发者、后续相同或近似思想的强化者，以及相关或相反的思想。时间冲突先复核，不能判断时暂缓。

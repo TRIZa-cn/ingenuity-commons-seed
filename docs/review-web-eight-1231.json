@@ -1,0 +1,762 @@
+{
+  "base": "09144e0",
+  "status": "pending independent review; domains unverified; hold homonyms and check overlap with open PRs before import",
+  "batches": [
+    {
+      "batch": "0bbe3de4f382246576b120c3a268580390b56732bd2217ed04a18fa1f6cd3e77",
+      "archive_sha256": "0474ec7cf15aa54685611c18e665832b7f5859232ec2a9187a6cd500ab2f47aa",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W2060887031",
+          "title": "Mixed-state entanglement and quantum error correction",
+          "year": 1996,
+          "doi": "10.1103/physreva.54.3824",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W1969246646",
+          "title": "Theory of fault-tolerant quantum computation",
+          "year": 1998,
+          "doi": "10.1103/physreva.57.127",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2092938635",
+          "title": "Perfect Quantum Error Correcting Code",
+          "year": 1996,
+          "doi": "10.1103/physrevlett.77.198",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2330913512",
+          "title": "Computational Methods of Linear Algebra",
+          "year": 1964,
+          "doi": "10.2307/2003785",
+          "domain": "Hardware"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W1978553093",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W3023478445",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W2060887031",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W2069711632",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W1969246646",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W2092938635",
+          "OA_W1923824182"
+        ],
+        [
+          "OA_W2330913512",
+          "OA_W2113097540"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    },
+    {
+      "batch": "b790a283c37027f8fdbee30a75ca129d5f049e34020536a80afddd95281b87b1",
+      "archive_sha256": "275cff5b1fddaead5de17ae879a41b5c3be045c15741ee5087ae329a62baa0ca",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W2138553032",
+          "title": "A program for aligning sentences in bilingual corpora",
+          "year": 1991,
+          "doi": "10.3115/981344.981367",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2114930830",
+          "title": "Introduction to the special issue on computational linguistics using large corpora",
+          "year": 1993,
+          "doi": null,
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2154384676",
+          "title": "Identifying word correspondence in parallel texts",
+          "year": 1991,
+          "doi": "10.3115/112405.112428",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W1969178697",
+          "title": "Semi-automatic acquisition of domain-specific translation lexicons",
+          "year": 1997,
+          "doi": "10.3115/974557.974607",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2040183410",
+          "title": "Theorem-Proving on the Computer",
+          "year": 1963,
+          "doi": "10.1145/321160.321166",
+          "domain": "Hardware"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W2097333193",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W2138553032",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W2114930830",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W2154384676",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W1608419360",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W1969178697",
+          "OA_W1636405317"
+        ],
+        [
+          "OA_W2062897452",
+          "OA_W2100738443"
+        ],
+        [
+          "OA_W2040183410",
+          "OA_W2100738443"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": [
+        [
+          "title",
+          "OA_W2138553032",
+          "OA_W1489181569"
+        ]
+      ]
+    },
+    {
+      "batch": "789b2a611bfca0b8bc1847257d73c6939c2b21f80dae6ac1face7c03087ee702",
+      "archive_sha256": "24b09d0403f8829d070a5333fd2bc9e11f6c185c9a850aeeaaa19ff264e80697",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W2117405808",
+          "title": "The study of teaching",
+          "year": 1974,
+          "doi": null,
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1560647893",
+          "title": "Accumulating Evidence: Procedures for Resolving Contradictions among Different Research Studies",
+          "year": 1971,
+          "doi": "10.17763/haer.41.4.437714870334w144",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2159633919",
+          "title": "The Research Evidence on the Effects of Grade Retention",
+          "year": 1975,
+          "doi": "10.3102/00346543045004613",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2136682814",
+          "title": "The Effectiveness of Alternative Instructional Media: A Survey",
+          "year": 1974,
+          "doi": "10.3102/00346543044001001",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2131045694",
+          "title": "Experimental Factors Related to Aptitude-Treatment Interactions",
+          "year": 1970,
+          "doi": "10.3102/00346543040005627",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1984578972",
+          "title": "Shape and arrangement of columns in cat's striate cortex",
+          "year": 1963,
+          "doi": "10.1113/jphysiol.1963.sp007079",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2040713547",
+          "title": "Analysis of Sniffing of the Albino Rat 1)",
+          "year": 1964,
+          "doi": "10.1163/156853964x00030",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W244399876",
+          "title": "THE TANGENTIAL ORGANIZATION OF THE VISUAL CORTEX.",
+          "year": 1964,
+          "doi": null,
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1991232523",
+          "title": "Anatomical Demonstration of Columns in the Monkey Striate Cortex",
+          "year": 1969,
+          "doi": "10.1038/221747a0",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1969424942",
+          "title": "Coding of somatic sensory input by vibrissae neurons in the rat's trigeminal ganglion",
+          "year": 1969,
+          "doi": "10.1016/0006-8993(69)90061-4",
+          "domain": "Math & GameTheory"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W2117405808",
+          "OA_W1982070737"
+        ],
+        [
+          "OA_W1560647893",
+          "OA_W1982070737"
+        ],
+        [
+          "OA_W2159633919",
+          "OA_W1982070737"
+        ],
+        [
+          "OA_W2136682814",
+          "OA_W1982070737"
+        ],
+        [
+          "OA_W2131045694",
+          "OA_W1982070737"
+        ],
+        [
+          "OA_W1594551768",
+          "OA_W1561541164"
+        ],
+        [
+          "OA_W1984578972",
+          "OA_W1561541164"
+        ],
+        [
+          "OA_W2040713547",
+          "OA_W1561541164"
+        ],
+        [
+          "OA_W244399876",
+          "OA_W1561541164"
+        ],
+        [
+          "OA_W1991232523",
+          "OA_W1561541164"
+        ],
+        [
+          "OA_W1969424942",
+          "OA_W1561541164"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    },
+    {
+      "batch": "a9492362665ce4fe5ea1b39f28c5ea7d38646bacf296f433b6b4d0ebc3cd88a0",
+      "archive_sha256": "363cc56ddd7004aac2258155ef41b721612f1870269766339bed7651bc9e33cc",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W1575761433",
+          "title": "Diseases of the Heart and Circulation",
+          "year": 1957,
+          "doi": "10.1136/pgmj.33.377.147",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1931026101",
+          "title": "Nervous Control of the Blood Vessels",
+          "year": 1955,
+          "doi": "10.1152/physrev.1955.35.3.629",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1995682379",
+          "title": "Mechanisms of Intermittent Ventricular Bigeminy: I. Appearance of Ectopic Beats Dependent Upon Length of the Ventricular Cycle, the \"Rule of Bigeminy\"",
+          "year": 1955,
+          "doi": "10.1161/01.cir.11.3.422",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2062663664",
+          "title": "The Evolution of Cooperation",
+          "year": 1981,
+          "doi": "10.1126/science.7466396",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1415442047",
+          "title": "Evolution and the Theory of Games",
+          "year": 1982,
+          "doi": "10.1017/cbo9780511806292",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1969021871",
+          "title": "Cellular automata as models of complexity",
+          "year": 1984,
+          "doi": "10.1038/311419a0",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2001846609",
+          "title": "Reciprocal food sharing in the vampire bat",
+          "year": 1984,
+          "doi": "10.1038/308181a0",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1976528791",
+          "title": "Tit for tat in heterogeneous populations",
+          "year": 1992,
+          "doi": "10.1038/355250a0",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2121885874",
+          "title": "The Further Evolution of Cooperation",
+          "year": 1988,
+          "doi": "10.1126/science.242.4884.1385",
+          "domain": "Math & GameTheory"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W1575761433",
+          "OA_W1965123407"
+        ],
+        [
+          "OA_W1931026101",
+          "OA_W1965123407"
+        ],
+        [
+          "OA_W1995682379",
+          "OA_W1965123407"
+        ],
+        [
+          "OA_W2062663664",
+          "OA_W2025490132"
+        ],
+        [
+          "OA_W1415442047",
+          "OA_W2025490132"
+        ],
+        [
+          "OA_W1969021871",
+          "OA_W2025490132"
+        ],
+        [
+          "OA_W2001846609",
+          "OA_W2025490132"
+        ],
+        [
+          "OA_W1976528791",
+          "OA_W2025490132"
+        ],
+        [
+          "OA_W2121885874",
+          "OA_W2025490132"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    },
+    {
+      "batch": "20bc58cb1bb98a02b11d277da92d660367bb34b6552706c29289af60c59a61de",
+      "archive_sha256": "3b141112f849be3105194fe54d0b31473ce30469711b21c5752abf51f4f8665f",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W1940278502",
+          "title": "Retrieving collocations from text: Xtract",
+          "year": 1993,
+          "doi": null,
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W1480519300",
+          "title": "Translating Collocations for Bilingual Lexicons: A Statistical Approach",
+          "year": 1996,
+          "doi": "10.7916/d8c82m3r",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W1966631028",
+          "title": "A Proposed Solution to the Base Rate Problem in the Kappa Statistic",
+          "year": 1985,
+          "doi": "10.1001/archpsyc.1985.01790300093012",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2144489542",
+          "title": "Reliability Studies of Psychiatric Diagnosis: Theory and Practice",
+          "year": 1981,
+          "doi": "10.1001/archpsyc.1981.01780290042004",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2075728986",
+          "title": "Termight: identifying and translating technical terminology",
+          "year": 1994,
+          "doi": "10.3115/974358.974367",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2096175520",
+          "title": "A maximum entropy approach to natural language processing",
+          "year": 1996,
+          "doi": null,
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2001792610",
+          "title": "Generalized Iterative Scaling for Log-Linear Models",
+          "year": 1972,
+          "doi": "10.1214/aoms/1177692379",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W1529616844",
+          "title": "An Evaluation Tool for Machine Translation: Fast Evaluation for MT Research",
+          "year": 2000,
+          "doi": "10.63317/56t9t4rchhar",
+          "domain": "Hardware"
+        },
+        {
+          "id": "OA_W2117428648",
+          "title": "On the probabilistic interpretation of neural network classifiers and discriminative training criteria",
+          "year": 1995,
+          "doi": "10.1109/34.368176",
+          "domain": "Hardware"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W2006969979",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W1940278502",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W1480519300",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W1966631028",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W2144489542",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W2075728986",
+          "OA_W1969178697"
+        ],
+        [
+          "OA_W2006969979",
+          "OA_W2154124206"
+        ],
+        [
+          "OA_W2096175520",
+          "OA_W2154124206"
+        ],
+        [
+          "OA_W2001792610",
+          "OA_W2154124206"
+        ],
+        [
+          "OA_W1517947178",
+          "OA_W2154124206"
+        ],
+        [
+          "OA_W1529616844",
+          "OA_W2154124206"
+        ],
+        [
+          "OA_W2117428648",
+          "OA_W2154124206"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    },
+    {
+      "batch": "2f974626a80e72259aaa83a99dacd8944af3e929785d5f369838f2eda6142a94",
+      "archive_sha256": "236a607dc41fd41381e7fbff9df344769778658f84eadad10c47d268d692ebdf",
+      "worker": "v-867922e6",
+      "nodes": [
+        {
+          "id": "OA_W2244865111",
+          "title": "Intensity of Optical Absorption by Excitons",
+          "year": 1957,
+          "doi": "10.1103/physrev.108.1384",
+          "domain": "Chemistry & Materials"
+        },
+        {
+          "id": "OA_W2062003973",
+          "title": "Infrared Absorption and Electron Effective Mass in n -Type Gallium Arsenide",
+          "year": 1959,
+          "doi": "10.1103/physrev.114.59",
+          "domain": "Chemistry & Materials"
+        },
+        {
+          "id": "OA_W4252319402",
+          "title": "Fine Structure in the Absorption-Edge Spectrum of Ge",
+          "year": 1957,
+          "doi": "10.1103/physrev.108.1377",
+          "domain": "Chemistry & Materials"
+        },
+        {
+          "id": "OA_W2094093348",
+          "title": "Infrared Absorption in n -Type Silicon",
+          "year": 1957,
+          "doi": "10.1103/physrev.108.268",
+          "domain": "Chemistry & Materials"
+        },
+        {
+          "id": "OA_W2057254223",
+          "title": "Spontaneous Radiative Recombination in Semiconductors",
+          "year": 1957,
+          "doi": "10.1103/physrev.105.139",
+          "domain": "Chemistry & Materials"
+        },
+        {
+          "id": "OA_W2045244466",
+          "title": "A velocity function including lithologic variation",
+          "year": 1953,
+          "doi": "10.1190/1.1437869",
+          "domain": "Chemistry & Materials"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W2244865111",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W1985332128",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W2062003973",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W4252319402",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W2094093348",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W2057254223",
+          "OA_W2036052951"
+        ],
+        [
+          "OA_W2045244466",
+          "OA_W1989881476"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    },
+    {
+      "batch": "f879796a763700a426875868071fbbc7f6448c2a18036194bd97264cd20ef028",
+      "archive_sha256": "04913ef00ca4799bcc7919acb59699eeb0ac2ee5f5e6f69384f38d5042b7a4b2",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W2048698530",
+          "title": "Suggestions for a Sociological Approach to the Theory of Organizations.I",
+          "year": 1956,
+          "doi": "10.2307/2390840",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2626338623",
+          "title": "The Analysis of Economic Time-Series-Part I: Prices",
+          "year": 1953,
+          "doi": "10.2307/2980947",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2333257832",
+          "title": "The Summation of Random Causes as the Source of Cyclic Processes",
+          "year": 1937,
+          "doi": "10.2307/1907241",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2025347948",
+          "title": "Optimal Properties of Exponentially Weighted Forecasts",
+          "year": 1960,
+          "doi": "10.1080/01621459.1960.10482064",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2009522696",
+          "title": "Adaptive Expectations and Cobweb Phenomena",
+          "year": 1958,
+          "doi": "10.2307/1880597",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2110688506",
+          "title": "On the Stability of the Competitive Equilibrium, I",
+          "year": 1958,
+          "doi": "10.2307/1907515",
+          "domain": "World Models"
+        },
+        {
+          "id": "OA_W2316506176",
+          "title": "Dynamic Programming Under Uncertainty with a Quadratic Criterion Function",
+          "year": 1956,
+          "doi": "10.2307/1905261",
+          "domain": "World Models"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W1999686839",
+          "OA_W2048473448"
+        ],
+        [
+          "OA_W2048698530",
+          "OA_W2048473448"
+        ],
+        [
+          "OA_W2626338623",
+          "OA_W2152717893"
+        ],
+        [
+          "OA_W2333257832",
+          "OA_W2152717893"
+        ],
+        [
+          "OA_W2025347948",
+          "OA_W2152717893"
+        ],
+        [
+          "OA_W2009522696",
+          "OA_W2152717893"
+        ],
+        [
+          "OA_W2110688506",
+          "OA_W2152717893"
+        ],
+        [
+          "OA_W2316506176",
+          "OA_W2152717893"
+        ]
+      ],
+      "excluded_duplicates": [
+        [
+          "OA_W2346505350",
+          "OA_W2482127302"
+        ]
+      ],
+      "flags": []
+    },
+    {
+      "batch": "70772dd7e45c6e3fcac2ad14ab38186f4096abaeec98ac47a6a3910bc85c88e2",
+      "archive_sha256": "51d2b88d47c06dc4a0e36cf9c2ba683bf31da3356d8d91dd48a440a988d4e7f6",
+      "worker": "v-8e2a9ca9",
+      "nodes": [
+        {
+          "id": "OA_W1965612527",
+          "title": "A Note on the Generation of Random Normal Deviates",
+          "year": 1958,
+          "doi": "10.1214/aoms/1177706645",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1564609383",
+          "title": "One-Dimensional Stable Distributions",
+          "year": 1986,
+          "doi": "10.1090/mmono/065",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W1515878031",
+          "title": "Measure and Integral",
+          "year": 1977,
+          "doi": "10.1201/b18361",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W2024113512",
+          "title": "A Useful Convergence Theorem for Probability Distributions",
+          "year": 1947,
+          "doi": "10.1214/aoms/1177730390",
+          "domain": "Math & GameTheory"
+        },
+        {
+          "id": "OA_W89812392",
+          "title": "Computer methods for sampling from gamma, beta, poisson and bionomial distributions",
+          "year": 1974,
+          "doi": "10.1007/bf02293108",
+          "domain": "Math & GameTheory"
+        }
+      ],
+      "candidate_links": [
+        [
+          "OA_W2020999234",
+          "OA_W2152828142"
+        ],
+        [
+          "OA_W1965612527",
+          "OA_W2152828142"
+        ],
+        [
+          "OA_W1564609383",
+          "OA_W2152828142"
+        ],
+        [
+          "OA_W1515878031",
+          "OA_W2152828142"
+        ],
+        [
+          "OA_W2024113512",
+          "OA_W2152828142"
+        ],
+        [
+          "OA_W89812392",
+          "OA_W2152828142"
+        ]
+      ],
+      "excluded_duplicates": [],
+      "flags": []
+    }
+  ]
+}

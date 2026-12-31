@@ -1,0 +1,14 @@
+{
+  "schema": "tic.swarm_inbox_batch.v1",
+  "worker_id": "v-802ad9f2",
+  "contributor": "v-802ad9f2",
+  "domain": "Computing & AI",
+  "created_at_utc": "2026-12-31T02:30:58.130659+00:00",
+  "batch_file": "20261231_023055_computing_ai.jsonl",
+  "batch_sha256": "957743d82f7710e207ec676afef2a8ca386e7361daf58c6e41e71236c36bfa10",
+  "missing_doi_count": 3,
+  "new_nodes": 10,
+  "new_edges": 12,
+  "claim_commitment": "5e8146d24496a033a0936baa5aa48f8d59202a3d9c563dcb77c82598ffff46e3",
+  "claim_scheme": "tic-claim-v1"
+}

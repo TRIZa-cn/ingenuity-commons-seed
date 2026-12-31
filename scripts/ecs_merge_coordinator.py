@@ -33,13 +33,32 @@ SHARDS_DIR = ATLAS_DIR / "shards"
 INBOX_ROOT = ATLAS_DIR / "inbox"
 LEDGER_PATH = ATLAS_DIR / "contributor_ledger.jsonl"
 PROCESSED_PATH = ATLAS_DIR / "inbox_processed.json"
+CORROBORATIONS_PATH = ATLAS_DIR / "corroborations.jsonl"
+CONFLICT_QUEUE_PATH = ATLAS_DIR / "conflicts" / "conflict_queue.jsonl"
+ENRICHMENT_PATH = ATLAS_DIR / "conflicts" / "enrichment_candidates.jsonl"
 
 if __package__:
     from .tic_receipt import doi_key
     from .tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+    from .tic_conflict_resolver import (
+        append_dedup_jsonl,
+        build_reference_indexes,
+        evaluate_edge_collision,
+        evaluate_node_collision,
+        normalize_title,
+        summarize_signals,
+    )
 else:
     from tic_receipt import doi_key
     from tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+    from tic_conflict_resolver import (
+        append_dedup_jsonl,
+        build_reference_indexes,
+        evaluate_edge_collision,
+        evaluate_node_collision,
+        normalize_title,
+        summarize_signals,
+    )
 
 
 def read_batch(path):
@@ -128,7 +147,7 @@ def main() -> None:
     nodes_by_id = {n["id"]: n for n in atlas["nodes"]}
     if atlas["stats"]["totalNodes"]!=len(nodes_by_id) or atlas["stats"]["totalEdges"]!=len(atlas["edges"]):
         print("REVIEW snapshot/index totals are stale")
-    existing_edges = {(e["source"], e["target"]) for e in atlas["edges"]}
+    existing_edges = {(e["source"], e["target"]): e for e in atlas["edges"]}
     domain_counts = defaultdict(int)
     for n in atlas["nodes"]:
         domain_counts[canonical_domain(n.get("domain", "Unknown"))] += 1
@@ -138,38 +157,68 @@ def main() -> None:
     manifests = sorted(INBOX_ROOT.glob("*/*.manifest.json")) if INBOX_ROOT.exists() else []
     accepted_nodes: list[dict] = []
     accepted_edges: list[dict] = []
+    corroborations: list[dict] = []
+    conflicts: list[dict] = []
+    enrichments: list[dict] = []
     rejected_reasons: list[str] = []
     ledger_entries: list[dict] = []
 
-    known_doi = {doi_key(n.get("doi")) for n in atlas["nodes"] if n.get("doi")}
+    by_doi, by_title = build_reference_indexes(nodes_by_id)
     for mpath in manifests:
         try:
-            m,pending_nodes,pending_edges = read_batch(mpath)
-        except (ValueError,KeyError,TypeError,OSError,AttributeError) as error:
+            m, pending_nodes, pending_edges = read_batch(mpath)
+        except (ValueError, KeyError, TypeError, OSError, AttributeError) as error:
             rejected_reasons.append(f"{mpath.name}: {error}")
             continue
-        actual_sha=m["batch_sha256"]
-        key=f"{m['worker_id']}/{m['batch_file']}:{actual_sha}"
+        actual_sha = m["batch_sha256"]
+        worker_id = m["worker_id"]
+        key = f"{worker_id}/{m['batch_file']}:{actual_sha}"
         if key in processed:
             continue
         batch_nodes_ok = batch_edges_ok = 0
-        if any(doi_key(n.get("doi")) in known_doi and n["id"] not in nodes_by_id for n in pending_nodes):
-            rejected_reasons.append(f"{mpath.name}: existing DOI requires alias review")
-            continue
+        batch_corr_nodes = batch_corr_edges = 0
+        batch_conflicts = batch_enrichments = 0
+        now_iso = datetime.now(timezone.utc).isoformat()
+
         for n in pending_nodes:
             nid = n.get("id")
-            dom = n.get("domain", "Computing & AI")
+            dom = canonical_domain(n.get("domain", "Computing & AI"))
             yr = n.get("year")
-            if not nid or nid in nodes_by_id or not isinstance(yr, int) or yr < 1600 or yr > 2027:
+            if not nid or not isinstance(yr, int) or yr < 1600 or yr > 2027:
                 continue
-            doi=doi_key(n.get("doi"))
-            if doi and doi in known_doi:
+
+            outcome = evaluate_node_collision(
+                n,
+                nodes_by_id,
+                by_doi,
+                by_title,
+                incoming_actor=worker_id,
+                batch_sha256=actual_sha,
+                timestamp_utc=now_iso,
+            )
+            if outcome["corroboration"]:
+                corroborations.append(outcome["corroboration"])
+                batch_corr_nodes += 1
+            if outcome["enrichment"]:
+                enrichments.append(outcome["enrichment"])
+                batch_enrichments += 1
+            if outcome["conflicts"]:
+                conflicts.extend(outcome["conflicts"])
+                batch_conflicts += len(outcome["conflicts"])
+            if outcome["action"] != "accept_new":
+                # Corroborated, self-repeat, or single-node alias/edition isolated cleanly
+                # without aborting the remaining clean nodes in the batch.
                 continue
+
             if domain_counts[dom] >= DOMAIN_QUOTAS[dom]:
                 rejected_reasons.append(f"Quota full for {dom}: skipped {nid}")
                 continue
+            doi = doi_key(n.get("doi"))
             if doi:
-                known_doi.add(doi)
+                by_doi[doi] = nid
+            nt = normalize_title(n.get("title"))
+            if nt and len(nt) >= 12:
+                by_title.setdefault(nt, []).append(nid)
             nodes_by_id[nid] = n
             domain_counts[dom] += 1
             accepted_nodes.append(n)
@@ -177,39 +226,65 @@ def main() -> None:
 
         for e in pending_edges:
             s, t = e.get("source"), e.get("target")
-            if not s or not t or s == t or (s, t) in existing_edges:
+            if not s or not t or s == t:
                 continue
             if s not in nodes_by_id or t not in nodes_by_id:
                 continue
+
+            edge_outcome = evaluate_edge_collision(
+                e,
+                existing_edges,
+                nodes_by_id,
+                incoming_actor=worker_id,
+                batch_sha256=actual_sha,
+                timestamp_utc=now_iso,
+            )
+            if edge_outcome["corroboration"]:
+                corroborations.append(edge_outcome["corroboration"])
+                batch_corr_edges += 1
+            if edge_outcome["conflicts"]:
+                conflicts.extend(edge_outcome["conflicts"])
+                batch_conflicts += len(edge_outcome["conflicts"])
+            if edge_outcome["action"] != "accept_new":
+                continue
+
             sy, ty = nodes_by_id[s].get("year"), nodes_by_id[t].get("year")
             if isinstance(sy, int) and isinstance(ty, int) and sy > ty:
                 rejected_reasons.append(f"Chronology violation rejected: {s}({sy}) -> {t}({ty})")
                 continue
-            existing_edges.add((s, t))
+            existing_edges[(s, t)] = e
             accepted_edges.append(e)
             batch_edges_ok += 1
 
         processed.add(key)
         ledger_entries.append({
-            "timestamp_utc": datetime.now(timezone.utc).isoformat(),
-            "worker_id": m["worker_id"],
-            "contributor": m["worker_id"],
+            "timestamp_utc": now_iso,
+            "worker_id": worker_id,
+            "contributor": worker_id,
             "domain": m["domain"],
             "batch_sha256": actual_sha,
             "accepted_nodes": batch_nodes_ok,
             "accepted_edges": batch_edges_ok,
+            "corroborated_nodes": batch_corr_nodes,
+            "corroborated_edges": batch_corr_edges,
+            "conflicts_opened": batch_conflicts,
+            "enrichments_proposed": batch_enrichments,
         })
 
+    sig_summary = summarize_signals(corroborations, conflicts, enrichments)
     print(
         f"[COORDINATOR SUMMARY] Scanned {len(manifests)} manifests | "
         f"+{len(accepted_nodes)} nodes, +{len(accepted_edges)} edges | "
+        f"corroborations={sig_summary['corroborations_total']}, "
+        f"conflicts_queued={sig_summary['conflicts_total']}, "
+        f"enrichments={sig_summary['enrichments_total']} | "
         f"rejected={len(rejected_reasons)}"
     )
     for reason in rejected_reasons[:10]:
-        print("REVIEW",reason)
+        print("REVIEW", reason)
     if rejected_reasons and args.apply:
         raise SystemExit("Rejected records need review before any writes")
-    if not args.apply or (not accepted_nodes and not accepted_edges):
+    if not args.apply or (not accepted_nodes and not accepted_edges and not corroborations and not conflicts and not enrichments):
         return
 
     # Append-only shard writes
@@ -218,19 +293,25 @@ def main() -> None:
         by_shard[shard_filename_for_domain(n.get("domain", "Computing & AI"))].append(n)
     for sname, items in by_shard.items():
         sp = SHARDS_DIR / sname
-        with sp.open("a", encoding="utf-8") as fh:
+        with sp.open("a", encoding="utf-8", newline="\n") as fh:
             for item in items:
                 fh.write(json.dumps(item, ensure_ascii=False) + "\n")
-    with (SHARDS_DIR / "edges_all.jsonl").open("a", encoding="utf-8") as fh:
-        for e in accepted_edges:
-            fh.write(json.dumps(e, ensure_ascii=False) + "\n")
+    if accepted_edges:
+        with (SHARDS_DIR / "edges_all.jsonl").open("a", encoding="utf-8", newline="\n") as fh:
+            for e in accepted_edges:
+                fh.write(json.dumps(e, ensure_ascii=False) + "\n")
+
+    # Append-only constructive collision ledgers (corroborations, conflicts, enrichments)
+    append_dedup_jsonl(CORROBORATIONS_PATH, corroborations, "event_id")
+    append_dedup_jsonl(CONFLICT_QUEUE_PATH, conflicts, "conflict_id")
+    append_dedup_jsonl(ENRICHMENT_PATH, enrichments, "enrichment_id")
 
     # Update monolithic snapshot & index & contributor ledger
     from crawl_round import rebuild_index
-    edges={(e["source"],e["target"]):e for e in [*atlas["edges"], *accepted_edges]}
-    rebuild_index(nodes_by_id,edges,[{"round":atlas["stats"]["completedRounds"]}])
+    edges = {**existing_edges}
+    rebuild_index(nodes_by_id, edges, [{"round": atlas["stats"]["completedRounds"]}])
     PROCESSED_PATH.write_text(json.dumps(sorted(processed), indent=2) + "\n", encoding="utf-8")
-    with LEDGER_PATH.open("a", encoding="utf-8") as fh:
+    with LEDGER_PATH.open("a", encoding="utf-8", newline="\n") as fh:
         for entry in ledger_entries:
             fh.write(json.dumps(entry, ensure_ascii=False) + "\n")
 

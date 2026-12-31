@@ -353,6 +353,13 @@ def run_one_batch(
     for tier in (0, 1):
         candidates.extend(seed_order([i for i in leaves if degree[i] == tier], worker_id, target_domain))
     candidates.extend(seed_order(seeds, worker_id, target_domain))
+    if os.environ.get("TIC_LEASE_SEEDS")=="1":
+        if __package__:
+            from .tic_frontier import reserve
+        else:
+            from tic_frontier import reserve
+        candidates = reserve(candidates)
+        print("TIC-LEASE", len(candidates), "exclusive seeds. No automatic fallback.")
     if target_domain in ("Hardware","Humanities, Education & Policy"):
         min_cites=min(min_cites,50)
     new_nodes: dict[str, dict] = {}
@@ -527,7 +534,7 @@ def main() -> None:
     for r in range(1, args.rounds + 1):
         print(f"=== Worker {args.worker_id} | Round {r}/{args.rounds} ===")
         _budget.begin(json.dumps([args.worker_id,args.domain,args.seeds_per_round,args.top_k,
-                                  args.min_citations,sorted(expanded)]))
+                                  args.min_citations,sorted(expanded),os.environ.get("TIC_LEASE_SEEDS","0")]))
         try:
             bp, nn, ne = run_one_batch(
                 args.worker_id, args.contributor, args.domain, args.mailto,

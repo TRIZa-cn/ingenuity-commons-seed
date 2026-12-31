@@ -215,9 +215,35 @@ def main():
             two_hop_total += int(op[v + 1] - op[v])
     t_csr_ms = (time.perf_counter() - t_csr_start) * 1000.0
 
+    # Export LOD-00 First-Principles Axioms Registry to Parquet
+    fp_json_path = REPO / "atlas" / "first_principles.json"
+    fp_pq = OUT_DIR / "first_principles.parquet"
+    n_axioms = 0
+    if fp_json_path.exists():
+        fp_data = json.loads(fp_json_path.read_text(encoding="utf-8"))
+        ax_rows = []
+        for dom_obj in fp_data.get("domains", []):
+            for ax in dom_obj.get("axioms", []):
+                ax_rows.append({
+                    "domain_id": dom_obj.get("domain_id", ""),
+                    "domain": dom_obj.get("domain", ""),
+                    "domain_zh": dom_obj.get("domain_zh", ""),
+                    "axiom_id": ax.get("axiom_id", ""),
+                    "name_zh": ax.get("name_zh", ""),
+                    "name_en": ax.get("name_en", ""),
+                    "statement_zh": ax.get("statement_zh", ""),
+                    "statement_en": ax.get("statement_en", ""),
+                    "formal_invariant": ax.get("formal_invariant", ""),
+                    "triz_tension": ax.get("triz_tension", ""),
+                })
+        n_axioms = len(ax_rows)
+        if ax_rows:
+            fp_tbl = pa.table({k: pa.array([r[k] for r in ax_rows], type=pa.string()) for k in ax_rows[0]})
+            pq.write_table(fp_tbl, fp_pq, compression="zstd", compression_level=9)
+
     # Compute exact file hashes & Merkle root
     artifacts = {}
-    for p in (nodes_pq, edges_pq, csr_path, p1_edges_pq):
+    for p in (nodes_pq, edges_pq, csr_path, p1_edges_pq, fp_pq):
         if p.exists():
             artifacts[p.name] = {
                 "bytes": p.stat().st_size,

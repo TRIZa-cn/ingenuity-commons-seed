@@ -533,10 +533,10 @@ def render(split=False):
     <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a>，无需安装。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证。</p>
     <div class="tool-grid">
       <div class="tool-card" style="border-color:rgba(16,185,129,0.55);background:rgba(16,185,129,0.08)">
-        <b>1. 外部志愿者 30 秒一键启动包（RC2.6 · 推荐）</b>
+        <b>1. 外部志愿者 30 秒一键启动包（RC2.8 · 推荐）</b>
         <div class="sub">免注册、免审批、免 Git · 支持两下回车或 <code>python -B run.py --auto</code> 自动分配 <code>v-</code> 公开代号并按 10 大学科缺口补图，只读查 OpenAlex、绝不自动上传。</div>
-        <a href="https://triza.cn/tic/TIC-Worker-RC2.6.zip" target="_blank">下载 TIC-Worker-RC2.6.zip →</a><br/>
-        <a href="https://triza.cn/tic/TIC-Worker-RC2.6.zip.sha256" target="_blank" style="font-size:11.5px;color:#34d399">官方整包 SHA-256 校验清单 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md" target="_blank" style="font-size:11.5px;color:#93c5fd">10 秒转发话术卡 →</a>
+        <a href="https://triza.cn/tic/TIC-Worker-RC2.8.zip" target="_blank">下载 TIC-Worker-RC2.8.zip →</a><br/>
+        <a href="https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256" target="_blank" style="font-size:11.5px;color:#34d399">官方整包 SHA-256 校验清单 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md" target="_blank" style="font-size:11.5px;color:#93c5fd">10 秒转发话术卡 →</a>
       </div>
       <div class="tool-card">
         <b>2. 倕思桌面端 &amp; 插件下载中心</b>
@@ -555,14 +555,16 @@ def render(split=False):
       </div>
     </div>
     <h3>路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）</h3>
-    <pre># 1. 下载 TIC-Worker-RC2.6.zip 并核对官方 SHA-256：
-#    de0d29217e6a1d41e118a76d18d47c67f02a5d3bb9365a804a167188a061bff1
+    <pre># 1. 下载 TIC-Worker-RC2.8.zip 并核对官方 SHA-256：
+#    ae0206cfdf0f25e080e3349cda9c590288f7af3545e46a3b0041453f11110dd4
 # 2. 解压到独立目录，Windows 双击 run.bat 按两次回车（macOS/Linux: sh run.sh），
 #    或直接让本机 AI Agent 运行（免申请代号和学科，按代号在缺口最大的三个学科中选一门）：
 python -B run.py --check
 python -B run.py --auto
+# 默认不自动交件。可选：运行 python -B run.py --upload on，阅读并手动确认。
+# python -B run.py --resume 只续交；--upload off 关闭。
 
-# 3. 在 https://triza.cn/tic/#upload 选择本轮 TIC-*.zip，核对摘要后交件，保留回执。
+# 3. 仅手动模式：在 https://triza.cn/tic/#upload 选择本轮 TIC-*.zip，核对摘要后交件，保留回执。
 #    私密认领凭证自动保存在本机 ~/.tic-volunteer/claims/（请私密备份，切勿分享）。</pre>
     <h3>路径 B：开发者 Git PR 进阶通道（本地离线审计 + Append-Only 追加）</h3>
     <pre>git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git

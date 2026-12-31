@@ -16,6 +16,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Check public kit, recruitment cards and toolbar against approved release
+        run: python -B scripts/sync_worker_release.py
       - name: Verify checked-in HTML, hashes and endpoints
         run: python -B scripts/check_pages_pair.py
       - name: Rebuild with all metadata amendments and compare the serialized snapshot

@@ -72,3 +72,12 @@
 **Call to Graduate Schools: Embedding Verified Lineage Auditing (`TRIZᵃ Ingenuity Commons`) into Graduate Research Training**
 
 Generative AI has rendered traditional literature-summary term papers trivial to automate while leaving graduate students struggling to separate rhetorical citations from genuine methodological dependencies. We invite graduate schools and course directors in *Research Methodology*, *Literature Seminar*, and *Scientific Integrity* to integrate **TRIZᵃ Ingenuity Commons (TIC)** blind lineage-verification tasks (30–50 AI-uncertain citations per student within their own discipline) into course assignments, exams, or optional credit-bearing/waiver tracks. Built on reCAPTCHA-style hidden gold-standard honeypots, mandatory textual witness anchors (`E1-t`), and independent multi-rater consensus, TIC prevents automated gaming while turning student reading labor into permanent, open (`CC BY-SA 4.0`) scientific infrastructure. Every qualifying student receives a cryptographically verifiable **Electronic TIC Contribution & Quality Certificate** (anchored to their permanent Byline + ORCID scholarly credit ledger) usable for course grading, credit exemption, doctoral applications, and research recruiting.
+
+### 志愿者、教师和学生如何参与
+
+选装 [TIC-Worker-RC2.8.zip](https://triza.cn/tic/TIC-Worker-RC2.8.zip)，SHA-256：`ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b`
+
+- **志愿者**可直接打开[论文核查台](https://triza.cn/tic/#review)，选择「复核分歧」。游客可以补证，独立盲核请先登录。没有足够依据可选「证据不足」，说明查过的位置。参与过该条原始判断，请释放任务。
+- **教师**可安排不同同学独立查阅原文，先各自提交，再讨论分歧。不要共享账号或在提交前公布参考答案。
+- **学生**请写明页码、章节或参考文献序号，保留提交回执。至少两位独立核查人提交后，dev71 核对原文，逐份确认贡献。复现、纠错和新增分别记录，同一人重复提交不重复计功。
+- **Byline 1.0.2 选装**，网页核查与补图无需安装。已有仓库权限请用 [GitHub 下载 ZIP](https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip)；普通参与者请在[官网下载中心](https://triza.cn/app/#downloads)登录后选择 TRIZa Byline，无需 GitHub 账号。校验值为 `af4bb0ffe1c83d606f548e3099fa7de7c3517bd95956982dedf7bd724b701a3c`。

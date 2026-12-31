@@ -79,7 +79,7 @@
 ## 附：严守学分红线——`E0` 算力采集分与 `E1-t` 学术认知学分严格隔离（四重防 AI 敷衍门禁）
 
 为彻底杜绝学生“仅用脚本或 AI 跑 30 秒自动抓包就水学分”，本课程试点实行严格的**双账隔离与四重门禁**：
-1. **L0 算力采集分（`E0` 自动抓包）≠ 课程学分**：运行 `TIC-Worker-RC2.6.zip` 仅产出 `E0` 引文候选，计入开源算力/采集积分榜（用于开源致谢与优先任务池配额），**永远不折算高校课程学分（0 学分）**；
+1. **L0 算力采集分（`E0` 自动抓包）≠ 课程学分**：运行 `TIC-Worker-RC2.8.zip` 仅产出 `E0` 引文候选，计入开源算力/采集积分榜（用于开源致谢与优先任务池配额），**永远不折算高校课程学分（0 学分）**；
 2. **L1/L2 学术认知学分（`E1-t` 原文精读与纠偏，课程达标与高分唯一依据）**必须全部通过以下四道防 AI 敷衍铁闸：
    - **① 隐藏金标准蜜罐**：随机混入专家锁定难判题与跨学科误归类样本，蜜罐命中率 `< 80%`（高阶学分置换线 `< 85%`）直接判无效；
    - **② 双盲跨人一致性**：同题暗分 2–5 名学生独立盲标，要求 `κ ≥ 0.55`（高阶线 `κ ≥ 0.65`），分歧项靠原文锚点仲裁；
@@ -88,10 +88,19 @@
 
 ---
 
-## 附：研究生课程零门槛 30 秒实机启动包（RC2.6 · 免注册免审批）
+## 附：研究生课程零门槛 30 秒实机启动包（RC2.8 · 免注册免审批）
 
-课堂试点可直接在 https://triza.cn/tic/ 做人工核查。使用 Python 3.11+ 的同学也可下载单轮启动包 **`TIC-Worker-RC2.6.zip`**：
-- **官方下载地址**：`https://triza.cn/tic/TIC-Worker-RC2.6.zip`
-- **官方整包 SHA-256 校验**：`https://triza.cn/tic/TIC-Worker-RC2.6.zip.sha256`（`de0d29217e6a1d41e118a76d18d47c67f02a5d3bb9365a804a167188a061bff1`）
+课堂试点可直接在 https://triza.cn/tic/ 做人工核查。使用 Python 3.11+ 的同学也可下载单轮启动包 **`TIC-Worker-RC2.8.zip`**：
+- **官方下载地址**：`https://triza.cn/tic/TIC-Worker-RC2.8.zip`
+- **官方整包 SHA-256 校验**：`https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256`（`ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b`）
 - **在线演进脉络原型（课堂现场演示用）**：[网络空间安全百年星河 (`river-cyber.html`)](https://triza-cn.github.io/ingenuity-commons-seed/river-cyber.html)（国内镜像：`https://triza.cn/tic/atlas/river-cyber.html`） · [计算与 AI 星河 (`river.html`)](https://triza-cn.github.io/ingenuity-commons-seed/river.html)
 - **3 步课堂用法**：学生解压后运行 `python -B run.py --auto`（或双击 `run.bat` 按两次回车），即可自动生成本地持久化 `v-` 公开代号并产出对应学科 `E0` 引文候选，**再结合上方四重门禁完成原文精读纠偏与 `E1-t` 锚点核验**，提交结果 ZIP、`TIC-SUBMIT` 行与人工精读核验记录（私密认领凭证留存本机 `~/.tic-volunteer/claims/`，用于期末自动核验签发电子贡献证明）。完整转发模板见：[TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)。
+
+### 志愿者、教师和学生如何参与
+
+选装 [TIC-Worker-RC2.8.zip](https://triza.cn/tic/TIC-Worker-RC2.8.zip)，SHA-256：`ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b`
+
+- **志愿者**可直接打开[论文核查台](https://triza.cn/tic/#review)，选择「复核分歧」。游客可以补证，独立盲核请先登录。没有足够依据可选「证据不足」，说明查过的位置。参与过该条原始判断，请释放任务。
+- **教师**可安排不同同学独立查阅原文，先各自提交，再讨论分歧。不要共享账号或在提交前公布参考答案。
+- **学生**请写明页码、章节或参考文献序号，保留提交回执。至少两位独立核查人提交后，dev71 核对原文，逐份确认贡献。复现、纠错和新增分别记录，同一人重复提交不重复计功。
+- **Byline 1.0.2 选装**，网页核查与补图无需安装。已有仓库权限请用 [GitHub 下载 ZIP](https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip)；普通参与者请在[官网下载中心](https://triza.cn/app/#downloads)登录后选择 TRIZa Byline，无需 GitHub 账号。校验值为 `af4bb0ffe1c83d606f548e3099fa7de7c3517bd95956982dedf7bd724b701a3c`。

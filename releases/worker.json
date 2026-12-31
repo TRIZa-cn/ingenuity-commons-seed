@@ -1,0 +1,8 @@
+{
+  "schema": "tic.worker.release.v1",
+  "channel": "recommended",
+  "version": "RC2.8",
+  "sha256": "ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b",
+  "nodes": 6483,
+  "edges": 8375
+}

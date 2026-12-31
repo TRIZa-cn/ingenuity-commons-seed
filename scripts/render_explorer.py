@@ -533,10 +533,11 @@ def render(split=False):
     <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a>，无需安装。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证。</p>
     <div class="tool-grid">
       <div class="tool-card" style="border-color:rgba(16,185,129,0.55);background:rgba(16,185,129,0.08)">
-        <b>1. 外部志愿者 30 秒一键启动包（RC2.8 · 推荐）</b>
-        <div class="sub">免注册、免审批、免 Git · 支持两下回车或 <code>python -B run.py --auto</code> 自动分配 <code>v-</code> 公开代号并按 10 大学科缺口补图，只读查 OpenAlex、绝不自动上传。</div>
-        <a href="https://triza.cn/tic/TIC-Worker-RC2.8.zip" target="_blank">下载 TIC-Worker-RC2.8.zip →</a><br/>
-        <a href="https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256" target="_blank" style="font-size:11.5px;color:#34d399">官方整包 SHA-256 校验清单 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md" target="_blank" style="font-size:11.5px;color:#93c5fd">10 秒转发话术卡 →</a>
+<div id="worker-public"><small>内置核验版</small> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md">志愿者招募令</a> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/GRADUATE_SCHOOL_INITIATIVE_TIC.md">教师与学生倡议书</a><details><summary>展开转发文案 · 志愿者 / 课堂</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details></div>
+        <b>1. 外部志愿者 30 秒一键启动包（<span data-worker-version>RC2.8</span> · 推荐）</b>
+        <div class="sub">免注册、免审批、免 Git · 支持两下回车或 <code>python -B run.py --auto</code> 自动分配 <code>v-</code> 公开代号并按 10 大学科缺口补图，只读查 OpenAlex、默认不自动上传，自动交件须本人明确同意。</div>
+        <a data-worker-zip href="https://triza.cn/tic/TIC-Worker-RC2.8.zip" target="_blank">下载 TIC-Worker-<span data-worker-version>RC2.8</span>.zip →</a><br/>
+        <a data-worker-sum href="https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256" target="_blank" style="font-size:11.5px;color:#34d399">官方整包 SHA-256 校验清单 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md" target="_blank" style="font-size:11.5px;color:#93c5fd">10 秒转发话术卡 →</a>
       </div>
       <div class="tool-card">
         <b>2. 倕思桌面端 &amp; 插件下载中心</b>
@@ -546,7 +547,7 @@ def render(split=False):
       <div class="tool-card">
         <b>3. triza-byline &amp; triza-paper-audit（离线审计 CLI）</b>
         <div class="sub">Apache-2.0 · 生成人机协作二维贡献谱系 + 本地科研诚信审计（statcheck / GRIM / GRIMMER / Carlisle / SPRITE / RNG / FDRS / 图像取证）。</div>
-        <a href="https://github.com/TRIZa-cn/triza-byline" target="_blank">triza-byline →</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">triza-paper-audit →</a>
+        <a href="https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip" target="_blank" rel="noopener">Byline 1.0.2 · GitHub（需仓库权限）</a> · <a href="https://triza.cn/app/#downloads" target="_blank" rel="noopener">普通账号官网下载</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">triza-paper-audit →</a>
       </div>
       <div class="tool-card">
         <b>4. TIC 演进脉络星河全图 &amp; 开源公地仓</b>
@@ -555,8 +556,8 @@ def render(split=False):
       </div>
     </div>
     <h3>路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）</h3>
-    <pre># 1. 下载 TIC-Worker-RC2.8.zip 并核对官方 SHA-256：
-#    ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b
+    <pre># 1. 下载 TIC-Worker-<span data-worker-version>RC2.8</span>.zip 并核对官方 SHA-256：
+#    <span data-worker-hash>ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b</span>
 # 2. 解压到独立目录，Windows 双击 run.bat 按两次回车（macOS/Linux: sh run.sh），
 #    或直接让本机 AI Agent 运行（免申请代号和学科，按代号在缺口最大的三个学科中选一门）：
 python -B run.py --check
@@ -1286,6 +1287,7 @@ loadAtlas().catch(() => {{
   document.getElementById('inspector').textContent = '图谱加载失败。请检查 atlas_data.json 与网页是否同版，或使用单文件离线版。';
 }});
 </script>
+<script id="worker-sync">{(Path(__file__).resolve().parent / 'worker-panel.js').read_text(encoding='utf-8')}</script>
 </body>
 </html>"""
 

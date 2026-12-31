@@ -38,7 +38,7 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 | :--- | :--- | :--- | :---: |
 | **`TIC-Worker-RC2.8.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.8.zip](https://triza.cn/tic/TIC-Worker-RC2.8.zip) · [官方 SHA-256](https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
 | **倕思桌面端 & 插件中心** | TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（问题分析、构思、决策、谱系） | https://triza.cn/app/#downloads | 免费/开源生态 |
-| **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | https://github.com/TRIZa-cn/triza-byline | Apache-2.0 |
+| **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | [GitHub ZIP（需仓库权限）](https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip) · [普通用户官网下载](https://triza.cn/app/#downloads) | Apache-2.0 |
 | **`triza-paper-audit` (`v1.0.1`)** | 100% 本地离线科研诚信审计器（内置 `statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、`MT19937 RNG`、`FDRS`、`pHash/Copy-Move` 图像取证与硬件 Roofline） | https://github.com/TRIZa-cn/triza-paper-audit | Apache-2.0 |
 | **`ingenuity-commons-seed` (TIC)** | 公共思想谱系数据仓、星河与深度双视角交互浏览器、Parquet 湖仓与自动 Append-Only PR 校验器 | https://github.com/TRIZa-cn/ingenuity-commons-seed | Apache-2.0 / CC BY-SA 4.0 |
 
@@ -46,7 +46,7 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 
 ```bash
 # 第 1 步：下载 TIC-Worker-RC2.8.zip 并核对官方整包 SHA-256：
-#   ae0206cfdf0f25e080e3349cda9c590288f7af3545e46a3b0041453f11110dd4
+#   ee6cf32254f8570a9a9788148a6f75f0cbe292013d1adfd9334e616f1cace72b
 # 解压到独立目录（需 Python 3.11+），可先离线自检：
 python -B run.py --check
 
@@ -61,6 +61,7 @@ python -B run.py --auto
 ### 路径 B：开发者 Git PR 进阶参与（本地离线审计 + Append-Only 追加）
 
 ```bash
+# 选装 Byline，需有对应仓库权限。普通账号可从官网下载 ZIP。
 git clone https://github.com/TRIZa-cn/triza-byline.git
 git clone https://github.com/TRIZa-cn/triza-paper-audit.git
 git clone https://github.com/TRIZa-cn/ingenuity-commons-seed.git
@@ -97,3 +98,16 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
 - `experiments/`：CISH P0（1,453 篇跨三学科论文 10 年滚动回测）、P1（78 篇 / 496 边 ar5iv `E1-t_fulltext_audited` 审计与爆发期空心引用检验）与 P2（严格时序样本外突变前兆）完全可复现脚本
 - **许可协议**：代码遵循 [LICENSE](LICENSE)（Apache-2.0），公共谱系数据遵循 [DATA-LICENSE-CC-BY-SA-4.0.md](DATA-LICENSE-CC-BY-SA-4.0.md)（CC BY-SA 4.0）。
 - **联系团队**：访问 https://triza.cn 或提交 GitHub Issue / PR，学术合作可联系 `liuwy@zgclab.edu.cn`。
+
+### 启动包和招募令同步
+
+[公开版本清单](https://triza-cn.github.io/ingenuity-commons-seed/worker-release.json) · [志愿者招募令](docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md) · [师生倡议书](docs/GRADUATE_SCHOOL_INITIATIVE_TIC.md)
+
+上传候选 ZIP 不会更改推荐版本。发布负责人核验后将 ZIP 与同名 .sha256 放在 docs/downloads，更新 releases/worker.json。修改转发文案时编辑志愿者招募令中的话术 A、B。在同一个 PR 运行以下步骤并提交生成物。
+
+    python -B scripts/sync_worker_release.py --write --online
+    python -B scripts/render_explorer.py --split
+    python -B scripts/sync_worker_release.py
+    python -B scripts/check_pages_pair.py
+
+第一步会核对官网镜像与公开仓库中的完整包、摘要和离线快照。CI 在 PR 和 main 推送时复查仓内一致性。GitHub Pages 发布后，官网与图谱加载公开清单及对应校验文件。同步失败则保留页面自带的版本。回退时还原上次核验的清单和文案，重新生成并提交。历史下载包保留。

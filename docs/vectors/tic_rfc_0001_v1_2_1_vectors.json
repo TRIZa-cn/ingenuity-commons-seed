@@ -1,0 +1,229 @@
+{
+  "schema": "tic.rfc0001.test_vectors.v1.2.1",
+  "identities": {
+    "seat_id": "v-7k9m2p4q8r3n",
+    "test_seat_secret_hex": "aa11bb22cc33dd44ee55ff6600112233445566778899aabbccddeeff00112233",
+    "seat_ed25519_seed_hex": "7809fe01197429a07eb71b551ad0520ea8477327053090e9d55c7b954dd0993a",
+    "seat_pubkey_hex": "5120081702ab7f7250f0ac5bc4cd9cac274705a1f936d3452be0df04f8ca6cd1",
+    "seat_pubkey_b64": "USAIFwKrf3JQ8KxbxM2crCdHBaH5NtNFK+DfBPjKbNE=",
+    "legacy_bind_timestamp_utc": "2027-01-01T13:29:55Z",
+    "legacy_bind_digest_sha256": "f83d55c8049d0dbd2f4868988d8fa77e6372c6d16f10bd75696e8049ef8f411d",
+    "legacy_bind_hmac_sha256": "dc175a614b857633a2afd732412afaf33ccf1f7f2bf92449b352ccca0a843557",
+    "server_key_id": "tic-ctlog-ed25519-test-2027q1",
+    "server_ed25519_seed_hex": "102030405060708090a0b0c0d0e0f001112131415161718191a1b1c1d1e1f102",
+    "server_pubkey_hex": "0a1b3a0dd1ee35b8a9e93a568f3952d852abbcd4f46f4086296321f7a689d0f7",
+    "server_pubkey_b64": "Chs6DdHuNbip6TpWjzlS2FKrvNT0b0CGKWMh96aJ0Pc="
+  },
+  "tv1": {
+    "content_text": "Hypothesis: calibrated R1 abstention cuts LLM audit risk under explicit provenance.\n",
+    "content_sha256": "505c0aff16bce27eddfaa89caeeb00b4efd6d38c4c0ed1db3c117ff053a08b57",
+    "commit_payload": {
+      "schema": "tic.commit_payload.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "intent_class": "idea_milestone",
+      "artifact_scope": "paper",
+      "study_bucket_hash": null,
+      "prev_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "client_created_utc": "2027-01-01T13:30:00Z",
+      "content_sha256": "505c0aff16bce27eddfaa89caeeb00b4efd6d38c4c0ed1db3c117ff053a08b57"
+    },
+    "commit_payload_jcs": "{\"artifact_scope\":\"paper\",\"byline_version\":\"1.2.1\",\"client_created_utc\":\"2027-01-01T13:30:00Z\",\"content_sha256\":\"505c0aff16bce27eddfaa89caeeb00b4efd6d38c4c0ed1db3c117ff053a08b57\",\"intent_class\":\"idea_milestone\",\"prev_chain_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"schema\":\"tic.commit_payload.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"study_bucket_hash\":null}",
+    "payload_sha256": "bbb610ff80ee295573217d0dd68003c89c77bc818efafdca72c2319625678eb1",
+    "salt_hex": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    "salted_commitment_sha256": "1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967",
+    "chain_obj": {
+      "schema": "tic.chain_link.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "prev_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "salted_commitment_sha256": "1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967"
+    },
+    "chain_obj_jcs": "{\"byline_version\":\"1.2.1\",\"prev_chain_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"salted_commitment_sha256\":\"1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967\",\"schema\":\"tic.chain_link.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\"}",
+    "chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+    "req_auth_payload": {
+      "schema": "tic.commit_auth.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "seat_pubkey_b64": "USAIFwKrf3JQ8KxbxM2crCdHBaH5NtNFK+DfBPjKbNE=",
+      "byline_version": "1.2.1",
+      "intent_class": "idea_milestone",
+      "artifact_scope": "paper",
+      "study_bucket_hash": null,
+      "prev_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "salted_commitment_sha256": "1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967",
+      "chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "request_timestamp_utc": "2027-01-01T13:30:01Z",
+      "nonce": "00112233445566778899aabbccddeeff"
+    },
+    "req_auth_jcs": "{\"artifact_scope\":\"paper\",\"byline_version\":\"1.2.1\",\"chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"intent_class\":\"idea_milestone\",\"nonce\":\"00112233445566778899aabbccddeeff\",\"prev_chain_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"request_timestamp_utc\":\"2027-01-01T13:30:01Z\",\"salted_commitment_sha256\":\"1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967\",\"schema\":\"tic.commit_auth.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"seat_pubkey_b64\":\"USAIFwKrf3JQ8KxbxM2crCdHBaH5NtNFK+DfBPjKbNE=\",\"study_bucket_hash\":null}",
+    "seat_sig_b64": "7nwI/4jFi5VySPkj6t18PQLE87SXOIIPw1ahJWi3kMy5htloztzVgxCGcAGm4hpN06+35xP8G/E63oywq9MvBQ==",
+    "leaf_obj": {
+      "schema": "tic.ctlog_leaf.v1.2.1",
+      "log_index": 0,
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "intent_class": "idea_milestone",
+      "artifact_scope": "paper",
+      "study_bucket_hash": null,
+      "prev_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "salted_commitment_sha256": "1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967",
+      "chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "server_received_utc": "2027-01-01T13:30:02Z"
+    },
+    "leaf_jcs": "{\"artifact_scope\":\"paper\",\"byline_version\":\"1.2.1\",\"chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"intent_class\":\"idea_milestone\",\"log_index\":0,\"prev_chain_hash\":\"0000000000000000000000000000000000000000000000000000000000000000\",\"salted_commitment_sha256\":\"1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967\",\"schema\":\"tic.ctlog_leaf.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"server_received_utc\":\"2027-01-01T13:30:02Z\",\"study_bucket_hash\":null}",
+    "leaf_hash_hex": "dfaf0084b181da89ad392534e21ff2b474218bc0293fdaab54f19ecfd0442477"
+  },
+  "tv2": {
+    "content_text": "构想：为专利与论文旁挂防篡改血脉卡 LineageCard (+L)。\n",
+    "content_sha256": "7743165ebc0dbf3ac07fc940e44edf6bec4ce6d8f1f7bdbd0003d1037ae2ca01",
+    "commit_payload": {
+      "schema": "tic.commit_payload.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "intent_class": "prereg_protocol",
+      "artifact_scope": "protocol_spec",
+      "study_bucket_hash": "200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7",
+      "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "client_created_utc": "2027-01-01T13:35:00Z",
+      "content_sha256": "7743165ebc0dbf3ac07fc940e44edf6bec4ce6d8f1f7bdbd0003d1037ae2ca01"
+    },
+    "commit_payload_jcs": "{\"artifact_scope\":\"protocol_spec\",\"byline_version\":\"1.2.1\",\"client_created_utc\":\"2027-01-01T13:35:00Z\",\"content_sha256\":\"7743165ebc0dbf3ac07fc940e44edf6bec4ce6d8f1f7bdbd0003d1037ae2ca01\",\"intent_class\":\"prereg_protocol\",\"prev_chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"schema\":\"tic.commit_payload.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"study_bucket_hash\":\"200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7\"}",
+    "payload_sha256": "7e347187fcc2734003416de8dbfc68c651de99e9637d96406c93a98b367b9a58",
+    "salt_hex": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210",
+    "salted_commitment_sha256": "5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c",
+    "chain_obj": {
+      "schema": "tic.chain_link.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "salted_commitment_sha256": "5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c"
+    },
+    "chain_obj_jcs": "{\"byline_version\":\"1.2.1\",\"prev_chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"salted_commitment_sha256\":\"5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c\",\"schema\":\"tic.chain_link.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\"}",
+    "chain_hash": "1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298",
+    "req_auth_payload": {
+      "schema": "tic.commit_auth.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "seat_pubkey_b64": "USAIFwKrf3JQ8KxbxM2crCdHBaH5NtNFK+DfBPjKbNE=",
+      "byline_version": "1.2.1",
+      "intent_class": "prereg_protocol",
+      "artifact_scope": "protocol_spec",
+      "study_bucket_hash": "200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7",
+      "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "salted_commitment_sha256": "5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c",
+      "chain_hash": "1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298",
+      "request_timestamp_utc": "2027-01-01T13:35:01Z",
+      "nonce": "ffeeddccbbaa99887766554433221100"
+    },
+    "req_auth_jcs": "{\"artifact_scope\":\"protocol_spec\",\"byline_version\":\"1.2.1\",\"chain_hash\":\"1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298\",\"intent_class\":\"prereg_protocol\",\"nonce\":\"ffeeddccbbaa99887766554433221100\",\"prev_chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"request_timestamp_utc\":\"2027-01-01T13:35:01Z\",\"salted_commitment_sha256\":\"5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c\",\"schema\":\"tic.commit_auth.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"seat_pubkey_b64\":\"USAIFwKrf3JQ8KxbxM2crCdHBaH5NtNFK+DfBPjKbNE=\",\"study_bucket_hash\":\"200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7\"}",
+    "seat_sig_b64": "Q5AZrNb2dTpYfdDXnNJ107wtoj38A2J0Z7NbeC100CoGcP0l1Qg/7umoR03h0oFZUHh9MQqsXkuwyVB+bB0oAA==",
+    "leaf_obj": {
+      "schema": "tic.ctlog_leaf.v1.2.1",
+      "log_index": 1,
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "intent_class": "prereg_protocol",
+      "artifact_scope": "protocol_spec",
+      "study_bucket_hash": "200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7",
+      "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "salted_commitment_sha256": "5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c",
+      "chain_hash": "1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298",
+      "server_received_utc": "2027-01-01T13:35:02Z"
+    },
+    "leaf_jcs": "{\"artifact_scope\":\"protocol_spec\",\"byline_version\":\"1.2.1\",\"chain_hash\":\"1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298\",\"intent_class\":\"prereg_protocol\",\"log_index\":1,\"prev_chain_hash\":\"03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac\",\"salted_commitment_sha256\":\"5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c\",\"schema\":\"tic.ctlog_leaf.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\",\"server_received_utc\":\"2027-01-01T13:35:02Z\",\"study_bucket_hash\":\"200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7\"}",
+    "leaf_hash_hex": "8bc76df04b75c7e433fd67d6bb6f91b156afbeac44e338ed9f8bb06ce390f081"
+  },
+  "tv3": {
+    "root_size_0": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "root_size_1": "dfaf0084b181da89ad392534e21ff2b474218bc0293fdaab54f19ecfd0442477",
+    "root_size_2": "606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26",
+    "inclusion_leaf0_in_2": [
+      "8bc76df04b75c7e433fd67d6bb6f91b156afbeac44e338ed9f8bb06ce390f081"
+    ],
+    "consistency_1_to_2": [
+      "8bc76df04b75c7e433fd67d6bb6f91b156afbeac44e338ed9f8bb06ce390f081"
+    ],
+    "sth2_payload": {
+      "schema": "tic.ctlog_sth.v1.2.1",
+      "key_id": "tic-ctlog-ed25519-test-2027q1",
+      "tree_size": 2,
+      "root_hash": "606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26",
+      "sth_timestamp_utc": "2027-01-01T13:35:05Z"
+    },
+    "sth2_jcs": "{\"key_id\":\"tic-ctlog-ed25519-test-2027q1\",\"root_hash\":\"606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26\",\"schema\":\"tic.ctlog_sth.v1.2.1\",\"sth_timestamp_utc\":\"2027-01-01T13:35:05Z\",\"tree_size\":2}",
+    "sth2_sig_b64": "sUz2c1sI4tz/qdp/WiA9gixCqynLCgowsYqr9z6UMRUViMXL6UbZD5Py2nOn97d84DzDwTueYCC3hHKrPYntDg=="
+  },
+  "tv4": {
+    "obj": {
+      "！": "fullwidth_ff01_after_surrogate_in_utf16",
+      "😀": "surrogate_d83d_before_ff01_in_utf16",
+      "中": "cjk_4e2d",
+      "€": "euro_20ac",
+      "z": "ascii_7a",
+      "escapes": "quote:\" slash:\\ nl:\n tab:\t bs:\b ff:\f cr:\r ctrl:\u0001",
+      "int_max": 9007199254740991,
+      "int_min": -9007199254740991,
+      "flag": false,
+      "empty": null
+    },
+    "jcs": "{\"empty\":null,\"escapes\":\"quote:\\\" slash:\\\\ nl:\\n tab:\\t bs:\\b ff:\\f cr:\\r ctrl:\\u0001\",\"flag\":false,\"int_max\":9007199254740991,\"int_min\":-9007199254740991,\"z\":\"ascii_7a\",\"€\":\"euro_20ac\",\"中\":\"cjk_4e2d\",\"😀\":\"surrogate_d83d_before_ff01_in_utf16\",\"！\":\"fullwidth_ff01_after_surrogate_in_utf16\"}",
+    "sha256": "93cc2efb205333366e94c9dfd6b45820a84b79c517d1a6763fddeaba9080d8e2",
+    "key_order_utf16": [
+      "empty",
+      "escapes",
+      "flag",
+      "int_max",
+      "int_min",
+      "z",
+      "€",
+      "中",
+      "😀",
+      "！"
+    ]
+  },
+  "tv5": {
+    "extra_leaf_inputs": [
+      "TIC-TV5-LEAF-2",
+      "TIC-TV5-LEAF-3",
+      "TIC-TV5-LEAF-4"
+    ],
+    "leaf2_hash": "72ab2b61a9ba9464daed4af7e3523eb4cb30560b9cec5e2dfdfe4381b54ee417",
+    "leaf3_hash": "ea8ce17c47982b9a9070185e2731ef2b9885a7a76338f743368eb45b5965ad43",
+    "leaf4_hash": "eeeff27d3c0ee74e02146227f8e4ba4c779b0f233067a2923c397a0314298876",
+    "root_size_5": "649d729ed9a349b6214e009845a0ed0ee98abafaaafd47bc1dcf2974656545f0",
+    "inclusion_leaf3_in_5": [
+      "72ab2b61a9ba9464daed4af7e3523eb4cb30560b9cec5e2dfdfe4381b54ee417",
+      "606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26",
+      "eeeff27d3c0ee74e02146227f8e4ba4c779b0f233067a2923c397a0314298876"
+    ],
+    "consistency_2_to_5": [
+      "14db9d319fbe9613f5b7c50793840c1d1f9f8a65bd77e4b7abd745c923511b8e",
+      "eeeff27d3c0ee74e02146227f8e4ba4c779b0f233067a2923c397a0314298876"
+    ]
+  },
+  "tv6": {
+    "leading_zero_bits": 16,
+    "input_prefix": "TIC-POW-V1.2.1:v-7k9m2p4q8r3n:1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967:",
+    "pow_nonce_u64": 4856,
+    "pow_hash_hex": "000044e3148e4f7a5e097e9af4624c34c0c1220c34fb45350697ee35d41e4fd5"
+  },
+  "tv7_reveal": {
+    "reveal_auth_payload": {
+      "schema": "tic.reveal_auth.v1.2.1",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "commit_id": "TIC-CMT-20270101-000000",
+      "log_index": 0,
+      "salted_commitment_sha256": "1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967",
+      "content_uri": "https://arxiv.org/abs/2701.00001",
+      "reveal_gate_ack": {
+        "patent_novelty_cleared": true,
+        "double_blind_cleared": true,
+        "public_irreversible_understood": true,
+        "ack_utc": "2027-06-01T08:00:00Z"
+      },
+      "reveal_timestamp_utc": "2027-06-01T08:00:05Z",
+      "nonce": "11223344556677889900aabbccddeeff"
+    },
+    "reveal_auth_jcs": "{\"commit_id\":\"TIC-CMT-20270101-000000\",\"content_uri\":\"https://arxiv.org/abs/2701.00001\",\"log_index\":0,\"nonce\":\"11223344556677889900aabbccddeeff\",\"reveal_gate_ack\":{\"ack_utc\":\"2027-06-01T08:00:00Z\",\"double_blind_cleared\":true,\"patent_novelty_cleared\":true,\"public_irreversible_understood\":true},\"reveal_timestamp_utc\":\"2027-06-01T08:00:05Z\",\"salted_commitment_sha256\":\"1b166486f5da25531f3e2a6bd0d60d138f4c67c94f3cce02592f05e0228ba967\",\"schema\":\"tic.reveal_auth.v1.2.1\",\"seat_id\":\"v-7k9m2p4q8r3n\"}",
+    "seat_sig_b64": "Ka2F2ZdMiJKfrv2J4rh2ijIqtiv2PeT12Y8cPostbpexn6oK+I3w2yrK6CRsY9uI8rrzenYp/VYvPo1CvHeFBw=="
+  }
+}

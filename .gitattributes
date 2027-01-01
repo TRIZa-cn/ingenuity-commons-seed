@@ -1,3 +1,5 @@
 atlas/inbox/**/*.jsonl -text
 atlas/commitments/** -text
 docs/TIC_LINEAGECARD_COMMIT_REVEAL_PROTOCOL_*.md -text
+docs/vectors/*.json -text
+docs/handoff/TIC_RFC_0001_*.md -text

@@ -236,6 +236,56 @@ def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None
     return _budget.fetch(url,lambda: http_get_json(url, mailto=mailto))
 
 
+# A batch has one domain. Never relabel a conflicting reference just to fit it.
+# These are review signals, not automatic reclassification decisions.
+_REVIEW_FIELDS = {
+    "Physics": {"physics and astronomy"},
+    "Biology & Med": {"medicine", "biochemistry, genetics and molecular biology",
+                      "immunology and microbiology", "neuroscience", "health professions",
+                      "pharmacology, toxicology and pharmaceutics"},
+    "Chemistry & Materials": {"chemistry", "materials science", "chemical engineering"},
+}
+_REVIEW_TOPICS = {
+    "Physics": r"cosmolog\w*|cosmic strings?|superfluid\w*|magnetic monopoles?|false vacuum|dark matter|quantum cannot be cloned|particle physics",
+    "Biology & Med": r"platelets?|thrombosis|neurotransmitt\w*|serotonin|arachidonic acid",
+    "Chemistry & Materials": r"liquid crystals?|polymerization",
+}
+_SECURITY = r"\b(?:cyber\w*|cryptograph\w*|cryptoanalysis|cryptanalysis|malware|phishing|ransomware|intrusion detection|information security|network security|computer security|side.channel|key distribution|digital signatures?|encryption|decryption|authentication|access control|anonymization|data privacy|privacy.preserv\w*|security protocols?|secure communication\w*)\b"
+
+
+def review_domain(node, target, topic=None):
+    if target != "Cybersecurity":
+        return None
+    topic = topic if isinstance(topic, dict) else {}
+    sub = topic.get("subfield")
+    text = " ".join(str(x or "") for x in (
+        node.get("title"), topic.get("display_name"),
+        sub.get("display_name") if isinstance(sub, dict) else None))
+    if re.search(_SECURITY, text, re.I):
+        return None
+    field = str(node.get("field_hint") or "").strip().casefold()
+    hits = [d for d, fields in _REVIEW_FIELDS.items()
+            if field in fields or re.search(r"\b(?:"+_REVIEW_TOPICS[d]+r")\b", text, re.I)]
+    return hits or None
+
+
+def hold_for_review(node, target, worker, role, citing=None, topic=None):
+    hints = review_domain(node, target, topic)
+    if not hints:
+        return False
+    # Local only. One record per distinct relation, including the source of a held edge.
+    record = dict(id=node["id"], target=target, role=role, citing=citing,
+                  candidates=hints, field=node.get("field_hint"), title=node.get("title"))
+    row = json.dumps(record, ensure_ascii=False, sort_keys=True)
+    folder = REPO_ROOT / "atlas" / "domain-review" / slugify(worker)
+    folder.mkdir(parents=True, exist_ok=True)
+    dest = folder / (hashlib.sha256(row.encode()).hexdigest()+".json")
+    if not dest.exists():
+        dest.write_text(row+"\n", encoding="utf-8")
+        print("[DOMAIN_REVIEW]", node["id"], role, "→", " / ".join(hints))
+    return True
+
+
 def work_to_node(work: dict, domain: str, worker_id: str) -> dict | None:
     wid = (work.get("id") or "").rsplit("/", 1)[-1]
     title = (work.get("title") or "").strip()
@@ -346,7 +396,8 @@ def run_one_batch(
     known = {str(n.get("doi")).lower().removeprefix("https://doi.org/"): n["id"]
              for n in nodes_by_id.values() if n.get("doi")}
     leaves = [i for i,n in nodes_by_id.items() if canonical_domain(n.get("domain"))==target_domain
-              and i.startswith("OA_W") and i not in blocked and i not in expanded_set and degree[i]<2]
+              and i.startswith("OA_W") and i not in blocked and i not in expanded_set and degree[i]<2
+              and not hold_for_review(n,target_domain,worker_id,"snapshot")]
     seeds = [doi for doi in EXTRA_SEEDS.get(target_domain,[]) if doi not in expanded_set
              and known.get(doi.lower()) not in nodes_by_id]
     candidates = []
@@ -381,6 +432,8 @@ def run_one_batch(
         fnode = work_to_node(fw, target_domain, worker_id)
         if not fnode or (fnode["id"] not in nodes_by_id and fnode["cited_by_count"] < (30 if fnode["year"] >= 2023 else min_cites)):
             continue
+        if hold_for_review(fnode,target_domain,worker_id,"seed",topic=fw.get("primary_topic")):
+            continue
         if fnode["id"] not in nodes_by_id and fnode["id"] not in new_nodes:
             new_nodes[fnode["id"]] = fnode
         refs = (fw.get("referenced_works") or [])[:25]
@@ -405,6 +458,9 @@ def run_one_batch(
                 continue
             min_bar = 30 if rn["year"] >= 2023 else min_cites
             if rn["cited_by_count"] < min_bar:
+                continue
+            if rn["id"] not in nodes_by_id and hold_for_review(
+                    rn,target_domain,worker_id,"reference",fnode["id"],rw.get("primary_topic")):
                 continue
             fetched_refs.append(rn)
             if len(fetched_refs) >= top_k * 2:

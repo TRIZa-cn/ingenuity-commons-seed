@@ -12,6 +12,9 @@
 .tic a:hover{text-decoration:underline}
 .tic svg{flex:0 0 auto;vertical-align:middle}
 .tic .tc-head,.tic .tc-brand,.tic .tc-tools,.tic .tc-titleline,.tic .tc-leg,.tic .tc-action,.tic .tc-titlebox,.tic .tc-foot,.tic .tc-modelabel,.tic .tc-foot span,.tic .tc-phead,.tic .tc-sort,.tic .tc-rowmeta,.tic .tc-mini,.tic .tc-opt span,.tic .tc-tip>div,.tic .tc-links,.tic .tc-pages,.tic .tc-range{display:flex;align-items:center;gap:10px}
+.tic .tc-dispute{flex:none;display:flex;align-items:center;justify-content:center;gap:14px;padding:5px 10px;background:#102638;color:#bbd4e1;font-size:13px}
+.tic .tic-dispute{display:inline-flex;align-items:center;justify-content:center;min-height:34px;color:#082d37;background:#6ee7d5;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;padding:0 15px}
+@media(max-width:540px){.tic .tc-dispute span{display:none}.tic .tic-dispute{min-height:44px;width:100%}}
 .tic .tc-head{height:68px;flex:none;border-bottom:1px solid var(--line);background:#0c1525;padding:0 var(--pad);justify-content:space-between;gap:20px}
 .tic .tc-brand{flex:none;gap:11px}
 .tic .tc-brand strong{font-size:18px;font-weight:650;letter-spacing:2.6px;line-height:1.45;display:block}
@@ -251,6 +254,7 @@ function setup(el,init){
  el.innerHTML=`<header class="tc-head"><div class="tc-brand">${mark}<div><strong>倕思薪火</strong><small>INGENUITY COMMONS</small></div></div>
 <div class="tc-modelabel">${icon(icons[mode],18)}${modes[mode]}</div>
  <div class="tc-tools"><a class="soft" href="river-cyber.html">安全星河</a>${btn('search',icon('search',17)+'<span>搜索论文、作者</span><kbd>/</kbd>','tc-search','aria-label="搜索论文、作者"')}${ib('info','info','读图说明')}</div></header>
+ <div class="tc-dispute"><span>核对原文，补充一条证据</span><a class="tic-dispute" href="https://triza.cn/tic/#dispute">帮忙解决一条学术分歧</a></div>
  <div class="tc-top"></div><div class="tc-area"></div><div class="tc-lower"></div>
  <footer class="tc-foot"></footer><div class="tc-popup" hidden></div><div class="tc-shade" hidden></div><aside class="tc-panel" hidden aria-label="文献资料"></aside><div class="tc-tip" hidden></div>`;
  const area=Q('.tc-area'),top=Q('.tc-top'),lower=Q('.tc-lower'),pop=Q('.tc-popup'),panel=Q('.tc-panel'),shade=Q('.tc-shade'),tipBox=Q('.tc-tip');

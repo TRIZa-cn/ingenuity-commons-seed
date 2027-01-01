@@ -35,6 +35,7 @@
   .mini-btn { padding: 2px 8px; font-size: 11px; border-radius: 4px; border: 1px solid #334155; background: #1e293b; color: #38bdf8; cursor: pointer; }
   .mini-btn:hover { background: #0284c7; color: #fff; }
   .cta-pill { background: linear-gradient(90deg, #0284c7, #0d9488) !important; color: #fff !important; border: none !important; font-weight: 600; }
+  .controls .tic-dispute{display:inline-flex;align-items:center;justify-content:center;gap:7px;background:#6ee7d5;color:#062f35;border-radius:8px;font-size:14px;font-weight:700;text-decoration:none;padding:7px 13px;min-height:34px}.tic-dispute:hover{filter:brightness(1.09)}
   .cta-pill:hover { filter: brightness(1.12); }
   .modal-backdrop { display: none; position: fixed; inset: 0; background: rgba(2,6,23,0.78); z-index: 999; align-items: center; justify-content: center; padding: 20px; }
   .modal-backdrop.open { display: flex; }
@@ -89,6 +90,7 @@
   .mobile-tools { display:none }
   @media (max-width: 760px) {
     .controls .cta-pill:last-child { order:-2 }
+    .controls .tic-dispute{order:-3;min-height:44px}
     .tool-grid { grid-template-columns:minmax(0,1fr) }
     #worker-public { overflow-wrap:anywhere }
     *, *::before, *::after { box-sizing:border-box }
@@ -129,6 +131,7 @@
   </div>
   <div class="controls">
     <a href="river-cyber.html" style="color:#0f766e">安全星河</a>
+    <a class="tic-dispute" href="https://triza.cn/tic/#dispute">帮忙解决一条学术分歧</a>
     <a href="https://triza.cn/tic/" style="color:#0f766e">任务认领</a>
     <a href="river.html" style="display:inline-flex;align-items:center;gap:5px;padding:5px 11px;border-radius:6px;background:linear-gradient(90deg,#0f766e,#0284c7);color:#fff;font-size:12px;font-weight:600;text-decoration:none;box-shadow:0 0 12px rgba(82,236,207,0.35)" title="切换安淇设计的「人类思想的历史长河 · 演进脉络」星河视图">🌌 演进脉络（星河视图）</a>
     <select id="domainFilter" title="按学科领域筛选"><option value="ALL">全部学科领域</option></select>

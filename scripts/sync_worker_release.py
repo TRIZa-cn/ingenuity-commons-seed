@@ -1,6 +1,6 @@
 """Single release gate for website mirrors, generated explorer, recruitment and README."""
 from pathlib import Path
-import argparse,hashlib,json,re,io,zipfile,urllib.request
+import base64,argparse,hashlib,json,re,io,zipfile,urllib.request
 root=Path(__file__).resolve().parents[1]
 def check(ok,reason):
     if not ok:raise ValueError(reason)
@@ -65,6 +65,11 @@ def run():
     manifest=root/'docs/worker-release.json'
     body=json.dumps(data,ensure_ascii=False,indent=2)+'\n'
     if manifest.read_text()!=body:edits[manifest]=body
+    for f in [root/'docs/index.html']+([args.site] if args.site else []):
+        src=edits.get(f,f.read_text())
+        dst,n=re.subn(r'(<script id="worker-backup" type="application/octet-stream">)[^<]*(</script>)',lambda m:m[1]+base64.b64encode(body.encode()).decode()+m[2],src)
+        check(n==1,'missing Worker fallback')
+        if dst!=src:edits[f]=dst
     if not args.write:check(not edits,'stale release references: '+str(list(edits)))
     for f,value in edits.items():f.write_text(value)
     print('PASS',v,h,'files',len(files),'updated',len(edits))

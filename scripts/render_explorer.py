@@ -18,6 +18,7 @@ Upgrades:
 """
 
 import json
+import base64
 import hashlib
 from pathlib import Path
 import math
@@ -1290,6 +1291,7 @@ loadAtlas().catch(() => {{
   document.getElementById('inspector').textContent = '图谱加载失败。请检查 atlas_data.json 与网页是否同版，或使用单文件离线版。';
 }});
 </script>
+<script id="worker-backup" type="application/octet-stream">{base64.b64encode((Path(__file__).resolve().parents[1]/'docs/worker-release.json').read_bytes()).decode()}</script>
 <script id="worker-sync">{(Path(__file__).resolve().parent / 'worker-panel.js').read_text(encoding='utf-8')}</script>
 </body>
 </html>"""

@@ -17,7 +17,7 @@
 
 ### 论文自查即共创，记下谁贡献了什么
 
-- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.0`）**　用开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**体检已发表论文或未发表稿件（统计一致性、AI 幽灵文献、转引连错与图像取证）。未发表稿件严守零外发、勿交原稿；已发表公开论文的 `E1-auto` 候选引用关系可在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对清单并知情同意后才上传待审（参见发起人 [369 篇生涯论文 0 隐私公开自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
+- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.1`）**　用开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**体检已发表论文或未发表稿件（统计一致性、AI 幽灵文献、转引连错与图像取证）。未发表稿件严守零外发、勿交原稿；已发表公开论文的 `E1-auto` 候选引用关系可在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对清单并知情同意后才上传待审（参见发起人 [369 篇生涯论文 0 隐私公开自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
 - **外部独立双盲验证**　欢迎直接打开 [150 题跨学科方法继承匿名盲标工作台](https://triza.cn/tic/cish-gold150.html)（匿名无追踪）参与开放基准校验。
 - **团队贡献与先存证后公开（`triza-byline v1.0.2`）**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)先交 SHA-256 占位并保留本地原件与回执，成果公开并获授权后再交同一份脱敏证据，经管理员核实先后后标注首发、强化、相关或相反关系。辅助构思的 `triza-ideation` 和分析问题与矛盾的 `triza-problem-analysis` 计划后续开源。
 

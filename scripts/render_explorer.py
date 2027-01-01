@@ -488,7 +488,7 @@ def render(split=False):
       </ul>
       <h3>你可以这样参与 TIC 共建（自查即共创 · 零门槛）</h3>
       <ol>
-        <li><b>论文离线自查即共创（推荐学者与课题组 · <code>triza-paper-audit v1.3.0</code>）</b>：在自己电脑 <b>100% 离线</b>体检已发表论文与未发表草稿（统计一致性、AI 幽灵文献、转引连错与图像取证；<b>未发表原稿零外发</b>）。对已发表论文定位出的公开 <code>E1-auto</code> 候选引用边，经您逐条查看知情清单并明确同意后一键推送至 <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC 交件页</a>，顺手在人类思想星河中标定自己团队的坐标（参见发起人 <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369 篇生涯论文 0 隐私公开自查报告 →</a>）。</li>
+        <li><b>论文离线自查即共创（推荐学者与课题组 · <code>triza-paper-audit v1.3.1</code>）</b>：在自己电脑 <b>100% 离线</b>体检已发表论文与未发表草稿（统计一致性、AI 幽灵文献、转引连错与图像取证；<b>未发表原稿零外发</b>）。对已发表论文定位出的公开 <code>E1-auto</code> 候选引用边，经您逐条查看知情清单并明确同意后一键推送至 <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC 交件页</a>，顺手在人类思想星河中标定自己团队的坐标（参见发起人 <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369 篇生涯论文 0 隐私公开自查报告 →</a>）。</li>
         <li><b>零代码 3 分钟网页人工核查与外部双盲验证</b>：直接打开 <a href="https://triza.cn/tic/#review" target="_blank">论文核查台</a> / <a href="https://triza.cn/tic/#dispute" target="_blank">学术分歧复核</a> 裁决高价值方法继承边，或匿名参与 <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150 题跨学科方法继承外部双盲验证工作台</a>（不收姓名与 IP；阴性证伪与纠错同等甚至加权记功）。</li>
         <li><b>1 分钟轻量包自动扩图（<code>TIC-Worker-RC2.8.zip</code>）</b>：免注册免 Git，两下回车或交由本机 AI Agent 按十大学科缺口补充 <code>E0</code> 候选节点，并在 <a href="https://triza.cn/tic/#upload" target="_blank">官网交件页</a> 拿加密回执。</li>
         <li><b>先存证后公开 &amp; Git PR 进阶共创（<code>triza-byline v1.0.2</code>）</b>：未发表阶段性成果支持在 <a href="https://triza.cn/tic/#ideas" target="_blank">贡献存证页</a> <b>先交 SHA-256 占位、公开后再核验（Commit-Now, Reveal-Later）</b>，所有核验补正按 Append-Only 永久留痕署名。</li>
@@ -518,7 +518,7 @@ def render(split=False):
       </ul>
       <h3>How You Can Contribute (Self-Audit as Co-Creation)</h3>
       <ol>
-        <li><b>Self-Audit Your Papers Locally &amp; Co-Create (<code>triza-paper-audit v1.3.0</code>)</b>: Audit published papers or unpublished drafts <b>100% offline</b> for statistical consistency, AI ghost references, citation error propagation, and image forensics (<b>zero upload of unpublished drafts</b>). After reviewing an itemized zero-PII consent list, optionally submit public <code>E1-auto</code> edges from published papers to <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC</a>—see our founder's <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369-paper zero-PII public self-audit benchmark →</a>.</li>
+        <li><b>Self-Audit Your Papers Locally &amp; Co-Create (<code>triza-paper-audit v1.3.1</code>)</b>: Audit published papers or unpublished drafts <b>100% offline</b> for statistical consistency, AI ghost references, citation error propagation, and image forensics (<b>zero upload of unpublished drafts</b>). After reviewing an itemized zero-PII consent list, optionally submit public <code>E1-auto</code> edges from published papers to <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC</a>—see our founder's <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369-paper zero-PII public self-audit benchmark →</a>.</li>
         <li><b>3-Min Web Review &amp; External Dual-Blind Validation</b>: Adjudicate high-value edges or disputes directly at <a href="https://triza.cn/tic/#review" target="_blank">triza.cn/tic</a>, or join the anonymous <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150-edge external blind benchmark workbench</a> (no name, email, or IP recorded; falsification carries equal/bonus credit).</li>
         <li><b>1-Min Balanced Expansion (<code>TIC-Worker-RC2.8.zip</code>)</b>: Zero-signup worker expanding all ten disciplines with local claim receipts and read-only OpenAlex lookups.</li>
         <li><b>Commit-Now, Reveal-Later &amp; Append-Only PRs (<code>triza-byline v1.0.2</code>)</b>: Pre-publication teams can anchor a SHA-256 commitment at <a href="https://triza.cn/tic/#ideas" target="_blank">triza.cn/tic/#ideas</a> and reveal verified provenance only after public release.</li>
@@ -539,7 +539,7 @@ def render(split=False):
       <h2>🧰 倕思薪火 (TIC) 工具下载与 3 步参与指南</h2>
       <button class="modal-close" onclick="closeModal('toolsModal')">✕ 关闭</button>
     </div>
-    <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a> 或参与 <a href="https://triza.cn/tic/cish-gold150.html" target="_blank" rel="noopener">150 题匿名外部双盲验证</a>，无需安装；也推荐先用 <code>triza-paper-audit v1.3.0</code> <b>本地离线自查自己论文并顺手共创</b>。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证或未发表原稿。</p>
+    <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a> 或参与 <a href="https://triza.cn/tic/cish-gold150.html" target="_blank" rel="noopener">150 题匿名外部双盲验证</a>，无需安装；也推荐先用 <code>triza-paper-audit v1.3.1</code> <b>本地离线自查自己论文并顺手共创</b>。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证或未发表原稿。</p>
     <div class="tool-grid">
       <div class="tool-card" style="border-color:rgba(16,185,129,0.55);background:rgba(16,185,129,0.08)">
 <div id="worker-public"><small>内置核验版</small> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md">志愿者招募令</a> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/GRADUATE_SCHOOL_INITIATIVE_TIC.md">教师与学生倡议书</a><details><summary>展开转发文案 · 志愿者 / 课堂</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details></div>
@@ -554,9 +554,9 @@ def render(split=False):
         <a href="https://triza.cn/app/#downloads" target="_blank">前往 triza.cn/app/#downloads →</a>
       </div>
       <div class="tool-card">
-        <b>3. triza-paper-audit v1.3.0 &amp; triza-byline v1.0.2（自查即共创 · 离线审计）</b>
+        <b>3. triza-paper-audit v1.3.1 &amp; triza-byline v1.0.2（自查即共创 · 离线审计）</b>
         <div class="sub">Apache-2.0 · 100% 本地离线体检论文（statcheck / GRIM / Carlisle / AI 幽灵文献 / 转引连错复制 / 图像取证），已发表论文公开 <code>E1-auto</code> 边经知情同意一键推送 TIC；搭配 Byline 记录人机二维贡献。</div>
-        <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank" rel="noopener">triza-paper-audit v1.3.0 →</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank" rel="noopener">369 篇 0 隐私自查示范 →</a><br/>
+        <a href="https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1" target="_blank" rel="noopener">triza-paper-audit v1.3.1 →</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank" rel="noopener">369 篇 0 隐私自查示范 →</a><br/>
         <a href="https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip" target="_blank" rel="noopener">Byline 1.0.2 · GitHub</a> · <a href="https://triza.cn/app/#downloads" target="_blank" rel="noopener">官网下载中心</a>
       </div>
       <div class="tool-card">

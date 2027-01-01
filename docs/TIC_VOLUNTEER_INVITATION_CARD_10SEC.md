@@ -15,7 +15,7 @@
 
 ### 论文自查即共创，记下谁贡献了什么
 
-- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.0`）**　用永久开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**体检已发表论文或未发表草稿（覆盖统计一致性、AI 幽灵文献、转引连错复制与图像取证）。未发表稿件严格零外发、请勿交原稿；已发表论文自动定位的公开 `E1-auto` 候选引用边，在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对知情清单并明确同意后才上传待审，顺手为自己与课题组在人类思想星河中标定位置（参见发起人 [369 篇生涯论文 0 隐私公开自查示范报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)：0 撤稿、0 幽灵文献、产出 1,135 条公开 `E1-auto` 候选边）。
+- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.1`）**　用永久开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**体检已发表论文或未发表草稿（覆盖统计一致性、AI 幽灵文献、转引连错复制与图像取证）。未发表稿件严格零外发、请勿交原稿；已发表论文自动定位的公开 `E1-auto` 候选引用边，在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对知情清单并明确同意后才上传待审，顺手为自己与课题组在人类思想星河中标定位置（参见发起人 [369 篇生涯论文 0 隐私公开自查示范报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)：0 撤稿、0 幽灵文献、产出 1,135 条公开 `E1-auto` 候选边）。
 - **外部独立双盲验证（150 题基准）**　欢迎高校学者与研究生打开 [150 题跨学科方法继承匿名盲标工作台](https://triza.cn/tic/cish-gold150.html)（不填姓名邮箱、不记 IP，自选随机代号提交），独立校验“方法继承 vs 背景引用”金标准。
 - **团队贡献与先存证后公开（`triza-byline v1.0.2`）**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)先交 SHA-256 占位、留存本地原件与回执，成果公开并获授权后再交同一份脱敏证据，经管理员核实先后后标注首发、强化、相关或相反关系。辅助构思的 `triza-ideation` 和分析问题与矛盾的 `triza-problem-analysis` 计划后续开源。
 
@@ -46,8 +46,8 @@
 
 ## 三、三种零门槛参与方式
 
-### 方式 1：自查即共创 · 100% 本地离线体检论文并顺手标定思想坐标（`triza-paper-audit v1.3.0` · 推荐学者与课题组）
-1. **获取工具**：开源直链 `https://github.com/TRIZa-cn/triza-paper-audit`（Apache-2.0，亦可在 `https://triza.cn/app/#downloads` 下载），先看发起人自查公开范例：[369 篇生涯论文 0 隐私深度自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)；
+### 方式 1：自查即共创 · 100% 本地离线体检论文并顺手标定思想坐标（`triza-paper-audit v1.3.1` · 推荐学者与课题组）
+1. **获取工具**：开源直链 `https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1`（Apache-2.0，亦可在 `https://triza.cn/app/#downloads` 下载），先看发起人自查公开范例：[369 篇生涯论文 0 隐私深度自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)；
 2. **本机离线排雷**：在自己电脑 100% 离线核查已发表论文或未发表草稿的统计一致性（`statcheck` / `GRIM` / `GRIMMER` / `Carlisle`）、AI 幽灵文献、转引连错复制与图像取证；**未发表原稿严格留在本地，零外发**；
 3. **逐条知情同意再共创**：仅对**已公开发表论文**的脱敏公开书目与全文定位 `E1-auto` 候选引用边，在本地确认零隐私清单并由本人明确同意后，上传至 **https://triza.cn/tic/#paper-audit** 进入 TIC 主干网待审，顺手将自己的研究脉络嵌入人类思想星河。
 
@@ -92,8 +92,8 @@
 > 趁着 2026→2027 跨年第一周（至 **2027 年 1 月 6 日**），我们邀请全球学者、工程师与同学一起“自查排雷 + 开源共创”，齐心向三层目标推进：**100,000 候选谱系节点（E0）**、**10,000+ 全文方法证据边（E1-t）**、**1,000+ 双盲人工基石边（E2，阴性证伪同等加权记功）**。
 >
 > **免注册、0 费用、零隐私泄露，任选一种方式即可立刻参与**：
-> 1. **自查即共创（推荐高校教师与课题组 · `triza-paper-audit v1.3.0`）**：
->    - 开源地址：`https://github.com/TRIZa-cn/triza-paper-audit`（Apache-2.0，100% 本地离线审计统计一致性、AI 幽灵文献、转引连错与图像取证；**未发表原稿严格零外发**）。对**已发表论文**的公开引用边，在 `https://triza.cn/tic/#paper-audit` 逐条预览并知情同意后才上传待审，顺手为自己定位人类思想星河坐标。
+> 1. **自查即共创（推荐高校教师与课题组 · `triza-paper-audit v1.3.1`）**：
+>    - 开源地址：`https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1`（Apache-2.0，100% 本地离线审计统计一致性、AI 幽灵文献、转引连错与图像取证；**未发表原稿严格零外发**）。对**已发表论文**的公开引用边，在 `https://triza.cn/tic/#paper-audit` 逐条预览并知情同意后才上传待审，顺手为自己定位人类思想星河坐标。
 > 2. **零代码 3 分钟（手机 / 网页人工核查与双盲验证）**：
 >    - 打开 `https://triza.cn/tic/` 认领 **一题分歧或一组常规人工复核**，或匿名参与 **150 题跨学科方法继承双盲验证**（`https://triza.cn/tic/cish-gold150.html`，不收姓名邮箱）。
 > 3. **极速 1 分钟（电脑 / AI Agent 自动扩图 · RC2.8 最新版）**：
@@ -106,7 +106,7 @@
 ### 话术 B：高校研究生课程试点同学（离线自查 + 文献精读复核）
 
 > 同学们：本次《文献精读 / 科研方法论》课程实践接入永久开源的 **「倕思薪火（TIC）」人类思想谱系计划**（在线全图：`https://triza-cn.github.io/ingenuity-commons-seed/`）。
-> 1. **先做论文离线自查（`triza-paper-audit v1.3.0`）**：可用 `https://github.com/TRIZa-cn/triza-paper-audit` 在自己电脑离线核查文献的统计一致性、幽灵文献与转引错误（**未发表作业/稿件严格留在本地，切勿外传原稿**）；已发表公开论文的引用关系在 `https://triza.cn/tic/#paper-audit` 逐条预览并知情同意后才可提交。
+> 1. **先做论文离线自查（`triza-paper-audit v1.3.1`）**：可用 `https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1` 在自己电脑离线核查文献的统计一致性、幽灵文献与转引错误（**未发表作业/稿件严格留在本地，切勿外传原稿**）；已发表公开论文的引用关系在 `https://triza.cn/tic/#paper-audit` 逐条预览并知情同意后才可提交。
 > 2. **完成原文精读复核**：请直接打开 `https://triza.cn/tic/` 认领本学科一题分歧或一组常规复核任务（或匿名参与 `https://triza.cn/tic/cish-gold150.html` 150 题双盲验证，亦可选下载 `TIC-Worker-RC2.8.zip` 产出候选后自行原文精读），重点核查 **原文方法继承 vs 纯背景引用**（证伪与阴性结果同等加分）。
 > 3. **学术规范与存证**：请使用匿名代号并私密备份本机 `~/.tic-volunteer/claims/` 凭证，切勿上传实名信息或编造 DOI；团队原创贡献可用 `triza-byline` 在 `https://triza.cn/tic/#ideas` 先交 SHA-256 占位、公开后再核验署名。
 

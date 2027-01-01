@@ -1058,38 +1058,60 @@ loadAtlas().catch(() => {
   document.getElementById('inspector').textContent = '图谱加载失败。请检查 atlas_data.json 与网页是否同版，或使用单文件离线版。';
 });
 </script>
-<script id="worker-sync">// Public data only. Never evaluate remote HTML, scripts or links.
+<script id="worker-backup" type="application/octet-stream">ewogICJzY2hlbWEiOiAidGljLndvcmtlci5yZWxlYXNlLnYxIiwKICAiY2hhbm5lbCI6ICJyZWNvbW1lbmRlZCIsCiAgInZlcnNpb24iOiAiUkMyLjgiLAogICJzaGEyNTYiOiAiZWU2Y2YzMjI1NGY4NTcwYTlhOTc4ODE0OGE2Zjc1ZjBjYmUyOTIwMTNkMWFkZmQ5MzM0ZTYxNmYxY2FjZTcyYiIsCiAgIm5vZGVzIjogNjQ4MywKICAiZWRnZXMiOiA4Mzc1LAogICJjYXJkcyI6IFsKICAgICLjgJDot6jlubTlvIDmupDlhbHliJsgwrcgNyDlpKnpvZDlv4PmiorigJzkurrnsbvmgJ3mg7PosLHns7vigJ3mjqjlkJEgMTAwLDAwMCDoioLngrnvvIHjgJFcblxu6L+H5Y67IDcyIOWwj+aXtu+8jOaIkeS7rOWSjOmmluaJuemrmOagoeW/l+aEv+iAheS7jumbtui3kemAmuS6huW8gOaUvuenkeWtpuWfuuehgOiuvuaWvSDjgIzlgJXmgJ3olqrngavvvIhUSUPvvInjgI3vvIzlhajlm77liJrot6jov4cgOCw2MzMg6IqC54K5IC8gMTEsNTE2IOW8leeUqOi+ue+8iOimhuebliAxMCDlpKfln7rnoYDkuI7kuqTlj4nlrabnp5HvvIzlnKjnur/mmJ/msrPvvJpodHRwczovL3RyaXphLmNuL3RpYy/vvInjgIJcblxu6LaB552AIDIwMjbihpIyMDI3IOi3qOW5tOesrOS4gOWRqO+8iOiHsyAyMDI3IOW5tCAxIOaciCA2IOaXpe+8ie+8jOaIkeS7rOWPkei1tyA3IOWkqeW8gOa6kOiBlOWQiOWGsuWIuu+8jOWIhuaJueaxh+iBmuWFqOeQg+W/l+aEv+iAhem9kOW/g+aMkeaImOaWsOW5tOmmlueJiOmHjOeoi+eike+8mlxuLSAxMDAsMDAwIOW8gOaUvuWAmemAieiwseezu+iKgueCue+8iEUw77yJ4oCU4oCUMTAg5aSn5Z+656GA5LiO5Lqk5Y+J5a2m56eR5YWo5pmv5bqV55uYXG4tIDEwLDAwMCsg5YWo5paH5pa55rOV57un5om/6K+B5o2u6L6577yIRTEtdO+8ieKAlOKAlOWJpeemu+KAnOepuuW/g+ekvOiKguW8leeUqOKAne+8jOi/mOWOn+ecn+WunuaKgOacr+ihgOiEiVxuLSAxLDAwMCsg5Y+M55uy5Lq65bel5aSN5qC45Z+655+z6L6577yIRTLvvInigJTigJTlkKvpmLTmgKfnu5PmnpzkuI7mnInmlYjmjJHplJnvvIzlkIznrYnliqDmnYPorrDlhaUgQnlsaW5lIOi0oeeMruWPsOi0plxuXG7lhY0gR2l0SHVi44CB5YWN5rOo5YaM55m75b2V44CBMCDotLnnlKjvvIzku7vpgInkuIDnp43mlrnlvI/ljbPlj6/nq4vliLvlj4LkuI7vvJpcbjEuIOaegemAnyAxIOWIhumSn++8iOeUteiEkSAvIEFJIEFnZW50IOiHquWKqOaJqeWbviDCtyBSQzIuOCDmnIDmlrDniYjvvInvvJpcbiAgIC0g6L276YeP5YyF55u06ZO+77yaaHR0cHM6Ly90cml6YS5jbi90aWMvVElDLVdvcmtlci1SQzIuOC56aXBcbiAgIC0g5a6Y5pa55pW05YyFIFNIQS0yNTbvvJplZTZjZjMyMjU0Zjg1NzBhOWE5Nzg4MTQ4YTZmNzVmMGNiZTI5MjAxM2QxYWRmZDkzMzRlNjE2ZjFjYWNlNzJiXG4gICAtIOino+WOi+WQjiBXaW5kb3dzIOebtOaOpeWPjOWHuyBydW4uYmF0IOaMieS4pOasoeWbnui9pu+8iOaIluaKiumTvuaOpeOAgeagoemqjOeggeWPkee7meS9oOeahCBBSSDliqnmiYvot5EgcHl0aG9uIC1CIHJ1bi5weSAtLWF1dG/vvInvvJvlrozmiJDlkI7ku4XlsIbnlJ/miJDnmoQgVElDLSouemlwIOS4iuS8oOiHsyBodHRwczovL3RyaXphLmNuL3RpYy8jdXBsb2FkIOaLv+WKoOWvhuWbnuaJp+WNs+WPr++8iOacrOWcsCB+Ly50aWMtdm9sdW50ZWVyL2NsYWltcy8g5Yet6K+B6K+355WZ5aW95YiH5Yu/5aSW5Lyg77yJ44CCXG4yLiDpm7bku6PnoIEgMyDliIbpkp/vvIjmiYvmnLogLyDnvZHpobXkurrlt6XlpI3moLjvvInvvJpcbiAgIC0g55u05o6l5omT5byAIGh0dHBzOi8vdHJpemEuY24vdGljLyDorqTpooYg5LiA6aKY5YiG5q2n5oiW5LiA57uE5bi46KeE5Lq65bel5aSN5qC477yM5oyJ6aKY5ZCNL+W5tOS7vS9ET0kg55So5Lq657G75LiT5Lia5Yik5pat5pu/56eR5a2m5Y+y5oqK5YWz77yI5aGr5Yy/5ZCN5Luj5Y+377yM5pSv5oyB6YOo5YiG5o+Q5Lqk5LiO6I2J56i/6Ieq5Yqo5L+d5a2Y77yJ44CCXG5cbuiuuuaWh+WuoeiuoeWPr+eUqCB0cml6YS1wYXBlci1hdWRpdO+8jOacquWPkeihqOeov+S7tuWPquWcqOacrOWcsOemu+e6v+iHquafpeOAguWFrOW8gOW8leeUqOWFs+ezu+WcqCBodHRwczovL3RyaXphLmNuL3RpYy8jcGFwZXItYXVkaXQg6aKE6KeI5bm25ZCM5oSP5ZCO5omN5Lqk5Lu244CC5Zui6Zif5Y+v6K6w5b2V5oiQ5ZGY5ZKMIEFnZW50IOeahOaPkOWHuuOAgeaJqeWxleOAgemqjOivgeOAgei0qOeWkeS4juivgeS8qu+8jOWcqCBodHRwczovL3RyaXphLmNuL3RpYy8jaWRlYXMg5YWI5LqkIFNIQS0yNTbvvIzlj5HooajlkI7lho3kuqTljp/or4Hmja7vvIznrqHnkIblkZjmoLjpqozlubbmoIfms6jpppblj5HjgIHlvLrljJbjgIHnm7jlhbPmiJbnm7jlj43lhbPns7vjgIJcblxu5LiA5Liq5Lq66LWw5b6X5b+r77yM5LiA576k5Lq65omN6IO954K55Lqu5pW054mH5Lq657G75paH5piO5pif5rKz44CC5qyi6L+O55u05o6l5LiK5omL5bm25oqK5L2g55qE5Zue5omn5YmNIDgg5L2N5oiW5Lu75L2V5L2T6aqM5ZCQ5qe95Y+R57uZ5oiR77yM5LiA6LW35omT56Oo5paw5bm06aaW54mI5byA5pS+6LCx57O777yBIiwKICAgICLorrrmloflrqHorqHlj6/nlKggdHJpemEtcGFwZXItYXVkaXTvvIzmnKrlj5HooajnqL/ku7blj6rlnKjmnKzlnLDnprvnur/oh6rmn6XjgILlhazlvIDlvJXnlKjlhbPns7vlnKggaHR0cHM6Ly90cml6YS5jbi90aWMvI3BhcGVyLWF1ZGl0IOmihOiniOW5tuWQjOaEj+WQjuaJjeS6pOS7tuOAguWboumYn+WPr+iusOW9leaIkOWRmOWSjCBBZ2VudCDnmoTmj5Dlh7rjgIHmianlsZXjgIHpqozor4HjgIHotKjnlpHkuI7or4HkvKrvvIzlnKggaHR0cHM6Ly90cml6YS5jbi90aWMvI2lkZWFzIOWFiOS6pCBTSEEtMjU277yM5Y+R6KGo5ZCO5YaN5Lqk5Y6f6K+B5o2u77yM566h55CG5ZGY5qC46aqM5bm25qCH5rOo6aaW5Y+R44CB5by65YyW44CB55u45YWz5oiW55u45Y+N5YWz57O744CCXG5cbuWQjOWtpuS7rO+8muacrOasoeOAiuaWh+eMrueyvuivuyAvIOenkeeglOaWueazleiuuuOAi+ivvueoi+Wunui3teaOpeWFpeawuOS5heW8gOa6kOeahCDjgIzlgJXmgJ3olqrngavvvIhUSUPvvInjgI3kurrnsbvmgJ3mg7PosLHns7vorqHliJLjgILor7fnm7TmjqXmiZPlvIAgaHR0cHM6Ly90cml6YS5jbi90aWMvIOiupOmihuacrOWtpuenkSDkuIDpopjliIbmrafmiJbkuIDnu4TluLjop4TlpI3moLjku7vliqHvvIjmiJbkuIvovb0gVElDLVdvcmtlci1SQzIuOC56aXAg5Lqn5Ye65YCZ6YCJ5ZCO6Ieq6KGM5Y6f5paH57K+6K+777yJ77yM6YeN54K55qC45p+lIOWOn+aWh+aWueazlee7p+aJvyB2cyDnuq/og4zmma/lvJXnlKjvvIjlkKvor4HkvKrkuI7pmLTmgKfnu5PmnpzlkIznrYnliqDliIbvvInjgILor7fkvb/nlKjljL/lkI3ku6Plj7fjgIHnp4Hlr4blpIfku73mnKzmnLogfi8udGljLXZvbHVudGVlci9jbGFpbXMvIOiupOmihuWHreivge+8jOWIh+WLv+S4iuS8oOWunuWQjeS/oeaBr+aIlue8lumAoCBET0njgIIiCiAgXQp9Cg==</script>
+<script id="worker-sync">// Some embedded browsers do not implement AbortSignal.timeout.
+async function workerFetch(url,ms){
+  const controller=typeof AbortController==='function'?new AbortController():null;
+  let timer;
+  try{
+    return await Promise.race([
+      fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',...(controller?{signal:controller.signal}:{})}),
+      new Promise((_,reject)=>{timer=setTimeout(()=>{reject(Error('timeout'));if(controller)controller.abort()},ms)})
+    ]);
+  }finally{clearTimeout(timer)}
+}
+// Public data only. Never evaluate remote HTML, scripts or links.
 (() => {
   const panel=document.querySelector('#worker-public');
   if(!panel || location.protocol!=='https:') return;
   const base='https://triza-cn.github.io/ingenuity-commons-seed/';
+  const mirror=location.hostname==='triza.cn';
   const read=async (path,max)=>{
-    const r=await fetch(base+path,{credentials:'omit',referrerPolicy:'no-referrer',
-      redirect:'error',cache:'no-store',signal:AbortSignal.timeout(6000)});
-    if(!r.ok) throw Error('release unavailable');
+    const r=await workerFetch(path,5500);
+    if(!r.ok)throw Error('HTTP '+r.status);
     const s=await r.text();
     if(s.length>max)throw Error('oversize');
     return s;
   };
-  async function refresh(){
-    const m=JSON.parse(await read('worker-release.json',32000));
+  async function refresh(local=false){
+    const m=local?JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(document.getElementById('worker-backup').textContent),c=>c.charCodeAt(0)))):JSON.parse(await read(base+'worker-release.json',32000));
     const v=m.version,h=m.sha256;
     if(m.schema!=='tic.worker.release.v1'||m.channel!=='recommended'||
        !/^RC[0-9]{1,4}(?:\.[0-9]{1,4}){1,2}$/.test(v)||!/^[a-f0-9]{64}$/.test(h)||
        !Array.isArray(m.cards)||m.cards.length!==2||!m.cards.every(c=>typeof c==='string'&&c.length>10))throw Error('bad release');
     const name='TIC-Worker-'+v+'.zip';
-    const sum=await read('downloads/'+name+'.sha256',256);
+    const url=(mirror?'/tic/':base+'downloads/')+name;
+    const sum=await read(url+'.sha256',256);
     if(sum.trim().split(/\s+/).join(' ')!==h+' '+name)throw Error('digest mismatch');
-    const url=base+'downloads/'+name;
+
     panel.dataset.digest=h;
     document.querySelectorAll('[data-worker-version]').forEach(e=>e.textContent=v);
     document.querySelectorAll('[data-worker-hash]').forEach(e=>e.textContent=h);
     document.querySelectorAll('[data-worker-zip]').forEach(e=>e.href=url);
     document.querySelectorAll('[data-worker-sum]').forEach(e=>e.href=url+'.sha256');
     panel.querySelectorAll('pre').forEach((e,i)=>e.textContent=m.cards[i]);
-    panel.querySelector('small').textContent='已同步公开仓库 · '+v;
+    panel.querySelector('small').textContent=(local?'已核验官网镜像 · ':'已同步公开仓库 · ')+v;
   }
-  const update=()=>refresh().catch(()=>panel.querySelector('small').textContent='公开源暂不可用，保留已核验版本');
+  const update=async()=>{
+    try{await refresh()}
+    catch(e){
+      if(mirror){
+        try{await refresh(true);return}
+        catch(err){panel.querySelector('small').textContent='官网镜像校验失败 · '+err.message;return}
+      }
+      panel.querySelector('small').textContent='公开源暂不可用，保留已核验版本'
+    }
+  };
   update();
   window.addEventListener('pageshow',e=>{if(e.persisted)update()});
 })();
@@ -1109,7 +1131,7 @@ loadAtlas().catch(() => {
     try{
       const url=document.querySelector('[data-worker-zip]').href;
       const expected=document.querySelector('[data-worker-hash]')?.textContent||panel.dataset.digest;
-      const r=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(30000)});
+      const r=await workerFetch(url,30000);
       if(!r.ok||Number(r.headers.get('Content-Length'))>16000000)throw Error();
       const data=await r.arrayBuffer();
       const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');

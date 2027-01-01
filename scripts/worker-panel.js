@@ -1,35 +1,56 @@
+// Some embedded browsers do not implement AbortSignal.timeout.
+async function workerFetch(url,ms){
+  const controller=typeof AbortController==='function'?new AbortController():null;
+  let timer;
+  try{
+    return await Promise.race([
+      fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',cache:'no-store',...(controller?{signal:controller.signal}:{})}),
+      new Promise((_,reject)=>{timer=setTimeout(()=>{reject(Error('timeout'));if(controller)controller.abort()},ms)})
+    ]);
+  }finally{clearTimeout(timer)}
+}
 // Public data only. Never evaluate remote HTML, scripts or links.
 (() => {
   const panel=document.querySelector('#worker-public');
   if(!panel || location.protocol!=='https:') return;
   const base='https://triza-cn.github.io/ingenuity-commons-seed/';
+  const mirror=location.hostname==='triza.cn';
   const read=async (path,max)=>{
-    const r=await fetch(base+path,{credentials:'omit',referrerPolicy:'no-referrer',
-      redirect:'error',cache:'no-store',signal:AbortSignal.timeout(6000)});
-    if(!r.ok) throw Error('release unavailable');
+    const r=await workerFetch(path,5500);
+    if(!r.ok)throw Error('HTTP '+r.status);
     const s=await r.text();
     if(s.length>max)throw Error('oversize');
     return s;
   };
-  async function refresh(){
-    const m=JSON.parse(await read('worker-release.json',32000));
+  async function refresh(local=false){
+    const m=local?JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(document.getElementById('worker-backup').textContent),c=>c.charCodeAt(0)))):JSON.parse(await read(base+'worker-release.json',32000));
     const v=m.version,h=m.sha256;
     if(m.schema!=='tic.worker.release.v1'||m.channel!=='recommended'||
        !/^RC[0-9]{1,4}(?:\.[0-9]{1,4}){1,2}$/.test(v)||!/^[a-f0-9]{64}$/.test(h)||
        !Array.isArray(m.cards)||m.cards.length!==2||!m.cards.every(c=>typeof c==='string'&&c.length>10))throw Error('bad release');
     const name='TIC-Worker-'+v+'.zip';
-    const sum=await read('downloads/'+name+'.sha256',256);
+    const url=(mirror?'/tic/':base+'downloads/')+name;
+    const sum=await read(url+'.sha256',256);
     if(sum.trim().split(/\s+/).join(' ')!==h+' '+name)throw Error('digest mismatch');
-    const url=base+'downloads/'+name;
+
     panel.dataset.digest=h;
     document.querySelectorAll('[data-worker-version]').forEach(e=>e.textContent=v);
     document.querySelectorAll('[data-worker-hash]').forEach(e=>e.textContent=h);
     document.querySelectorAll('[data-worker-zip]').forEach(e=>e.href=url);
     document.querySelectorAll('[data-worker-sum]').forEach(e=>e.href=url+'.sha256');
     panel.querySelectorAll('pre').forEach((e,i)=>e.textContent=m.cards[i]);
-    panel.querySelector('small').textContent='已同步公开仓库 · '+v;
+    panel.querySelector('small').textContent=(local?'已核验官网镜像 · ':'已同步公开仓库 · ')+v;
   }
-  const update=()=>refresh().catch(()=>panel.querySelector('small').textContent='公开源暂不可用，保留已核验版本');
+  const update=async()=>{
+    try{await refresh()}
+    catch(e){
+      if(mirror){
+        try{await refresh(true);return}
+        catch(err){panel.querySelector('small').textContent='官网镜像校验失败 · '+err.message;return}
+      }
+      panel.querySelector('small').textContent='公开源暂不可用，保留已核验版本'
+    }
+  };
   update();
   window.addEventListener('pageshow',e=>{if(e.persisted)update()});
 })();
@@ -49,7 +70,7 @@
     try{
       const url=document.querySelector('[data-worker-zip]').href;
       const expected=document.querySelector('[data-worker-hash]')?.textContent||panel.dataset.digest;
-      const r=await fetch(url,{credentials:'omit',referrerPolicy:'no-referrer',redirect:'error',signal:AbortSignal.timeout(30000)});
+      const r=await workerFetch(url,30000);
       if(!r.ok||Number(r.headers.get('Content-Length'))>16000000)throw Error();
       const data=await r.arrayBuffer();
       const sum=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',data)),v=>v.toString(16).padStart(2,'0')).join('');

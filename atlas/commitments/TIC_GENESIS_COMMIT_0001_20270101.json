@@ -1,0 +1,33 @@
+{
+  "schema": "tic.commit.genesis.v1",
+  "commit_id": "TIC-GENESIS-0001",
+  "historical_note": "First message-level SHA-256 commitment witnessing TIC LineageCard (+L) Commit-Now, Reveal-Later Protocol v1.0-draft.",
+  "hash_alg": "sha256",
+  "byline_version": "1.0.2",
+  "created_utc": "2027-01-01T13:11:20Z",
+  "prev_chain_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "canonical_payload": {
+    "artifact_scope": "protocol_spec",
+    "byline_version": "1.0.2",
+    "created_utc": "2027-01-01T13:11:20Z",
+    "doc_bytes": 15832,
+    "doc_filename": "TIC_LineageCard_CommitReveal_Protocol_v1.0_20270101.md",
+    "doc_id": "TIC-RFC-0001",
+    "doc_sha256": "b741bf838dabeeab285e68b4e30ce33f8112836e6df4e0c9288ef5fe7ddfb839",
+    "intent_class": "idea_milestone",
+    "proposer": "Wenyin Liu (BUPT / Zhongguancun Laboratory)",
+    "schema": "tic.genesis_payload.v1",
+    "title": "TIC LineageCard (+L) Real-Time Trusted Timestamp & Commit-Now, Reveal-Later Protocol v1.0-draft"
+  },
+  "canonical_payload_sha256": "fd66fb60fde638d890967b962797f2024c870394edc1b71de0af4ea777b84aef",
+  "public_genesis_salt_hex": "101535be06229b19da553907f6355097d2c2db32172b214affa89d39454910b9",
+  "salted_commitment_sha256": "ee9200ef92ad3ffec9d44f284caf67ac39f7b191a53f29ac3a56b0380c4a3680",
+  "chain_hash": "85d0ee0dd13e2be7386af6015df4147b6eb26906ed1b35f89e2d44fe092eda5e",
+  "verification_formula": {
+    "step1_doc_sha256": "SHA-256(raw UTF-8 bytes of TIC_LineageCard_CommitReveal_Protocol_v1.0_20270101.md)",
+    "step2_payload_sha256": "SHA-256(canonical UTF-8 JSON of canonical_payload with sort_keys=True, separators=(',',':'))",
+    "step3_salted_commitment": "SHA-256('TIC-COMMIT-V1\\n' + canonical_payload_sha256 + '\\n' + public_genesis_salt_hex)",
+    "step4_chain_hash": "SHA-256(prev_chain_hash + '\\n' + salted_commitment_sha256 + '\\n' + byline_version)"
+  },
+  "status": "pending_cursor_and_workbuddy_review_before_dev71_implementation"
+}

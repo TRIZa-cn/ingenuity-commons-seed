@@ -85,10 +85,25 @@ def _stable_id(prefix: str, *parts: str) -> str:
     return f"{prefix}_{hashlib.sha256(raw).hexdigest()[:16]}"
 
 
-def _same_actor(a: str | None, b: str | None) -> bool:
+def _same_actor(
+    a: str | None,
+    b: str | None,
+    actor_uid_map: dict[str, str] | None = None,
+) -> bool:
+    """Exact actor identity match (never prefix-matches 8 chars!) with optional
+    cross-alias resolution via immutable actor_uid_map to block Sybil self-corroboration."""
     if not a or not b:
         return False
-    return str(a).strip().lower() == str(b).strip().lower()
+    na = str(a).strip().lower()
+    nb = str(b).strip().lower()
+    if na == nb:
+        return True
+    if actor_uid_map:
+        ua = actor_uid_map.get(na)
+        ub = actor_uid_map.get(nb)
+        if ua and ub and ua == ub:
+            return True
+    return False
 
 
 def _normalize_relation(rel: str | None) -> str:
@@ -133,6 +148,7 @@ def evaluate_node_collision(
     incoming_actor: str,
     batch_sha256: str,
     timestamp_utc: str | None = None,
+    actor_uid_map: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """
     Classify an incoming node against the canonical atlas.
@@ -164,7 +180,7 @@ def evaluate_node_collision(
         ex_dom = canonical_domain(existing.get("domain", "Unknown"))
         pair = actor_pair_label(ex_kind, inc_kind)
 
-        if _same_actor(ex_actor, incoming_actor):
+        if _same_actor(ex_actor, incoming_actor, actor_uid_map):
             return {
                 "action": "self_repeat",
                 "canonical_target_id": nid,
@@ -385,6 +401,7 @@ def evaluate_edge_collision(
     incoming_actor: str,
     batch_sha256: str,
     timestamp_utc: str | None = None,
+    actor_uid_map: dict[str, str] | None = None,
 ) -> dict[str, Any]:
     """
     Classify an incoming directed edge (source -> target) against canonical edges.
@@ -411,7 +428,7 @@ def evaluate_edge_collision(
         ex_lvl = evidence_level(ex_tier)
         ex_kind = infer_actor_kind(ex_actor, ex_tier)
         pair = actor_pair_label(ex_kind, inc_kind)
-        if _same_actor(ex_actor, incoming_actor):
+        if _same_actor(ex_actor, incoming_actor, actor_uid_map):
             return {"action": "self_repeat", "corroboration": None, "conflicts": []}
         sy = nodes_by_id.get(s, {}).get("year")
         ty = nodes_by_id.get(t, {}).get("year")
@@ -447,7 +464,7 @@ def evaluate_edge_collision(
         ex_rel = _normalize_relation(ex.get("relation"))
         pair = actor_pair_label(ex_kind, inc_kind)
 
-        if _same_actor(ex_actor, incoming_actor):
+        if _same_actor(ex_actor, incoming_actor, actor_uid_map):
             return {"action": "self_repeat", "corroboration": None, "conflicts": []}
 
         # Determine agreement vs substantive relation disagreement

@@ -40,6 +40,7 @@ ENRICHMENT_PATH = ATLAS_DIR / "conflicts" / "enrichment_candidates.jsonl"
 if __package__:
     from .tic_receipt import doi_key
     from .tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+    from .tic_identity import classify_worker_id, load_actor_uid_map
     from .tic_conflict_resolver import (
         append_dedup_jsonl,
         build_reference_indexes,
@@ -51,6 +52,7 @@ if __package__:
 else:
     from tic_receipt import doi_key
     from tic_worker import canonical_domain, slugify, DOMAIN_QUOTAS
+    from tic_identity import classify_worker_id, load_actor_uid_map
     from tic_conflict_resolver import (
         append_dedup_jsonl,
         build_reference_indexes,
@@ -73,7 +75,7 @@ def read_batch(path):
         raise ValueError("unexpected manifest fields")
     name = m["batch_file"]
     if (m["schema"] != "tic.swarm_inbox_batch.v1" or m["domain"] not in DOMAIN_QUOTAS
-            or not re.fullmatch(r"[a-z0-9][a-z0-9_-]{0,47}", worker)
+            or not classify_worker_id(worker)["valid"]
             or slugify(worker) != path.parent.name or not re.fullmatch(r"[a-zA-Z0-9_-]+[.]jsonl",name)
             or path.name != name[:-6]+".manifest.json"):
         raise ValueError("manifest scope mismatch")
@@ -164,6 +166,7 @@ def main() -> None:
     ledger_entries: list[dict] = []
 
     by_doi, by_title = build_reference_indexes(nodes_by_id)
+    actor_uid_map = load_actor_uid_map(ATLAS_DIR / "identity_bindings.jsonl")
     for mpath in manifests:
         try:
             m, pending_nodes, pending_edges = read_batch(mpath)
@@ -195,6 +198,7 @@ def main() -> None:
                 incoming_actor=worker_id,
                 batch_sha256=actual_sha,
                 timestamp_utc=now_iso,
+                actor_uid_map=actor_uid_map,
             )
             if outcome["corroboration"]:
                 corroborations.append(outcome["corroboration"])
@@ -238,6 +242,7 @@ def main() -> None:
                 incoming_actor=worker_id,
                 batch_sha256=actual_sha,
                 timestamp_utc=now_iso,
+                actor_uid_map=actor_uid_map,
             )
             if edge_outcome["corroboration"]:
                 corroborations.append(edge_outcome["corroboration"])

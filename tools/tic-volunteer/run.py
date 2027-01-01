@@ -26,6 +26,13 @@ def main():
             raise SystemExit("Checksum mismatch: "+name)
     from tic_worker import DOMAIN_QUOTAS,slugify
     from tic_return import pack
+    from tic_identity import (
+        classify_worker_id,
+        compute_seat_fingerprint,
+        generate_actor_uid,
+        generate_seat_secret,
+        generate_worker_id,
+    )
     if "--check" in sys.argv:
         print("PASS offline package verification")
         return
@@ -46,13 +53,14 @@ def main():
     previous=json.loads(profile.read_text("utf8")) if profile.exists() else {}
     if (args.upload or args.resume) and not (args.worker or previous.get('worker_id')):
         raise SystemExit("请先运行一轮本地模式以保存公开代号，或明确指定 --worker。")
-    default=previous.get("worker_id") or "v-"+secrets.token_hex(4)
+    default=previous.get("worker_id") or generate_worker_id()
     worker=args.worker
     if worker is None and not (args.auto or args.upload or args.resume):
         worker=input(f"Public ID [Enter to reuse or generate]: ")
     worker=(worker or default).strip().lower()
-    if not re.fullmatch("[a-z0-9][a-z0-9_-]{0,47}",worker):
-        raise SystemExit("Invalid ID")
+    id_check=classify_worker_id(worker)
+    if not id_check["valid"]:
+        raise SystemExit(f"Invalid ID: {id_check['reason']}")
     from tic_submit import Outbox, exclusive
     queue=Outbox(worker)
     if args.upload:
@@ -76,11 +84,24 @@ def main():
     choice=str(args.domain) if args.domain is not None else ("0" if args.auto else input("Domain number [0]: ").strip() or "0")
     if choice not in map(str,range(len(options))):
         raise SystemExit("Invalid choice")
+    dirty=False
+    if not previous.get("actor_uid"):
+        previous["actor_uid"]=generate_actor_uid()
+        dirty=True
+    if not previous.get("seat_secret"):
+        previous["seat_secret"]=generate_seat_secret()
+        dirty=True
     if previous.get("worker_id") != worker and not args.worker:
-        profile.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
         previous["worker_id"]=worker
+        previous["id_kind"]=id_check["kind"]
+        previous["seat_fingerprint"]=compute_seat_fingerprint(worker,previous["seat_secret"])
+        dirty=True
+    if dirty and not args.worker:
+        profile.parent.mkdir(parents=True,exist_ok=True,mode=0o700)
         tmp=profile.with_suffix(f".{os.getpid()}.tmp")
-        tmp.write_text(json.dumps(previous),"utf8")
+        tmp.write_text(json.dumps(previous,indent=2),"utf8")
+        try: os.chmod(tmp,0o600)
+        except OSError: pass
         os.replace(tmp,profile)
     print("Public ID:",worker, "Domain:",options[int(choice)],flush=True)
     if args.key:

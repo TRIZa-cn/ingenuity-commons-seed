@@ -12,7 +12,7 @@ def build(target):
     files["enable-upload.bat"]=b"@echo off\r\ncall \"%~dp0run.bat\" --upload on\r\n"
     files["check.bat"]=files["check.bat"].replace(b"\r\n",b"\n").replace(b"\n",b"\r\n")
     files["run.bat"]=files["run.bat"].replace(b"\r\n",b"\n").replace(b"\n",b"\r\n")
-    for name in ["scripts/tic_submit.py","scripts/tic_frontier.py","scripts/tic_worker.py","scripts/tic_receipt.py","scripts/tic_budget.py","scripts/tic_conflict_resolver.py","scripts/ecs_merge_coordinator.py","scripts/tic_return.py",
+    for name in ["scripts/tic_submit.py","scripts/tic_frontier.py","scripts/tic_worker.py","scripts/tic_receipt.py","scripts/tic_budget.py","scripts/tic_identity.py","scripts/tic_claim_identity.py","scripts/tic_conflict_resolver.py","scripts/ecs_merge_coordinator.py","scripts/tic_return.py",
                  "atlas/human_thought_atlas.json"]:
         files[name]=(root/name).read_bytes()
     snapshot="atlas/human_thought_atlas.json"

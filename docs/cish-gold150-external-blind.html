@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>TIC 150 边外部独立盲标工作台（知人不知卷·零隐私匿名版）</title>
+<title>TIC 150 边外部独立盲标工作台（知人不知卷·匿名版）</title>
 <style>
   :root { --navy:#0f172a; --blue:#1d4ed8; --sky:#0284c7; --green:#059669; --amber:#d97706; --slate:#475569; --bg:#f8fafc; --border:#cbd5e1; }
   * { box-sizing: border-box; }
@@ -53,30 +53,30 @@
 <header>
   <div>
     <h1>TIC 150 边外部独立盲标工作台（知人不知卷 · 匿名直传版）</h1>
-    <div id="progressTxt" class="sub">零隐私匿名：不采集姓名、邮箱与 IP，进度仅存本机浏览器，提交后连联系人也无法将您与逐题判读挂钩</div>
+<div id="progressTxt" class="sub">无需登录。进度和备注保存在当前浏览器，点击提交后才发送判读结果。</div>
   </div>
   <div class="controls">
     <button class="btn-muted" onclick="toggleUnlabeled()">仅看未标</button>
     <button class="btn-muted" onclick="document.getElementById('resumeFile').click()">导入继续</button>
     <input id="resumeFile" type="file" accept=".json" style="display:none" onchange="importJSON(event)"/>
-    <button class="btn-green" id="btnDirectSubmit" onclick="submitAnonymously()">匿名直传提交（知人不知卷）</button>
+    <button class="btn-green" id="btnDirectSubmit" onclick="submitAnonymously()">匿名直传提交</button>
     <button class="btn-primary" onclick="exportSignedJSON()">备用：导出脱敏 JSON</button>
   </div>
 </header>
 
 <main>
   <div class="panel" id="consentPanel">
-    <h2>第一步：零隐私匿名代号、无利益冲突自查与自愿参与确认</h2>
+    <h2>第一步：匿名代号、无利益冲突自查与自愿参与确认</h2>
     <div class="rubric">
       <b>任务简介：</b>本研究（<i>Why static citation and dependency records misrepresent ideational dynamics</i>，TIC v2.2）对 944 篇开放获取论文做全文引文溯源，邀请 <b>3–5 位非作者独立学者 / 研究生</b> 对预注册的 <b>150 条跨学科引文边</b>（3 个均衡 Block，每组 50 题 = 25 arXiv + 25 PubMed Central；全部 150 题均已缓存施引原段落并附原文链接）做盲态独立重标。<br/>
-      <b>双重盲法与零隐私承诺（知人不知卷）：</b>本页面<b>完全不含任何 E0/E1-t 算法分数或作者原标结果</b>，且<b>不采集您的真实姓名、邮箱、单位或 IP 地址</b>。提交后系统仅记录随机匿名代号与逐题判断，<b>连邀请人也无法把哪份结果对应到具体哪位老师或同学</b>。如您愿意在论文 <code>Acknowledgements</code> 中实名致谢，请另外单独在微信回复联系人（致谢名单与本匿名答卷物理隔离）。<br/>
+<b>盲标与数据说明</b>　页面不展示算法分数或作者原判。提交随机代号、学科、利益冲突分组、确认与作答时间和逐题判断。备注仅留在本机，不随提交或备用导出发送。收卷接口不保存 IP、浏览器标识或 Cookie。网络传输会使用 IP，小样本背景及时间信息仍可能有识别风险。<br/>
       <b>自愿与无利害声明：</b>本次参与 100% 自愿，可随时退出；对任何研究生或报考意向学生，<b>是否参与及任何判读结论均与课程成绩、招生考核或录取结果完全无关</b>。优先完成 <b>Block 1（50 题，约 20–30 分钟）</b>即可构成完整均衡样本，欢迎有余力时继续完成 Block 2 / 3。
     </div>
 
     <div class="grid">
       <div>
-        <label class="fld" for="fAlias">系统随机匿名代号（可留默认或自改，切勿填真名/学号）*</label>
-        <input id="fAlias" type="text" placeholder="例：Ext_Rater_7k9m2p4q" oninput="saveProfile()"/>
+        <label class="fld" for="fAlias">本机随机代号（请勿向他人分享）*</label>
+        <input id="fAlias" readonly type="text" placeholder="例：Ext_Rater_7k9m2p4q" oninput="saveProfile()"/>
       </div>
       <div>
         <label class="fld" for="fDomain">您的主要学科背景 *</label>
@@ -100,13 +100,13 @@
     </div>
 
     <div id="coiWarn" class="warn">
-      <b>透明分层说明：</b>您选择了“同课题组或有报考意向者”。请完全按学术原文如实判断——您的答卷完全匿名不可追踪，且<b>与任何招生录取或考核 100% 无关</b>。按顶刊无权力依附规范，该分层数据将作为补充敏感性对照透明分析，不会与外单位无利益冲突主验证组混算。
+      <b>透明分层说明：</b>您选择了“同课题组或有报考意向者”。请完全按学术原文如实判断——答卷以随机代号记录，且<b>与任何招生录取或考核 100% 无关</b>。按顶刊无权力依附规范，该分层数据将作为补充敏感性对照透明分析，不会与外单位无利益冲突主验证组混算。
     </div>
 
     <div class="consent-box">
       <label>
         <input id="fVoluntaryAgree" type="checkbox" onchange="saveProfile()"/>
-        <span><b>自愿参与与零隐私公开脱敏确认（必勾）：</b>我知晓本任务仅针对公开发表学术论文做引文内容标注，不采集个人隐私信息，参与完全自愿且可随时退出；我同意将本匿名代号下的逐题判读以脱敏形式（<code>Ext_Annotator_N</code>）用于开放科学基准验证与公开复现。</span>
+        <span><b>自愿参与与公开脱敏确认（必勾）：</b>我知晓本任务仅针对公开发表学术论文做引文内容标注，不要求提供姓名、单位或联系方式，参与完全自愿且可随时退出；我同意将本匿名代号下的逐题判读以脱敏形式（<code>Ext_Annotator_N</code>）用于开放科学基准验证与公开复现。</span>
       </label>
       <label>
         <input id="fBlindAgree" type="checkbox" onchange="saveProfile()"/>
@@ -199,7 +199,7 @@ function buildOrderedItems(seedKey) {
 }
 
 function loadProfileUI() {
-  if (!profile.alias) {
+  if (!/^Ext_Rater_[0-9a-hjkmnp-tv-z]{8}$/.test(profile.alias || "")) {
     profile.alias = generateRandomRaterId();
     localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
   }
@@ -220,6 +220,7 @@ function saveProfile() {
   profile.relation = document.getElementById("fRelation").value;
   profile.voluntary_agree = document.getElementById("fVoluntaryAgree").checked;
   profile.blind_agree = document.getElementById("fBlindAgree").checked;
+  if (!profile.voluntary_agree || !profile.blind_agree) delete profile.consent_utc;
   if (!profile.consent_utc && profile.voluntary_agree && profile.blind_agree) {
     profile.consent_utc = new Date().toISOString();
   }
@@ -233,10 +234,10 @@ function isProfileValid(showMsg) {
   if (!profile.alias || profile.alias.length < 3) errs.push("请填写至少 3 位匿名代号");
   if (!profile.domain) errs.push("请选择学科背景");
   if (!profile.relation) errs.push("请选择与作者关系自查");
-  if (!profile.voluntary_agree) errs.push("请勾选自愿参与与零隐私公开脱敏确认");
+  if (!profile.voluntary_agree) errs.push("请勾选自愿参与与公开脱敏确认");
   if (!profile.blind_agree) errs.push("请勾选独立盲标纪律确认");
   if (showMsg) {
-    document.getElementById("profileStatus").textContent = errs.length ? ("待完善：" + errs.join("；")) : "已通过零隐私匿名确认！";
+    document.getElementById("profileStatus").textContent = errs.length ? ("待完善：" + errs.join("；")) : "已通过匿名确认！";
     document.getElementById("profileStatus").style.color = errs.length ? "#b91c1c" : "#059669";
   }
   return errs.length === 0;
@@ -333,7 +334,7 @@ function render() {
         <button class="cbtn ${cur==='CORE_METHOD'?'active-core':''}" onclick="setLabel('${it.gold_id}','CORE_METHOD')">CORE_METHOD（实质方法继承）</button>
         <button class="cbtn ${cur==='BACKGROUND_ONLY'?'active-bg':''}" onclick="setLabel('${it.gold_id}','BACKGROUND_ONLY')">BACKGROUND_ONLY（仅背景提及）</button>
         <button class="cbtn ${cur==='AMBIGUOUS'?'active-amb':''}" onclick="setLabel('${it.gold_id}','AMBIGUOUS')">AMBIGUOUS（难以界定）</button>
-        <input class="note" placeholder="可选简短备注..." value="${esc(note)}" onchange="setNote('${it.gold_id}', this.value)"/>
+        <input class="note" placeholder="可选备注，仅本机保存，不上传、不导出" value="${esc(note)}" onchange="setNote('${it.gold_id}', this.value)"/>
       </div>`;
     root.appendChild(div);
   });
@@ -353,7 +354,7 @@ async function buildSignedPayload() {
     display_pos: it.display_pos,
     ecosystem: it.ecosystem_label,
     label: (state[it.gold_id] || {}).label || "",
-    note: (state[it.gold_id] || {}).note || "",
+    note: "",
     ts: (state[it.gold_id] || {}).ts || ""
   }));
   const completed = annotations.filter(a => a.label).length;
@@ -377,6 +378,11 @@ async function buildSignedPayload() {
     summary: { completed_total: completed, block1: b1, block2: b2, block3: b3 },
     annotations: annotations
   };
+  const signatureKey="gold150-last-"+profile.alias;
+  const fingerprint=await sha256Hex(JSON.stringify([core.annotator_profile,core.annotations]));
+  const prior=JSON.parse(localStorage.getItem(signatureKey)||"{}");
+  if(prior.fingerprint===fingerprint) core.exported_utc=prior.exported_utc;
+  localStorage.setItem(signatureKey,JSON.stringify({fingerprint,exported_utc:core.exported_utc}));
   const canonical = JSON.stringify(core);
   const digest = await sha256Hex(canonical);
   core.payload_sha256 = digest;
@@ -384,6 +390,7 @@ async function buildSignedPayload() {
 }
 
 async function submitAnonymously() {
+  if (!profile.unlocked || !orderedItems.length) return alert("请先确认参与并进入工作台。");
   const payload = await buildSignedPayload();
   if (!payload) return;
   if (payload.summary.completed_total === 0) {
@@ -395,26 +402,27 @@ async function submitAnonymously() {
   btn.disabled = true;
   btn.textContent = "正在匿名提交...";
   rb.style.display = "block";
-  rb.innerHTML = "正在以零隐私匿名模式发送至 <code>triza.cn</code> 收卷台（不附带姓名/Cookie/IP）...";
+  rb.innerHTML = "正在以匿名模式发送至 <code>triza.cn</code> 收卷台（不含备注或登录凭据）...";
   try {
     const resp = await fetch(ANON_SUBMIT_ENDPOINT, {
       method: "POST",
       credentials: "omit",
       referrerPolicy: "no-referrer",
-      headers: { "Content-Type": "application/json" },
+      headers: { "Content-Type": "application/json", "X-Gold150": "local-notes" },
       body: JSON.stringify(payload)
     });
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const body = await resp.json().catch(() => ({}));
-    const rId = body.receipt_id || payload.payload_sha256.slice(0, 16);
+    if (body.ok!==true || body.payload_sha256!==payload.payload_sha256 || body.receipt_id!=="G150-"+payload.payload_sha256.slice(0,16)) throw Error("回执校验失败");
+    const rId = body.receipt_id;
     rb.style.background = "#ecfdf5";
-    rb.innerHTML = `<b>匿名直传成功（知人不知卷）！</b> 完成 ${payload.summary.completed_total}/150（B1: ${payload.summary.block1}/50 · B2: ${payload.summary.block2}/50 · B3: ${payload.summary.block3}/50）· 匿名回执：<code>${esc(rId)}</code> · SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>。<br/>系统已彻底断开与您真实身份的关联。如同意在论文 Acknowledgements 中实名致谢，仅需在微信告知邀请人“我已完成并同意实名致谢”即可，无需透露您的代号或回执！`;
+    rb.innerHTML = `<b>匿名直传成功！</b> 完成 ${payload.summary.completed_total}/150（B1: ${payload.summary.block1}/50 · B2: ${payload.summary.block2}/50 · B3: ${payload.summary.block3}/50）· 匿名回执：<code>${esc(rId)}</code> · SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>。<br/>系统已彻底断开与您真实身份的关联。如同意在论文 Acknowledgements 中实名致谢，仅需在微信告知邀请人“我已完成并同意实名致谢”即可，无需透露您的代号或回执！`;
   } catch (err) {
     rb.style.background = "#fef3c7";
-    rb.innerHTML = `<b>在线匿名收卷接口暂不可达（${esc(err.message)}）</b>：您的进度完好保存在本机浏览器！请点上方 <b>「备用：导出脱敏 JSON」</b> 下载零隐私结果文件，或稍后再试匿名直传。SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>。`;
+    rb.innerHTML = `<b>在线匿名收卷接口暂不可达（${esc(err.message)}）</b>：您的进度完好保存在本机浏览器！请点上方 <b>「备用：导出脱敏 JSON」</b> 下载结果文件，或稍后再试匿名直传。SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>。`;
   } finally {
     btn.disabled = false;
-    btn.textContent = "匿名直传提交（知人不知卷）";
+    btn.textContent = "匿名直传提交";
   }
 }
 
@@ -429,7 +437,7 @@ async function exportSignedJSON() {
   const rb = document.getElementById("receiptBox");
   rb.style.display = "block";
   rb.style.background = "#ecfdf5";
-  rb.innerHTML = `<b>已导出零隐私脱敏 JSON！</b> 完成 ${payload.summary.completed_total}/150（B1: ${payload.summary.block1}/50 · B2: ${payload.summary.block2}/50 · B3: ${payload.summary.block3}/50）· 匿名代号：<code>${esc(payload.annotator_profile.anonymous_rater_id)}</code> · SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>（文件中不含任何姓名或隐私信息）。`;
+  rb.innerHTML = `<b>已导出脱敏 JSON！</b> 完成 ${payload.summary.completed_total}/150（B1: ${payload.summary.block1}/50 · B2: ${payload.summary.block2}/50 · B3: ${payload.summary.block3}/50）· 匿名代号：<code>${esc(payload.annotator_profile.anonymous_rater_id)}</code> · SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>（文件中不含任何姓名或隐私信息）。`;
 }
 
 function importJSON(ev) {
@@ -441,19 +449,23 @@ function importJSON(ev) {
       const data = JSON.parse(reader.result);
       if (data.annotator_profile) {
         const p = data.annotator_profile;
-        profile.alias = p.anonymous_rater_id || p.public_alias_seed || profile.alias || generateRandomRaterId();
+        if (!/^Ext_Rater_[0-9a-hjkmnp-tv-z]{8}$/.test(p.anonymous_rater_id) || data.dataset_sha256!==DATASET_SHA256) throw Error("代号或题库不匹配");
+        profile.alias = p.anonymous_rater_id;
         profile.domain = p.domain || profile.domain;
         profile.relation = p.relation_coi_stratum || p.relation_coi_declaration || profile.relation;
-        profile.voluntary_agree = !!(p.voluntary_no_pii_confirmed ?? true);
-        profile.blind_agree = !!p.blind_protocol_confirmed;
-        profile.unlocked = true;
+        profile.voluntary_agree = false; delete profile.consent_utc;
+        profile.blind_agree = false;
+        profile.unlocked = false;
         localStorage.setItem(PROFILE_KEY, JSON.stringify(profile));
         loadProfileUI();
-      }
+        state=JSON.parse(localStorage.getItem(STATE_PREFIX + profile.alias)||"{}");
+        orderedItems=buildOrderedItems(profile.alias);
+        document.getElementById("benchArea").style.display="none";
+      } else throw Error("缺少匿名答卷信息");
       let loaded = 0;
       (data.annotations || []).forEach(a => {
-        if (a.gold_id && (a.label || a.note)) {
-          state[a.gold_id] = { label: a.label || "", note: a.note || "", ts: a.ts || new Date().toISOString() };
+        if (RAW_ITEMS.some(it=>it.gold_id===a.gold_id) && ["CORE_METHOD","BACKGROUND_ONLY","AMBIGUOUS"].includes(a.label)) {
+          state[a.gold_id] = { label: a.label || "", note: state[a.gold_id]?.note || "", ts: a.ts || new Date().toISOString() };
           if (a.label) loaded++;
         }
       });

@@ -1,0 +1,24 @@
+name: TIC RFC 0001 isolated acceptance
+on:
+  pull_request:
+    paths: ['scripts/phase1*', 'tests/test_phase1.py', 'docs/review/rfc0001/**', '.github/workflows/phase1-isolated.yml']
+permissions:
+  contents: read
+jobs:
+  isolation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: python -m pip install 'cryptography>=43'
+      - run: python scripts/verify_tic_commit_vectors.py
+      - run: node scripts/verify_tic_commit_vectors.mjs
+      - run: python tests/test_phase1.py -v
+      - run: python scripts/phase1_verify.py docs/review/rfc0001/bundle.json --pin docs/review/rfc0001/pins.json

@@ -1,0 +1,108 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TIC · 存证演练</title>
+<style>
+body{margin:5vh auto;padding:0 18px;max-width:680px;background:#f2f6f8;color:#153449;font:16px/1.65 system-ui}
+section{padding:20px;border:1px solid #ccdce2;background:white;border-radius:14px;margin:18px 0}
+h1{margin:0}h2{font-size:18px;margin:0 0 10px}label{display:block;margin:8px 0}
+button{padding:10px 18px;background:#075d64;color:white;border:0;border-radius:7px;font:inherit}button:disabled{opacity:.48}
+pre,output{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}output{display:block;color:#034e54;font-weight:bold}
+</style>
+<h1>思想贡献存证演练</h1>
+<p>仅在本机使用合成样例。关闭服务后测试库销毁。没有独立见证，不能作为正式存证。</p>
+<section><h2>1　提交摘要</h2><p>本机生成不可导出的签名私钥和随机盐。提交时仅发送加盐承诺及签名元数据。请保留当前浏览器数据。</p>
+<button id="commit" disabled>为样例存证</button><output id="status" aria-live="polite"></output></section>
+<section id="preview" hidden><h2>2　核对揭晓字段</h2>
+<p>以下字段会连同勾选记录、当前时间、随机编号及签名一起发送。原文件内容不发送。</p>
+<pre id="fields"></pre>
+<label><input type="checkbox"> 已核清专利新颖性相关限制</label>
+<label><input type="checkbox"> 已确认双盲限制解除</label>
+<label><input type="checkbox"> 理解正式揭晓后无法撤回公开字段</label>
+<button id="reveal" disabled>在测试库揭晓</button></section>
+<script>
+const $=id=>document.getElementById(id), enc=new TextEncoder(), subtle=crypto.subtle;
+const jcs=x=>JSON.stringify(x,Object.keys(x).concat(['patent_novelty_cleared','double_blind_cleared','public_irreversible_understood','ack_utc']).sort());
+const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('');
+const rand=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
+const sha=async s=>hex(await subtle.digest('SHA-256',enc.encode(s)));
+const b64=b=>btoa(String.fromCharCode(...new Uint8Array(b)));
+const now=()=>new Date().toISOString().slice(0,19)+'Z';
+const note=t=>$('status').textContent=t;
+let db,lab,record;
+async function api(path,x){
+ const r=await fetch('/api/tic/'+path,x?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(x)}:{});
+ const result=await r.json();if(!r.ok)throw Error(result.error);return result;
+}
+function storage(save){
+ return new Promise((ok,fail)=>{
+  const tx=db.transaction('vault',save?'readwrite':'readonly'),s=tx.objectStore('vault');
+  const op=save?s.put(record,lab):s.get(lab);
+  tx.oncomplete=()=>ok(op.result);tx.onabort=()=>fail(tx.error);
+ });
+}
+async function sign(tag,a){
+ return b64(await subtle.sign('Ed25519',record.key,enc.encode('TIC-'+tag+'-V1.2.1\n'+jcs(a))));
+}
+function display(){
+ const r=record.receipt;
+ if(!r)return;
+ $('commit').disabled=true;
+ note('TIC 服务端已签收，等待独立外部锚定（本机演练）\n'+r.commit_id);
+ if(record.done){note('测试库已揭晓，未获外部锚定。');return}
+ $('preview').hidden=false;
+ $('fields').textContent=JSON.stringify(record.public,null,2);
+}
+async function start(){
+ const config=await api('commit/config');
+ if(!config.isolated)throw Error('仅限隔离服务');
+ lab=config.lab_id;
+ db=await new Promise((ok,fail)=>{
+  const r=indexedDB.open('tic-phase1-synthetic',1);
+  r.onupgradeneeded=()=>r.result.createObjectStore('vault');
+  r.onsuccess=()=>ok(r.result);r.onerror=()=>fail(r.error);
+ });
+ record=await storage(false);
+ $('commit').disabled=false;if(record)display();
+}
+$('commit').onclick=async()=>{
+ $('commit').disabled=true;
+ try{
+ const {seat_id}=await api('lab-seat');
+ const pair=await subtle.generateKey('Ed25519',false,['sign','verify']);
+ const meta={seat_id,byline_version:'1.2.1',intent_class:'idea_milestone',artifact_scope:'paper',study_bucket_hash:null,prev_chain_hash:'0'.repeat(64)};
+ const commit_payload={...meta,schema:'tic.commit_payload.v1.2.1',client_created_utc:now(),content_sha256:await sha('TIC synthetic lab example')};
+ const salt_hex=rand(32);
+ const salted_commitment_sha256=await sha('TIC-COMMIT-V1.2.1\n'+await sha(jcs(commit_payload))+'\n'+salt_hex);
+ const chain_hash=await sha(jcs({schema:'tic.chain_link.v1.2.1',seat_id,byline_version:meta.byline_version,prev_chain_hash:meta.prev_chain_hash,salted_commitment_sha256}));
+ record={key:pair.privateKey,public:{commit_payload,salt_hex,salted_commitment_sha256,seat_id,content_uri:null}};
+ await storage(true);
+ note('正在本机生成测试证明…');
+ const {l0_pow_bits}=await api('commit/config');
+ if(l0_pow_bits!==16)throw Error('本机演练仅支持初始难度');
+ let pow_nonce_u64=0;
+ for(;;){
+  const batch=await Promise.all(Array.from({length:128},(_,i)=>sha('TIC-POW-V1.2.1:'+seat_id+':'+salted_commitment_sha256+':'+(pow_nonce_u64+i))));
+  const j=batch.findIndex(x=>x.startsWith('0000'));
+  if(j>=0){pow_nonce_u64+=j;break}
+  if((pow_nonce_u64+=128)>1500000)throw Error('请结束本轮演练');
+ }
+ const a={...meta,schema:'tic.commit_auth.v1.2.1',seat_pubkey_b64:b64(await subtle.exportKey('raw',pair.publicKey)),salted_commitment_sha256,chain_hash,request_timestamp_utc:now(),nonce:rand(16)};
+ const r=await api('commit',{...a,schema:'tic.commit_request.v1.2.1',seat_sig_b64:await sign('REQ',a),pow_nonce_u64});
+ if(r.status!=='tic_received'||r.leaf_obj.chain_hash!==chain_hash)throw Error('回执不匹配');
+ record.receipt=r;Object.assign(record.public,{commit_id:r.commit_id,log_index:r.leaf_obj.log_index});await storage(true);display();
+ }catch(e){note(e.message)}
+};
+const approved=()=>[...document.querySelectorAll('input')].every(x=>x.checked);
+document.onchange=()=>{$('reveal').disabled=!approved()};
+$('reveal').onclick=async()=>{
+ if(!approved()||record.done)return;
+ $('reveal').disabled=true;
+ try{
+ const {commit_payload,salt_hex,...rest}=record.public;
+ const a={schema:'tic.reveal_auth.v1.2.1',...rest,nonce:rand(16),reveal_timestamp_utc:now(),reveal_gate_ack:{ack_utc:now(),patent_novelty_cleared:true,double_blind_cleared:true,public_irreversible_understood:true}};
+ a.reveal_timestamp_utc=a.reveal_gate_ack.ack_utc;
+ await api('reveal',{...a,commit_payload,salt_hex,schema:'tic.reveal_request.v1.2.1',seat_sig_b64:await sign('REVEAL',a)});
+ record.done=true;await storage(true);$('preview').hidden=true;display();
+ }catch(e){note(e.message)}
+};
+start().catch(e=>note(e.message));
+</script></html>

@@ -1,0 +1,93 @@
+{
+  "experiment": "Exp-CISH-2_Real_CRAN_2017_2026_Decade_Survival",
+  "snapshots_loaded": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "failure_years_evaluated": [
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "strict_no_future_leakage": true,
+  "deterministic_sorted_traversal": true,
+  "counts": {
+    "exposed_pkg_years": 1130,
+    "unexposed_pkg_years": 74165,
+    "exposed_GroupA_S_eq_0_all_deps_archived": 58,
+    "exposed_GroupB_S_ge_1_has_intact_dep": 1072
+  },
+  "upstream_archival_shock_vs_unexposed": {
+    "archival_within_1y": {
+      "Exposed_to_Archived_Upstream": "637/1130 (56.37%)",
+      "Unexposed_Control": "7527/74165 (10.15%)",
+      "diff_pp": 46.22,
+      "risk_ratio": 5.554,
+      "z_stat": 49.598,
+      "two_sided_p": 0.0
+    },
+    "archival_within_3y": {
+      "Exposed_to_Archived_Upstream": "682/1130 (60.35%)",
+      "Unexposed_Control": "15299/74165 (20.63%)",
+      "diff_pp": 39.73,
+      "risk_ratio": 2.926,
+      "z_stat": 32.412,
+      "two_sided_p": 0.0
+    }
+  },
+  "CISH_within_exposed_overall_2018_2023": {
+    "archival_within_1y": {
+      "GroupA_S_eq_0": "46/58 (79.31%)",
+      "GroupB_S_ge_1": "591/1072 (55.13%)",
+      "diff_pp": 24.18,
+      "risk_ratio": 1.439,
+      "z_stat": 3.617,
+      "two_sided_p": 0.00029841
+    },
+    "archival_within_2y": {
+      "GroupA_S_eq_0": "49/58 (84.48%)",
+      "GroupB_S_ge_1": "607/1072 (56.62%)",
+      "diff_pp": 27.86,
+      "risk_ratio": 1.492,
+      "z_stat": 4.188,
+      "two_sided_p": 2.817e-05
+    },
+    "archival_within_3y": {
+      "GroupA_S_eq_0": "51/58 (87.93%)",
+      "GroupB_S_ge_1": "631/1072 (58.86%)",
+      "diff_pp": 29.07,
+      "risk_ratio": 1.494,
+      "z_stat": 4.408,
+      "two_sided_p": 1.043e-05
+    }
+  },
+  "CISH_maturity_stratified_2020_2023_archival_within_3y": {
+    "young_tenure_lt_3y": {
+      "GroupA_S_eq_0": "2/4 (50.00%)",
+      "GroupB_S_ge_1": "145/268 (54.10%)",
+      "diff_pp": -4.1,
+      "risk_ratio": 0.924,
+      "z_stat": -0.164,
+      "two_sided_p": 0.87012231
+    },
+    "mature_tenure_ge_3y": {
+      "GroupA_S_eq_0": "41/44 (93.18%)",
+      "GroupB_S_ge_1": "437/718 (60.86%)",
+      "diff_pp": 32.32,
+      "risk_ratio": 1.531,
+      "z_stat": 4.304,
+      "two_sided_p": 1.68e-05
+    }
+  }
+}

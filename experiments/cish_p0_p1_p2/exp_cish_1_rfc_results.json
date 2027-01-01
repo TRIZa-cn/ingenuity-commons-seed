@@ -1,0 +1,80 @@
+{
+  "experiment": "Exp-CISH-1_Real_IETF_RFC_Chronological_Survival",
+  "total_rfc_nodes": 9175,
+  "strict_no_future_leakage": true,
+  "exposure_pairs_total": 146,
+  "groupA_S_eq_0_n": 97,
+  "groupB_S_ge_1_n": 49,
+  "groupA_mean_age": 4.75,
+  "groupB_mean_age": 3.82,
+  "endpoints_obsoleted": {
+    "within_1y": {
+      "groupA_zero_support": "32/97 (32.99%)",
+      "groupB_redundant_support": "12/49 (24.49%)",
+      "diff_pp": 8.5,
+      "risk_ratio_A_over_B": 1.347,
+      "z_stat": 1.057,
+      "two_sided_p": 0.290542
+    },
+    "within_3y": {
+      "groupA_zero_support": "33/97 (34.02%)",
+      "groupB_redundant_support": "15/49 (30.61%)",
+      "diff_pp": 3.41,
+      "risk_ratio_A_over_B": 1.111,
+      "z_stat": 0.414,
+      "two_sided_p": 0.678893
+    },
+    "within_5y": {
+      "groupA_zero_support": "34/97 (35.05%)",
+      "groupB_redundant_support": "20/49 (40.82%)",
+      "diff_pp": -5.76,
+      "risk_ratio_A_over_B": 0.859,
+      "z_stat": -0.681,
+      "two_sided_p": 0.495668
+    }
+  },
+  "endpoints_any_revision_update_or_obsolete": {
+    "within_1y": {
+      "groupA_zero_support": "37/97 (38.14%)",
+      "groupB_redundant_support": "13/49 (26.53%)",
+      "diff_pp": 11.61,
+      "risk_ratio_A_over_B": 1.438,
+      "z_stat": 1.396,
+      "two_sided_p": 0.162593
+    },
+    "within_3y": {
+      "groupA_zero_support": "45/97 (46.39%)",
+      "groupB_redundant_support": "17/49 (34.69%)",
+      "diff_pp": 11.7,
+      "risk_ratio_A_over_B": 1.337,
+      "z_stat": 1.35,
+      "two_sided_p": 0.176918
+    },
+    "within_5y": {
+      "groupA_zero_support": "47/97 (48.45%)",
+      "groupB_redundant_support": "22/49 (44.90%)",
+      "diff_pp": 3.56,
+      "risk_ratio_A_over_B": 1.079,
+      "z_stat": 0.406,
+      "two_sided_p": 0.684479
+    }
+  },
+  "age_stratified_rev_within_3y": {
+    "young_age_le_5y": {
+      "groupA_zero_support": "26/64 (40.62%)",
+      "groupB_redundant_support": "15/37 (40.54%)",
+      "diff_pp": 0.08,
+      "risk_ratio_A_over_B": 1.002,
+      "z_stat": 0.008,
+      "two_sided_p": 0.993355
+    },
+    "mature_age_gt_5y": {
+      "groupA_zero_support": "19/33 (57.58%)",
+      "groupB_redundant_support": "2/12 (16.67%)",
+      "diff_pp": 40.91,
+      "risk_ratio_A_over_B": 3.455,
+      "z_stat": 2.433,
+      "two_sided_p": 0.014994
+    }
+  }
+}

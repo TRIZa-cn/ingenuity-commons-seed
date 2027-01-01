@@ -1,0 +1,404 @@
+{
+  "url": "https://www.rfc-editor.org/rfc-index.xml",
+  "index_digest": "588dc370e4a6eed5cefd55b764db771e249d5f82ab000504ee8dcccf84ad70cb",
+  "R391_sha": "5ed6ad3a9169c91f69e16410fbb3e36340578281eaec749e877a14a2d340d74a",
+  "index_count": 9886,
+  "earliest_latest": [
+    [
+      1968,
+      2
+    ],
+    [
+      2026,
+      12
+    ]
+  ],
+  "old_fragments": 9872,
+  "old_ids": 9175,
+  "old_doubled_ids": 697,
+  "new_not_in_old": 711,
+  "old_not_in_new": 0,
+  "new_surge": 57,
+  "lost_surge": 0,
+  "common_changed_outcome": 1,
+  "n_surge": 205,
+  "rolling": {
+    "n": 18,
+    "events": 7,
+    "by_year": [
+      {
+        "test_year": 2019,
+        "last_train_feature_year": 2016,
+        "n": 4,
+        "train": 169,
+        "events": 1,
+        "n_added_flag": 4,
+        "author_unknown": 0,
+        "baseline_brier": 0.38877600429004266,
+        "candidate_brier": 0.4327857731150448
+      },
+      {
+        "test_year": 2020,
+        "last_train_feature_year": 2017,
+        "n": 3,
+        "train": 174,
+        "events": 3,
+        "n_added_flag": 0,
+        "author_unknown": 0,
+        "baseline_brier": 0.24626208828176768,
+        "candidate_brier": 0.30036674879767233
+      },
+      {
+        "test_year": 2021,
+        "last_train_feature_year": 2018,
+        "n": 7,
+        "train": 187,
+        "events": 3,
+        "n_added_flag": 5,
+        "author_unknown": 0,
+        "baseline_brier": 0.4272737617728896,
+        "candidate_brier": 0.4332933949004828
+      },
+      {
+        "test_year": 2022,
+        "last_train_feature_year": 2019,
+        "n": 4,
+        "train": 191,
+        "events": 0,
+        "n_added_flag": 0,
+        "author_unknown": 0,
+        "baseline_brier": 0.1427691253853538,
+        "candidate_brier": 0.11883311956967695
+      }
+    ],
+    "baseline_brier": 0.32532683977539534,
+    "candidate_brier": 0.34114608785751577,
+    "calls": 18,
+    "base_threshold_0.5": {
+      "fp": 7,
+      "fn": 3
+    },
+    "added_threshold_0.5": {
+      "fp": 7,
+      "fn": 3
+    },
+    "predictions": [
+      {
+        "rfc": "RFC1035",
+        "year": 2019,
+        "y": 1,
+        "base": 0.6682839375119112,
+        "added": 0.6728191592116325
+      },
+      {
+        "rfc": "RFC6376",
+        "year": 2019,
+        "y": 0,
+        "base": 0.7750041570660076,
+        "added": 0.8045714657044941
+      },
+      {
+        "rfc": "RFC7208",
+        "year": 2019,
+        "y": 0,
+        "base": 0.6519814860102886,
+        "added": 0.7000285688044533
+      },
+      {
+        "rfc": "RFC7489",
+        "year": 2019,
+        "y": 0,
+        "base": 0.6475779254095926,
+        "added": 0.6976536026660415
+      },
+      {
+        "rfc": "RFC3261",
+        "year": 2020,
+        "y": 1,
+        "base": 0.6685491634299066,
+        "added": 0.5826520020432711
+      },
+      {
+        "rfc": "RFC4253",
+        "year": 2020,
+        "y": 1,
+        "base": 0.714294924521146,
+        "added": 0.6401577320671992
+      },
+      {
+        "rfc": "RFC8505",
+        "year": 2020,
+        "y": 1,
+        "base": 0.2602032592475751,
+        "added": 0.2270611685239863
+      },
+      {
+        "rfc": "RFC3501",
+        "year": 2021,
+        "y": 0,
+        "base": 0.8299005781538892,
+        "added": 0.8411854611065698
+      },
+      {
+        "rfc": "RFC4582",
+        "year": 2021,
+        "y": 0,
+        "base": 0.6705477095698705,
+        "added": 0.6968489716701955
+      },
+      {
+        "rfc": "RFC4975",
+        "year": 2021,
+        "y": 0,
+        "base": 0.7233700041490916,
+        "added": 0.7468741944069036
+      },
+      {
+        "rfc": "RFC5155",
+        "year": 2021,
+        "y": 1,
+        "base": 0.5182976699652102,
+        "added": 0.5539119983503357
+      },
+      {
+        "rfc": "RFC5545",
+        "year": 2021,
+        "y": 1,
+        "base": 0.28792707578232923,
+        "added": 0.3270775360142014
+      },
+      {
+        "rfc": "RFC6550",
+        "year": 2021,
+        "y": 1,
+        "base": 0.2755312040599784,
+        "added": 0.2390813717335122
+      },
+      {
+        "rfc": "RFC8138",
+        "year": 2021,
+        "y": 0,
+        "base": 0.2556226684438936,
+        "added": 0.22632924279039593
+      },
+      {
+        "rfc": "RFC6347",
+        "year": 2022,
+        "y": 0,
+        "base": 0.5684851532017101,
+        "added": 0.5227571437520095
+      },
+      {
+        "rfc": "RFC6830",
+        "year": 2022,
+        "y": 0,
+        "base": 0.27676516479730096,
+        "added": 0.2484999278092486
+      },
+      {
+        "rfc": "RFC7230",
+        "year": 2022,
+        "y": 0,
+        "base": 0.32770880306029987,
+        "added": 0.29618154596746776
+      },
+      {
+        "rfc": "RFC8152",
+        "year": 2022,
+        "y": 0,
+        "base": 0.2528025238840621,
+        "added": 0.22930705318866143
+      }
+    ]
+  },
+  "purged": {
+    "n": 18,
+    "events": 7,
+    "by_year": [
+      {
+        "test_year": 2019,
+        "last_train_feature_year": 2016,
+        "n": 4,
+        "train": 164,
+        "events": 1,
+        "n_added_flag": 4,
+        "author_unknown": 0,
+        "baseline_brier": 0.41782595089458147,
+        "candidate_brier": 0.4682611984331111
+      },
+      {
+        "test_year": 2020,
+        "last_train_feature_year": 2017,
+        "n": 3,
+        "train": 171,
+        "events": 3,
+        "n_added_flag": 0,
+        "author_unknown": 0,
+        "baseline_brier": 0.25217559349298824,
+        "candidate_brier": 0.3187125181335704
+      },
+      {
+        "test_year": 2021,
+        "last_train_feature_year": 2018,
+        "n": 7,
+        "train": 183,
+        "events": 3,
+        "n_added_flag": 5,
+        "author_unknown": 0,
+        "baseline_brier": 0.40988780695750143,
+        "candidate_brier": 0.4147343330708418
+      },
+      {
+        "test_year": 2022,
+        "last_train_feature_year": 2019,
+        "n": 4,
+        "train": 191,
+        "events": 0,
+        "n_added_flag": 0,
+        "author_unknown": 0,
+        "baseline_brier": 0.1427691253853538,
+        "candidate_brier": 0.11883311956967695
+      }
+    ],
+    "baseline_brier": 0.3260067630167342,
+    "candidate_brier": 0.34486973099487533,
+    "calls": 18,
+    "base_threshold_0.5": {
+      "fp": 7,
+      "fn": 3
+    },
+    "added_threshold_0.5": {
+      "fp": 7,
+      "fn": 3
+    },
+    "predictions": [
+      {
+        "rfc": "RFC1035",
+        "year": 2019,
+        "y": 1,
+        "base": 0.5135632336820044,
+        "added": 0.508990629930126
+      },
+      {
+        "rfc": "RFC6376",
+        "year": 2019,
+        "y": 0,
+        "base": 0.7660714495280824,
+        "added": 0.7985423123146799
+      },
+      {
+        "rfc": "RFC7208",
+        "year": 2019,
+        "y": 0,
+        "base": 0.6505500836250366,
+        "added": 0.7035100263833334
+      },
+      {
+        "rfc": "RFC7489",
+        "year": 2019,
+        "y": 0,
+        "base": 0.6516150695508954,
+        "added": 0.7066529632409926
+      },
+      {
+        "rfc": "RFC3261",
+        "year": 2020,
+        "y": 1,
+        "base": 0.6547527373287295,
+        "added": 0.5520353340124879
+      },
+      {
+        "rfc": "RFC4253",
+        "year": 2020,
+        "y": 1,
+        "base": 0.700802210659208,
+        "added": 0.6109969473393119
+      },
+      {
+        "rfc": "RFC8505",
+        "year": 2020,
+        "y": 1,
+        "base": 0.25985691184032356,
+        "added": 0.22273438423658937
+      },
+      {
+        "rfc": "RFC3501",
+        "year": 2021,
+        "y": 0,
+        "base": 0.815185227895898,
+        "added": 0.8254165647566907
+      },
+      {
+        "rfc": "RFC4582",
+        "year": 2021,
+        "y": 0,
+        "base": 0.6440160895563264,
+        "added": 0.6696206174582224
+      },
+      {
+        "rfc": "RFC4975",
+        "year": 2021,
+        "y": 0,
+        "base": 0.7004018556562213,
+        "added": 0.7234292904654376
+      },
+      {
+        "rfc": "RFC5155",
+        "year": 2021,
+        "y": 1,
+        "base": 0.5329130884585559,
+        "added": 0.5698450588774133
+      },
+      {
+        "rfc": "RFC5545",
+        "year": 2021,
+        "y": 1,
+        "base": 0.29477981468799025,
+        "added": 0.33712208189352744
+      },
+      {
+        "rfc": "RFC6550",
+        "year": 2021,
+        "y": 1,
+        "base": 0.2822492316589355,
+        "added": 0.24357694482752731
+      },
+      {
+        "rfc": "RFC8138",
+        "year": 2021,
+        "y": 0,
+        "base": 0.2620998888777028,
+        "added": 0.23123553016544404
+      },
+      {
+        "rfc": "RFC6347",
+        "year": 2022,
+        "y": 0,
+        "base": 0.5684851532017101,
+        "added": 0.5227571437520095
+      },
+      {
+        "rfc": "RFC6830",
+        "year": 2022,
+        "y": 0,
+        "base": 0.27676516479730096,
+        "added": 0.2484999278092486
+      },
+      {
+        "rfc": "RFC7230",
+        "year": 2022,
+        "y": 0,
+        "base": 0.32770880306029987,
+        "added": 0.29618154596746776
+      },
+      {
+        "rfc": "RFC8152",
+        "year": 2022,
+        "y": 0,
+        "base": 0.2528025238840621,
+        "added": 0.22930705318866143
+      }
+    ]
+  },
+  "elapsed": 11.730587199970614
+}

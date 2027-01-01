@@ -44,7 +44,7 @@
 - **阴性结果与证伪边同等甚至加权记功（彻底消灭“只报喜不报忧”）**：在 TIC 贡献协议（`docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md`）与课程学分体系中，正式将**阴性结果与严格证伪边（`falsification` / `negative_result`）**设为与正面验证同权甚至加权（`1.0×–1.5×`）的 Byline 功劳项与课程学分项；重点难题推行**每题双盲两队独立交叉验证**，从制度上遏制科研虚夸与确认偏倚；
 - **仿 TRIZ 发明等级 × 朗道天才尺（Landau Genius Scale L1–L5）**：按约每级跨越一个 `10×` 影响数量级来区分**问题难度、知识贡献与人才阶梯**（严禁自封等级），从 L1 课程入门核验、L2 骨干证伪排雷到 L3 攻克年度悬赏猜想，为硕博士生提供清晰可见的科研成长阶梯；
 - **定期公开发布《TIC 年度跨学科 100 大科学猜想与博士开题悬赏榜》**：依托 TIC 全图跨学科谱系空洞（47.1% 重大突破跨学科桥接）与专家盲审，向全球高校**零地缘政治排斥**地公开发布年度 100 个可证伪的跨学科猜想，直接为北邮及联盟高校联培博士生提供高含金量开题灵感与实战抓手；
-- **严守四大结构性陷阱防火墙 & 推行“自查即共创”**：坚决规避商业闭源与地缘排斥、单队孤证与发表偏倚、闭源模型自评自封泡沫、以及忽略底层原始证据的 GEO 污染陷阱，确保全套教学与科学数据永久作为中立公共品运行（截至 2027 年 1 月 1 日，全图已开源沉淀 **8,633 个节点、11,516 条有向边**，含网络空间安全百年星河 718 节点、616 条跨源互证与 168 条盲审分歧卡，覆盖理工、生物医学与人文教育科技政策共 **10 大领域**；并配套 `triza-paper-audit v1.3.0` 本地离线论文自查工具与发起人 [369 篇 0 隐私公开自查示范报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
+- **严守四大结构性陷阱防火墙 & 推行“自查即共创”**：坚决规避商业闭源与地缘排斥、单队孤证与发表偏倚、闭源模型自评自封泡沫、以及忽略底层原始证据的 GEO 污染陷阱，确保全套教学与科学数据永久作为中立公共品运行（截至 2027 年 1 月 1 日，全图已开源沉淀 **8,633 个节点、11,516 条有向边**，含网络空间安全百年星河 718 节点、616 条跨源互证与 168 条盲审分歧卡，覆盖理工、生物医学与人文教育科技政策共 **10 大领域**；并配套 `triza-paper-audit v1.3.1` 本地离线论文自查工具与发起人 [369 篇 0 隐私公开自查示范报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
 - **终身可验真学术信用履历（Byline + ORCID）**：学生的每一条高质量复核（无论证实或严格证伪）永久只增不改地写入个人公开学术信用账本（附 `SHA-256` 验真码），在读博申请、国家奖学金评定及顶尖科技大厂/科研机构招聘中成为硬核第三方能力证明！
 
 ---
@@ -107,6 +107,6 @@
 
 ### 论文自查即共创，记下谁贡献了什么
 
-- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.0`）**　用开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**审计已发表论文或未发表草稿（覆盖统计一致性、AI 幽灵文献与转引连错核查）。未发表稿件严守零外发、勿交原稿；已发表公开论文的 `E1-auto` 候选引用边在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对清单并知情同意后上传待审（示范案例：[369 篇生涯论文 0 隐私公开自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
+- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.1`）**　用开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit/releases/tag/v1.3.1)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**审计已发表论文或未发表草稿（覆盖统计一致性、AI 幽灵文献与转引连错核查）。未发表稿件严守零外发、勿交原稿；已发表公开论文的 `E1-auto` 候选引用边在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对清单并知情同意后上传待审（示范案例：[369 篇生涯论文 0 隐私公开自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
 - **外部独立双盲验证**　师生可直接访问 [150 题跨学科方法继承匿名盲标工作台](https://triza.cn/tic/cish-gold150.html)（零隐私匿名提交，不记 IP）参与公开基准建设。
 - **团队贡献与先存证后公开（`triza-byline v1.0.2`）**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)先交 SHA-256 占位并保留本地原件与回执，成果公开并获授权后再交同一份脱敏证据，经管理员核实先后后标注首发、强化、相关或相反关系。辅助构思的 `triza-ideation` 和分析问题与矛盾的 `triza-problem-analysis` 计划后续开源。

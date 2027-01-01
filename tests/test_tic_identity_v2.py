@@ -236,6 +236,26 @@ class TicIdentityV2Tests(unittest.TestCase):
         self.assertEqual(res_other_e["action"], "corroborated")
         self.assertIsNotNone(res_other_e["corroboration"])
 
+    def test_zero_padded_legacy_even_with_valid_gf32_check_is_rejected_and_named_handle_rules(self) -> None:
+        # Find an 8-hex legacy ID whose zero-padded body happens to produce GF(32) check char '0'
+        colliding_zero_pad = None
+        for n in range(0x1000):
+            hex8 = f"802a{n:04x}"
+            if tid._compute_base32_check_char(hex8 + "000") == "0":
+                colliding_zero_pad = f"v-{hex8}0000"
+                break
+        self.assertIsNotNone(colliding_zero_pad)
+        # Even though GF(32) checksum happens to be '0', zero-pad guard MUST reject it first!
+        c = tid.classify_worker_id(colliding_zero_pad)
+        self.assertFalse(c["valid"])
+        self.assertEqual(c["kind"], "rejected_zero_padded")
+
+        # Named handles like v-mac979e-solar remain valid worker IDs, while v-* cannot be registered as @handle
+        c_named = tid.classify_worker_id("v-mac979e-solar")
+        self.assertTrue(c_named["valid"])
+        self.assertEqual(c_named["kind"], "named_handle")
+        self.assertFalse(tid.validate_custom_handle("v-mac979e-solar")["valid"])
+
 
 if __name__ == "__main__":
     unittest.main()

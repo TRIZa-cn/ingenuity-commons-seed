@@ -93,6 +93,11 @@ def main():
         dirty=True
     if previous.get("worker_id") != worker and not args.worker:
         previous["worker_id"]=worker
+        dirty=True
+    if not args.worker and (
+        previous.get("id_kind") != id_check["kind"]
+        or previous.get("seat_fingerprint") != compute_seat_fingerprint(worker,previous["seat_secret"])
+    ):
         previous["id_kind"]=id_check["kind"]
         previous["seat_fingerprint"]=compute_seat_fingerprint(worker,previous["seat_secret"])
         dirty=True

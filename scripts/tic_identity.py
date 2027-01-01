@@ -45,6 +45,7 @@ BASE32_INDEX = {ch: idx for idx, ch in enumerate(BASE32_ALPHABET)}
 # Strict ID regexes — exact-match only, NEVER prefix-matched!
 RE_V2_12CHAR = re.compile(r"^v-([0-9a-hjkmnp-tv-z]{12})$")
 RE_LEGACY_V8 = re.compile(r"^v-[0-9a-f]{8}$")
+RE_ZERO_PADDED_V8 = re.compile(r"^v-[0-9a-f]{8}0000$")
 RE_GENERAL_WORKER = re.compile(r"^[a-z0-9][a-z0-9_-]{0,47}$")
 RE_UUIDV7 = re.compile(r"^[0-9a-f]{8}-[0-9a-f]{4}-7[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$")
 
@@ -144,14 +145,17 @@ def _compute_base32_check_char(body11: str) -> str:
 
 def generate_worker_id() -> str:
     """Generate a new 12-char volunteer pseudonym `v-<11 Base32><1 GF(32) check>` (55-bit entropy)."""
-    bits = secrets.randbits(55)
-    chars = []
-    for _ in range(11):
-        chars.append(BASE32_ALPHABET[bits & 0x1F])
-        bits >>= 5
-    body11 = "".join(reversed(chars))
-    check = _compute_base32_check_char(body11)
-    return f"v-{body11}{check}"
+    while True:
+        bits = secrets.randbits(55)
+        chars = []
+        for _ in range(11):
+            chars.append(BASE32_ALPHABET[bits & 0x1F])
+            bits >>= 5
+        body11 = "".join(reversed(chars))
+        check = _compute_base32_check_char(body11)
+        candidate = f"v-{body11}{check}"
+        if not RE_ZERO_PADDED_V8.fullmatch(candidate):
+            return candidate
 
 
 def verify_worker_id_checksum(worker_id: str) -> bool:
@@ -172,6 +176,16 @@ def classify_worker_id(worker_id: str) -> dict[str, Any]:
     if not raw or not RE_GENERAL_WORKER.fullmatch(raw):
         return {"valid": False, "kind": "invalid_syntax", "canonical": None, "reason": "Must match [a-z0-9][a-z0-9_-]{0,47}"}
 
+    # Catch someone trying to fake a 12-char ID by zero-padding an 8-hex legacy ID (e.g. v-802ad9f20000)
+    # Must be checked BEFORE RE_V2_12CHAR because 1/32 of hex8+0000 inputs accidentally satisfy GF(32) check='0'.
+    if RE_ZERO_PADDED_V8.fullmatch(raw) or (raw.startswith("v-") and len(raw) == 14 and raw.endswith("0000")):
+        return {
+            "valid": False,
+            "kind": "rejected_zero_padded",
+            "canonical": None,
+            "reason": "Zero-padded 12-char IDs are forbidden; keep legacy 8-hex ID as-is or mint a fresh v2 12-char ID",
+        }
+
     if RE_V2_12CHAR.fullmatch(raw):
         if verify_worker_id_checksum(raw):
             return {"valid": True, "kind": "v2_base32_12", "canonical": raw, "reason": "ok"}
@@ -188,15 +202,6 @@ def classify_worker_id(worker_id: str) -> dict[str, Any]:
             "kind": "legacy_v8",
             "canonical": raw,
             "reason": "grandfathered 8-hex pioneer ID (exact-match only; never prefix-matched)",
-        }
-
-    # Catch someone trying to fake a 12-char ID by zero-padding an 8-hex legacy ID (e.g. v-802ad9f20000)
-    if raw.startswith("v-") and len(raw) == 14 and raw.endswith("0000"):
-        return {
-            "valid": False,
-            "kind": "rejected_zero_padded",
-            "canonical": None,
-            "reason": "Zero-padded 12-char IDs are forbidden; keep legacy 8-hex ID as-is or mint a fresh v2 12-char ID",
         }
 
     return {"valid": True, "kind": "named_handle", "canonical": raw, "reason": "ok"}

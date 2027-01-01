@@ -413,8 +413,8 @@ async function submitAnonymously() {
     });
     if (!resp.ok) throw new Error("HTTP " + resp.status);
     const body = await resp.json().catch(() => ({}));
-    if (body.ok!==true || body.payload_sha256!==payload.payload_sha256 || body.receipt_id!=="G150-"+payload.payload_sha256.slice(0,16)) throw Error("回执校验失败");
-    const rId = body.receipt_id;
+    if (body.ok!==true || body.payload_sha256!==payload.payload_sha256 || ![payload.payload_sha256.slice(0,16),"G150-"+payload.payload_sha256.slice(0,16)].includes(body.receipt_id)) throw Error("回执校验失败");
+    const rId = "G150-"+payload.payload_sha256.slice(0,16);
     rb.style.background = "#ecfdf5";
     rb.innerHTML = `<b>匿名直传成功！</b> 完成 ${payload.summary.completed_total}/150（B1: ${payload.summary.block1}/50 · B2: ${payload.summary.block2}/50 · B3: ${payload.summary.block3}/50）· 匿名回执：<code>${esc(rId)}</code> · SHA-256 前 16 位：<code>${payload.payload_sha256.slice(0,16)}</code>。<br/>系统已彻底断开与您真实身份的关联。如同意在论文 Acknowledgements 中实名致谢，仅需在微信告知邀请人“我已完成并同意实名致谢”即可，无需透露您的代号或回执！`;
   } catch (err) {

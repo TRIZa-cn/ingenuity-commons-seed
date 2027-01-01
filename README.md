@@ -21,9 +21,11 @@
 
 Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</sup> ([triza.cn](https://triza.cn))**, an end-to-end ideation and development platform grounded in TRIZ methodology. Having validated these methods across real scientific and engineering projects, we now open our experience and tooling via the collaboration network **TRIZ<sup>a</sup>Net** to launch **TRIZ<sup>a</sup> Ingenuity Commons (TIC)**—an open, append-only, verifiable **Atlas of Human Thought Lineage**. We invite researchers, engineers, students, and domain enthusiasts worldwide to co-build and audit the atlas via GitHub Pull Requests, with zero privacy leakage (unpublished manuscripts support **Commit-Now, Reveal-Later** SHA-256 placeholders).
 
-目前，种子图谱已在线开放预览（涵盖物理、人工智能与世界模型、网络安全、生物医学、数学博弈、系统标准、硬件、化学材料与人文教育科技政策等 **10 大支柱、2,100+ 核心节点、2,700+ 有向边与 670 条 Append-Only 核验/补正记录**，并配备机器优先 Apache Parquet/CSR 湖仓，支持演进脉络星河总览与多视角下钻查看贡献率）：
-- ✨ **演进脉络 · 交互星河全图（推荐直览）**：https://triza-cn.github.io/ingenuity-commons-seed/river.html
+目前，主干图谱已在线开放预览（截至 2027 年 1 月 1 日，已汇聚物理、人工智能与世界模型、网络安全、生物医学、数学博弈、系统标准、硬件、化学材料与人文教育科技政策等 **10 大支柱、8,633 个节点、11,516 条有向边**，含 **网安百年星河 718 节点、616 条跨源互证与 168 条盲审分歧卡**，并配备机器优先 Apache Parquet/CSR 湖仓，支持演进脉络星河总览与多视角下钻查看贡献率）：
+- ✨ **演进脉络 · 交互星河全图（推荐直览）**：https://triza-cn.github.io/ingenuity-commons-seed/river.html · [网络空间安全百年星河](https://triza-cn.github.io/ingenuity-commons-seed/river-cyber.html)
 - 🌐 **深度谱系探索器（10 支柱搜索/下钻）**：https://triza-cn.github.io/ingenuity-commons-seed/
+- 🔬 **自查即共创公开示范（`triza-paper-audit v1.3.0`）**：[发起人 369 篇生涯论文 0 隐私离线自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)（0 撤稿、0 AI 幽灵文献、定位 1,135 条公开 `E1-auto` 候选引用边）
+- 🧪 **150 题外部独立双盲验证工作台（匿名无追踪）**：https://triza.cn/tic/cish-gold150.html
 - 🚀 **外部志愿者 30 秒上手指南 & 邀请人 10 秒转发话术卡**：[docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md](docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md)
 - 📜 **开放科学贡献协议与量级评价规范（v1.2，含证伪加权、双盲两队与 TRIZ×朗道对数尺）**：[docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md](docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md)
 - 🎓 **高校研究生课程共建倡议书（首批 10 校精锐试点）**：[docs/BUPT_GRADUATE_SCHOOL_INITIATIVE_TIC.md](docs/BUPT_GRADUATE_SCHOOL_INITIATIVE_TIC.md)
@@ -39,7 +41,7 @@ Over the past several years, Wenyin Liu and collaborators built **TRIZ<sup>a</su
 | **`TIC-Worker-RC2.8.zip`（推荐外部志愿者）** | **免注册、免审批、免 Git 一键补图包**（10 大支柱、两次回车自动代号与选科、24h 缓存、429 断点续采、本地私密认领凭证） | [下载 RC2.8.zip](https://triza.cn/tic/TIC-Worker-RC2.8.zip) · [官方 SHA-256](https://triza.cn/tic/TIC-Worker-RC2.8.zip.sha256) | Apache-2.0 / CC BY-SA 4.0 |
 | **倕思桌面端 & 插件中心** | TRIZa.cn 官方应用、TRIZaNet 协作网及全套插件（问题分析、构思、决策、谱系） | https://triza.cn/app/#downloads | 免费/开源生态 |
 | **`triza-byline`** | 过程溯源与二维贡献谱系 CLI（$R(t)$ 与 $F(t_0,H)$ 分栏渲染、防刷隔离门禁） | [GitHub ZIP（需仓库权限）](https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip) · [普通用户官网下载](https://triza.cn/app/#downloads) | Apache-2.0 |
-| **`triza-paper-audit` (`v1.0.1`)** | 100% 本地离线科研诚信审计器（内置 `statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、`MT19937 RNG`、`FDRS`、`pHash/Copy-Move` 图像取证与硬件 Roofline） | https://github.com/TRIZa-cn/triza-paper-audit | Apache-2.0 |
+| **`triza-paper-audit` (`v1.3.0` · 自查即共创)** | 100% 本地离线科研诚信审计与 TIC 共创工具（`statcheck`、`GRIM/GRIMMER`、`Carlisle`、`SPRITE`、AI 幽灵文献、转引连错传播、图像取证；已发表论文公开 `E1-auto` 边经逐条知情同意一键推送 TIC，未发表草稿严守零外发） | [GitHub 仓库](https://github.com/TRIZa-cn/triza-paper-audit) · [369 篇自查公开示范](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md) | Apache-2.0 |
 | **`ingenuity-commons-seed` (TIC)** | 公共思想谱系数据仓、星河与深度双视角交互浏览器、Parquet 湖仓与自动 Append-Only PR 校验器 | https://github.com/TRIZa-cn/ingenuity-commons-seed | Apache-2.0 / CC BY-SA 4.0 |
 
 ### 路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）
@@ -94,7 +96,7 @@ python scripts/verify_pr.py --atlas-dir atlas --base-ref origin/main --repo-dir 
 - `atlas/shards/`：按学科分片的 Append-Only JSONL 节点与有向边
 - `atlas/amendments/`：E1-t 全文审计、学科纠偏与双时间戳补正日志
 - `atlas/forecasts/`：2026–2030 World Models SHA-256 盲封前瞻预测登记表与逐年评分日志
-- `docs/`：GitHub Pages 交互全图（`index.html`）、架构白皮书、CISH 实证报告与论文草稿
+- `docs/`：GitHub Pages 交互全图（`index.html` / `river.html` / `river-cyber.html`）、公开倡议书、治理协议、WDO 2027 分论坛议题建议书与 150 题外部双盲验证工作台（`cish-gold150-external-blind.html`）
 - `experiments/`：CISH P0（1,453 篇跨三学科论文 10 年滚动回测）、P1（78 篇 / 496 边 ar5iv `E1-t_fulltext_audited` 审计与爆发期空心引用检验）与 P2（严格时序样本外突变前兆）完全可复现脚本
 - **许可协议**：代码遵循 [LICENSE](LICENSE)（Apache-2.0），公共谱系数据遵循 [DATA-LICENSE-CC-BY-SA-4.0.md](DATA-LICENSE-CC-BY-SA-4.0.md)（CC BY-SA 4.0）。
 - **联系团队**：访问 https://triza.cn 或提交 GitHub Issue / PR，学术合作可联系 `liuwy@zgclab.edu.cn`。

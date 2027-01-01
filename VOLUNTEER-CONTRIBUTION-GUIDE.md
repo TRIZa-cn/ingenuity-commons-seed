@@ -15,11 +15,11 @@
 ## 模式 A　成果未公开，先在本地整理证据
 
 
-### 审论文，记下谁贡献了什么
+### 论文自查即共创，记下谁贡献了什么
 
-- **论文自查**　用 [TRIZa Paper Audit](https://triza.cn/app/#downloads) 辅助审计已发表论文或自查未发表稿件。离线模式下输入和报告只存本机。未发表稿件请关闭联网追溯，勿交原稿。在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 可逐条查看公开论文的施引、被引关系和随包材料，知情同意后才上传至 TIC 主干网待审。
-- **团队贡献**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)整理证据，管理员逐条核查、评价并注明理由。辅助构思的 triza-ideation 和分析问题与矛盾的 triza-problem-analysis 计划后续开源。
-- **先存证，后公开**　发表前只提交 SHA-256，保留本地证据原件和回执。成果公开并获授权后，再交同一份脱敏证据。摘要一致并经人工核实后公开。管理员结合平台占位时间和每条证据的发生时间核实先后，标注 TIC 内首发者、后续相同或近似思想的强化者，以及相关或相反的思想。时间冲突先复核，不能判断时暂缓。
+- **论文离线自查 + 顺手共创（`triza-paper-audit v1.3.0`）**　用开源的 [TRIZa Paper Audit（GitHub）](https://github.com/TRIZa-cn/triza-paper-audit)（或 [官网下载中心](https://triza.cn/app/#downloads)）在**本机 100% 离线**体检已发表论文或未发表稿件（统计一致性、AI 幽灵文献、转引连错与图像取证）。未发表稿件严守零外发、勿交原稿；已发表公开论文的 `E1-auto` 候选引用关系可在 [TIC 交件页](https://triza.cn/tic/#paper-audit) 逐条核对清单并知情同意后才上传待审（参见发起人 [369 篇生涯论文 0 隐私公开自查报告](https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md)）。
+- **外部独立双盲验证**　欢迎直接打开 [150 题跨学科方法继承匿名盲标工作台](https://triza.cn/tic/cish-gold150.html)（匿名无追踪）参与开放基准校验。
+- **团队贡献与先存证后公开（`triza-byline v1.0.2`）**　用 TRIZa Byline 记录成员和 Agent 如何提出、扩展、验证、质疑或证伪想法。可在[贡献存证页](https://triza.cn/tic/#ideas)先交 SHA-256 占位并保留本地原件与回执，成果公开并获授权后再交同一份脱敏证据，经管理员核实先后后标注首发、强化、相关或相反关系。辅助构思的 `triza-ideation` 和分析问题与矛盾的 `triza-problem-analysis` 计划后续开源。
 
 1. 在贡献存证页以公开代号逐条记录，保存带随机标识的 tic.idea.v1 JSON。请先脱敏，勿填私人数据、原稿或商业秘密。同一思想的多条活动可在核验时关联。
 2. 选取刚保存的文件，登录官网，点击「只提交 SHA-256 占位」。网站收到文件摘要，记录账号对应的内部标识和服务器时间。妥善保存文件和摘要回执，重新生成文件会改变摘要。

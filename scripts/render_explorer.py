@@ -486,16 +486,17 @@ def render(split=False):
         <li><b>陷阱 3｜不透明的“自评自封”泡沫</b>：拒绝黑箱自封高阶突破，采用 <b>TRIZ × 朗道对数尺度（L1–L5）</b> 绑定公开 <code>E1-t</code> 实证与历史时间窗口沉淀。</li>
         <li><b>陷阱 4｜停留在静态表面与 GEO 噪声</b>：穿透静态被引数与目录标签，直达全文方法锚点、可执行代码沙箱与结构化数据湖仓（详见 <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md" target="_blank">贡献协议与量级规范 v1.2 →</a>）。</li>
       </ul>
-      <h3>你可以这样参与 TIC 共建</h3>
+      <h3>你可以这样参与 TIC 共建（自查即共创 · 零门槛）</h3>
       <ol>
-        <li><b>补全学科脉络（一键蜂群脚本）</b>：运行零依赖脚本 <code>scripts/tic_worker.py</code> 在十大学科（含人文、教育与科技政策）均衡补全里程碑工作与上下游思想继承关系，支持双时间戳填报（首公开年 <code>first_public_year</code> + 正式发表年 <code>year</code>）。</li>
-        <li><b>全文核验与纠偏（E0 → E1-t）</b>：对自动抓取的引文连线或学科分类误差进行合法开放全文核查，通过 GitHub Pull Request 提交可审计的 Append-Only 补正（证据升级为 <code>E1-t_fulltext_audited</code>，全图“只增不删”，每份贡献永久署名记入学术履历）。</li>
-        <li><b>零隐私顾虑地离线贡献</b>：在自己电脑离线运行开源工具生成脱敏谱系；尚未公开发表的阶段性成果支持 <b>先承诺占位、公开后再补齐（Commit-Now, Reveal-Later）</b>，不泄露任何未公开机密。</li>
+        <li><b>论文离线自查即共创（推荐学者与课题组 · <code>triza-paper-audit v1.3.0</code>）</b>：在自己电脑 <b>100% 离线</b>体检已发表论文与未发表草稿（统计一致性、AI 幽灵文献、转引连错与图像取证；<b>未发表原稿零外发</b>）。对已发表论文定位出的公开 <code>E1-auto</code> 候选引用边，经您逐条查看知情清单并明确同意后一键推送至 <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC 交件页</a>，顺手在人类思想星河中标定自己团队的坐标（参见发起人 <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369 篇生涯论文 0 隐私公开自查报告 →</a>）。</li>
+        <li><b>零代码 3 分钟网页人工核查与外部双盲验证</b>：直接打开 <a href="https://triza.cn/tic/#review" target="_blank">论文核查台</a> / <a href="https://triza.cn/tic/#dispute" target="_blank">学术分歧复核</a> 裁决高价值方法继承边，或匿名参与 <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150 题跨学科方法继承外部双盲验证工作台</a>（不收姓名与 IP；阴性证伪与纠错同等甚至加权记功）。</li>
+        <li><b>1 分钟轻量包自动扩图（<code>TIC-Worker-RC2.8.zip</code>）</b>：免注册免 Git，两下回车或交由本机 AI Agent 按十大学科缺口补充 <code>E0</code> 候选节点，并在 <a href="https://triza.cn/tic/#upload" target="_blank">官网交件页</a> 拿加密回执。</li>
+        <li><b>先存证后公开 &amp; Git PR 进阶共创（<code>triza-byline v1.0.2</code>）</b>：未发表阶段性成果支持在 <a href="https://triza.cn/tic/#ideas" target="_blank">贡献存证页</a> <b>先交 SHA-256 占位、公开后再核验（Commit-Now, Reveal-Later）</b>，所有核验补正按 Append-Only 永久留痕署名。</li>
       </ol>
-      <h3>永久开源许可与最新开放研究进展</h3>
+      <h3>永久开源许可与最新开放研究进展（2027-01-01）</h3>
       <ul>
-        <li><b>开源协议</b>：全部代码与工具采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>（署名-相同方式共享），永不闭源垄断。</li>
-        <li><b>最新开放成果</b>：<a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">TRIZᵃNet &amp; TIC 自指谱系可下钻交互图 v3.1（含跨尺度贡献率）</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WDO_2027_WORLD_DATA_CONGRESS_FORUM_PROPOSAL.md" target="_blank">WDO 2027 世界数据大会分论坛提案</a> · 思想动力学实证（944 篇跨生态全文 + 150 题跨学科双盲金标准：全文 <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs 静态 <code>E0</code> <b>0.470</b>，<i>P</i> = 0.00040）。</li>
+        <li><b>开源协议与实时规模</b>：全部代码与工具采用 <b>Apache-2.0</b>，公共谱系数据采用 <b>CC BY-SA 4.0</b>；主干全图已汇聚 <b>8,633 节点 / 11,516 有向边</b>（含 <a href="river-cyber.html" target="_blank">网安百年星河 718 节点</a>、616 条跨源互证与 168 条盲审分歧卡）。</li>
+        <li><b>最新开放成果</b>：<a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">发起人 369 篇生涯论文 0 隐私自查公开示范（0 撤稿 · 0 幽灵文献 · 1,135 条 E1-auto 候选边）</a> · <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150 题外部双盲验证工作台</a> · <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">TRIZᵃNet &amp; TIC 自指谱系交互图 v3.1</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">World Models 2026–2030 盲封预测协议</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WDO_2027_WORLD_DATA_CONGRESS_FORUM_PROPOSAL.md" target="_blank">WDO 2027 世界数据大会分论坛提案</a> · 跨生态实证（944 篇全文、6,781 条匹配引用边；2 位共同作者 150 边双盲初标 90 条共识中 <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs <code>E0</code> <b>0.470</b>，<i>P</i> = 0.00040；外部独立学者盲标开放进行中）。</li>
         <li><b>联系与加入</b>：通过 GitHub Issue / PR 直接参与（<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a>），或访问 <a href="https://triza.cn" target="_blank">triza.cn</a> 联系团队（<code>liuwy@zgclab.edu.cn</code>）。</li>
       </ul>
     </div>
@@ -515,16 +516,17 @@ def render(split=False):
         <li><b>Trap 3 — Self-Awarded Hype Ratings</b>: Grounded <b>TRIZ × Landau Logarithmic Scale (L1–L5)</b> requiring public <code>E1-t</code> evidence and time-tested reproducibility.</li>
         <li><b>Trap 4 — Surface Metadata &amp; GEO Contamination</b>: Penetrating static labels down to full-text anchors, executable sandboxes, and columnar lakehouse provenance (<a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_CONTRIBUTION_PROTOCOL_V1.2.md" target="_blank">Protocol v1.2 →</a>).</li>
       </ul>
-      <h3>How You Can Contribute</h3>
+      <h3>How You Can Contribute (Self-Audit as Co-Creation)</h3>
       <ol>
-        <li><b>Curate Balanced Domain Lineage</b>: Run our zero-dependency worker <code>scripts/tic_worker.py</code> to expand landmarks across all ten disciplines (including Humanities, Education &amp; Policy) with optional dual timestamps (<code>first_public_year</code> + formal print <code>year</code>).</li>
-        <li><b>Verify Full-Text Provenance (E0 → E1-t)</b>: Audit automated citation priors against legal open-access full text (arXiv/ar5iv, PMC) and submit Append-Only Pull Requests upgrading edges to <code>E1-t_fulltext_audited</code>—history is never erased, and every verified amendment carries permanent attribution.</li>
-        <li><b>Contribute Privately with Zero Leakage</b>: Run our local offline CLI tools on your own machine. Unpublished manuscripts can submit a SHA-256 commitment placeholder first (<b>Commit-Now, Reveal-Later</b>) and reveal details only after public release.</li>
+        <li><b>Self-Audit Your Papers Locally &amp; Co-Create (<code>triza-paper-audit v1.3.0</code>)</b>: Audit published papers or unpublished drafts <b>100% offline</b> for statistical consistency, AI ghost references, citation error propagation, and image forensics (<b>zero upload of unpublished drafts</b>). After reviewing an itemized zero-PII consent list, optionally submit public <code>E1-auto</code> edges from published papers to <a href="https://triza.cn/tic/#paper-audit" target="_blank">TIC</a>—see our founder's <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369-paper zero-PII public self-audit benchmark →</a>.</li>
+        <li><b>3-Min Web Review &amp; External Dual-Blind Validation</b>: Adjudicate high-value edges or disputes directly at <a href="https://triza.cn/tic/#review" target="_blank">triza.cn/tic</a>, or join the anonymous <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150-edge external blind benchmark workbench</a> (no name, email, or IP recorded; falsification carries equal/bonus credit).</li>
+        <li><b>1-Min Balanced Expansion (<code>TIC-Worker-RC2.8.zip</code>)</b>: Zero-signup worker expanding all ten disciplines with local claim receipts and read-only OpenAlex lookups.</li>
+        <li><b>Commit-Now, Reveal-Later &amp; Append-Only PRs (<code>triza-byline v1.0.2</code>)</b>: Pre-publication teams can anchor a SHA-256 commitment at <a href="https://triza.cn/tic/#ideas" target="_blank">triza.cn/tic/#ideas</a> and reveal verified provenance only after public release.</li>
       </ol>
-      <h3>Open Licenses &amp; Latest Open Research</h3>
+      <h3>Open Licenses &amp; Latest Open Research (2027-01-01)</h3>
       <ul>
-        <li><b>Licensing</b>: <b>Apache-2.0</b> for all code &amp; tools; <b>CC BY-SA 4.0</b> for public graph data—permanently open, never enclosed.</li>
-        <li><b>Open Benchmarks</b>: <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Drill-Down Explorer v3.1</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · Ideational Dynamics (944 cross-ecosystem full texts + 150-edge dual-blind gold standard: full-text <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs static <code>E0</code> <b>0.470</b>, <i>P</i> = 0.00040).</li>
+        <li><b>Licensing &amp; Live Atlas</b>: <b>Apache-2.0</b> (code) &amp; <b>CC BY-SA 4.0</b> (data); live main graph holds <b>8,633 nodes / 11,516 edges</b> (including the 718-node <a href="river-cyber.html" target="_blank">Cybersecurity River</a>, 616 corroborations, and 168 blind dispute cards).</li>
+        <li><b>Open Benchmarks</b>: <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank">369-Paper Zero-PII Self-Audit Showcase (0 retractions, 0 ghost refs, 1,135 E1-auto edges)</a> · <a href="https://triza.cn/tic/cish-gold150.html" target="_blank">150-Edge External Blind Workbench</a> · <a href="TRIZa_TIC_Reflexive_Lineage_Explorer_20261227.html" target="_blank">Reflexive Lineage Explorer v3.1</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/WORLD-MODELS-FORECAST-2026-2030.md" target="_blank">Sealed 2026–2030 World Models Forecast Registry</a> · Empirical audits (944 full texts, 6,781 links; 150-edge dual-blind co-author pilot, 90 agreed: <code>E1-t</code> ROC-AUC <b>0.876</b> [PMC 0.934] vs <code>E0</code> <b>0.470</b>, <i>P</i> = 0.00040; independent external blind validation open).</li>
         <li><b>Join Us</b>: Open a GitHub Issue or PR at <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">TRIZa-cn/ingenuity-commons-seed</a> or contact <code>liuwy@zgclab.edu.cn</code>.</li>
       </ul>
     </div>
@@ -537,7 +539,7 @@ def render(split=False):
       <h2>🧰 倕思薪火 (TIC) 工具下载与 3 步参与指南</h2>
       <button class="modal-close" onclick="closeModal('toolsModal')">✕ 关闭</button>
     </div>
-    <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a>，无需安装。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证。</p>
+    <p><a href="https://triza.cn/tic/" target="_blank" rel="noopener">直接在线核查一篇论文</a> 或参与 <a href="https://triza.cn/tic/cish-gold150.html" target="_blank" rel="noopener">150 题匿名外部双盲验证</a>，无需安装；也推荐先用 <code>triza-paper-audit v1.3.0</code> <b>本地离线自查自己论文并顺手共创</b>。使用本地补图包时，可在 <a href="https://triza.cn/tic/#upload" target="_blank" rel="noopener">官网交件</a> 并保存回执。只交公开书目，勿上传私人凭证或未发表原稿。</p>
     <div class="tool-grid">
       <div class="tool-card" style="border-color:rgba(16,185,129,0.55);background:rgba(16,185,129,0.08)">
 <div id="worker-public"><small>内置核验版</small> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/TIC_VOLUNTEER_INVITATION_CARD_10SEC.md">志愿者招募令</a> · <a target="_blank" rel="noopener" href="https://github.com/TRIZa-cn/ingenuity-commons-seed/blob/main/docs/GRADUATE_SCHOOL_INITIATIVE_TIC.md">教师与学生倡议书</a><details><summary>展开转发文案 · 志愿者 / 课堂</summary><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre><pre style="white-space:pre-wrap;overflow-wrap:anywhere"></pre></details></div>
@@ -552,14 +554,15 @@ def render(split=False):
         <a href="https://triza.cn/app/#downloads" target="_blank">前往 triza.cn/app/#downloads →</a>
       </div>
       <div class="tool-card">
-        <b>3. triza-byline &amp; triza-paper-audit（离线审计 CLI）</b>
-        <div class="sub">Apache-2.0 · 生成人机协作二维贡献谱系 + 本地科研诚信审计（statcheck / GRIM / GRIMMER / Carlisle / SPRITE / RNG / FDRS / 图像取证）。</div>
-        <a href="https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip" target="_blank" rel="noopener">Byline 1.0.2 · GitHub（需仓库权限）</a> · <a href="https://triza.cn/app/#downloads" target="_blank" rel="noopener">普通账号官网下载</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank">triza-paper-audit →</a>
+        <b>3. triza-paper-audit v1.3.0 &amp; triza-byline v1.0.2（自查即共创 · 离线审计）</b>
+        <div class="sub">Apache-2.0 · 100% 本地离线体检论文（statcheck / GRIM / Carlisle / AI 幽灵文献 / 转引连错复制 / 图像取证），已发表论文公开 <code>E1-auto</code> 边经知情同意一键推送 TIC；搭配 Byline 记录人机二维贡献。</div>
+        <a href="https://github.com/TRIZa-cn/triza-paper-audit" target="_blank" rel="noopener">triza-paper-audit v1.3.0 →</a> · <a href="https://github.com/TRIZa-cn/triza-paper-audit/blob/main/examples/LiuWY_Paper_Quality_Deep_Audit_Public.md" target="_blank" rel="noopener">369 篇 0 隐私自查示范 →</a><br/>
+        <a href="https://github.com/TRIZa-cn/triza-byline/releases/download/v1.0.2/triza-byline-1.0.2.zip" target="_blank" rel="noopener">Byline 1.0.2 · GitHub</a> · <a href="https://triza.cn/app/#downloads" target="_blank" rel="noopener">官网下载中心</a>
       </div>
       <div class="tool-card">
-        <b>4. TIC 演进脉络星河全图 &amp; 开源公地仓</b>
-        <div class="sub">CC BY-SA 4.0 数据 + Apache-2.0 代码 · 交互星河总览、Parquet 机器优先湖仓与 Append-Only PR 校验器。</div>
-        <a href="river.html" target="_blank">打开演进脉络星河图 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">GitHub 仓库 →</a>
+        <b>4. TIC 星河视图、150 题外部盲标 &amp; 开源公地仓</b>
+        <div class="sub">CC BY-SA 4.0 数据 + Apache-2.0 代码 · 实时 8,633 节点 / 11,516 边交互星河、网安百年星河与 150 题匿名外部双盲验证工作台。</div>
+        <a href="river.html" target="_blank">演进脉络星河图 →</a> · <a href="river-cyber.html" target="_blank">网安星河 →</a> · <a href="https://triza.cn/tic/cish-gold150.html" target="_blank" rel="noopener">150 题外部盲标 →</a> · <a href="https://github.com/TRIZa-cn/ingenuity-commons-seed" target="_blank">GitHub →</a>
       </div>
     </div>
     <h3>路径 A：外部志愿者 / AI Agent 30 秒零门槛起步（推荐，免 Git、免报备）</h3>

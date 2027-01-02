@@ -101,12 +101,12 @@ def verify(b, pin, content=None):
     if n > 1:
         m, prior = head(a["previous"])
         require(
-            m == n - 1
+            0 < m <= n
             and v.verify_consistency_proof(
                 m, n, prior, root, [bytes.fromhex(x) for x in a["consistency_proof"]]
             )
         )
-    return "tic_received: local receipt verified; independent witness absent"
+    return "tic_received: local receipt verified; external status not asserted"
 
 
 if __name__ == "__main__":
@@ -114,11 +114,34 @@ if __name__ == "__main__":
     parser.add_argument("bundle", type=Path)
     parser.add_argument("--content", type=Path)
     parser.add_argument("--pin", required=True, type=Path)
+    parser.add_argument(
+        "--tsa-dir",
+        type=Path,
+        help="trusted local directory: cacert.pem, crl.pem, sample.tsr",
+    )
+    parser.add_argument("--root-sha256")
     args = parser.parse_args()
+    bundle = json.loads(args.bundle.read_bytes())
     print(
         verify(
-            json.loads(args.bundle.read_bytes()),
+            bundle,
             json.loads(args.pin.read_bytes()),
             args.content.read_bytes() if args.content else None,
         )
     )
+
+    if args.tsa_dir or args.root_sha256:
+        if not (args.tsa_dir and args.root_sha256):
+            parser.error("both timestamp options required")
+        from phase1_witness import verify_timestamp
+
+        d = args.tsa_dir
+        print(
+            verify_timestamp(
+                bundle["anchor_receipt"],
+                (d / "sample.tsr").read_bytes(),
+                (d / "cacert.pem").read_bytes(),
+                args.root_sha256,
+                (d / "crl.pem").read_bytes(),
+            )
+        )

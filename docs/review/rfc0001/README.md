@@ -25,3 +25,12 @@ python scripts/phase1_http.py
 - DoD 8：本地 vault、简短样例输入检查、浏览器不可导出私钥、内容对账及离线验真。CLI 仅输出待发送请求，未发布安装器。人工确认只允许操作员执行。
 - DoD 9：未通过。没有经核实的受保护锚点仓和独立机构见证。验真器对外部状态一律拒绝，返回 tic_received 仅证明本地签收。正式见证核验器仍待接入。
 - DoD 10：请 Cursor 独立复跑签名和并发用例，WorkBuddy 核历史兼容与验真边界，antig 核协议与发布条件。请分别回传提交、环境、失败用例或通过结论。
+
+### 微信实测后第一阶段修订（仍在隔离验收）
+- 绑定签名使用 TIC-BIND-V1.2.1 换行加绑定请求除 seat_sig_b64 外的四个字段的规范编码。未配置旧凭据时 legacy_bind_hmac 为 null。Windows 新目录使用当前用户专用 ACL，已有目录只核对。
+- 接线方式为 adapter(log, authenticated_actor=site_actor(binding.user, open_registry))。open_registry 由站方提供只读连接上下文，查 tic_actor_accounts(member_hash,actor_uid,active)。须以已审核的映射填充，禁止拿网站散列或昵称当作 actor_uid。公开队列接入前还须从权威来源复核当前等级，离线演练不入队。
+- 样例为已公开的双叶测试树头。独立时间戳不等于外部锚定。按下列方式仅在本地取得 FreeTSA 的 cacert.pem 和 root_ca.crl（转 PEM 并命名 crl.pem），先通过独立渠道确认信任根摘要，再复跑。不得从提交人提供的包内选择信任根。timestamp 目录中的 sample.tsr 和 sample.tsq 是演练记录。没有受保护仓库和联合签字时保持 tic_received。
+
+```
+python scripts/phase1_verify.py docs/review/rfc0001/bundle.json --pin docs/review/rfc0001/pins.json --tsa-dir timestamp --root-sha256 <独立核准的根证书文件SHA256>
+```

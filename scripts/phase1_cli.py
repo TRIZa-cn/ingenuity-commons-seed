@@ -88,8 +88,56 @@ def dryrun(record, content):
 
 
 def save(record, content, folder):
-    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-    if (
+    created = False
+    try:
+        folder.mkdir(mode=0o700, parents=True)
+        created = True
+    except FileExistsError:
+        pass
+    if not folder.is_dir() or folder.is_symlink():
+        raise ValueError("private vault required")
+    if os.name == "nt":
+        # Restrict newly created directories only. Never alter an existing ACL.
+        import subprocess
+
+        program = """
+$ErrorActionPreference='Stop'
+$p=$env:TIC_VAULT_PATH
+if ((Get-Item -LiteralPath $p).Attributes -band [IO.FileAttributes]::ReparsePoint) {exit 1}
+$s=[Security.Principal.WindowsIdentity]::GetCurrent().User
+$a=Get-Acl -LiteralPath $p
+if ($env:TIC_NEW_VAULT -eq '1') {
+ $a.SetAccessRuleProtection($true,$false)
+ $a.SetOwner($s)
+ $a.SetAccessRule([Security.AccessControl.FileSystemAccessRule]::new($s,'FullControl','ContainerInherit,ObjectInherit','None','Allow'))
+ Set-Acl -LiteralPath $p -AclObject $a
+}
+$a=Get-Acl -LiteralPath $p
+if (!$a.AreAccessRulesProtected -or $a.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $s.Value) {exit 1}
+$ok=$false
+foreach($r in $a.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier])) {
+ if($r.AccessControlType -eq 'Allow'){
+  if ($r.IdentityReference.Value -ne $s.Value) {exit 1}
+  if ($r.InheritanceFlags -band [Security.AccessControl.InheritanceFlags]::ObjectInherit) {$ok=$true}
+ }
+}
+if(!$ok){exit 1}
+"""
+        shell = (
+            Path(os.environ["SystemRoot"])
+            / "System32/WindowsPowerShell/v1.0/powershell.exe"
+        )
+        subprocess.run(
+            [str(shell), "-NoProfile", "-NonInteractive", "-Command", program],
+            check=True,
+            timeout=15,
+            env=dict(
+                os.environ,
+                TIC_VAULT_PATH=str(folder.absolute()),
+                TIC_NEW_VAULT=str(int(created)),
+            ),
+        )
+    elif (
         folder.is_symlink()
         or folder.stat().st_uid != os.getuid()
         or folder.stat().st_mode & 0o077

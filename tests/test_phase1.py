@@ -2,10 +2,15 @@ import concurrent.futures as cf, sys, threading, unittest, tempfile, sqlite3, js
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
 from pathlib import Path
+from contextlib import closing
 from copy import deepcopy
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
+import importlib.util
+
+if not importlib.util.find_spec("cryptography"):
+    raise unittest.SkipTest("install cryptography for phase1")
 from phase1_log import Log, Denied, b64, stamp, signed, valid_pow, identity
 from phase1_cli import prepare, save, dryrun, reveal
 from phase1_http import adapter
@@ -55,12 +60,15 @@ class Phase1(unittest.TestCase):
                 "insert into tic_public_aliases(seat_id,actor_uid,tier) values(?,?,1)",
                 (seat, "alice"),
             )
-        return dict(
+        x = dict(
             seat_id=seat,
             seat_pubkey_b64=I["seat_pubkey_b64"],
             bind_timestamp_utc=I["legacy_bind_timestamp_utc"],
             legacy_bind_hmac=I["legacy_bind_hmac_sha256"],
         )
+
+        key = Key.from_private_bytes(bytes.fromhex(I["seat_ed25519_seed_hex"]))
+        return dict(x, seat_sig_b64=b64(key.sign(signed("BIND", x))))
 
     def test_ownership(self):
         x = self.legacy()
@@ -68,6 +76,8 @@ class Phase1(unittest.TestCase):
             self.log.commit(req())
         with self.assertRaisesRegex(Denied, "ownership"):
             self.log.bind(x, actor="other")
+        with self.assertRaisesRegex(Denied, "invalid_signature"):
+            self.log.bind(dict(x, seat_sig_b64=b64(bytes(64))), actor="alice")
         self.log.bind(
             x,
             check_legacy=lambda s, d, t, mac: hmac.compare_digest(
@@ -211,10 +221,67 @@ class Phase1(unittest.TestCase):
         ]:
             with self.assertRaisesRegex(Denied, err):
                 self.log.reveal(dict(x, **{field: new}))
-        self.log.reveal(x)
+        record = self.log.reveal(x)
+        self.assertNotIn("content_bytes_b64", record)
+        self.assertNotIn("nonce", record)
+        self.assertIn("trust_tier_at_reveal", record)
         with self.assertRaisesRegex(Denied, "already_revealed"):
             self.log.reveal(x)
         self.assertEqual(before, self.log.heads())
+
+    def test_cross_batch(self):
+        prev = "0" * 64
+        for i in range(3):
+            text = ("Round %d" % i).encode()
+            rec = prepare(text, seat, secret, prev)
+            self.t = stamp(rec["request"]["request_timestamp_utc"])
+            r = self.log.commit(rec["request"])
+            prev = rec["request"]["chain_hash"]
+        pins = self.log.config()["trusted_server_pubkeys"]
+        for size in [1, 3]:
+            b = dict(
+                schema="tic.verification_bundle.v1.2.1",
+                commit_receipt=r,
+                anchor_receipt=self.log.heads(size, 3),
+                trusted_server_pubkeys=pins,
+                content_sha256=rec["commit_payload"]["content_sha256"],
+                content_bytes_b64=b64(text),
+                commit_payload=rec["commit_payload"],
+                salt_hex=rec["salt_hex"],
+            )
+            self.assertTrue(verify(b, pins))
+            b["anchor_receipt"]["consistency_proof"].append("0" * 64)
+            with self.assertRaises(ValueError):
+                verify(b, pins)
+
+    def test_identity(self):
+        from phase1_identity import site_actor, review_eligible
+
+        uid = "0194228a-0000-7000-8000-000000000001"
+        with self.log.tx() as db:
+            db.execute(
+                "create table tic_actor_accounts(member_hash text,actor_uid text,active integer)"
+            )
+            db.execute("insert into tic_actor_accounts values(?,?,1)", ("a" * 64, uid))
+        resolve = site_actor(
+            lambda x: "a" * 64 if x == "valid" else "b" * 64, self.log.tx
+        )
+        self.assertEqual(resolve("valid"), uid)
+        with self.assertRaises(PermissionError):
+            resolve("other")
+        x = self.legacy()
+        with self.log.tx() as db:
+            db.execute(
+                "update tic_public_aliases set actor_uid=? where seat_id=?", (uid, seat)
+            )
+        self.log.bind(x, actor=resolve("valid"))
+        record = dict(
+            actor_uid=uid,
+            verification_status="verified_commitment_and_metadata",
+            trust_tier_at_reveal=identity.TRUST_TIERS[2],
+        )
+        self.assertTrue(review_eligible(record, identity.TRUST_TIERS[2]))
+        self.assertFalse(review_eligible(record, identity.TRUST_TIERS[1]))
 
     def test_cli(self):
         for txt in (b"person@example.com", b"x" * 161, b"sk-1234"):
@@ -223,7 +290,8 @@ class Phase1(unittest.TestCase):
         text = b"Synthetic idea"
         record = prepare(text, seat, secret)
         path = save(record, text, self.root / "vault")
-        self.assertEqual(path.stat().st_mode & 0o777, 0o600)
+        if os.name != "nt":
+            self.assertEqual(path.stat().st_mode & 0o777, 0o600)
         self.t = stamp(record["request"]["request_timestamp_utc"])
         r = self.log.commit(record["request"])
         with self.assertRaisesRegex(ValueError, "cancelled"):
@@ -234,7 +302,7 @@ class Phase1(unittest.TestCase):
         from phase1_legacy import reserve, legacy_receipt
 
         copy = self.root / "old.db"
-        with sqlite3.connect(copy) as db:
+        with closing(sqlite3.connect(copy)) as db, db:
             db.execute(
                 "create table idea_commit(owner text, digest text, stamp integer, raw text)"
             )

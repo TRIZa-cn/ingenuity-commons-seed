@@ -20,7 +20,13 @@ pre,output{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}output{dis
 <button id="reveal" disabled>在测试库揭晓</button></section>
 <script>
 const $=id=>document.getElementById(id), enc=new TextEncoder(), subtle=crypto.subtle;
-const jcs=x=>JSON.stringify(x,Object.keys(x).concat(['patent_novelty_cleared','double_blind_cleared','public_irreversible_understood','ack_utc']).sort());
+function jcs(x) {
+ if(Array.isArray(x))return '['+x.map(jcs).join(',')+']';
+ if(x!==null && typeof x==='object')return '{'+Object.keys(x).sort().map(k=>jcs(k)+':'+jcs(x[k])).join(',')+'}';
+ if((typeof x==='number'&&!Number.isFinite(x))||(typeof x==='string'&&/[\ud800-\udfff]/u.test(x))||x===undefined)throw Error('非法字段');
+ return JSON.stringify(x);
+}
+const meets=(hex,bits)=>parseInt(hex.slice(0,6),16)<2**(24-bits);
 const hex=b=>Array.from(new Uint8Array(b),x=>x.toString(16).padStart(2,'0')).join('');
 const rand=n=>hex(crypto.getRandomValues(new Uint8Array(n)));
 const sha=async s=>hex(await subtle.digest('SHA-256',enc.encode(s)));
@@ -77,13 +83,13 @@ $('commit').onclick=async()=>{
  await storage(true);
  note('正在本机生成测试证明…');
  const {l0_pow_bits}=await api('commit/config');
- if(l0_pow_bits!==16)throw Error('本机演练仅支持初始难度');
+ if(![16,18,22].includes(l0_pow_bits))throw Error('不支持的难度');
  let pow_nonce_u64=0;
  for(;;){
   const batch=await Promise.all(Array.from({length:128},(_,i)=>sha('TIC-POW-V1.2.1:'+seat_id+':'+salted_commitment_sha256+':'+(pow_nonce_u64+i))));
-  const j=batch.findIndex(x=>x.startsWith('0000'));
+  const j=batch.findIndex(x=>meets(x,l0_pow_bits));
   if(j>=0){pow_nonce_u64+=j;break}
-  if((pow_nonce_u64+=128)>1500000)throw Error('请结束本轮演练');
+  if((pow_nonce_u64+=128)>8*2**l0_pow_bits)throw Error('请结束本轮演练');
  }
  const a={...meta,schema:'tic.commit_auth.v1.2.1',seat_pubkey_b64:b64(await subtle.exportKey('raw',pair.publicKey)),salted_commitment_sha256,chain_hash,request_timestamp_utc:now(),nonce:rand(16)};
  const r=await api('commit',{...a,schema:'tic.commit_request.v1.2.1',seat_sig_b64:await sign('REQ',a),pow_nonce_u64});

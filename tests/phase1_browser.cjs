@@ -10,6 +10,9 @@ const assert=require('node:assert/strict'), {spawn}=require('node:child_process'
  p.on('request',r=>{if(r.method()==='POST')requests.push(r.postDataJSON())});
  p.on('pageerror',e=>console.log(e.message));
  await p.goto(url);
+ assert.equal(await p.evaluate(()=>jcs({z:[{z:1,b:0}],a:2})), '{"a":2,"z":[{"b":0,"z":1}]}');
+ assert.ok(await p.evaluate(()=>[16,18,22].every(n=>meets((2**(24-n)-1).toString(16).padStart(6,'0'),n)&&!meets((2**(24-n)).toString(16).padStart(6,'0'),n))));
+
  await p.click('#commit');
  await p.waitForFunction(()=>!document.querySelector('#preview').hidden||/error|failed|invalid|bad_request|mismatch/i.test(document.querySelector('output').textContent));
  console.log(await p.textContent('output'));

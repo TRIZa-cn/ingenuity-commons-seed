@@ -2,6 +2,7 @@
 
 import sqlite3
 from pathlib import Path
+from contextlib import closing
 from phase1_log import need, identity
 
 
@@ -25,7 +26,9 @@ def reserve(log, aliases, prior_seats):
 
 def legacy_receipt(copy, owner, digest):
     # owner supplied by authenticated application only; never return raw or unpublished material.
-    with sqlite3.connect(Path(copy).resolve().as_uri() + "?mode=ro", uri=True) as db:
+    with closing(
+        sqlite3.connect(Path(copy).resolve().as_uri() + "?mode=ro", uri=True)
+    ) as db:
         found = db.execute(
             "SELECT digest,stamp FROM idea_commit WHERE owner=? AND digest=?",
             (owner, digest),

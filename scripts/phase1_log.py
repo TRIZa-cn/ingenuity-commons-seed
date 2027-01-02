@@ -184,7 +184,10 @@ class Log:
 
     def bind(self, x, actor=None, check_legacy=None):
         # actor/check_legacy may only be injected by a trusted adapter, never HTTP body fields.
-        exact(x, "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac")
+        exact(
+            x,
+            "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac seat_sig_b64",
+        )
         s = x["seat_id"]
         key = x["seat_pubkey_b64"]
         need(len(un64(key)) == 32)
@@ -195,6 +198,12 @@ class Log:
                 (s,),
             ).fetchone()
             need(row and row[1] is None, 403, "pubkey_mismatch")
+            check_sig(
+                key,
+                "BIND",
+                {k: v for k, v in x.items() if k != "seat_sig_b64"},
+                x["seat_sig_b64"],
+            )
             digest = sha(("TIC-BIND-PUBKEY-V1.2.1:" + key).encode())
             need(
                 (actor and actor == row[0])
@@ -276,11 +285,10 @@ class Log:
                 "select link from leaves where seat=? order by idx desc limit 1",
                 (seat,),
             ).fetchone()
-            need(
-                x["prev_chain_hash"] == (last[0] if last else ZERO),
-                409,
-                "head_conflict",
-            )
+            if x["prev_chain_hash"] != (last[0] if last else ZERO):
+                error = Denied(409, "head_conflict")
+                error.head_chain_hash = last[0] if last else ZERO
+                raise error
             tier = row[1] if row else 0
             if not tier:
                 bits, left = self.budget(db, day)
@@ -460,8 +468,22 @@ class Log:
                     400,
                     "content_hash_mismatch",
                 )
+            actor, tier = db.execute(
+                "select actor_uid,tier from tic_public_aliases where seat_id=?",
+                (x["seat_id"],),
+            ).fetchone()
+            need(0 <= tier < len(identity.TRUST_TIERS) and (tier == 0 or actor))
             record = dict(
-                x, schema="tic.reveal_record.v1.2.1", server_recorded_utc=utc(now)
+                {k: v for k, v in x.items() if k not in ("nonce", "content_bytes_b64")},
+                schema="tic.reveal_record.v1.2.1",
+                server_recorded_utc=utc(now),
+                actor_uid=actor,
+                trust_tier_at_reveal=identity.TRUST_TIERS[tier],
+                verification_status="verified_commitment_and_metadata",
+                reveal_id="TIC-REV-"
+                + utc(now)[:10].replace("-", "")
+                + "-%06d" % x["log_index"],
+                content_sha256_verified_inline="content_bytes_b64" in x,
             )
             db.execute(
                 "insert into reveals values(?,?)", (x["commit_id"], v.jcs_dumps(record))

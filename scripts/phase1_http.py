@@ -8,7 +8,7 @@ from urllib.parse import urlsplit, parse_qs
 from phase1_log import Denied, need
 
 
-def adapter(log, port=0, check_legacy=None):
+def adapter(log, port=0, check_legacy=None, authenticated_actor=None):
     lab = secrets.token_hex(16)
 
     class Handler(BaseHTTPRequestHandler):
@@ -50,6 +50,17 @@ def adapter(log, port=0, check_legacy=None):
 
             body = json.loads(self.rfile.read(n), object_pairs_hook=unique)
             if path == "seat/bind-pubkey":
+                if authenticated_actor:
+                    try:
+                        actor = authenticated_actor(
+                            self.headers.get("Authorization", "")
+                        )
+                    except PermissionError:
+                        raise Denied(401, "authentication_required")
+                    need(
+                        isinstance(actor, str) and actor, 401, "authentication_required"
+                    )
+                    return log.bind(body, actor=actor)
                 return log.bind(body, check_legacy=check_legacy)
             if path == "commit":
                 return log.commit(body)
@@ -81,6 +92,8 @@ def adapter(log, port=0, check_legacy=None):
             except Denied as e:
                 status = e.status
                 result = {"error": str(e)}
+                if hasattr(e, "head_chain_hash"):
+                    result["head_chain_hash"] = e.head_chain_hash
             except sqlite3.IntegrityError:
                 status = 409
                 result = {"error": "conflict"}

@@ -103,25 +103,26 @@ def save(record, content, folder):
         program = """
 $ErrorActionPreference='Stop'
 $p=$env:TIC_VAULT_PATH
-if ((Get-Item -LiteralPath $p).Attributes -band [IO.FileAttributes]::ReparsePoint) {exit 1}
+if ((Get-Item -LiteralPath $p).Attributes -band [IO.FileAttributes]::ReparsePoint) {throw "Reparse path"}
 $s=[Security.Principal.WindowsIdentity]::GetCurrent().User
 $a=[IO.Directory]::GetAccessControl($p)
 if ($env:TIC_NEW_VAULT -eq '1') {
+ $a=[Security.AccessControl.DirectorySecurity]::new()
  $a.SetAccessRuleProtection($true,$false)
  $a.SetOwner($s)
  $a.SetAccessRule([Security.AccessControl.FileSystemAccessRule]::new($s,'FullControl','ContainerInherit,ObjectInherit','None','Allow'))
  [IO.Directory]::SetAccessControl($p,$a)
 }
 $a=[IO.Directory]::GetAccessControl($p)
-if (!$a.AreAccessRulesProtected -or $a.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $s.Value) {exit 1}
+if (!$a.AreAccessRulesProtected -or $a.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $s.Value) {throw "Unprotected or not owned"}
 $ok=$false
 foreach($r in $a.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier])) {
  if($r.AccessControlType -eq 'Allow'){
-  if ($r.IdentityReference.Value -ne $s.Value) {exit 1}
+  if ($r.IdentityReference.Value -ne $s.Value) {throw "Unexpected trustee"}
   if ($r.InheritanceFlags -band [Security.AccessControl.InheritanceFlags]::ObjectInherit) {$ok=$true}
  }
 }
-if(!$ok){exit 1}
+if(!$ok){throw "Missing object inheritance"}
 """
         shell = (
             Path(os.environ["SystemRoot"])

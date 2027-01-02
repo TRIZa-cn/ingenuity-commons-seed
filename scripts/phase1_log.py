@@ -186,7 +186,7 @@ class Log:
         # actor/check_legacy may only be injected by a trusted adapter, never HTTP body fields.
         exact(
             x,
-            "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac seat_sig_b64",
+            "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac bind_sig_b64",
         )
         s = x["seat_id"]
         key = x["seat_pubkey_b64"]
@@ -201,8 +201,11 @@ class Log:
             check_sig(
                 key,
                 "BIND",
-                {k: v for k, v in x.items() if k != "seat_sig_b64"},
-                x["seat_sig_b64"],
+                dict(
+                    schema="tic.bind_auth.v1.2.1",
+                    **subset(x, "seat_id seat_pubkey_b64 bind_timestamp_utc"),
+                ),
+                x["bind_sig_b64"],
             )
             digest = sha(("TIC-BIND-PUBKEY-V1.2.1:" + key).encode())
             need(

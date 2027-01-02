@@ -68,7 +68,22 @@ class Phase1(unittest.TestCase):
         )
 
         key = Key.from_private_bytes(bytes.fromhex(I["seat_ed25519_seed_hex"]))
-        return dict(x, seat_sig_b64=b64(key.sign(signed("BIND", x))))
+        return dict(
+            x,
+            bind_sig_b64=b64(
+                key.sign(
+                    signed(
+                        "BIND",
+                        dict(
+                            schema="tic.bind_auth.v1.2.1",
+                            seat_id=seat,
+                            seat_pubkey_b64=x["seat_pubkey_b64"],
+                            bind_timestamp_utc=x["bind_timestamp_utc"],
+                        ),
+                    )
+                )
+            ),
+        )
 
     def test_ownership(self):
         x = self.legacy()
@@ -77,7 +92,7 @@ class Phase1(unittest.TestCase):
         with self.assertRaisesRegex(Denied, "ownership"):
             self.log.bind(x, actor="other")
         with self.assertRaisesRegex(Denied, "invalid_signature"):
-            self.log.bind(dict(x, seat_sig_b64=b64(bytes(64))), actor="alice")
+            self.log.bind(dict(x, bind_sig_b64=b64(bytes(64))), actor="alice")
         self.log.bind(
             x,
             check_legacy=lambda s, d, t, mac: hmac.compare_digest(
@@ -282,6 +297,41 @@ class Phase1(unittest.TestCase):
         )
         self.assertTrue(review_eligible(record, identity.TRUST_TIERS[2]))
         self.assertFalse(review_eligible(record, identity.TRUST_TIERS[1]))
+
+    def test_import(self):
+        from phase1_registry import import_registry
+
+        x = dict(
+            member_hash="f" * 64,
+            actor_uid=identity.generate_actor_uid(),
+            seats=[seat, seat],
+        )
+        with self.assertRaisesRegex(Denied, "ambiguous_owner"):
+            import_registry(self.log, [seat], [x])
+        del x["seats"][1]
+        self.assertEqual(import_registry(self.log, [seat], [x])["linked"], 1)
+        with self.assertRaisesRegex(Denied, "seat_requires"):
+            self.log.commit(req())
+        with self.assertRaisesRegex(Denied, "already_initialized"):
+            import_registry(self.log, [seat], [x])
+
+    def test_no_reanchor(self):
+        from phase1_publish import export_head
+
+        self.log.bind(self.legacy(), actor="alice")
+        self.log.commit(req())
+        pins = self.log.config()["trusted_server_pubkeys"]
+        head = self.log.heads()
+
+        def no_send(*args, **kwargs):
+            self.fail("unexpected request")
+
+        self.assertIsNone(
+            export_head(self.log, head, pins, self.root, None, request=no_send)
+        )
+        head["sth_sig_b64"] = b64(bytes(64))
+        with self.assertRaises(Denied):
+            export_head(self.log, head, pins, self.root, None, request=no_send)
 
     def test_cli(self):
         for txt in (b"person@example.com", b"x" * 161, b"sk-1234"):

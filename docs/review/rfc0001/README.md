@@ -27,10 +27,16 @@ python scripts/phase1_http.py
 - DoD 10：请 Cursor 独立复跑签名和并发用例，WorkBuddy 核历史兼容与验真边界，antig 核协议与发布条件。请分别回传提交、环境、失败用例或通过结论。
 
 ### 微信实测后第一阶段修订（仍在隔离验收）
-- 绑定签名使用 TIC-BIND-V1.2.1 换行加绑定请求除 seat_sig_b64 外的四个字段的规范编码。未配置旧凭据时 legacy_bind_hmac 为 null。Windows 新目录使用当前用户专用 ACL，已有目录只核对。
+- 绑定签名使用 TIC-BIND-V1.2.1 换行加schema=tic.bind_auth.v1.2.1、seat_id、seat_pubkey_b64、bind_timestamp_utc 四个字段的规范编码。未配置旧凭据时 legacy_bind_hmac 为 null。Windows 新目录使用当前用户专用 ACL，已有目录只核对。
 - 接线方式为 adapter(log, authenticated_actor=site_actor(binding.user, open_registry))。open_registry 由站方提供只读连接上下文，查 tic_actor_accounts(member_hash,actor_uid,active)。须以已审核的映射填充，禁止拿网站散列或昵称当作 actor_uid。公开队列接入前还须从权威来源复核当前等级，离线演练不入队。
 - 样例为已公开的双叶测试树头。独立时间戳不等于外部锚定。按下列方式仅在本地取得 FreeTSA 的 cacert.pem 和 root_ca.crl（转 PEM 并命名 crl.pem），先通过独立渠道确认信任根摘要，再复跑。不得从提交人提供的包内选择信任根。timestamp 目录中的 sample.tsr 和 sample.tsq 是演练记录。没有受保护仓库和联合签字时保持 tic_received。
 
 ```
 python scripts/phase1_verify.py docs/review/rfc0001/bundle.json --pin docs/review/rfc0001/pins.json --tsa-dir timestamp --root-sha256 <独立核准的根证书文件SHA256>
 ```
+
+### 联合验收补充（吸收 antig be2dcd5）
+
+独立见证复跑命令为 python tests/phase1_external.py <tic-ctlog-anchors/anchors/test_vector_smoke> <trusted-ca-plus-current-crl.pem> 。测试仓提交 7e9a6ab 的双叶样例使用协议域前缀和规范化树头，区别于上方单独核验的实验附件。使用独立取得的 FreeTSA 根证书及有效 CRL 合成 PEM，缺 CRL 时不得通过。样例通过且五组负例拒绝不代表生产切流。
+
+phase1_registry.import_registry 在空隔离库一次导入权威快照，历史席位缺映射时只预留。phase1_publish.export_head 仅准备已签名树头的见证文件，重复树头不再请求。交付端必须核验已发布的上一树头、限制只增路径并复核远端文件，再确认发布。没有批准时间与联合签字前不要启动生产任务。

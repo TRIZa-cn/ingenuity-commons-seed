@@ -105,14 +105,14 @@ $ErrorActionPreference='Stop'
 $p=$env:TIC_VAULT_PATH
 if ((Get-Item -LiteralPath $p).Attributes -band [IO.FileAttributes]::ReparsePoint) {exit 1}
 $s=[Security.Principal.WindowsIdentity]::GetCurrent().User
-$a=Get-Acl -LiteralPath $p
+$a=[IO.Directory]::GetAccessControl($p)
 if ($env:TIC_NEW_VAULT -eq '1') {
  $a.SetAccessRuleProtection($true,$false)
  $a.SetOwner($s)
  $a.SetAccessRule([Security.AccessControl.FileSystemAccessRule]::new($s,'FullControl','ContainerInherit,ObjectInherit','None','Allow'))
- Set-Acl -LiteralPath $p -AclObject $a
+ [IO.Directory]::SetAccessControl($p,$a)
 }
-$a=Get-Acl -LiteralPath $p
+$a=[IO.Directory]::GetAccessControl($p)
 if (!$a.AreAccessRulesProtected -or $a.GetOwner([Security.Principal.SecurityIdentifier]).Value -ne $s.Value) {exit 1}
 $ok=$false
 foreach($r in $a.GetAccessRules($true,$true,[Security.Principal.SecurityIdentifier])) {

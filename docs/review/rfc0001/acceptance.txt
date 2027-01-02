@@ -1,0 +1,20 @@
+PYTHON PURE-STDLIB VERIFICATION PASSED 100% (RFC 8032 + JCS + RFC 6962 + TV-1..TV-7)!
+NODE.JS NATIVE OPENSSL CROSS-VERIFICATION PASSED 100% (TV-1..TV-7 + LEGACY BIND HMAC)!
+test_cli (__main__.Phase1.test_cli) ... ok
+test_http (__main__.Phase1.test_http) ... ok
+test_legacy (__main__.Phase1.test_legacy) ... ok
+test_metadata (__main__.Phase1.test_metadata) ... ok
+test_ownership (__main__.Phase1.test_ownership) ... ok
+test_quota (__main__.Phase1.test_quota) ... ok
+test_race (__main__.Phase1.test_race) ... ok
+test_reveal (__main__.Phase1.test_reveal) ... ok
+test_vector_bundle (__main__.Phase1.test_vector_bundle) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.780s
+
+OK
+tic_received: local receipt verified; independent witness absent
+TIC 服务端已签收，等待独立外部锚定（本机演练）
+TIC-CMT-20270101-000000
+PASS IndexedDB, non-extractable key, no content/salt before reveal, reload, three gates, receipt

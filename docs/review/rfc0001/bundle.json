@@ -1,0 +1,76 @@
+{
+  "schema": "tic.verification_bundle.v1.2.1",
+  "commit_receipt": {
+    "schema": "tic.commit_receipt.v1.2.1",
+    "status": "tic_received",
+    "commit_id": "TIC-CMT-20270101-000001",
+    "leaf_obj": {
+      "schema": "tic.ctlog_leaf.v1.2.1",
+      "log_index": 1,
+      "server_received_utc": "2027-01-01T13:35:02Z",
+      "seat_id": "v-7k9m2p4q8r3n",
+      "byline_version": "1.2.1",
+      "intent_class": "prereg_protocol",
+      "artifact_scope": "protocol_spec",
+      "study_bucket_hash": "200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7",
+      "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+      "salted_commitment_sha256": "5e04cc1f085d7df2123f18f8075280811ac5e8b331d0fd30415bfa5674da658c",
+      "chain_hash": "1477b55d4bd0d2a34106775872a7e54d5a21b95ec142a28e2eeae9f41d185298"
+    },
+    "leaf_hash_hex": "8bc76df04b75c7e433fd67d6bb6f91b156afbeac44e338ed9f8bb06ce390f081",
+    "sth_payload": {
+      "schema": "tic.ctlog_sth.v1.2.1",
+      "key_id": "tic-ctlog-ed25519-test-2027q1",
+      "tree_size": 2,
+      "root_hash": "606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26",
+      "sth_timestamp_utc": "2027-01-01T13:35:05Z"
+    },
+    "sth_sig_b64": "sUz2c1sI4tz/qdp/WiA9gixCqynLCgowsYqr9z6UMRUViMXL6UbZD5Py2nOn97d84DzDwTueYCC3hHKrPYntDg==",
+    "inclusion_proof": [
+      "dfaf0084b181da89ad392534e21ff2b474218bc0293fdaab54f19ecfd0442477"
+    ]
+  },
+  "anchor_receipt": {
+    "schema": "tic.anchor_receipt.v1.2.1",
+    "anchor_status": "tic_received",
+    "witnesses": [],
+    "sth_payload": {
+      "key_id": "tic-ctlog-ed25519-test-2027q1",
+      "root_hash": "606a4f4b30842f575b08f3a3a007778109ae4ea88088bfae2bd8ab61cc733b26",
+      "schema": "tic.ctlog_sth.v1.2.1",
+      "sth_timestamp_utc": "2027-01-01T13:35:05Z",
+      "tree_size": 2
+    },
+    "sth_sig_b64": "sUz2c1sI4tz/qdp/WiA9gixCqynLCgowsYqr9z6UMRUViMXL6UbZD5Py2nOn97d84DzDwTueYCC3hHKrPYntDg==",
+    "previous": {
+      "sth_payload": {
+        "key_id": "tic-ctlog-ed25519-test-2027q1",
+        "root_hash": "dfaf0084b181da89ad392534e21ff2b474218bc0293fdaab54f19ecfd0442477",
+        "schema": "tic.ctlog_sth.v1.2.1",
+        "sth_timestamp_utc": "2027-01-01T13:30:02Z",
+        "tree_size": 1
+      },
+      "sth_sig_b64": "BRuJa9CWShn7eJ5JIk1nrntl3YKPMLdGpxHZ7pur+4L2CcoteZBWjQTJ4P637OKCeS+7quKn6lS+zyBrnA16Aw=="
+    },
+    "consistency_proof": [
+      "8bc76df04b75c7e433fd67d6bb6f91b156afbeac44e338ed9f8bb06ce390f081"
+    ]
+  },
+  "trusted_server_pubkeys": {
+    "tic-ctlog-ed25519-test-2027q1": "Chs6DdHuNbip6TpWjzlS2FKrvNT0b0CGKWMh96aJ0Pc="
+  },
+  "content_sha256": "7743165ebc0dbf3ac07fc940e44edf6bec4ce6d8f1f7bdbd0003d1037ae2ca01",
+  "content_bytes_b64": "5p6E5oOz77ya5Li65LiT5Yip5LiO6K665paH5peB5oyC6Ziy56+h5pS56KGA6ISJ5Y2hIExpbmVhZ2VDYXJkICgrTCnjgIIK",
+  "commit_payload": {
+    "schema": "tic.commit_payload.v1.2.1",
+    "seat_id": "v-7k9m2p4q8r3n",
+    "byline_version": "1.2.1",
+    "intent_class": "prereg_protocol",
+    "artifact_scope": "protocol_spec",
+    "study_bucket_hash": "200d5bb7db353910708ce03df3e874704bdb5581ece405fcca8c6d314c9b62e7",
+    "prev_chain_hash": "03e8de06f4a690a5672dda3be08803c7209a7b0648cf9413a0809a8f0b876cac",
+    "client_created_utc": "2027-01-01T13:35:00Z",
+    "content_sha256": "7743165ebc0dbf3ac07fc940e44edf6bec4ce6d8f1f7bdbd0003d1037ae2ca01"
+  },
+  "salt_hex": "fedcba9876543210fedcba9876543210fedcba9876543210fedcba9876543210"
+}

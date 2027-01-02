@@ -72,14 +72,26 @@ def valid_pow(x, n, bits):
 
 
 class Denied(Exception):
-    def __init__(self, status, reason):
+    def __init__(self, status, reason, detail=None):
         self.status = status
+        self.detail = detail
         super().__init__(reason)
 
 
-def need(ok, status=400, reason="bad_request"):
+def need(ok, status=400, reason="bad_request", detail=None):
     if not ok:
-        raise Denied(status, reason)
+        raise Denied(status, reason, detail)
+
+
+def normalize_tier(raw):
+    """Align integer (0..3) or string trust tiers with `tic_identity.TRUST_TIERS`."""
+    tiers = identity.TRUST_TIERS
+    if isinstance(raw, int):
+        idx = max(0, min(raw, len(tiers) - 1))
+        return idx, tiers[idx]
+    if isinstance(raw, str) and raw in tiers:
+        return tiers.index(raw), raw
+    return 0, tiers[0]
 
 
 def exact(d, fields):
@@ -184,11 +196,20 @@ class Log:
 
     def bind(self, x, actor=None, check_legacy=None):
         # actor/check_legacy may only be injected by a trusted adapter, never HTTP body fields.
-        exact(x, "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac")
+        base_fields = "seat_id seat_pubkey_b64 bind_timestamp_utc legacy_bind_hmac"
+        exact(x, base_fields + (" bind_sig_b64" if "bind_sig_b64" in x else ""))
         s = x["seat_id"]
         key = x["seat_pubkey_b64"]
         need(len(un64(key)) == 32)
         freshness(x["bind_timestamp_utc"], int(self.clock()))
+        if "bind_sig_b64" in x:
+            bind_auth = dict(
+                schema="tic.bind_auth.v1.2.1",
+                seat_id=s,
+                seat_pubkey_b64=key,
+                bind_timestamp_utc=x["bind_timestamp_utc"],
+            )
+            check_sig(key, "BIND", bind_auth, x["bind_sig_b64"])
         with self.tx() as db:
             row = db.execute(
                 "select actor_uid,seat_pubkey_b64 from tic_public_aliases where seat_id=?",
@@ -276,12 +297,14 @@ class Log:
                 "select link from leaves where seat=? order by idx desc limit 1",
                 (seat,),
             ).fetchone()
+            expected_prev = last[0] if last else ZERO
             need(
-                x["prev_chain_hash"] == (last[0] if last else ZERO),
+                x["prev_chain_hash"] == expected_prev,
                 409,
                 "head_conflict",
+                {"head_chain_hash": expected_prev},
             )
-            tier = row[1] if row else 0
+            tier, _tier_name = normalize_tier(row[1] if row else 0)
             if not tier:
                 bits, left = self.budget(db, day)
                 need(left, 429, "l0_global_budget_exhausted")
@@ -404,11 +427,13 @@ class Log:
         with self.tx() as db:
             now = int(self.clock())
             row = db.execute(
-                "select leaf,seat_pubkey_b64 from leaves join tic_public_aliases on seat=seat_id where cid=? and seat=?",
+                "select leaf,seat_pubkey_b64,actor_uid,tier from leaves join tic_public_aliases on seat=seat_id where cid=? and seat=?",
                 (x["commit_id"], x["seat_id"]),
             ).fetchone()
             need(row, 404, "unknown_commit")
             leaf = json.loads(row[0])
+            actor_uid = row[2]
+            tier_idx, tier_name = normalize_tier(row[3])
             check_sig(
                 row[1],
                 "REVEAL",
@@ -454,14 +479,39 @@ class Log:
                 400,
                 "commitment_mismatch",
             )
+            inline_verified = False
             if "content_bytes_b64" in x:
                 need(
                     sha(un64(x["content_bytes_b64"])) == p["content_sha256"],
                     400,
                     "content_hash_mismatch",
                 )
+                inline_verified = True
+            recorded_utc = utc(now)
+            rev_day = recorded_utc[:10].replace("-", "")
             record = dict(
-                x, schema="tic.reveal_record.v1.2.1", server_recorded_utc=utc(now)
+                schema="tic.reveal_record.v1.2.1",
+                reveal_id=f"TIC-REV-{rev_day}-{x['log_index']:06d}",
+                commit_id=x["commit_id"],
+                log_index=x["log_index"],
+                seat_id=x["seat_id"],
+                actor_uid=actor_uid,
+                trust_tier_at_reveal=tier_name,
+                salted_commitment_sha256=x["salted_commitment_sha256"],
+                commit_payload=p,
+                salt_hex=x["salt_hex"],
+                content_uri=x["content_uri"],
+                content_sha256_verified_inline=inline_verified,
+                reveal_gate_ack=ack,
+                reveal_timestamp_utc=x["reveal_timestamp_utc"],
+                server_recorded_utc=recorded_utc,
+                seat_sig_b64=x["seat_sig_b64"],
+                verification_status=(
+                    "verified_commitment_metadata_and_content"
+                    if inline_verified
+                    else "verified_commitment_and_metadata"
+                ),
+                eligible_for_public_atlas_queue=(tier_idx >= 2),
             )
             db.execute(
                 "insert into reveals values(?,?)", (x["commit_id"], v.jcs_dumps(record))

@@ -81,6 +81,8 @@ def adapter(log, port=0, check_legacy=None):
             except Denied as e:
                 status = e.status
                 result = {"error": str(e)}
+                if e.detail:
+                    result.update(e.detail)
             except sqlite3.IntegrityError:
                 status = 409
                 result = {"error": "conflict"}

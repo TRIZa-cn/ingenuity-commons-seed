@@ -89,12 +89,12 @@ def dryrun(record, content):
 
 def save(record, content, folder):
     folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-    if (
-        folder.is_symlink()
-        or folder.stat().st_uid != os.getuid()
-        or folder.stat().st_mode & 0o077
-    ):
+    if folder.is_symlink():
         raise ValueError("private vault required")
+    if os.name != "nt":
+        st = folder.stat()
+        if st.st_uid != os.getuid() or (st.st_mode & 0o077):
+            raise ValueError("private vault required")
     path = folder / (record["request"]["chain_hash"] + ".json")
     with os.fdopen(
         os.open(path, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600), "w"

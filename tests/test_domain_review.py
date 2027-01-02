@@ -72,3 +72,17 @@ class Guard(unittest.TestCase):
             self.assertEqual(len(r["rejected"]),1)
             self.assertEqual(r["batches"][0]["check_edges"][0]["reason"],"inverted")
             self.assertEqual(r["batches"][1]["check_domain"][0]["suggested"],["Physics"])
+
+class MixedFrontier(unittest.TestCase):
+    def test_math_crossing(self):
+        for title in ['Mémoire sur les nombres premiers.', 'The n-th Prime', 'Example']:
+            node=dict(title=title,field_hint='Mathematics')
+            self.assertIn('Math & GameTheory',w.review_domain(node,CYBER))
+            self.assertIsNone(w.review_domain(node,'Math & GameTheory'))
+        self.assertIsNone(w.review_domain(dict(title='BotHunter',field_hint='Mathematics'),CYBER))
+    def test_mixed(self):
+        for title,target in [('Superconducting detector','Physics'),('Financial ratios','Humanities, Education & Policy'),
+                             ('Mining association rules','Computing & AI'),('DRAMsim','Hardware')]:
+            node=dict(title=title,domain=CYBER)
+            self.assertEqual(w.review_domain(node,CYBER),[target])
+            self.assertEqual(node['domain'],CYBER)

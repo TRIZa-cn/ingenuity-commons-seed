@@ -240,7 +240,7 @@ def fetch_oa_work(work_id_or_doi: str, mailto: str | None = None) -> dict | None
 # These are review signals, not automatic reclassification decisions.
 _REVIEW_FIELDS = {
     "Physics": {"physics and astronomy"},
-    "Biology & Med": {"medicine", "biochemistry, genetics and molecular biology",
+    "Biology & Med": {"agricultural and biological sciences", "medicine", "biochemistry, genetics and molecular biology",
                       "immunology and microbiology", "neuroscience", "health professions",
                       "pharmacology, toxicology and pharmaceutics"},
     "Chemistry & Materials": {"chemistry", "materials science", "chemical engineering"},
@@ -250,22 +250,42 @@ _REVIEW_TOPICS = {
     "Biology & Med": r"platelets?|thrombosis|neurotransmitt\w*|serotonin|arachidonic acid",
     "Chemistry & Materials": r"liquid crystals?|polymerization",
 }
-_SECURITY = r"\b(?:cyber\w*|cryptograph\w*|cryptoanalysis|cryptanalysis|malware|phishing|ransomware|intrusion detection|information security|network security|computer security|side.channel|key distribution|digital signatures?|encryption|decryption|authentication|access control|anonymization|data privacy|privacy.preserv\w*|security protocols?|secure communication\w*)\b"
+_REVIEW_FIELDS.update({
+    "Math & GameTheory": {"mathematics", "statistics and probability"},
+    "Humanities, Education & Policy": {"business, management and accounting", "psychology",
+        "economics, econometrics and finance", "social sciences", "arts and humanities"},
+    "Systems & Standards": {"decision sciences"},
+})
+_REVIEW_TOPICS.update({
+    "Math & GameTheory": r"monte carlo method for factorization|prime numbers?|nombres premiers|n.th prime|quadratic forms?|analysis.of.variance|frequen(?:cy|cies) distributions?",
+    "Humanities, Education & Policy": r"financial ratios?|business failure|clinical versus statistical prediction",
+    "Systems & Standards": r"fuzzy (?:logic )?control(?:ler|lers)?|self.organizing process controller",
+    "Hardware": r"memory access scheduling|dram(?:sim)?|fair queuing memory",
+    "Computing & AI": r"kdd process|program analysis tools|service disciplines|association rules?|frequent episodes|packet fair queueing|knowledge discovery in databases",
+})
+_REVIEW_TOPICS["Physics"] += r"|superconducting|yang.mills|kaluza.klein|compactification|dual strings"
+_SECURITY = r"\b(?:cyber\w*|cryptograph\w*|cryptoanalysis|cryptanalysis|malware|botnets?|botminer|botsniffer|bothunter|phishing|ransomware|intrusion detection|information security|network security|computer security|side.channel|key distribution|digital signatures?|encryption|decryption|authentication|access control|anonymization|data privacy|privacy.preserv\w*|security protocols?|secure communication\w*)\b"
 
 
 def review_domain(node, target, topic=None):
-    if target != "Cybersecurity":
-        return None
     topic = topic if isinstance(topic, dict) else {}
     sub = topic.get("subfield")
     text = " ".join(str(x or "") for x in (
         node.get("title"), topic.get("display_name"),
         sub.get("display_name") if isinstance(sub, dict) else None))
     if re.search(_SECURITY, text, re.I):
-        return None
+        # Explicit evidence of an interdisciplinary security application overrides
+        # a broad publisher field. Never transfer an existing node to another field.
+        return None if target in ("Cybersecurity", "Computing & AI") else ["Cybersecurity"]
     field = str(node.get("field_hint") or "").strip().casefold()
-    hits = [d for d, fields in _REVIEW_FIELDS.items()
-            if field in fields or re.search(r"\b(?:"+_REVIEW_TOPICS[d]+r")\b", text, re.I)]
+    specific = [d for d, pattern in _REVIEW_TOPICS.items()
+                if re.search(r"\b(?:"+pattern+r")\b", text, re.I)]
+    if target in specific:
+        return None
+    # Broad fields alone should not suppress legitimate interdisciplinary seeds
+    # outside the diagnosed security queue. Specific title signals work everywhere.
+    hits = specific or [d for d, fields in _REVIEW_FIELDS.items()
+                        if target == "Cybersecurity" and field in fields]
     return hits or None
 
 
